@@ -252,7 +252,7 @@
   "4395723:20261114"
  ],
  "hot_status": "ok: 264 FAs, 2856 games",
- "last_activity_ms": 1795892669897,
+ "last_activity_ms": 1795901260914,
  "last_digest": 1795898421.8421328,
  "last_error_alert": 1794388335.8497355,
  "last_hot_check": 1795901186.6314254,
@@ -317,7 +317,7 @@
   ]
  },
  "matchup_periods_day": "2026-11-28",
- "plan_status": "ok: day 40, matchup 6 [35]..[41], adds left 6, opp Caxias French Fries",
+ "plan_status": "ok: day 40, matchup 6 [35]..[41], adds left 5, opp Caxias French Fries",
  "players": {
   "1966": {
    "fantasy_team": "Lucky",
@@ -4085,7 +4085,7 @@
    "value": 5.9
   },
   "4432446": {
-   "fantasy_team": null,
+   "fantasy_team": "King Coopa",
    "id": "4432446",
    "last15": 19.4,
    "mpg": 15.1,
@@ -4096,7 +4096,7 @@
    ],
    "return_date": null,
    "season_avg": 14.6,
-   "slot": "",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 17.7
   },
@@ -5292,7 +5292,7 @@
    ],
    "return_date": null,
    "season_avg": 33.9,
-   "slot": "SF",
+   "slot": "SG",
    "status": "ACTIVE",
    "value": 36.8
   },
@@ -5640,7 +5640,7 @@
    ],
    "return_date": null,
    "season_avg": 35.5,
-   "slot": "UT",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 42.1
   },
@@ -7088,7 +7088,7 @@
    "value": 32.8
   },
   "5175643": {
-   "fantasy_team": "King Coopa",
+   "fantasy_team": null,
    "id": "5175643",
    "last15": 16.6,
    "mpg": 23.5,
@@ -7100,7 +7100,7 @@
    ],
    "return_date": null,
    "season_avg": 16.8,
-   "slot": "SG",
+   "slot": "",
    "status": "ACTIVE",
    "value": 16.7
   },

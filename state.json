@@ -1435,7 +1435,7 @@
    "return_date": null,
    "season_avg": 18.0,
    "slot": "",
-   "status": "OUT",
+   "status": "DAY_TO_DAY",
    "value": 16.4
   },
   "3155526": {
@@ -1780,7 +1780,7 @@
    "return_date": null,
    "season_avg": 18.0,
    "slot": "PF",
-   "status": "OUT",
+   "status": "DAY_TO_DAY",
    "value": 20.1
   },
   "3913174": {
@@ -7215,7 +7215,7 @@
    "return_date": null,
    "season_avg": 17.1,
    "slot": "",
-   "status": "OUT",
+   "status": "DAY_TO_DAY",
    "value": 21.4
   },
   "5217746": {
@@ -8040,6 +8040,9 @@
   "inj:4432816:OUT",
   "inj:4397140:OUT",
   "hot:5149115:20261128",
-  "drop:4684272:1795873994799"
+  "drop:4684272:1795873994799",
+  "inj:3912848:DAY_TO_DAY",
+  "diag:40",
+  "planday:40"
  ]
 }

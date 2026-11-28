@@ -252,11 +252,11 @@
   "5112087:20261022",
   "4397886:20261110"
  ],
- "hot_status": "ok: 264 FAs, 2852 games",
+ "hot_status": "ok: 264 FAs, 2855 games",
  "last_activity_ms": 1795901428358,
  "last_digest": 1795905855.922618,
  "last_error_alert": 1794388335.8497355,
- "last_hot_check": 1795906937.8744636,
+ "last_hot_check": 1795907895.4240172,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -3270,7 +3270,7 @@
    "return_date": null,
    "season_avg": 18.1,
    "slot": "BE",
-   "status": "ACTIVE",
+   "status": "DAY_TO_DAY",
    "value": 18.9
   },
   "4395724": {
@@ -4570,7 +4570,7 @@
   "4433287": {
    "fantasy_team": "Tropa do Nikola",
    "id": "4433287",
-   "last15": 26.5,
+   "last15": 26.2,
    "mpg": 29.5,
    "name": "Brandon Miller",
    "nba_team": "CHA",
@@ -4579,10 +4579,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 28.0,
+   "season_avg": 27.9,
    "slot": "SF",
    "status": "ACTIVE",
-   "value": 27.0
+   "value": 26.8
   },
   "4433569": {
    "fantasy_team": null,

@@ -252,11 +252,11 @@
   "5112087:20261022",
   "4397886:20261110"
  ],
- "hot_status": "ok: 264 FAs, 2855 games",
+ "hot_status": "ok: 264 FAs, 2860 games",
  "last_activity_ms": 1795901428358,
  "last_digest": 1795905855.922618,
  "last_error_alert": 1794388335.8497355,
- "last_hot_check": 1795907895.4240172,
+ "last_hot_check": 1795908857.4465663,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -490,8 +490,8 @@
   "2583632": {
    "fantasy_team": null,
    "id": "2583632",
-   "last15": 8.3,
-   "mpg": 19.1,
+   "last15": 8.5,
+   "mpg": 19.2,
    "name": "Royce O'Neale",
    "nba_team": "CHA",
    "positions": [
@@ -502,7 +502,7 @@
    "season_avg": 10.8,
    "slot": "",
    "status": "ACTIVE",
-   "value": 9.2
+   "value": 9.3
   },
   "2595516": {
    "fantasy_team": "Contagem Hunters",
@@ -1213,7 +1213,7 @@
   "3135045": {
    "fantasy_team": "Fernando  Diniz",
    "id": "3135045",
-   "last15": 12.0,
+   "last15": 11.0,
    "mpg": 25.6,
    "name": "Grayson Allen",
    "nba_team": "CHA",
@@ -1222,10 +1222,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 24.4,
+   "season_avg": 24.2,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 16.3
+   "value": 15.6
   },
   "3135046": {
    "fantasy_team": null,
@@ -2250,7 +2250,7 @@
    "fantasy_team": null,
    "id": "4066218",
    "last15": 8.0,
-   "mpg": 16.6,
+   "mpg": 17.0,
    "name": "Grant Williams",
    "nba_team": "CHA",
    "positions": [
@@ -2895,7 +2895,7 @@
   "4278104": {
    "fantasy_team": "Tropa do Nikola",
    "id": "4278104",
-   "last15": 24.3,
+   "last15": 24.7,
    "mpg": 31.4,
    "name": "Michael Porter Jr.",
    "nba_team": "BKN",
@@ -2904,10 +2904,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 30.6,
+   "season_avg": 30.8,
    "slot": "PF",
    "status": "ACTIVE",
-   "value": 26.5
+   "value": 26.8
   },
   "4278129": {
    "fantasy_team": null,
@@ -5417,7 +5417,7 @@
    "fantasy_team": null,
    "id": "4702177",
    "last15": 8.6,
-   "mpg": 18.1,
+   "mpg": 18.2,
    "name": "Keon Ellis",
    "nba_team": "BKN",
    "positions": [
@@ -5599,18 +5599,18 @@
   "4712896": {
    "fantasy_team": "Tiki Taka Laranja",
    "id": "4712896",
-   "last15": 19.5,
-   "mpg": 20.7,
+   "last15": 19.9,
+   "mpg": 20.8,
    "name": "Noah Clowney",
    "nba_team": "BKN",
    "positions": [
     "PF"
    ],
    "return_date": null,
-   "season_avg": 15.6,
+   "season_avg": 15.7,
    "slot": "PF",
    "status": "ACTIVE",
-   "value": 18.1
+   "value": 18.4
   },
   "4781746": {
    "fantasy_team": null,
@@ -6260,8 +6260,8 @@
   "5060701": {
    "fantasy_team": "Tiki Taka Laranja",
    "id": "5060701",
-   "last15": 24.2,
-   "mpg": 14.8,
+   "last15": 24.3,
+   "mpg": 14.9,
    "name": "Christian Anderson",
    "nba_team": "CHA",
    "positions": [
@@ -6271,7 +6271,7 @@
    "season_avg": 12.9,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 20.2
+   "value": 20.3
   },
   "5061568": {
    "fantasy_team": null,
@@ -7091,8 +7091,8 @@
   "5175643": {
    "fantasy_team": null,
    "id": "5175643",
-   "last15": 14.4,
-   "mpg": 21.9,
+   "last15": 15.0,
+   "mpg": 22.0,
    "name": "Egor Demin",
    "nba_team": "BKN",
    "positions": [
@@ -7100,10 +7100,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 15.5,
+   "season_avg": 15.8,
    "slot": "",
    "status": "ACTIVE",
-   "value": 14.8
+   "value": 15.3
   },
   "5175647": {
    "fantasy_team": null,
@@ -7415,18 +7415,18 @@
   "5281370": {
    "fantasy_team": null,
    "id": "5281370",
-   "last15": 5.3,
-   "mpg": 9.8,
+   "last15": 6.3,
+   "mpg": 10.0,
    "name": "Hannes Steinbach",
    "nba_team": "CHA",
    "positions": [
     "PF"
    ],
    "return_date": null,
-   "season_avg": 7.0,
+   "season_avg": 7.4,
    "slot": "",
    "status": "ACTIVE",
-   "value": 5.9
+   "value": 6.7
   },
   "5289900": {
    "fantasy_team": null,

@@ -938,7 +938,7 @@
    "fantasy_team": "Lebron GOAT",
    "id": "3064514",
    "last15": 36.8,
-   "mpg": 31.8,
+   "mpg": 31.9,
    "name": "Julius Randle",
    "nba_team": "BKN",
    "positions": [
@@ -1214,7 +1214,7 @@
    "fantasy_team": "Fernando  Diniz",
    "id": "3135045",
    "last15": 13.0,
-   "mpg": 25.3,
+   "mpg": 25.4,
    "name": "Grayson Allen",
    "nba_team": "CHA",
    "positions": [
@@ -2895,7 +2895,7 @@
   "4278104": {
    "fantasy_team": "Tropa do Nikola",
    "id": "4278104",
-   "last15": 22.9,
+   "last15": 23.1,
    "mpg": 31.2,
    "name": "Michael Porter Jr.",
    "nba_team": "BKN",
@@ -2904,10 +2904,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 30.1,
+   "season_avg": 30.2,
    "slot": "PF",
    "status": "ACTIVE",
-   "value": 25.4
+   "value": 25.6
   },
   "4278129": {
    "fantasy_team": null,
@@ -3210,7 +3210,7 @@
    "fantasy_team": "King Coopa",
    "id": "4395651",
    "last15": 26.5,
-   "mpg": 20.1,
+   "mpg": 20.2,
    "name": "Coby White",
    "nba_team": "CHA",
    "positions": [
@@ -3343,8 +3343,8 @@
   "4396971": {
    "fantasy_team": "Polga Silva",
    "id": "4396971",
-   "last15": 26.8,
-   "mpg": 30.3,
+   "last15": 27.0,
+   "mpg": 30.4,
    "name": "Naz Reid",
    "nba_team": "CHA",
    "positions": [
@@ -3352,10 +3352,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 27.7,
+   "season_avg": 27.8,
    "slot": "PF",
    "status": "ACTIVE",
-   "value": 27.1
+   "value": 27.3
   },
   "4396993": {
    "fantasy_team": "Lebron GOAT",
@@ -3539,7 +3539,7 @@
    "return_date": null,
    "season_avg": 33.6,
    "slot": "PF",
-   "status": "DAY_TO_DAY",
+   "status": "ACTIVE",
    "value": 37.8
   },
   "4397227": {
@@ -4040,7 +4040,7 @@
   "4432194": {
    "fantasy_team": "Tiki Taka Laranja",
    "id": "4432194",
-   "last15": 30.9,
+   "last15": 30.6,
    "mpg": 23.2,
    "name": "Day'Ron Sharpe",
    "nba_team": "BKN",
@@ -4048,10 +4048,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 29.1,
+   "season_avg": 28.9,
    "slot": "C",
    "status": "ACTIVE",
-   "value": 30.2
+   "value": 30.0
   },
   "4432241": {
    "fantasy_team": "Tiki Taka Laranja",
@@ -4570,8 +4570,8 @@
   "4433287": {
    "fantasy_team": "Tropa do Nikola",
    "id": "4433287",
-   "last15": 26.2,
-   "mpg": 29.6,
+   "last15": 26.0,
+   "mpg": 29.7,
    "name": "Brandon Miller",
    "nba_team": "CHA",
    "positions": [
@@ -4579,10 +4579,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 27.9,
+   "season_avg": 27.8,
    "slot": "SF",
    "status": "ACTIVE",
-   "value": 26.8
+   "value": 26.6
   },
   "4433569": {
    "fantasy_team": null,
@@ -5599,18 +5599,18 @@
   "4712896": {
    "fantasy_team": "Tiki Taka Laranja",
    "id": "4712896",
-   "last15": 21.6,
-   "mpg": 21.7,
+   "last15": 18.9,
+   "mpg": 20.6,
    "name": "Noah Clowney",
    "nba_team": "BKN",
    "positions": [
     "PF"
    ],
    "return_date": null,
-   "season_avg": 16.2,
+   "season_avg": 15.3,
    "slot": "PF",
    "status": "ACTIVE",
-   "value": 19.7
+   "value": 17.6
   },
   "4781746": {
    "fantasy_team": null,
@@ -6260,18 +6260,18 @@
   "5060701": {
    "fantasy_team": "Tiki Taka Laranja",
    "id": "5060701",
-   "last15": 27.6,
-   "mpg": 15.5,
+   "last15": 23.5,
+   "mpg": 14.6,
    "name": "Christian Anderson",
    "nba_team": "CHA",
    "positions": [
     "PG"
    ],
    "return_date": null,
-   "season_avg": 13.2,
+   "season_avg": 12.7,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 22.6
+   "value": 19.7
   },
   "5061568": {
    "fantasy_team": null,
@@ -6453,18 +6453,18 @@
   "5101761": {
    "fantasy_team": "Caxias French Fries",
    "id": "5101761",
-   "last15": 16.9,
-   "mpg": 22.3,
+   "last15": 17.2,
+   "mpg": 22.4,
    "name": "Mikel Brown Jr.",
    "nba_team": "BKN",
    "positions": [
     "PG"
    ],
    "return_date": null,
-   "season_avg": 18.1,
+   "season_avg": 18.3,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 17.3
+   "value": 17.6
   },
   "5101845": {
    "fantasy_team": null,
@@ -7415,18 +7415,18 @@
   "5281370": {
    "fantasy_team": null,
    "id": "5281370",
-   "last15": 7.5,
-   "mpg": 10.7,
+   "last15": 5.0,
+   "mpg": 9.4,
    "name": "Hannes Steinbach",
    "nba_team": "CHA",
    "positions": [
     "PF"
    ],
    "return_date": null,
-   "season_avg": 7.9,
+   "season_avg": 6.9,
    "slot": "",
    "status": "ACTIVE",
-   "value": 7.6
+   "value": 5.7
   },
   "5289900": {
    "fantasy_team": null,

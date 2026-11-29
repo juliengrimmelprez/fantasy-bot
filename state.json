@@ -337,7 +337,7 @@
    "return_date": null,
    "season_avg": 40.2,
    "slot": "SF",
-   "status": "OUT",
+   "status": "DAY_TO_DAY",
    "value": 44.9
   },
   "2326307": {
@@ -850,7 +850,7 @@
    "return_date": null,
    "season_avg": 35.6,
    "slot": "UT",
-   "status": "OUT",
+   "status": "DAY_TO_DAY",
    "value": 45.6
   },
   "3059319": {
@@ -1178,7 +1178,7 @@
    "return_date": null,
    "season_avg": 23.2,
    "slot": "PF",
-   "status": "OUT",
+   "status": "DAY_TO_DAY",
    "value": 23.0
   },
   "3134908": {
@@ -1784,7 +1784,7 @@
    "return_date": null,
    "season_avg": 18.0,
    "slot": "",
-   "status": "OUT",
+   "status": "DAY_TO_DAY",
    "value": 20.1
   },
   "3913174": {
@@ -1850,7 +1850,7 @@
    "return_date": null,
    "season_avg": 36.4,
    "slot": "SF",
-   "status": "OUT",
+   "status": "DAY_TO_DAY",
    "value": 35.5
   },
   "3934672": {
@@ -3291,7 +3291,7 @@
    "return_date": null,
    "season_avg": 36.4,
    "slot": "SG",
-   "status": "OUT",
+   "status": "DAY_TO_DAY",
    "value": 36.9
   },
   "4396907": {
@@ -4334,7 +4334,7 @@
    "return_date": null,
    "season_avg": 25.1,
    "slot": "UT",
-   "status": "OUT",
+   "status": "DAY_TO_DAY",
    "value": 23.5
   },
   "4432907": {
@@ -5746,7 +5746,7 @@
    "return_date": null,
    "season_avg": 26.0,
    "slot": "",
-   "status": "OUT",
+   "status": "DAY_TO_DAY",
    "value": 26.0
   },
   "4870564": {
@@ -7219,7 +7219,7 @@
    "return_date": null,
    "season_avg": 17.1,
    "slot": "",
-   "status": "OUT",
+   "status": "DAY_TO_DAY",
    "value": 21.4
   },
   "5217746": {
@@ -8050,6 +8050,7 @@
   "planday:40",
   "drop:4278402:1795890738432",
   "inj:6583:OUT",
-  "drop:4870562:1795901428358"
+  "drop:4870562:1795901428358",
+  "back:4870562:20261129"
  ]
 }

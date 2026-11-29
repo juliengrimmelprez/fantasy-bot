@@ -258,11 +258,11 @@
   "4870562:20261128",
   "4683678:20261128"
  ],
- "hot_status": "ok: 264 FAs, 2873 games",
+ "hot_status": "ok: 264 FAs, 2876 games",
  "last_activity_ms": 1795958256110,
  "last_digest": 1795983624.4110906,
  "last_error_alert": 1794388335.8497355,
- "last_hot_check": 1795984704.5582883,
+ "last_hot_check": 1795985661.872925,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -793,7 +793,7 @@
   "3032977": {
    "fantasy_team": "Fernando  Diniz",
    "id": "3032977",
-   "last15": 52.0,
+   "last15": 52.5,
    "mpg": 30.7,
    "name": "Giannis Antetokounmpo",
    "nba_team": "MIA",
@@ -802,10 +802,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 51.4,
+   "season_avg": 51.6,
    "slot": "PF",
-   "status": "DAY_TO_DAY",
-   "value": 51.8
+   "status": "ACTIVE",
+   "value": 52.2
   },
   "3032979": {
    "fantasy_team": null,
@@ -1743,7 +1743,7 @@
   "3908809": {
    "fantasy_team": "Hospital do Gansola",
    "id": "3908809",
-   "last15": 41.7,
+   "last15": 41.0,
    "mpg": 31.7,
    "name": "Donovan Mitchell",
    "nba_team": "CLE",
@@ -1752,10 +1752,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 41.0,
+   "season_avg": 40.8,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 41.4
+   "value": 40.9
   },
   "3908845": {
    "fantasy_team": "Polga Silva",
@@ -2323,7 +2323,7 @@
   "4066328": {
    "fantasy_team": "Polga Silva",
    "id": "4066328",
-   "last15": 25.3,
+   "last15": 26.2,
    "mpg": 25.9,
    "name": "Jarrett Allen",
    "nba_team": "CLE",
@@ -2331,10 +2331,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 29.2,
+   "season_avg": 29.5,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 26.7
+   "value": 27.3
   },
   "4066336": {
    "fantasy_team": "Fernando  Diniz",
@@ -2787,7 +2787,7 @@
   "4278053": {
    "fantasy_team": "Tropa do Nikola",
    "id": "4278053",
-   "last15": 34.4,
+   "last15": 34.7,
    "mpg": 34.1,
    "name": "Davion Mitchell",
    "nba_team": "MIA",
@@ -2795,10 +2795,10 @@
     "PG"
    ],
    "return_date": null,
-   "season_avg": 38.6,
+   "season_avg": 38.7,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 35.9
+   "value": 36.1
   },
   "4278067": {
    "fantasy_team": "BL0CK BY ZION",
@@ -5008,8 +5008,8 @@
   "4601025": {
    "fantasy_team": "Hospital do Gansola",
    "id": "4601025",
-   "last15": 17.6,
-   "mpg": 27.0,
+   "last15": 18.0,
+   "mpg": 27.1,
    "name": "Pelle Larsson",
    "nba_team": "MIA",
    "positions": [
@@ -5017,10 +5017,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 21.9,
+   "season_avg": 22.1,
    "slot": "SF",
    "status": "ACTIVE",
-   "value": 19.1
+   "value": 19.4
   },
   "4602025": {
    "fantasy_team": null,
@@ -5157,7 +5157,7 @@
   "4683747": {
    "fantasy_team": null,
    "id": "4683747",
-   "last15": 8.2,
+   "last15": 8.0,
    "mpg": 21.5,
    "name": "Jaylon Tyson",
    "nba_team": "CLE",
@@ -5166,10 +5166,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 14.3,
+   "season_avg": 14.2,
    "slot": "",
    "status": "ACTIVE",
-   "value": 10.4
+   "value": 10.2
   },
   "4683750": {
    "fantasy_team": null,
@@ -7521,7 +7521,7 @@
    "fantasy_team": "Bull Market",
    "id": "6475",
    "last15": 25.0,
-   "mpg": 23.1,
+   "mpg": 23.2,
    "name": "Klay Thompson",
    "nba_team": "MIA",
    "positions": [

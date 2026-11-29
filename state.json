@@ -258,7 +258,7 @@
   "2995706:20261119"
  ],
  "hot_status": "ok: 264 FAs, 2880 games",
- "last_activity_ms": 1795953080974,
+ "last_activity_ms": 1795953170122,
  "last_digest": 1795950260.24928,
  "last_error_alert": 1794388335.8497355,
  "last_hot_check": 1795953021.3624916,
@@ -3709,7 +3709,7 @@
    ],
    "return_date": null,
    "season_avg": 41.8,
-   "slot": "UT",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 36.5
   },
@@ -6264,7 +6264,7 @@
    "value": 5.3
   },
   "5060701": {
-   "fantasy_team": "Tiki Taka Laranja",
+   "fantasy_team": null,
    "id": "5060701",
    "last15": 27.3,
    "mpg": 15.6,
@@ -6275,7 +6275,7 @@
    ],
    "return_date": null,
    "season_avg": 14.0,
-   "slot": "BE",
+   "slot": "",
    "status": "ACTIVE",
    "value": 22.7
   },
@@ -7551,7 +7551,7 @@
    "value": 0.0
   },
   "6478": {
-   "fantasy_team": null,
+   "fantasy_team": "Tiki Taka Laranja",
    "id": "6478",
    "last15": 27.0,
    "mpg": 12.4,
@@ -7562,7 +7562,7 @@
    ],
    "return_date": null,
    "season_avg": 11.9,
-   "slot": "",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 21.7
   },
@@ -8053,6 +8053,7 @@
   "drop:4278402:1795890738432",
   "inj:6583:OUT",
   "drop:4870562:1795901428358",
-  "back:4870562:20261129"
+  "back:4870562:20261129",
+  "drop:5060701:1795953170122"
  ]
 }

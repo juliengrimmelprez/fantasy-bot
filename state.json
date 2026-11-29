@@ -793,8 +793,8 @@
   "3032977": {
    "fantasy_team": "Fernando  Diniz",
    "id": "3032977",
-   "last15": 61.6,
-   "mpg": 32.4,
+   "last15": 52.0,
+   "mpg": 30.7,
    "name": "Giannis Antetokounmpo",
    "nba_team": "MIA",
    "positions": [
@@ -802,10 +802,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 54.2,
+   "season_avg": 51.4,
    "slot": "PF",
    "status": "DAY_TO_DAY",
-   "value": 59.0
+   "value": 51.8
   },
   "3032979": {
    "fantasy_team": null,
@@ -1083,7 +1083,7 @@
    "return_date": null,
    "season_avg": 13.2,
    "slot": "",
-   "status": "DAY_TO_DAY",
+   "status": "OUT",
    "value": 20.6
   },
   "3133603": {
@@ -1743,8 +1743,8 @@
   "3908809": {
    "fantasy_team": "Hospital do Gansola",
    "id": "3908809",
-   "last15": 40.8,
-   "mpg": 31.6,
+   "last15": 41.7,
+   "mpg": 31.7,
    "name": "Donovan Mitchell",
    "nba_team": "CLE",
    "positions": [
@@ -1752,10 +1752,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 40.7,
+   "season_avg": 41.0,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 40.8
+   "value": 41.4
   },
   "3908845": {
    "fantasy_team": "Polga Silva",
@@ -2024,8 +2024,8 @@
   "3992": {
    "fantasy_team": "Lakers x Bortolan 23",
    "id": "3992",
-   "last15": 32.8,
-   "mpg": 32.2,
+   "last15": 33.5,
+   "mpg": 32.3,
    "name": "James Harden",
    "nba_team": "CLE",
    "positions": [
@@ -2033,10 +2033,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 32.8,
+   "season_avg": 33.0,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 32.8
+   "value": 33.3
   },
   "3995": {
    "fantasy_team": "Polga Silva",
@@ -2272,8 +2272,8 @@
   "4066261": {
    "fantasy_team": "Lakers x Bortolan 23",
    "id": "4066261",
-   "last15": 37.3,
-   "mpg": 31.4,
+   "last15": 37.0,
+   "mpg": 31.5,
    "name": "Bam Adebayo",
    "nba_team": "MIA",
    "positions": [
@@ -2281,10 +2281,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 40.4,
+   "season_avg": 40.3,
    "slot": "C",
    "status": "ACTIVE",
-   "value": 38.4
+   "value": 38.2
   },
   "4066262": {
    "fantasy_team": null,
@@ -2324,7 +2324,7 @@
    "fantasy_team": "Polga Silva",
    "id": "4066328",
    "last15": 25.3,
-   "mpg": 25.8,
+   "mpg": 25.9,
    "name": "Jarrett Allen",
    "nba_team": "CLE",
    "positions": [
@@ -2787,18 +2787,18 @@
   "4278053": {
    "fantasy_team": "Tropa do Nikola",
    "id": "4278053",
-   "last15": 34.1,
-   "mpg": 34.0,
+   "last15": 34.4,
+   "mpg": 34.1,
    "name": "Davion Mitchell",
    "nba_team": "MIA",
    "positions": [
     "PG"
    ],
    "return_date": null,
-   "season_avg": 38.5,
+   "season_avg": 38.6,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 35.7
+   "value": 35.9
   },
   "4278067": {
    "fantasy_team": "BL0CK BY ZION",
@@ -4692,8 +4692,8 @@
   "4576087": {
    "fantasy_team": "King Coopa",
    "id": "4576087",
-   "last15": 24.2,
-   "mpg": 26.1,
+   "last15": 25.4,
+   "mpg": 26.2,
    "name": "Peyton Watson",
    "nba_team": "CLE",
    "positions": [
@@ -4701,10 +4701,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 23.6,
+   "season_avg": 23.9,
    "slot": "PF",
    "status": "ACTIVE",
-   "value": 24.0
+   "value": 24.9
   },
   "4578893": {
    "fantasy_team": null,
@@ -5008,8 +5008,8 @@
   "4601025": {
    "fantasy_team": "Hospital do Gansola",
    "id": "4601025",
-   "last15": 17.8,
-   "mpg": 26.9,
+   "last15": 17.6,
+   "mpg": 27.0,
    "name": "Pelle Larsson",
    "nba_team": "MIA",
    "positions": [
@@ -5017,10 +5017,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 22.0,
+   "season_avg": 21.9,
    "slot": "SF",
    "status": "ACTIVE",
-   "value": 19.3
+   "value": 19.1
   },
   "4602025": {
    "fantasy_team": null,
@@ -5158,7 +5158,7 @@
    "fantasy_team": null,
    "id": "4683747",
    "last15": 8.2,
-   "mpg": 21.4,
+   "mpg": 21.5,
    "name": "Jaylon Tyson",
    "nba_team": "CLE",
    "positions": [

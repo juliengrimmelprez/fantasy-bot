@@ -258,7 +258,7 @@
   "4711272:20261119"
  ],
  "hot_status": "ok: 264 FAs, 2878 games",
- "last_activity_ms": 1795946940818,
+ "last_activity_ms": 1795949279171,
  "last_digest": 1795946539.0531406,
  "last_error_alert": 1794388335.8497355,
  "last_hot_check": 1795949178.3403232,
@@ -1424,7 +1424,7 @@
    ],
    "return_date": null,
    "season_avg": 35.1,
-   "slot": "UT",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 33.2
   },
@@ -3614,7 +3614,7 @@
    "value": 35.9
   },
   "4397886": {
-   "fantasy_team": null,
+   "fantasy_team": "Hospital do Gansola",
    "id": "4397886",
    "last15": 25.2,
    "mpg": 16.4,
@@ -3625,7 +3625,7 @@
    ],
    "return_date": null,
    "season_avg": 20.7,
-   "slot": "",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 23.6
   },
@@ -6490,7 +6490,7 @@
    "value": 0.0
   },
   "5104155": {
-   "fantasy_team": "Hospital do Gansola",
+   "fantasy_team": null,
    "id": "5104155",
    "last15": 18.6,
    "mpg": 24.9,
@@ -6502,7 +6502,7 @@
    ],
    "return_date": null,
    "season_avg": 19.3,
-   "slot": "BE",
+   "slot": "",
    "status": "ACTIVE",
    "value": 18.8
   },

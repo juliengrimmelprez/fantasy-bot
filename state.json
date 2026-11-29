@@ -255,11 +255,11 @@
   "6478:20261128",
   "4348700:20261128"
  ],
- "hot_status": "ok: 264 FAs, 2871 games",
+ "hot_status": "ok: 264 FAs, 2878 games",
  "last_activity_ms": 1795901428358,
  "last_digest": 1795916899.1386142,
  "last_error_alert": 1794388335.8497355,
- "last_hot_check": 1795917496.944292,
+ "last_hot_check": 1795918467.0441246,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -609,7 +609,7 @@
    "fantasy_team": null,
    "id": "2990992",
    "last15": 13.2,
-   "mpg": 20.1,
+   "mpg": 20.3,
    "name": "Marcus Smart",
    "nba_team": "HOU",
    "positions": [
@@ -823,8 +823,8 @@
   "3037789": {
    "fantasy_team": null,
    "id": "3037789",
-   "last15": 8.6,
-   "mpg": 11.5,
+   "last15": 9.1,
+   "mpg": 11.7,
    "name": "Bogdan Bogdanovic",
    "nba_team": "HOU",
    "positions": [
@@ -832,10 +832,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 8.8,
+   "season_avg": 8.9,
    "slot": "",
    "status": "ACTIVE",
-   "value": 8.7
+   "value": 9.1
   },
   "3059318": {
    "fantasy_team": "Caxias French Fries",
@@ -3080,8 +3080,8 @@
   "4351851": {
    "fantasy_team": "Lakers x Bortolan 23",
    "id": "4351851",
-   "last15": 17.5,
-   "mpg": 21.4,
+   "last15": 17.6,
+   "mpg": 21.6,
    "name": "Anfernee Simons",
    "nba_team": "PHL",
    "positions": [
@@ -3092,7 +3092,7 @@
    "season_avg": 17.4,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 17.5
+   "value": 17.6
   },
   "4351852": {
    "fantasy_team": "Fernando  Diniz",
@@ -4157,8 +4157,8 @@
   "4432639": {
    "fantasy_team": "BL0CK BY ZION",
    "id": "4432639",
-   "last15": 21.4,
-   "mpg": 31.6,
+   "last15": 22.2,
+   "mpg": 31.8,
    "name": "Jabari Smith Jr.",
    "nba_team": "HOU",
    "positions": [
@@ -4166,10 +4166,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 30.0,
+   "season_avg": 30.4,
    "slot": "BE",
    "status": "ACTIVE",
-   "value": 24.4
+   "value": 25.1
   },
   "4432808": {
    "fantasy_team": null,
@@ -5287,8 +5287,8 @@
   "4684740": {
    "fantasy_team": "King Coopa",
    "id": "4684740",
-   "last15": 35.0,
-   "mpg": 31.4,
+   "last15": 35.3,
+   "mpg": 31.5,
    "name": "Amen Thompson",
    "nba_team": "HOU",
    "positions": [
@@ -5296,10 +5296,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 32.9,
+   "season_avg": 33.0,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 34.3
+   "value": 34.5
   },
   "4684742": {
    "fantasy_team": "Tropa do Nikola",
@@ -5769,8 +5769,8 @@
   "4871144": {
    "fantasy_team": "Tiki Taka Laranja",
    "id": "4871144",
-   "last15": 41.2,
-   "mpg": 31.4,
+   "last15": 41.4,
+   "mpg": 31.6,
    "name": "Alperen Sengun",
    "nba_team": "HOU",
    "positions": [
@@ -5780,7 +5780,7 @@
    "season_avg": 45.7,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 42.8
+   "value": 42.9
   },
   "4871145": {
    "fantasy_team": "Lebron GOAT",
@@ -5802,8 +5802,8 @@
   "4873090": {
    "fantasy_team": null,
    "id": "4873090",
-   "last15": 5.6,
-   "mpg": 6.1,
+   "last15": 6.0,
+   "mpg": 6.3,
    "name": "Labaron Philon Jr.",
    "nba_team": "PHL",
    "positions": [
@@ -5811,10 +5811,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 3.9,
+   "season_avg": 4.1,
    "slot": "",
    "status": "ACTIVE",
-   "value": 5.0
+   "value": 5.3
   },
   "4873138": {
    "fantasy_team": "Bull Market",
@@ -6441,18 +6441,18 @@
   "5099752": {
    "fantasy_team": null,
    "id": "5099752",
-   "last15": -1.5,
-   "mpg": 2.8,
+   "last15": 1.0,
+   "mpg": 3.2,
    "name": "Rayan Rupert",
    "nba_team": "PHL",
    "positions": [
     "SG"
    ],
    "return_date": null,
-   "season_avg": 1.8,
+   "season_avg": 3.0,
    "slot": "",
    "status": "ACTIVE",
-   "value": 1.8
+   "value": 1.7
   },
   "5101761": {
    "fantasy_team": "Caxias French Fries",
@@ -6588,18 +6588,18 @@
   "5105637": {
    "fantasy_team": null,
    "id": "5105637",
-   "last15": 10.2,
-   "mpg": 13.1,
+   "last15": 11.2,
+   "mpg": 13.2,
    "name": "Adem Bona",
    "nba_team": "PHL",
    "positions": [
     "C"
    ],
    "return_date": null,
-   "season_avg": 10.5,
+   "season_avg": 10.8,
    "slot": "",
    "status": "ACTIVE",
-   "value": 10.3
+   "value": 11.1
   },
   "5105809": {
    "fantasy_team": null,
@@ -6834,8 +6834,8 @@
   "5124612": {
    "fantasy_team": "Caxias French Fries",
    "id": "5124612",
-   "last15": 33.4,
-   "mpg": 33.0,
+   "last15": 33.6,
+   "mpg": 33.1,
    "name": "VJ Edgecombe",
    "nba_team": "PHL",
    "positions": [
@@ -6845,7 +6845,7 @@
    "season_avg": 33.5,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 33.4
+   "value": 33.6
   },
   "5142620": {
    "fantasy_team": "BL0CK BY ZION",

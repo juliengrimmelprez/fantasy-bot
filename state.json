@@ -261,7 +261,7 @@
  "last_activity_ms": 1795946940818,
  "last_digest": 1795946539.0531406,
  "last_error_alert": 1794388335.8497355,
- "last_hot_check": 1795948229.7447398,
+ "last_hot_check": 1795949178.3403232,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -323,7 +323,7 @@
   ]
  },
  "matchup_periods_day": "2026-11-29",
- "plan_status": "ok: day 41, matchup 6 [35]..[41], adds left 5, opp Caxias French Fries",
+ "plan_status": "ok: day 41, matchup 6 [35]..[41], adds left 6, opp Caxias French Fries",
  "players": {
   "1966": {
    "fantasy_team": "Lucky",
@@ -687,7 +687,7 @@
    ],
    "return_date": null,
    "season_avg": 32.5,
-   "slot": "BE",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 32.3
   },
@@ -4618,7 +4618,7 @@
    ],
    "return_date": null,
    "season_avg": 31.5,
-   "slot": "IR",
+   "slot": "C",
    "status": "OUT",
    "value": 31.5
   },
@@ -7496,7 +7496,7 @@
    ],
    "return_date": null,
    "season_avg": 38.7,
-   "slot": "UT",
+   "slot": "IR",
    "status": "OUT",
    "value": 39.8
   },

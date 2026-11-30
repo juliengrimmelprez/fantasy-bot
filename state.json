@@ -1486,7 +1486,7 @@
    "fantasy_team": "Polga Silva",
    "id": "3155942",
    "last15": 33.7,
-   "mpg": 32.4,
+   "mpg": 32.5,
    "name": "Domantas Sabonis",
    "nba_team": "SAC",
    "positions": [
@@ -1585,7 +1585,7 @@
   "3448": {
    "fantasy_team": "Lucky",
    "id": "3448",
-   "last15": 27.6,
+   "last15": 27.4,
    "mpg": 24.1,
    "name": "Brook Lopez",
    "nba_team": "LAC",
@@ -1593,10 +1593,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 27.7,
+   "season_avg": 27.6,
    "slot": "C",
    "status": "ACTIVE",
-   "value": 27.6
+   "value": 27.4
   },
   "3449": {
    "fantasy_team": null,
@@ -1814,7 +1814,7 @@
    "fantasy_team": "Tiki Taka Laranja",
    "id": "3913176",
    "last15": 20.0,
-   "mpg": 26.8,
+   "mpg": 27.0,
    "name": "Brandon Ingram",
    "nba_team": "LAC",
    "positions": [
@@ -2161,7 +2161,7 @@
    "fantasy_team": "Bull Market",
    "id": "4065732",
    "last15": 29.0,
-   "mpg": 33.1,
+   "mpg": 33.2,
    "name": "De'Andre Hunter",
    "nba_team": "SAC",
    "positions": [
@@ -2463,7 +2463,7 @@
    "fantasy_team": "Lakers x Bortolan 23",
    "id": "4066648",
    "last15": 29.2,
-   "mpg": 29.8,
+   "mpg": 29.9,
    "name": "Rui Hachimura",
    "nba_team": "LAC",
    "positions": [
@@ -3304,7 +3304,7 @@
   "4396907": {
    "fantasy_team": "Tropa do Nikola",
    "id": "4396907",
-   "last15": 33.5,
+   "last15": 33.4,
    "mpg": 32.4,
    "name": "Darius Garland",
    "nba_team": "LAC",
@@ -3312,10 +3312,10 @@
     "PG"
    ],
    "return_date": null,
-   "season_avg": 31.6,
+   "season_avg": 31.5,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 32.8
+   "value": 32.7
   },
   "4396909": {
    "fantasy_team": null,
@@ -3371,7 +3371,7 @@
   "4397002": {
    "fantasy_team": "Lakers x Bortolan 23",
    "id": "4397002",
-   "last15": 34.6,
+   "last15": 35.2,
    "mpg": 31.3,
    "name": "Ayo Dosunmu",
    "nba_team": "MIN",
@@ -3380,10 +3380,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 34.9,
+   "season_avg": 35.2,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 34.7
+   "value": 35.2
   },
   "4397014": {
    "fantasy_team": "Tropa do Nikola",
@@ -4529,7 +4529,7 @@
   "4433247": {
    "fantasy_team": "Hospital do Gansola",
    "id": "4433247",
-   "last15": 20.9,
+   "last15": 21.4,
    "mpg": 30.4,
    "name": "Jonathan Kuminga",
    "nba_team": "MIN",
@@ -4538,10 +4538,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 25.2,
+   "season_avg": 25.4,
    "slot": "PF",
    "status": "ACTIVE",
-   "value": 22.4
+   "value": 22.8
   },
   "4433249": {
    "fantasy_team": "Caxias French Fries",
@@ -4780,7 +4780,7 @@
   "4592492": {
    "fantasy_team": "Tiki Taka Laranja",
    "id": "4592492",
-   "last15": 18.4,
+   "last15": 18.7,
    "mpg": 14.8,
    "name": "Bones Hyland",
    "nba_team": "MIN",
@@ -4788,10 +4788,10 @@
     "PG"
    ],
    "return_date": null,
-   "season_avg": 20.2,
+   "season_avg": 20.3,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 19.1
+   "value": 19.3
   },
   "4592691": {
    "fantasy_team": "Lakers x Bortolan 23",
@@ -5509,7 +5509,7 @@
   "4709138": {
    "fantasy_team": "CCCP  Баскетбол",
    "id": "4709138",
-   "last15": 23.9,
+   "last15": 24.6,
    "mpg": 31.9,
    "name": "Brandin Podziemski",
    "nba_team": "GSW",
@@ -5518,10 +5518,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 30.4,
+   "season_avg": 30.7,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 26.1
+   "value": 26.7
   },
   "4711272": {
    "fantasy_team": null,
@@ -6823,18 +6823,18 @@
   "5142620": {
    "fantasy_team": "BL0CK BY ZION",
    "id": "5142620",
-   "last15": 30.3,
-   "mpg": 35.5,
+   "last15": 30.9,
+   "mpg": 35.6,
    "name": "Darius Acuff Jr.",
    "nba_team": "SAC",
    "positions": [
     "PG"
    ],
    "return_date": null,
-   "season_avg": 36.0,
+   "season_avg": 36.2,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 32.3
+   "value": 32.7
   },
   "5142621": {
    "fantasy_team": null,
@@ -7101,7 +7101,7 @@
   "5175737": {
    "fantasy_team": "Fernando  Diniz",
    "id": "5175737",
-   "last15": 30.9,
+   "last15": 31.3,
    "mpg": 31.2,
    "name": "Yaxel Lendeborg",
    "nba_team": "GSW",
@@ -7110,10 +7110,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 33.5,
+   "season_avg": 33.7,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 31.8
+   "value": 32.1
   },
   "5203685": {
    "fantasy_team": null,

@@ -1,4 +1,4 @@
-# Backfill — últimos 1 dias (até 29/11 21:38 ET)
+# Backfill — últimos 1 dias (até 29/11 21:43 ET)
 
 Seu pior jogador hoje (referência para drops): Andrew Wiggins (21.6 FP)
 
@@ -21,11 +21,11 @@ Seu pior jogador hoje (referência para drops): Andrew Wiggins (21.6 FP)
 ## Adds mais disputados (FA/waiver)
 
 - Sun 29/11 06:08 | Lakers x Bortolan 23 pegou Brice Sensabaugh (24.7 FP, FA ADDED)
-- Sun 29/11 06:47 | Hospital do Gansola pegou Charles Bassey (23.6 FP, FA ADDED)
 - Sun 29/11 09:17 | Contagem Hunters pegou Naji Marshall (23.2 FP, FA ADDED)
 - Sun 29/11 09:02 | Caxias French Fries pegou Sidy Cissoko (22.3 FP, FA ADDED)
 - Sun 29/11 04:28 | King Coopa pegou Andrew Wiggins (21.6 FP, WAIVER ADDED)
 - Sun 29/11 06:09 | Lakers x Bortolan 23 pegou Jake LaRavia (21.3 FP, FA ADDED)
+- Sun 29/11 06:47 | Hospital do Gansola pegou Charles Bassey (21.1 FP, FA ADDED)
 - Sun 29/11 07:46 | Tiki Taka Laranja pegou Scoot Henderson (20.0 FP, FA ADDED)
 - Sun 29/11 07:51 | Tiki Taka Laranja pegou Bones Hyland (19.7 FP, FA ADDED)
 - Sun 29/11 07:47 | Tiki Taka Laranja pegou Allen Graves (18.6 FP, FA ADDED)
@@ -378,9 +378,9 @@ Agenda restante (10 rodadas): adversários fazem 1317/rodada vs 1336 da liga →
 *Comprar em baixa* (de outros times):
 • Luka Doncic (BL0CK BY ZION) — últimos 15d 49.9 vs temporada 59.6
 • Tyrese Maxey (Tiki Taka Laranja) — últimos 15d 33.6 vs temporada 41.8
-• Brandin Podziemski (CCCP  Баскетбол) — últimos 15d 24.5 vs temporada 31
 • Anthony Black (Contagem Hunters) — últimos 15d 26 vs temporada 32.3
 • Paul George (Bull Market) — últimos 15d 31.1 vs temporada 37.4
+• Darius Acuff Jr. (BL0CK BY ZION) — últimos 15d 30.7 vs temporada 36.4
 _Sinais estatísticos, não certezas: confira o contexto (lesão, papel no time)._
 
 --- [diag]
@@ -431,13 +431,13 @@ Desfalques dele: OG Anunoby, Myles Turner
 
 ## Próxima rodada
 
-🔮 *Prévia da próxima rodada*
+🔮 *Prévia da próxima rodada* — cenário: Jalen Duren fora, Kyrie Irving joga
 🔎 *Diagnóstico do matchup — Rodada 7* (30/11–06/12)
 Você × *Hospital do Gansola* — elencos atuais, sem FAs
 Placar atual: você *0* × *0* (+0)
-Ainda por vir (sem FAs): você ~1159 em 34 jogos × ~1077 em 34 jogos
-*Placar final projetado: ~1159 × ~1077 → vitória provável (+82)*
-Jogos por dia (você×ele): Seg 30 7×5 · Ter 01 6×9 · Qua 02 9×8 · Qui 03 3×3 · Sex 04 3×0 · Sáb 05 0×3 · Dom 06 6×6
+Ainda por vir (sem FAs): você ~1159 em 34 jogos × ~1100 em 34 jogos
+*Placar final projetado: ~1159 × ~1100 → vitória provável (+59)*
+Jogos por dia (você×ele): Seg 30 7×5 · Ter 01 6×9 · Qua 02 9×8 · Qui 03 3×3 · Sex 04 3×1 · Sáb 05 0×2 · Dom 06 6×6
 
 *Seu elenco na semana* (jogos × média esperada = pontos):
 1. Cooper Flagg — 3 × 48.6 = *146*
@@ -459,9 +459,9 @@ Total: 34 jogos · ~1159 FP antes do limite de 10 titulares/dia
 *Elenco de Hospital do Gansola*:
 1. Donovan Mitchell — 3 × 47.4 = *142*
 2. Jamal Murray — 3 × 46.7 = *140*
-3. Cam Spencer — 3 × 33.2 = *100*
-4. Fred VanVleet — 3 × 32.3 = *97*
-5. Jalen Duren (OUT) — 3 × 31.5 = *94*
+3. Kyrie Irving — 3 × 39.8 = *119*
+4. Cam Spencer — 3 × 33.2 = *100*
+5. Fred VanVleet — 3 × 32.3 = *97*
 6. Ajay Mitchell — 3 × 29.4 = *88*
 7. Darryn Peterson — 3 × 26.5 = *80*
 8. Jonathan Kuminga — 3 × 24.5 = *74*
@@ -469,13 +469,13 @@ Total: 34 jogos · ~1159 FP antes do limite de 10 titulares/dia
 10. Pascal Siakam — 2 × 33.2 = *66*
 11. Kelly Oubre Jr. — 2 × 27.4 = *55*
 12. Pelle Larsson — 2 × 23.2 = *46*
-13. Charles Bassey — 1 × 23.6 = *24*
-14. Kyrie Irving (IR) — 0 × 39.8 = *0*
-Total: 34 jogos · ~1077 FP antes do limite de 10 titulares/dia
+13. Charles Bassey — 1 × 21.1 = *21*
+14. Jalen Duren (OUT) — 0 × 31.5 = *0*
+Total: 34 jogos · ~1100 FP antes do limite de 10 titulares/dia
 _Média esperada: 65% últimos 15 dias + 35% média real da temporada (sem projeções da ESPN). Em dias com 10+ jogando, nem todos pontuam._
 
 Seus desfalques: Josh Hart, Jaren Jackson Jr.
-Desfalques dele: Jalen Duren, Kyrie Irving
+Desfalques dele: Jalen Duren
 
 (prévia enviada ao Telegram)
 ## Volume de alertas de drop por dia

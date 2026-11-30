@@ -1516,7 +1516,7 @@
    "return_date": null,
    "season_avg": 29.8,
    "slot": "UT",
-   "status": "OUT",
+   "status": "ACTIVE",
    "value": 29.8
   },
   "3195": {
@@ -2375,7 +2375,7 @@
    "return_date": null,
    "season_avg": 22.1,
    "slot": "",
-   "status": "DAY_TO_DAY",
+   "status": "OUT",
    "value": 20.1
   },
   "4066383": {
@@ -2953,7 +2953,7 @@
    "return_date": null,
    "season_avg": 29.2,
    "slot": "PF",
-   "status": "DAY_TO_DAY",
+   "status": "OUT",
    "value": 31.6
   },
   "4278572": {
@@ -8074,6 +8074,7 @@
   "recap:6",
   "race:7",
   "trades:7",
-  "drop:4397140:1796079642998"
+  "drop:4397140:1796079642998",
+  "inj:4278562:OUT"
  ]
 }

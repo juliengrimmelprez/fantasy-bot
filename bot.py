@@ -762,6 +762,22 @@ def diag_message(ctx: dict, rem: list[int]) -> str:
     return "\n".join(lines)
 
 
+def next_matchup_message(snap: dict, state: dict, ctx: dict) -> str:
+    """Full diagnosis for the NEXT matchup: both rosters, games, expected points."""
+    nxt = ctx["matchup"] + 1
+    periods = matchup_periods(snap["league"], state, nxt, snap["sched"])
+    opps = snap.get("team_sched", {}).get(
+        next(n for n in snap.get("team_sched", {}) if n.strip().lower() == config.MY_TEAM_NAME.lower()), [])
+    opponent = opps[nxt - 1] if len(opps) >= nxt else None
+    players = snap["players"]
+    nctx = {**ctx, "matchup": nxt, "periods": periods, "remaining": periods,
+            "pdates": planner.period_dates(snap["sched"], periods), "opponent": opponent,
+            "opp_roster": [p for p in players.values() if opponent
+                           and (p["fantasy_team"] or "").strip().lower() == opponent.strip().lower()],
+            "my_score": 0.0, "opp_score": 0.0}
+    return "🔮 *Prévia da próxima rodada*\n" + diag_message(nctx, periods)
+
+
 def season_outlook(snap: dict, state: dict, only: list[int] | None = None, header: bool = True) -> str:
     """Every regular-season matchup projected with today's rosters (no FAs)."""
     league = snap["league"]

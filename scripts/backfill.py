@@ -265,6 +265,18 @@ def main() -> None:
         import traceback
         print("(prévia semanal falhou)", repr(e)); traceback.print_exc(file=sys.stdout)
 
+    if os.environ.get("SEND_NEXT") == "true":
+        try:
+            st = {"players": players}
+            ctx = bot.build_context(snap, st, now)
+            msg = bot.next_matchup_message(snap, st, ctx)
+            print("## Próxima rodada\n\n" + msg + "\n")
+            bot.send_alert(msg)
+            print("(prévia enviada ao Telegram)")
+        except Exception as e:
+            import traceback
+            print("(prévia falhou)", repr(e)); traceback.print_exc(file=sys.stdout)
+
     if os.environ.get("SEND_SAMPLES") == "true":
         try:
             send_samples(snap, players, now)

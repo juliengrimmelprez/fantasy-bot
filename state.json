@@ -3304,6 +3304,22 @@
    "status": "ACTIVE",
    "value": 37.9
   },
+  "4396818": {
+   "fantasy_team": null,
+   "id": "4396818",
+   "last15": 0,
+   "mpg": null,
+   "name": "Jordan Miller",
+   "nba_team": "LAC",
+   "positions": [
+    "SF"
+   ],
+   "return_date": null,
+   "season_avg": 0,
+   "slot": "",
+   "status": "OUT",
+   "value": 0.0
+  },
   "4396907": {
    "fantasy_team": "Tropa do Nikola",
    "id": "4396907",
@@ -6610,22 +6626,6 @@
    "status": "ACTIVE",
    "value": 7.2
   },
-  "5105837": {
-   "fantasy_team": null,
-   "id": "5105837",
-   "last15": 3.0,
-   "mpg": 4.0,
-   "name": "Bruce Thornton",
-   "nba_team": "HOU",
-   "positions": [
-    "PG"
-   ],
-   "return_date": null,
-   "season_avg": 2.5,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 2.8
-  },
   "5105839": {
    "fantasy_team": null,
    "id": "5105839",
@@ -6658,6 +6658,22 @@
    "slot": "",
    "status": "ACTIVE",
    "value": 14.9
+  },
+  "5106058": {
+   "fantasy_team": null,
+   "id": "5106058",
+   "last15": 10.3,
+   "mpg": 17.5,
+   "name": "Emanuel Sharp",
+   "nba_team": "SAC",
+   "positions": [
+    "SG"
+   ],
+   "return_date": null,
+   "season_avg": 10.2,
+   "slot": "",
+   "status": "ACTIVE",
+   "value": 10.3
   },
   "5106060": {
    "fantasy_team": null,
@@ -6773,22 +6789,6 @@
    "slot": "",
    "status": "ACTIVE",
    "value": 9.6
-  },
-  "5107968": {
-   "fantasy_team": null,
-   "id": "5107968",
-   "last15": 8.0,
-   "mpg": 6.5,
-   "name": "Ja'Kobi Gillespie",
-   "nba_team": "SAS",
-   "positions": [
-    "PG"
-   ],
-   "return_date": null,
-   "season_avg": 5.5,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 7.1
   },
   "5108024": {
    "fantasy_team": null,

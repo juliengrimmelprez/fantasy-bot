@@ -263,7 +263,7 @@
   "4601023:20261129"
  ],
  "hot_status": "ok: 263 FAs, 2927 games",
- "last_activity_ms": 1796003525478,
+ "last_activity_ms": 1796003565513,
  "last_digest": 1796002101.5678196,
  "last_error_alert": 1794388335.8497355,
  "last_hot_check": 1796002938.4636714,
@@ -1158,18 +1158,18 @@
   "3134903": {
    "fantasy_team": null,
    "id": "3134903",
-   "last15": 16.2,
-   "mpg": 14.2,
+   "last15": 13.9,
+   "mpg": 13.4,
    "name": "Gary Payton II",
    "nba_team": "GSW",
    "positions": [
     "SG"
    ],
    "return_date": null,
-   "season_avg": 11.1,
+   "season_avg": 10.5,
    "slot": "",
    "status": "ACTIVE",
-   "value": 14.4
+   "value": 12.7
   },
   "3134907": {
    "fantasy_team": "CCCP  Баскетбол",
@@ -1585,7 +1585,7 @@
   "3448": {
    "fantasy_team": "Lucky",
    "id": "3448",
-   "last15": 25.2,
+   "last15": 25.4,
    "mpg": 23.3,
    "name": "Brook Lopez",
    "nba_team": "LAC",
@@ -1596,7 +1596,7 @@
    "season_avg": 26.7,
    "slot": "C",
    "status": "ACTIVE",
-   "value": 25.8
+   "value": 25.9
   },
   "3449": {
    "fantasy_team": null,
@@ -1929,7 +1929,7 @@
   "3936099": {
    "fantasy_team": null,
    "id": "3936099",
-   "last15": 15.0,
+   "last15": 15.4,
    "mpg": 26.7,
    "name": "Derrick Jones Jr.",
    "nba_team": "LAC",
@@ -1938,10 +1938,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 21.8,
+   "season_avg": 21.9,
    "slot": "",
    "status": "ACTIVE",
-   "value": 17.4
+   "value": 17.7
   },
   "3936299": {
    "fantasy_team": "Hospital do Gansola",
@@ -2194,18 +2194,18 @@
   "4065778": {
    "fantasy_team": null,
    "id": "4065778",
-   "last15": 17.7,
-   "mpg": 23.9,
+   "last15": 15.5,
+   "mpg": 22.1,
    "name": "Max Strus",
    "nba_team": "LAC",
    "positions": [
     "SF"
    ],
    "return_date": null,
-   "season_avg": 19.4,
+   "season_avg": 17.9,
    "slot": "",
    "status": "ACTIVE",
-   "value": 18.3
+   "value": 16.3
   },
   "4065804": {
    "fantasy_team": null,
@@ -3304,7 +3304,7 @@
   "4396907": {
    "fantasy_team": "Tropa do Nikola",
    "id": "4396907",
-   "last15": 32.1,
+   "last15": 32.4,
    "mpg": 31.4,
    "name": "Darius Garland",
    "nba_team": "LAC",
@@ -3312,10 +3312,10 @@
     "PG"
    ],
    "return_date": null,
-   "season_avg": 31.0,
+   "season_avg": 31.1,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 31.7
+   "value": 31.9
   },
   "4396909": {
    "fantasy_team": null,
@@ -3422,8 +3422,8 @@
   "4397040": {
    "fantasy_team": null,
    "id": "4397040",
-   "last15": 14.0,
-   "mpg": 15.7,
+   "last15": 9.3,
+   "mpg": 14.5,
    "name": "Brandon Williams",
    "nba_team": "GSW",
    "positions": [
@@ -3431,10 +3431,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 17.4,
+   "season_avg": 16.1,
    "slot": "",
    "status": "ACTIVE",
-   "value": 15.2
+   "value": 11.7
   },
   "4397077": {
    "fantasy_team": "Caxias French Fries",
@@ -3472,7 +3472,7 @@
    "fantasy_team": "CCCP  Баскетбол",
    "id": "4397136",
    "last15": 25.4,
-   "mpg": 30.3,
+   "mpg": 30.4,
    "name": "Saddiq Bey",
    "nba_team": "NOP",
    "positions": [
@@ -3997,23 +3997,6 @@
    "slot": "",
    "status": "OUT",
    "value": 22.4
-  },
-  "4432174": {
-   "fantasy_team": null,
-   "id": "4432174",
-   "last15": 0,
-   "mpg": null,
-   "name": "Cam Thomas",
-   "nba_team": "FA",
-   "positions": [
-    "SG",
-    "SF"
-   ],
-   "return_date": null,
-   "season_avg": 0,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 0.0
   },
   "4432181": {
    "fantasy_team": null,
@@ -5724,7 +5707,7 @@
   "4869780": {
    "fantasy_team": "Lucky",
    "id": "4869780",
-   "last15": 28.2,
+   "last15": 28.4,
    "mpg": 22.3,
    "name": "Derik Queen",
    "nba_team": "NOP",
@@ -5736,7 +5719,7 @@
    "season_avg": 25.8,
    "slot": "PF",
    "status": "ACTIVE",
-   "value": 27.4
+   "value": 27.5
   },
   "4870562": {
    "fantasy_team": null,
@@ -6042,18 +6025,18 @@
   "4997536": {
    "fantasy_team": null,
    "id": "4997536",
-   "last15": 20.7,
-   "mpg": 18.8,
+   "last15": 17.7,
+   "mpg": 17.7,
    "name": "Gui Santos",
    "nba_team": "GSW",
    "positions": [
     "SF"
    ],
    "return_date": null,
-   "season_avg": 15.6,
+   "season_avg": 14.7,
    "slot": "",
    "status": "ACTIVE",
-   "value": 18.9
+   "value": 16.6
   },
   "4997537": {
    "fantasy_team": null,
@@ -6512,7 +6495,7 @@
   "5105565": {
    "fantasy_team": "Polga Silva",
    "id": "5105565",
-   "last15": 39.2,
+   "last15": 39.1,
    "mpg": 26.7,
    "name": "Donovan Clingan",
    "nba_team": "POR",
@@ -6523,7 +6506,7 @@
    "season_avg": 36.1,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 38.2
+   "value": 38.1
   },
   "5105592": {
    "fantasy_team": null,
@@ -7117,8 +7100,8 @@
   "5175737": {
    "fantasy_team": "Fernando  Diniz",
    "id": "5175737",
-   "last15": 29.0,
-   "mpg": 30.3,
+   "last15": 28.9,
+   "mpg": 30.4,
    "name": "Yaxel Lendeborg",
    "nba_team": "GSW",
    "positions": [
@@ -7129,7 +7112,7 @@
    "season_avg": 32.9,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 30.4
+   "value": 30.3
   },
   "5203685": {
    "fantasy_team": null,

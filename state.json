@@ -268,7 +268,7 @@
  "last_activity_ms": 1796003565513,
  "last_digest": 1796013136.3770335,
  "last_error_alert": 1794388335.8497355,
- "last_hot_check": 1796012539.1530342,
+ "last_hot_check": 1796013499.504856,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -4315,7 +4315,7 @@
   "4432847": {
    "fantasy_team": "CCCP  Баскетбол",
    "id": "4432847",
-   "last15": 25.1,
+   "last15": 25.0,
    "mpg": 23.6,
    "name": "Terrence Shannon Jr.",
    "nba_team": "MIN",
@@ -4323,7 +4323,7 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 21.5,
+   "season_avg": 21.4,
    "slot": "UT",
    "status": "ACTIVE",
    "value": 23.8
@@ -7362,7 +7362,7 @@
   "5279133": {
    "fantasy_team": null,
    "id": "5279133",
-   "last15": 17.6,
+   "last15": 17.4,
    "mpg": 17.0,
    "name": "Joan Beringer",
    "nba_team": "MIN",
@@ -7370,10 +7370,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 17.7,
+   "season_avg": 17.6,
    "slot": "",
    "status": "ACTIVE",
-   "value": 17.6
+   "value": 17.5
   },
   "5281370": {
    "fantasy_team": null,

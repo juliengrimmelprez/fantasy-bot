@@ -18,6 +18,9 @@ on:
       send_next:
         description: "Send the full preview of next week's matchup to Telegram now"
         default: "false"
+      whatif:
+        description: "Scenario for the preview, e.g. 'Kyrie Irving=play;Jalen Duren=out'"
+        default: ""
       send_samples:
         description: "Send one test message of each alert type to Telegram"
         default: "false"
@@ -49,6 +52,7 @@ jobs:
           SEND_FORECAST: ${{ inputs.send_forecast }}
           SEND_SAMPLES: ${{ inputs.send_samples }}
           SEND_NEXT: ${{ inputs.send_next }}
+          WHATIF: ${{ inputs.whatif }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: |

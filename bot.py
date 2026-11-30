@@ -762,8 +762,25 @@ def diag_message(ctx: dict, rem: list[int]) -> str:
     return "\n".join(lines)
 
 
-def next_matchup_message(snap: dict, state: dict, ctx: dict) -> str:
+def apply_overrides(players: dict, overrides: dict[str, str]) -> list[str]:
+    """What-if: force named players to play ('play') or sit all week ('out')."""
+    notes = []
+    for p in players.values():
+        how = overrides.get(p["name"].lower())
+        if how == "play":
+            p.update(status="ACTIVE", return_date=None, slot="UT" if p.get("slot") == "IR" else p.get("slot"))
+            notes.append(f"{p['name']} joga")
+        elif how == "out":
+            p.update(status="OUT", return_date="2099-01-01")
+            notes.append(f"{p['name']} fora")
+    return notes
+
+
+def next_matchup_message(snap: dict, state: dict, ctx: dict, overrides: dict[str, str] | None = None) -> str:
     """Full diagnosis for the NEXT matchup: both rosters, games, expected points."""
+    notes = apply_overrides(snap["players"], overrides or {})
+    if notes:
+        ctx = {**ctx, "roster": my_roster(snap["players"])}
     nxt = ctx["matchup"] + 1
     periods = matchup_periods(snap["league"], state, nxt, snap["sched"])
     opps = snap.get("team_sched", {}).get(
@@ -775,7 +792,8 @@ def next_matchup_message(snap: dict, state: dict, ctx: dict) -> str:
             "opp_roster": [p for p in players.values() if opponent
                            and (p["fantasy_team"] or "").strip().lower() == opponent.strip().lower()],
             "my_score": 0.0, "opp_score": 0.0}
-    return "🔮 *Prévia da próxima rodada*\n" + diag_message(nctx, periods)
+    head = "🔮 *Prévia da próxima rodada*" + (f" — cenário: {', '.join(notes)}" if notes else "")
+    return head + "\n" + diag_message(nctx, periods)
 
 
 def season_outlook(snap: dict, state: dict, only: list[int] | None = None, header: bool = True) -> str:

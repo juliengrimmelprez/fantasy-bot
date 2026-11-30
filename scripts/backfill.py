@@ -269,7 +269,11 @@ def main() -> None:
         try:
             st = {"players": players}
             ctx = bot.build_context(snap, st, now)
-            msg = bot.next_matchup_message(snap, st, ctx)
+            ov = {}
+            for item in filter(None, os.environ.get("WHATIF", "").split(";")):
+                name, _, how = item.partition("=")
+                ov[name.strip().lower()] = how.strip().lower()
+            msg = bot.next_matchup_message(snap, st, ctx, ov)
             print("## Próxima rodada\n\n" + msg + "\n")
             bot.send_alert(msg)
             print("(prévia enviada ao Telegram)")

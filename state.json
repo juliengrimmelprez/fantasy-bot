@@ -2078,22 +2078,6 @@
    "status": "ACTIVE",
    "value": 24.8
   },
-  "4017850": {
-   "fantasy_team": null,
-   "id": "4017850",
-   "last15": 0,
-   "mpg": null,
-   "name": "Wang Zhelin",
-   "nba_team": "MEM",
-   "positions": [
-    "C"
-   ],
-   "return_date": null,
-   "season_avg": 0,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 0.0
-  },
   "4065648": {
    "fantasy_team": "Caxias French Fries",
    "id": "4065648",
@@ -4678,6 +4662,23 @@
    "slot": "UT",
    "status": "ACTIVE",
    "value": 36.9
+  },
+  "4433629": {
+   "fantasy_team": null,
+   "id": "4433629",
+   "last15": 7.0,
+   "mpg": 6.2,
+   "name": "Ryan Nembhard",
+   "nba_team": "DEN",
+   "positions": [
+    "PG",
+    "SG"
+   ],
+   "return_date": null,
+   "season_avg": 5.6,
+   "slot": "",
+   "status": "ACTIVE",
+   "value": 6.5
   },
   "4437244": {
    "fantasy_team": "Bull Market",

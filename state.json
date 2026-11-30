@@ -330,7 +330,7 @@
   ]
  },
  "matchup_periods_day": "2026-11-30",
- "plan_status": "ok: day 41, matchup 6 [35]..[41], adds left 5, opp Caxias French Fries",
+ "plan_status": "ok: day 42, matchup 7 [42]..[48], adds left 10, opp Hospital do Gansola",
  "players": {
   "1966": {
    "fantasy_team": "Lucky",
@@ -863,7 +863,7 @@
    "value": 45.6
   },
   "3059319": {
-   "fantasy_team": "King Coopa",
+   "fantasy_team": null,
    "id": "3059319",
    "last15": 22.9,
    "mpg": 25.8,
@@ -875,7 +875,7 @@
    ],
    "return_date": null,
    "season_avg": 19.2,
-   "slot": "SF",
+   "slot": "",
    "status": "ACTIVE",
    "value": 21.6
   },
@@ -892,7 +892,7 @@
    ],
    "return_date": null,
    "season_avg": 25.5,
-   "slot": "UT",
+   "slot": "BE",
    "status": "OUT",
    "value": 26.0
   },
@@ -1709,7 +1709,7 @@
    ],
    "return_date": null,
    "season_avg": 29.8,
-   "slot": "BE",
+   "slot": "IR",
    "status": "OUT",
    "value": 29.8
   },
@@ -1759,7 +1759,7 @@
    ],
    "return_date": null,
    "season_avg": 43.5,
-   "slot": "UT",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 47.4
   },
@@ -2377,7 +2377,7 @@
    "value": 23.8
   },
   "4066372": {
-   "fantasy_team": "Bull Market",
+   "fantasy_team": null,
    "id": "4066372",
    "last15": 23.2,
    "mpg": 27.1,
@@ -2389,7 +2389,7 @@
    ],
    "return_date": null,
    "season_avg": 22.1,
-   "slot": "UT",
+   "slot": "",
    "status": "ACTIVE",
    "value": 22.8
   },
@@ -2770,7 +2770,7 @@
    ],
    "return_date": null,
    "season_avg": 32.7,
-   "slot": "SG",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 31.4
   },
@@ -2786,7 +2786,7 @@
    ],
    "return_date": null,
    "season_avg": 26.5,
-   "slot": "BE",
+   "slot": "UT",
    "status": "DAY_TO_DAY",
    "value": 26.3
   },
@@ -2901,7 +2901,7 @@
    ],
    "return_date": null,
    "season_avg": 31.3,
-   "slot": "BE",
+   "slot": "SF",
    "status": "ACTIVE",
    "value": 28.0
   },
@@ -3049,7 +3049,7 @@
    ],
    "return_date": null,
    "season_avg": 34.4,
-   "slot": "IR",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 38.0
   },
@@ -3215,7 +3215,7 @@
    ],
    "return_date": null,
    "season_avg": 24.3,
-   "slot": "BE",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 31.7
   },
@@ -3315,7 +3315,7 @@
    ],
    "return_date": null,
    "season_avg": 31.8,
-   "slot": "UT",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 33.2
   },
@@ -3400,7 +3400,7 @@
    ],
    "return_date": null,
    "season_avg": 21.9,
-   "slot": "SF",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 27.6
   },
@@ -3637,7 +3637,7 @@
    "value": 38.5
   },
   "4397886": {
-   "fantasy_team": "Hospital do Gansola",
+   "fantasy_team": null,
    "id": "4397886",
    "last15": 26.4,
    "mpg": 16.8,
@@ -3648,7 +3648,7 @@
    ],
    "return_date": null,
    "season_avg": 21.4,
-   "slot": "UT",
+   "slot": "",
    "status": "ACTIVE",
    "value": 24.7
   },
@@ -4016,6 +4016,23 @@
    "slot": "",
    "status": "OUT",
    "value": 22.4
+  },
+  "4432174": {
+   "fantasy_team": "Bull Market",
+   "id": "4432174",
+   "last15": 0,
+   "mpg": null,
+   "name": "Cam Thomas",
+   "nba_team": "FA",
+   "positions": [
+    "SG",
+    "SF"
+   ],
+   "return_date": null,
+   "season_avg": 0,
+   "slot": "UT",
+   "status": "ACTIVE",
+   "value": 0.0
   },
   "4432181": {
    "fantasy_team": null,
@@ -4592,7 +4609,7 @@
    ],
    "return_date": null,
    "season_avg": 27.8,
-   "slot": "BE",
+   "slot": "SG",
    "status": "ACTIVE",
    "value": 26.5
   },
@@ -4624,7 +4641,7 @@
    ],
    "return_date": null,
    "season_avg": 31.5,
-   "slot": "C",
+   "slot": "IR",
    "status": "OUT",
    "value": 31.5
   },
@@ -4708,7 +4725,7 @@
    ],
    "return_date": null,
    "season_avg": 24.8,
-   "slot": "PF",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 26.9
   },
@@ -5024,7 +5041,7 @@
    ],
    "return_date": null,
    "season_avg": 23.6,
-   "slot": "SF",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 23.2
   },
@@ -5305,7 +5322,7 @@
    ],
    "return_date": null,
    "season_avg": 34.3,
-   "slot": "BE",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 38.4
   },
@@ -5719,7 +5736,7 @@
    ],
    "return_date": null,
    "season_avg": 39.2,
-   "slot": "UT",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 41.2
   },
@@ -5987,7 +6004,7 @@
    ],
    "return_date": null,
    "season_avg": 31.2,
-   "slot": "BE",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 29.4
   },
@@ -6024,6 +6041,22 @@
    "slot": "",
    "status": "OUT",
    "value": 24.8
+  },
+  "4997526": {
+   "fantasy_team": "Hospital do Gansola",
+   "id": "4997526",
+   "last15": 56.0,
+   "mpg": 13.7,
+   "name": "Ousmane Dieng",
+   "nba_team": "MIL",
+   "positions": [
+    "SF"
+   ],
+   "return_date": null,
+   "season_avg": 11.6,
+   "slot": "SF",
+   "status": "ACTIVE",
+   "value": 40.5
   },
   "4997528": {
    "fantasy_team": null,
@@ -6151,7 +6184,7 @@
    ],
    "return_date": null,
    "season_avg": 49.5,
-   "slot": "BE",
+   "slot": "PF",
    "status": "ACTIVE",
    "value": 48.6
   },
@@ -6605,7 +6638,7 @@
    ],
    "return_date": null,
    "season_avg": 18.8,
-   "slot": "UT",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 24.7
   },
@@ -7133,6 +7166,22 @@
    "status": "ACTIVE",
    "value": 17.0
   },
+  "5211175": {
+   "fantasy_team": "King Coopa",
+   "id": "5211175",
+   "last15": 21.6,
+   "mpg": 24.2,
+   "name": "Zaccharie Risacher",
+   "nba_team": "DAL",
+   "positions": [
+    "SF"
+   ],
+   "return_date": null,
+   "season_avg": 22.7,
+   "slot": "SF",
+   "status": "ACTIVE",
+   "value": 22.0
+  },
   "5211176": {
    "fantasy_team": null,
    "id": "5211176",
@@ -7453,7 +7502,7 @@
    ],
    "return_date": null,
    "season_avg": 38.7,
-   "slot": "IR",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 39.8
   },

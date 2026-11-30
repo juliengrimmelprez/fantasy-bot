@@ -1338,7 +1338,7 @@
   "3137259": {
    "fantasy_team": null,
    "id": "3137259",
-   "last15": 2.5,
+   "last15": 2.0,
    "mpg": 6.5,
    "name": "Gabe Vincent",
    "nba_team": "SAC",
@@ -1346,10 +1346,10 @@
     "PG"
    ],
    "return_date": null,
-   "season_avg": 2.5,
+   "season_avg": 2.0,
    "slot": "",
    "status": "ACTIVE",
-   "value": 2.5
+   "value": 2.0
   },
   "3138160": {
    "fantasy_team": "Tiki Taka Laranja",
@@ -2294,7 +2294,7 @@
    "fantasy_team": null,
    "id": "4066262",
    "last15": 16.6,
-   "mpg": 15.8,
+   "mpg": 15.9,
    "name": "Malik Monk",
    "nba_team": "SAC",
    "positions": [
@@ -3188,7 +3188,7 @@
    "fantasy_team": null,
    "id": "4395650",
    "last15": 14.7,
-   "mpg": 17.5,
+   "mpg": 17.6,
    "name": "Leaky Black",
    "nba_team": "SAC",
    "positions": [
@@ -4463,18 +4463,18 @@
   "4433174": {
    "fantasy_team": null,
    "id": "4433174",
-   "last15": 8.4,
-   "mpg": 13.8,
+   "last15": 9.0,
+   "mpg": 13.9,
    "name": "Dylan Cardwell",
    "nba_team": "SAC",
    "positions": [
     "C"
    ],
    "return_date": null,
-   "season_avg": 12.6,
+   "season_avg": 12.9,
    "slot": "",
    "status": "ACTIVE",
-   "value": 9.9
+   "value": 10.4
   },
   "4433192": {
    "fantasy_team": "Lebron GOAT",
@@ -4781,7 +4781,7 @@
    "fantasy_team": "Tiki Taka Laranja",
    "id": "4592492",
    "last15": 19.2,
-   "mpg": 15.0,
+   "mpg": 15.1,
    "name": "Bones Hyland",
    "nba_team": "MIN",
    "positions": [

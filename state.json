@@ -916,7 +916,7 @@
    "return_date": null,
    "season_avg": 22.3,
    "slot": "PF",
-   "status": "OUT",
+   "status": "DAY_TO_DAY",
    "value": 22.6
   },
   "3064440": {
@@ -1948,7 +1948,7 @@
    "return_date": null,
    "season_avg": 47.7,
    "slot": "UT",
-   "status": "OUT",
+   "status": "DAY_TO_DAY",
    "value": 46.4
   },
   "3945274": {
@@ -2014,7 +2014,7 @@
    "return_date": null,
    "season_avg": 14.9,
    "slot": "SF",
-   "status": "OUT",
+   "status": "DAY_TO_DAY",
    "value": 13.2
   },
   "3992": {
@@ -3145,7 +3145,7 @@
   "4395628": {
    "fantasy_team": "BL0CK BY ZION",
    "id": "4395628",
-   "last15": 35.3,
+   "last15": 35.0,
    "mpg": 32.0,
    "name": "Zion Williamson",
    "nba_team": "NOP",
@@ -3154,10 +3154,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 38.8,
+   "season_avg": 38.7,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 36.6
+   "value": 36.3
   },
   "4395630": {
    "fantasy_team": "Contagem Hunters",
@@ -3837,7 +3837,7 @@
    "return_date": null,
    "season_avg": 32.9,
    "slot": "SG",
-   "status": "OUT",
+   "status": "DAY_TO_DAY",
    "value": 35.9
   },
   "4431785": {
@@ -4455,7 +4455,7 @@
   "4433174": {
    "fantasy_team": null,
    "id": "4433174",
-   "last15": 9.1,
+   "last15": 9.2,
    "mpg": 14.4,
    "name": "Dylan Cardwell",
    "nba_team": "SAC",
@@ -4463,10 +4463,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 12.7,
+   "season_avg": 12.8,
    "slot": "",
    "status": "ACTIVE",
-   "value": 10.4
+   "value": 10.5
   },
   "4433192": {
    "fantasy_team": "Lebron GOAT",

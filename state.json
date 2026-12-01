@@ -273,7 +273,7 @@
   "2990984:20261115"
  ],
  "hot_status": "ok: 264 FAs, 3037 games",
- "last_activity_ms": 1796129521159,
+ "last_activity_ms": 1796131183353,
  "last_digest": 1796127621.3390136,
  "last_error_alert": 1794388335.8497355,
  "last_hot_check": 1796130621.1767073,
@@ -4434,7 +4434,7 @@
    ],
    "return_date": null,
    "season_avg": 48.1,
-   "slot": "UT",
+   "slot": "SF",
    "status": "ACTIVE",
    "value": 53.0
   },
@@ -4504,7 +4504,7 @@
    "value": 11.4
   },
   "4433192": {
-   "fantasy_team": "Lebron GOAT",
+   "fantasy_team": null,
    "id": "4433192",
    "last15": 20.6,
    "mpg": 23.7,
@@ -4516,7 +4516,7 @@
    ],
    "return_date": null,
    "season_avg": 23.3,
-   "slot": "SF",
+   "slot": "",
    "status": "ACTIVE",
    "value": 21.5
   },
@@ -5303,7 +5303,7 @@
    "value": 20.6
   },
   "4684272": {
-   "fantasy_team": null,
+   "fantasy_team": "Lebron GOAT",
    "id": "4684272",
    "last15": 27.0,
    "mpg": 31.5,
@@ -5314,7 +5314,7 @@
    ],
    "return_date": null,
    "season_avg": 23.3,
-   "slot": "",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 25.7
   },
@@ -8083,6 +8083,7 @@
   "trades:7",
   "drop:4397140:1796079642998",
   "inj:4278562:OUT",
-  "cold:5160992:20261201"
+  "cold:5160992:20261201",
+  "drop:4433192:1796131183353"
  ]
 }

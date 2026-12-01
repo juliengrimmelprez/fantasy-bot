@@ -276,7 +276,7 @@
  "last_activity_ms": 1796094499908,
  "last_digest": 1796127621.3390136,
  "last_error_alert": 1794388335.8497355,
- "last_hot_check": 1796126777.239485,
+ "last_hot_check": 1796127740.7492907,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -1981,7 +1981,7 @@
    ],
    "return_date": null,
    "season_avg": 58.2,
-   "slot": "PG",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 49.8
   },
@@ -2826,7 +2826,7 @@
    ],
    "return_date": null,
    "season_avg": 22.0,
-   "slot": "BE",
+   "slot": "C",
    "status": "ACTIVE",
    "value": 21.9
   },
@@ -3057,7 +3057,7 @@
    ],
    "return_date": null,
    "season_avg": 34.4,
-   "slot": "BE",
+   "slot": "PG",
    "status": "ACTIVE",
    "value": 38.0
   },
@@ -3607,7 +3607,7 @@
    ],
    "return_date": null,
    "season_avg": 24.6,
-   "slot": "C",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 26.7
   },

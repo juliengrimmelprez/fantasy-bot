@@ -5663,7 +5663,7 @@
    "return_date": null,
    "season_avg": 37.1,
    "slot": "BE",
-   "status": "ACTIVE",
+   "status": "OUT",
    "value": 42.0
   },
   "4845374": {
@@ -8070,6 +8070,7 @@
   "drop:4433192:1796131183353",
   "diag:43",
   "planday:43",
-  "lineup:43"
+  "lineup:43",
+  "inj:4845367:OUT"
  ]
 }

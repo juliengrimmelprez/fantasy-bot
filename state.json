@@ -538,7 +538,7 @@
    "fantasy_team": null,
    "id": "2596112",
    "last15": 20.2,
-   "mpg": 19.2,
+   "mpg": 19.3,
    "name": "Javonte Green",
    "nba_team": "DET",
    "positions": [
@@ -636,7 +636,7 @@
    "fantasy_team": null,
    "id": "2991043",
    "last15": 6.1,
-   "mpg": 8.1,
+   "mpg": 8.3,
    "name": "Caris LeVert",
    "nba_team": "MIL",
    "positions": [
@@ -982,7 +982,7 @@
   "3078576": {
    "fantasy_team": "Lucky",
    "id": "3078576",
-   "last15": 23.0,
+   "last15": 23.5,
    "mpg": 28.9,
    "name": "Derrick White",
    "nba_team": "BOS",
@@ -991,10 +991,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 27.2,
+   "season_avg": 27.4,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 24.5
+   "value": 24.9
   },
   "3102529": {
    "fantasy_team": null,
@@ -1064,18 +1064,18 @@
   "3112335": {
    "fantasy_team": "Tropa do Nikola",
    "id": "3112335",
-   "last15": 54.5,
-   "mpg": 36.4,
+   "last15": 54.8,
+   "mpg": 36.5,
    "name": "Nikola Jokic",
    "nba_team": "DEN",
    "positions": [
     "C"
    ],
    "return_date": null,
-   "season_avg": 57.2,
+   "season_avg": 57.3,
    "slot": "C",
    "status": "ACTIVE",
-   "value": 55.4
+   "value": 55.6
   },
   "3133602": {
    "fantasy_team": null,
@@ -1373,8 +1373,8 @@
   "3138196": {
    "fantasy_team": "Lakers x Bortolan 23",
    "id": "3138196",
-   "last15": 25.1,
-   "mpg": 28.9,
+   "last15": 25.4,
+   "mpg": 29.0,
    "name": "Cameron Johnson",
    "nba_team": "DEN",
    "positions": [
@@ -1382,10 +1382,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 24.1,
+   "season_avg": 24.2,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 24.8
+   "value": 25.0
   },
   "3146557": {
    "fantasy_team": null,
@@ -1505,8 +1505,8 @@
   "3157465": {
    "fantasy_team": "Lucky",
    "id": "3157465",
-   "last15": 19.0,
-   "mpg": 29.3,
+   "last15": 20.0,
+   "mpg": 29.4,
    "name": "Duncan Robinson",
    "nba_team": "DET",
    "positions": [
@@ -1514,15 +1514,15 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 28.9,
+   "season_avg": 29.0,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 22.5
+   "value": 23.1
   },
   "3195": {
    "fantasy_team": null,
    "id": "3195",
-   "last15": 21.0,
+   "last15": 21.5,
    "mpg": 9.2,
    "name": "Mike Conley",
    "nba_team": "BOS",
@@ -1530,10 +1530,10 @@
     "PG"
    ],
    "return_date": null,
-   "season_avg": 14.6,
+   "season_avg": 14.9,
    "slot": "",
    "status": "ACTIVE",
-   "value": 18.8
+   "value": 19.2
   },
   "3202": {
    "fantasy_team": "Contagem Hunters",
@@ -2842,8 +2842,8 @@
   "4278078": {
    "fantasy_team": "Polga Silva",
    "id": "4278078",
-   "last15": 24.4,
-   "mpg": 28.9,
+   "last15": 25.0,
+   "mpg": 29.0,
    "name": "P.J. Washington",
    "nba_team": "DAL",
    "positions": [
@@ -2851,10 +2851,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 25.0,
+   "season_avg": 25.2,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 24.6
+   "value": 25.1
   },
   "4278104": {
    "fantasy_team": "Tropa do Nikola",
@@ -3173,8 +3173,8 @@
   "4395651": {
    "fantasy_team": "King Coopa",
    "id": "4395651",
-   "last15": 34.4,
-   "mpg": 22.2,
+   "last15": 34.7,
+   "mpg": 22.3,
    "name": "Coby White",
    "nba_team": "CHA",
    "positions": [
@@ -3182,10 +3182,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 24.5,
+   "season_avg": 24.7,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 31.0
+   "value": 31.2
   },
   "4395702": {
    "fantasy_team": "BL0CK BY ZION",
@@ -3223,8 +3223,8 @@
   "4395723": {
    "fantasy_team": "Polga Silva",
    "id": "4395723",
-   "last15": 16.3,
-   "mpg": 23.2,
+   "last15": 16.7,
+   "mpg": 23.3,
    "name": "Keldon Johnson",
    "nba_team": "SAS",
    "positions": [
@@ -3232,10 +3232,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 17.6,
+   "season_avg": 17.7,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 16.8
+   "value": 17.0
   },
   "4395724": {
    "fantasy_team": "Fernando  Diniz",
@@ -3542,23 +3542,23 @@
   "4397251": {
    "fantasy_team": null,
    "id": "4397251",
-   "last15": 6.3,
-   "mpg": 7.3,
+   "last15": 6.9,
+   "mpg": 7.5,
    "name": "Ron Harper Jr.",
    "nba_team": "BOS",
    "positions": [
     "SG"
    ],
    "return_date": null,
-   "season_avg": 4.1,
+   "season_avg": 4.4,
    "slot": "",
    "status": "ACTIVE",
-   "value": 5.5
+   "value": 6.0
   },
   "4397424": {
    "fantasy_team": "BL0CK BY ZION",
    "id": "4397424",
-   "last15": 27.0,
+   "last15": 26.9,
    "mpg": 22.9,
    "name": "Neemias Queta",
    "nba_team": "BOS",
@@ -3569,29 +3569,29 @@
    "season_avg": 24.4,
    "slot": "C",
    "status": "ACTIVE",
-   "value": 26.1
+   "value": 26.0
   },
   "4397449": {
    "fantasy_team": null,
    "id": "4397449",
-   "last15": 15.8,
-   "mpg": 10.6,
+   "last15": 15.7,
+   "mpg": 10.8,
    "name": "Elijah Harkless",
    "nba_team": "DET",
    "positions": [
     "SG"
    ],
    "return_date": null,
-   "season_avg": 11.8,
+   "season_avg": 11.6,
    "slot": "",
    "status": "ACTIVE",
-   "value": 14.4
+   "value": 14.3
   },
   "4397475": {
    "fantasy_team": null,
    "id": "4397475",
    "last15": 7.1,
-   "mpg": 14.3,
+   "mpg": 14.4,
    "name": "AJ Green",
    "nba_team": "MIL",
    "positions": [
@@ -4150,7 +4150,7 @@
   "4432582": {
    "fantasy_team": null,
    "id": "4432582",
-   "last15": 15.3,
+   "last15": 15.7,
    "mpg": 16.9,
    "name": "Max Christie",
    "nba_team": "DAL",
@@ -4158,10 +4158,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 12.2,
+   "season_avg": 12.3,
    "slot": "",
    "status": "ACTIVE",
-   "value": 14.2
+   "value": 14.5
   },
   "4432639": {
    "fantasy_team": "BL0CK BY ZION",
@@ -4550,7 +4550,7 @@
    "fantasy_team": "Caxias French Fries",
    "id": "4433249",
    "last15": 34.3,
-   "mpg": 29.8,
+   "mpg": 29.9,
    "name": "Moussa Diabate",
    "nba_team": "CHA",
    "positions": [
@@ -4649,8 +4649,8 @@
   "4433629": {
    "fantasy_team": null,
    "id": "4433629",
-   "last15": 10.7,
-   "mpg": 9.5,
+   "last15": 10.3,
+   "mpg": 9.7,
    "name": "Ryan Nembhard",
    "nba_team": "DEN",
    "positions": [
@@ -4658,10 +4658,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 7.7,
+   "season_avg": 7.5,
    "slot": "",
    "status": "ACTIVE",
-   "value": 9.6
+   "value": 9.3
   },
   "4437244": {
    "fantasy_team": "Bull Market",
@@ -4783,8 +4783,8 @@
   "4592479": {
    "fantasy_team": "Lucky",
    "id": "4592479",
-   "last15": 23.1,
-   "mpg": 26.7,
+   "last15": 23.2,
+   "mpg": 26.8,
    "name": "Julian Champagnie",
    "nba_team": "SAS",
    "positions": [
@@ -4792,10 +4792,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 23.6,
+   "season_avg": 23.7,
    "slot": "SF",
    "status": "ACTIVE",
-   "value": 23.3
+   "value": 23.4
   },
   "4592492": {
    "fantasy_team": "Tiki Taka Laranja",
@@ -4884,8 +4884,8 @@
   "4593125": {
    "fantasy_team": null,
    "id": "4593125",
-   "last15": 5.3,
-   "mpg": 11.8,
+   "last15": 6.0,
+   "mpg": 11.9,
    "name": "Santi Aldama",
    "nba_team": "DAL",
    "positions": [
@@ -4893,10 +4893,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 8.9,
+   "season_avg": 9.3,
    "slot": "",
    "status": "ACTIVE",
-   "value": 6.6
+   "value": 7.1
   },
   "4593803": {
    "fantasy_team": null,
@@ -5646,7 +5646,7 @@
    "fantasy_team": "King Coopa",
    "id": "4845367",
    "last15": 40.4,
-   "mpg": 29.5,
+   "mpg": 29.6,
    "name": "Stephon Castle",
    "nba_team": "SAS",
    "positions": [
@@ -5846,8 +5846,8 @@
   "4873153": {
    "fantasy_team": null,
    "id": "4873153",
-   "last15": 14.3,
-   "mpg": 17.2,
+   "last15": 14.4,
+   "mpg": 17.3,
    "name": "Morez Johnson Jr.",
    "nba_team": "DAL",
    "positions": [
@@ -5855,10 +5855,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 13.3,
+   "season_avg": 13.4,
    "slot": "",
    "status": "ACTIVE",
-   "value": 14.0
+   "value": 14.1
   },
   "4873201": {
    "fantasy_team": null,
@@ -6030,18 +6030,18 @@
   "4997526": {
    "fantasy_team": "Hospital do Gansola",
    "id": "4997526",
-   "last15": 41.5,
-   "mpg": 13.3,
+   "last15": 43.5,
+   "mpg": 13.5,
    "name": "Ousmane Dieng",
    "nba_team": "MIL",
    "positions": [
     "SF"
    ],
    "return_date": null,
-   "season_avg": 12.9,
+   "season_avg": 13.2,
    "slot": "SF",
    "status": "ACTIVE",
-   "value": 31.5
+   "value": 32.9
   },
   "4997528": {
    "fantasy_team": null,
@@ -6159,7 +6159,7 @@
   "5041939": {
    "fantasy_team": "King Coopa",
    "id": "5041939",
-   "last15": 47.1,
+   "last15": 47.0,
    "mpg": 32.6,
    "name": "Cooper Flagg",
    "nba_team": "DAL",
@@ -6168,10 +6168,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 48.2,
+   "season_avg": 48.1,
    "slot": "PF",
    "status": "ACTIVE",
-   "value": 47.5
+   "value": 47.4
   },
   "5041951": {
    "fantasy_team": "Fernando  Diniz",
@@ -6241,8 +6241,8 @@
   "5060701": {
    "fantasy_team": null,
    "id": "5060701",
-   "last15": 26.3,
-   "mpg": 15.7,
+   "last15": 26.1,
+   "mpg": 15.8,
    "name": "Christian Anderson",
    "nba_team": "CHA",
    "positions": [
@@ -6252,13 +6252,13 @@
    "season_avg": 14.3,
    "slot": "",
    "status": "ACTIVE",
-   "value": 22.1
+   "value": 22.0
   },
   "5061568": {
    "fantasy_team": null,
    "id": "5061568",
    "last15": 8.4,
-   "mpg": 11.7,
+   "mpg": 11.8,
    "name": "Carter Bryant",
    "nba_team": "SAS",
    "positions": [
@@ -6371,7 +6371,7 @@
    "fantasy_team": "Polga Silva",
    "id": "5082206",
    "last15": 29.9,
-   "mpg": 23.1,
+   "mpg": 23.2,
    "name": "Brayden Burries",
    "nba_team": "MIL",
    "positions": [
@@ -6550,7 +6550,7 @@
    "fantasy_team": "Lakers x Bortolan 23",
    "id": "5105623",
    "last15": 28.8,
-   "mpg": 19.2,
+   "mpg": 19.3,
    "name": "Kel'el Ware",
    "nba_team": "MIL",
    "positions": [
@@ -7154,18 +7154,18 @@
   "5211176": {
    "fantasy_team": null,
    "id": "5211176",
-   "last15": 7.0,
-   "mpg": 13.2,
+   "last15": 7.2,
+   "mpg": 13.3,
    "name": "Tidjane Salaun",
    "nba_team": "CHA",
    "positions": [
     "PF"
    ],
    "return_date": null,
-   "season_avg": 10.8,
+   "season_avg": 10.9,
    "slot": "",
    "status": "ACTIVE",
-   "value": 8.3
+   "value": 8.5
   },
   "5211983": {
    "fantasy_team": null,
@@ -7234,18 +7234,18 @@
   "5238230": {
    "fantasy_team": null,
    "id": "5238230",
-   "last15": 7.9,
-   "mpg": 19.1,
+   "last15": 7.4,
+   "mpg": 19.2,
    "name": "Tre Johnson",
    "nba_team": "WAS",
    "positions": [
     "SG"
    ],
    "return_date": null,
-   "season_avg": 11.5,
+   "season_avg": 11.4,
    "slot": "",
    "status": "ACTIVE",
-   "value": 9.1
+   "value": 8.8
   },
   "5239561": {
    "fantasy_team": null,
@@ -7644,7 +7644,7 @@
   "6609": {
    "fantasy_team": null,
    "id": "6609",
-   "last15": 10.1,
+   "last15": 10.6,
    "mpg": 15.5,
    "name": "Khris Middleton",
    "nba_team": "WAS",
@@ -7653,10 +7653,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 7.5,
+   "season_avg": 7.8,
    "slot": "",
    "status": "ACTIVE",
-   "value": 9.2
+   "value": 9.7
   }
  },
  "sent_keys": [

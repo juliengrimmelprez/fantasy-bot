@@ -266,7 +266,7 @@
   "4065731:20261103"
  ],
  "hot_status": "ok: 264 FAs, 2979 games",
- "last_activity_ms": 1796080249555,
+ "last_activity_ms": 1796084918308,
  "last_digest": 1796083336.2741823,
  "last_error_alert": 1794388335.8497355,
  "last_hot_check": 1796084538.3657153,
@@ -2230,7 +2230,7 @@
   "4066218": {
    "fantasy_team": null,
    "id": "4066218",
-   "last15": 9.2,
+   "last15": 9.8,
    "mpg": 17.3,
    "name": "Grant Williams",
    "nba_team": "CHA",
@@ -2238,10 +2238,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 11.3,
+   "season_avg": 11.8,
    "slot": "",
    "status": "ACTIVE",
-   "value": 9.9
+   "value": 10.5
   },
   "4066259": {
    "fantasy_team": "Lucky",
@@ -3190,8 +3190,8 @@
   "4395651": {
    "fantasy_team": "King Coopa",
    "id": "4395651",
-   "last15": 31.3,
-   "mpg": 20.9,
+   "last15": 31.4,
+   "mpg": 21.0,
    "name": "Coby White",
    "nba_team": "CHA",
    "positions": [
@@ -3199,10 +3199,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 22.7,
+   "season_avg": 22.8,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 28.3
+   "value": 28.4
   },
   "4395702": {
    "fantasy_team": "BL0CK BY ZION",
@@ -4965,22 +4965,6 @@
    "status": "OUT",
    "value": 51.2
   },
-  "4594326": {
-   "fantasy_team": null,
-   "id": "4594326",
-   "last15": 18.1,
-   "mpg": 15.2,
-   "name": "Kris Murray",
-   "nba_team": "MEM",
-   "positions": [
-    "PF"
-   ],
-   "return_date": null,
-   "season_avg": 12.9,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 16.3
-  },
   "4594327": {
    "fantasy_team": "Lebron GOAT",
    "id": "4594327",
@@ -6274,7 +6258,7 @@
   "5060701": {
    "fantasy_team": null,
    "id": "5060701",
-   "last15": 23.6,
+   "last15": 23.9,
    "mpg": 14.9,
    "name": "Christian Anderson",
    "nba_team": "CHA",
@@ -6282,10 +6266,10 @@
     "PG"
    ],
    "return_date": null,
-   "season_avg": 13.3,
+   "season_avg": 13.4,
    "slot": "",
    "status": "ACTIVE",
-   "value": 20.0
+   "value": 20.2
   },
   "5061568": {
    "fantasy_team": null,
@@ -7611,7 +7595,7 @@
   "6583": {
    "fantasy_team": "Bull Market",
    "id": "6583",
-   "last15": 41.9,
+   "last15": 41.7,
    "mpg": 32.8,
    "name": "Anthony Davis",
    "nba_team": "WAS",
@@ -7620,10 +7604,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 44.3,
+   "season_avg": 44.2,
    "slot": "C",
    "status": "ACTIVE",
-   "value": 42.7
+   "value": 42.6
   },
   "6585": {
    "fantasy_team": null,
@@ -7677,8 +7661,8 @@
   "6609": {
    "fantasy_team": null,
    "id": "6609",
-   "last15": 10.4,
-   "mpg": 15.9,
+   "last15": 9.1,
+   "mpg": 14.7,
    "name": "Khris Middleton",
    "nba_team": "WAS",
    "positions": [
@@ -7686,10 +7670,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 7.5,
+   "season_avg": 6.9,
    "slot": "",
    "status": "ACTIVE",
-   "value": 9.4
+   "value": 8.3
   }
  },
  "sent_keys": [

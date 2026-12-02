@@ -272,11 +272,11 @@
   "4594326:20261124",
   "5105550:20261114"
  ],
- "hot_status": "ok: 264 FAs, 3062 games",
+ "hot_status": "ok: 264 FAs, 3074 games",
  "last_activity_ms": 1796164697833,
  "last_digest": 1796168431.5805268,
  "last_error_alert": 1794388335.8497355,
- "last_hot_check": 1796170942.110285,
+ "last_hot_check": 1796171896.9944777,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -759,7 +759,7 @@
   "2995706": {
    "fantasy_team": "Lucky",
    "id": "2995706",
-   "last15": 14.4,
+   "last15": 14.6,
    "mpg": 17.7,
    "name": "Mario Hezonja",
    "nba_team": "CLE",
@@ -770,7 +770,7 @@
    "season_avg": 17.3,
    "slot": "SF",
    "status": "ACTIVE",
-   "value": 15.4
+   "value": 15.5
   },
   "3012": {
    "fantasy_team": null,
@@ -1104,7 +1104,7 @@
    "fantasy_team": "Hospital do Gansola",
    "id": "3133603",
    "last15": 26.1,
-   "mpg": 24.0,
+   "mpg": 24.1,
    "name": "Kelly Oubre Jr.",
    "nba_team": "IND",
    "positions": [
@@ -1430,8 +1430,8 @@
   "3149673": {
    "fantasy_team": "Hospital do Gansola",
    "id": "3149673",
-   "last15": 28.3,
-   "mpg": 30.7,
+   "last15": 28.1,
+   "mpg": 30.8,
    "name": "Pascal Siakam",
    "nba_team": "IND",
    "positions": [
@@ -1441,7 +1441,7 @@
    "season_avg": 34.1,
    "slot": "PF",
    "status": "ACTIVE",
-   "value": 30.3
+   "value": 30.2
   },
   "3150844": {
    "fantasy_team": null,
@@ -2949,7 +2949,7 @@
    "fantasy_team": null,
    "id": "4278355",
    "last15": 15.1,
-   "mpg": 19.6,
+   "mpg": 19.7,
    "name": "Obi Toppin",
    "nba_team": "IND",
    "positions": [
@@ -3730,7 +3730,7 @@
   "4431678": {
    "fantasy_team": "Tiki Taka Laranja",
    "id": "4431678",
-   "last15": 26.7,
+   "last15": 27.6,
    "mpg": 34.1,
    "name": "Tyrese Maxey",
    "nba_team": "PHL",
@@ -3739,10 +3739,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 39.8,
+   "season_avg": 40.1,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 31.3
+   "value": 32.0
   },
   "4431679": {
    "fantasy_team": "Contagem Hunters",
@@ -4391,7 +4391,7 @@
   "4433083": {
    "fantasy_team": "Hospital do Gansola",
    "id": "4433083",
-   "last15": 31.6,
+   "last15": 31.8,
    "mpg": 22.5,
    "name": "Cam Spencer",
    "nba_team": "MEM",
@@ -4400,10 +4400,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 28.6,
+   "season_avg": 28.7,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 30.5
+   "value": 30.7
   },
   "4433134": {
    "fantasy_team": "Lebron GOAT",
@@ -5355,7 +5355,7 @@
   "4684806": {
    "fantasy_team": null,
    "id": "4684806",
-   "last15": 16.7,
+   "last15": 17.2,
    "mpg": 16.4,
    "name": "Taylor Hendricks",
    "nba_team": "MEM",
@@ -5363,10 +5363,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 15.5,
+   "season_avg": 15.8,
    "slot": "",
    "status": "ACTIVE",
-   "value": 16.2
+   "value": 16.7
   },
   "4698719": {
    "fantasy_team": null,
@@ -5636,7 +5636,7 @@
   "4781746": {
    "fantasy_team": null,
    "id": "4781746",
-   "last15": 18.8,
+   "last15": 18.6,
    "mpg": 19.4,
    "name": "Javon Small",
    "nba_team": "MEM",
@@ -5644,10 +5644,10 @@
     "PG"
    ],
    "return_date": null,
-   "season_avg": 19.5,
+   "season_avg": 19.4,
    "slot": "",
    "status": "ACTIVE",
-   "value": 19.0
+   "value": 18.9
   },
   "4845367": {
    "fantasy_team": "King Coopa",
@@ -6117,7 +6117,7 @@
   "5023693": {
    "fantasy_team": null,
    "id": "5023693",
-   "last15": 10.0,
+   "last15": 10.3,
    "mpg": 19.4,
    "name": "Tyrese Proctor",
    "nba_team": "CLE",
@@ -6125,10 +6125,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 17.4,
+   "season_avg": 17.5,
    "slot": "",
    "status": "ACTIVE",
-   "value": 12.6
+   "value": 12.8
   },
   "5037871": {
    "fantasy_team": "Tiki Taka Laranja",
@@ -6183,7 +6183,7 @@
   "5041951": {
    "fantasy_team": "Fernando  Diniz",
    "id": "5041951",
-   "last15": 21.9,
+   "last15": 22.6,
    "mpg": 22.1,
    "name": "Meleek Thomas",
    "nba_team": "CLE",
@@ -6191,10 +6191,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 23.4,
+   "season_avg": 23.7,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 22.4
+   "value": 23.0
   },
   "5041953": {
    "fantasy_team": null,

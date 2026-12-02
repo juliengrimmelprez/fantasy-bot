@@ -340,7 +340,7 @@
    9
   ]
  },
- "matchup_periods_day": "2026-12-01",
+ "matchup_periods_day": "2026-12-02",
  "plan_status": "ok: day 43, matchup 7 [42]..[48], adds left 9, opp Hospital do Gansola",
  "players": {
   "1966": {
@@ -679,7 +679,7 @@
    "fantasy_team": "Caxias French Fries",
    "id": "2991139",
    "last15": 21.5,
-   "mpg": 24.6,
+   "mpg": 24.7,
    "name": "Kris Dunn",
    "nba_team": "LAC",
    "positions": [
@@ -1810,18 +1810,18 @@
   "3913174": {
    "fantasy_team": null,
    "id": "3913174",
-   "last15": 10.4,
-   "mpg": 16.5,
+   "last15": 10.2,
+   "mpg": 16.6,
    "name": "Luke Kennard",
    "nba_team": "PHO",
    "positions": [
     "SG"
    ],
    "return_date": null,
-   "season_avg": 13.8,
+   "season_avg": 13.7,
    "slot": "",
    "status": "ACTIVE",
-   "value": 11.6
+   "value": 11.5
   },
   "3913176": {
    "fantasy_team": "Tiki Taka Laranja",
@@ -1942,7 +1942,7 @@
   "3936099": {
    "fantasy_team": "Tropa do Nikola",
    "id": "3936099",
-   "last15": 17.8,
+   "last15": 17.2,
    "mpg": 27.5,
    "name": "Derrick Jones Jr.",
    "nba_team": "LAC",
@@ -1951,10 +1951,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 23.1,
+   "season_avg": 22.9,
    "slot": "SF",
    "status": "ACTIVE",
-   "value": 19.6
+   "value": 19.2
   },
   "3936299": {
    "fantasy_team": "Hospital do Gansola",
@@ -2223,18 +2223,18 @@
   "4065778": {
    "fantasy_team": null,
    "id": "4065778",
-   "last15": 16.6,
-   "mpg": 24.2,
+   "last15": 17.0,
+   "mpg": 24.3,
    "name": "Max Strus",
    "nba_team": "LAC",
    "positions": [
     "SF"
    ],
    "return_date": null,
-   "season_avg": 19.5,
+   "season_avg": 19.7,
    "slot": "",
    "status": "ACTIVE",
-   "value": 17.6
+   "value": 17.9
   },
   "4065804": {
    "fantasy_team": "Bull Market",
@@ -2458,7 +2458,7 @@
    "fantasy_team": "Polga Silva",
    "id": "4066436",
    "last15": 23.8,
-   "mpg": 22.6,
+   "mpg": 22.7,
    "name": "De'Anthony Melton",
    "nba_team": "GSW",
    "positions": [
@@ -2491,7 +2491,7 @@
   "4066648": {
    "fantasy_team": "Lakers x Bortolan 23",
    "id": "4066648",
-   "last15": 33.2,
+   "last15": 33.6,
    "mpg": 29.9,
    "name": "Rui Hachimura",
    "nba_team": "LAC",
@@ -2500,10 +2500,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 26.1,
+   "season_avg": 26.3,
    "slot": "SF",
    "status": "ACTIVE",
-   "value": 30.8
+   "value": 31.1
   },
   "4066650": {
    "fantasy_team": null,
@@ -4411,7 +4411,7 @@
   "4433134": {
    "fantasy_team": "Lebron GOAT",
    "id": "4433134",
-   "last15": 58.3,
+   "last15": 58.2,
    "mpg": 34.9,
    "name": "Scottie Barnes",
    "nba_team": "TOR",
@@ -4423,7 +4423,7 @@
    "season_avg": 49.7,
    "slot": "SF",
    "status": "DAY_TO_DAY",
-   "value": 55.3
+   "value": 55.2
   },
   "4433136": {
    "fantasy_team": "Tropa do Nikola",
@@ -5010,7 +5010,7 @@
   "4601023": {
    "fantasy_team": null,
    "id": "4601023",
-   "last15": 24.0,
+   "last15": 24.1,
    "mpg": 24.1,
    "name": "Oso Ighodaro",
    "nba_team": "PHO",
@@ -5018,10 +5018,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 20.3,
+   "season_avg": 20.4,
    "slot": "",
    "status": "ACTIVE",
-   "value": 22.7
+   "value": 22.8
   },
   "4601025": {
    "fantasy_team": "Hospital do Gansola",
@@ -5523,7 +5523,7 @@
   "4709138": {
    "fantasy_team": "CCCP  Баскетбол",
    "id": "4709138",
-   "last15": 23.6,
+   "last15": 23.5,
    "mpg": 31.6,
    "name": "Brandin Podziemski",
    "nba_team": "GSW",
@@ -5535,13 +5535,13 @@
    "season_avg": 29.9,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 25.8
+   "value": 25.7
   },
   "4711272": {
    "fantasy_team": null,
    "id": "4711272",
    "last15": 18.9,
-   "mpg": 19.5,
+   "mpg": 19.6,
    "name": "Reed Sheppard",
    "nba_team": "HOU",
    "positions": [
@@ -5822,7 +5822,7 @@
   "4873138": {
    "fantasy_team": "Bull Market",
    "id": "4873138",
-   "last15": 25.1,
+   "last15": 24.8,
    "mpg": 29.5,
    "name": "Ace Bailey",
    "nba_team": "UTA",
@@ -5831,10 +5831,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 27.1,
+   "season_avg": 26.9,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 25.8
+   "value": 25.5
   },
   "4873153": {
    "fantasy_team": null,
@@ -6056,7 +6056,7 @@
    "fantasy_team": null,
    "id": "4997536",
    "last15": 19.0,
-   "mpg": 18.2,
+   "mpg": 18.3,
    "name": "Gui Santos",
    "nba_team": "GSW",
    "positions": [
@@ -6201,7 +6201,7 @@
   "5041955": {
    "fantasy_team": "Hospital do Gansola",
    "id": "5041955",
-   "last15": 22.4,
+   "last15": 22.2,
    "mpg": 29.9,
    "name": "Darryn Peterson",
    "nba_team": "UTA",
@@ -6213,7 +6213,7 @@
    "season_avg": 28.8,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 24.6
+   "value": 24.5
   },
   "5044385": {
    "fantasy_team": null,
@@ -6331,7 +6331,7 @@
   "5075626": {
    "fantasy_team": null,
    "id": "5075626",
-   "last15": 3.8,
+   "last15": 3.7,
    "mpg": 7.6,
    "name": "Baba Miller",
    "nba_team": "LAC",
@@ -6339,10 +6339,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 8.9,
+   "season_avg": 8.8,
    "slot": "",
    "status": "ACTIVE",
-   "value": 5.6
+   "value": 5.5
   },
   "5081727": {
    "fantasy_team": "Caxias French Fries",
@@ -6606,7 +6606,7 @@
   "5105839": {
    "fantasy_team": "Lakers x Bortolan 23",
    "id": "5105839",
-   "last15": 25.9,
+   "last15": 26.4,
    "mpg": 18.3,
    "name": "Brice Sensabaugh",
    "nba_team": "UTA",
@@ -6615,10 +6615,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 18.3,
+   "season_avg": 18.5,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 23.2
+   "value": 23.6
   },
   "5105854": {
    "fantasy_team": null,
@@ -7114,7 +7114,7 @@
   "5175737": {
    "fantasy_team": "Fernando  Diniz",
    "id": "5175737",
-   "last15": 32.0,
+   "last15": 32.1,
    "mpg": 31.0,
    "name": "Yaxel Lendeborg",
    "nba_team": "GSW",
@@ -7323,8 +7323,8 @@
   "5254165": {
    "fantasy_team": null,
    "id": "5254165",
-   "last15": 8.9,
-   "mpg": 20.8,
+   "last15": 9.6,
+   "mpg": 20.9,
    "name": "Keaton Wagler",
    "nba_team": "LAC",
    "positions": [
@@ -7332,10 +7332,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 16.2,
+   "season_avg": 16.6,
    "slot": "",
    "status": "ACTIVE",
-   "value": 11.5
+   "value": 12.0
   },
   "5258459": {
    "fantasy_team": null,

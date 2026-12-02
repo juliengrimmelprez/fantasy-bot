@@ -275,11 +275,11 @@
   "4397020:20261202",
   "2530530:20261202"
  ],
- "hot_status": "ok: 263 FAs, 3117 games",
+ "hot_status": "ok: 263 FAs, 3120 games",
  "last_activity_ms": 1796179192806,
  "last_digest": 1796183307.5018766,
  "last_error_alert": 1794388335.8497355,
- "last_hot_check": 1796185335.3029435,
+ "last_hot_check": 1796186298.1338334,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -2140,7 +2140,7 @@
   "4065663": {
    "fantasy_team": null,
    "id": "4065663",
-   "last15": 8.1,
+   "last15": 8.0,
    "mpg": 17.7,
    "name": "Josh Okogie",
    "nba_team": "UTA",
@@ -5823,7 +5823,7 @@
    "fantasy_team": "Bull Market",
    "id": "4873138",
    "last15": 26.6,
-   "mpg": 29.8,
+   "mpg": 29.9,
    "name": "Ace Bailey",
    "nba_team": "UTA",
    "positions": [
@@ -6055,7 +6055,7 @@
   "4997536": {
    "fantasy_team": null,
    "id": "4997536",
-   "last15": 18.8,
+   "last15": 18.9,
    "mpg": 18.4,
    "name": "Gui Santos",
    "nba_team": "GSW",
@@ -6066,7 +6066,7 @@
    "season_avg": 15.3,
    "slot": "",
    "status": "ACTIVE",
-   "value": 17.5
+   "value": 17.6
   },
   "4997537": {
    "fantasy_team": null,
@@ -7621,7 +7621,7 @@
    "fantasy_team": null,
    "id": "6589",
    "last15": 19.6,
-   "mpg": 25.4,
+   "mpg": 25.5,
    "name": "Draymond Green",
    "nba_team": "GSW",
    "positions": [
@@ -8057,6 +8057,7 @@
   "diag:43",
   "planday:43",
   "lineup:43",
-  "inj:4845367:OUT"
+  "inj:4845367:OUT",
+  "hot:4433192:20261202"
  ]
 }

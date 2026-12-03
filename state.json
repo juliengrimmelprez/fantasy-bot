@@ -346,7 +346,7 @@
    9
   ]
  },
- "matchup_periods_day": "2026-12-02",
+ "matchup_periods_day": "2026-12-03",
  "plan_status": "ok: day 44, matchup 7 [42]..[48], adds left 7, opp Hospital do Gansola",
  "players": {
   "1966": {
@@ -1340,18 +1340,18 @@
   "3137259": {
    "fantasy_team": null,
    "id": "3137259",
-   "last15": 6.0,
-   "mpg": 10.2,
+   "last15": 5.8,
+   "mpg": 10.5,
    "name": "Gabe Vincent",
    "nba_team": "SAC",
    "positions": [
     "PG"
    ],
    "return_date": null,
-   "season_avg": 6.0,
+   "season_avg": 5.8,
    "slot": "",
    "status": "ACTIVE",
-   "value": 6.0
+   "value": 5.8
   },
   "3138160": {
    "fantasy_team": "Tiki Taka Laranja",
@@ -1454,7 +1454,7 @@
   "3155526": {
    "fantasy_team": "Fernando  Diniz",
    "id": "3155526",
-   "last15": 27.5,
+   "last15": 27.2,
    "mpg": 28.9,
    "name": "Dillon Brooks",
    "nba_team": "PHO",
@@ -1463,10 +1463,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 23.5,
+   "season_avg": 23.4,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 26.1
+   "value": 25.9
   },
   "3155535": {
    "fantasy_team": null,
@@ -1487,7 +1487,7 @@
   "3155942": {
    "fantasy_team": "Polga Silva",
    "id": "3155942",
-   "last15": 33.8,
+   "last15": 34.0,
    "mpg": 32.1,
    "name": "Domantas Sabonis",
    "nba_team": "SAC",
@@ -1496,10 +1496,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 36.0,
+   "season_avg": 36.1,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 34.5
+   "value": 34.7
   },
   "3157465": {
    "fantasy_team": "Lucky",
@@ -2396,8 +2396,8 @@
   "4066383": {
    "fantasy_team": "Caxias French Fries",
    "id": "4066383",
-   "last15": 29.8,
-   "mpg": 29.1,
+   "last15": 30.1,
+   "mpg": 29.2,
    "name": "Miles Bridges",
    "nba_team": "PHO",
    "positions": [
@@ -2405,10 +2405,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 32.1,
+   "season_avg": 32.3,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 30.6
+   "value": 30.9
   },
   "4066421": {
    "fantasy_team": null,
@@ -2925,7 +2925,7 @@
    "fantasy_team": null,
    "id": "4278402",
    "last15": 18.1,
-   "mpg": 20.4,
+   "mpg": 20.5,
    "name": "Jordan Goodwin",
    "nba_team": "PHO",
    "positions": [
@@ -2991,7 +2991,7 @@
   "4278585": {
    "fantasy_team": "Lucky",
    "id": "4278585",
-   "last15": 22.8,
+   "last15": 23.1,
    "mpg": 24.7,
    "name": "Collin Gillespie",
    "nba_team": "PHO",
@@ -2999,10 +2999,10 @@
     "PG"
    ],
    "return_date": null,
-   "season_avg": 23.7,
+   "season_avg": 23.8,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 23.1
+   "value": 23.4
   },
   "4278594": {
    "fantasy_team": "Contagem Hunters",
@@ -3954,8 +3954,8 @@
   "4432170": {
    "fantasy_team": null,
    "id": "4432170",
-   "last15": 18.2,
-   "mpg": 16.7,
+   "last15": 16.2,
+   "mpg": 15.9,
    "name": "Isaiah Jackson",
    "nba_team": "LAC",
    "positions": [
@@ -3963,10 +3963,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 21.2,
+   "season_avg": 20.1,
    "slot": "",
    "status": "ACTIVE",
-   "value": 19.3
+   "value": 17.6
   },
   "4432171": {
    "fantasy_team": null,
@@ -4935,7 +4935,7 @@
    "fantasy_team": "Lebron GOAT",
    "id": "4594327",
    "last15": 20.0,
-   "mpg": 30.6,
+   "mpg": 30.8,
    "name": "Keegan Murray",
    "nba_team": "SAC",
    "positions": [

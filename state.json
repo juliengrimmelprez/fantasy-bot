@@ -692,7 +692,7 @@
    "fantasy_team": "Caxias French Fries",
    "id": "2991139",
    "last15": 21.6,
-   "mpg": 25.0,
+   "mpg": 25.1,
    "name": "Kris Dunn",
    "nba_team": "LAC",
    "positions": [
@@ -1292,7 +1292,7 @@
    "return_date": null,
    "season_avg": 46.4,
    "slot": "C",
-   "status": "OUT",
+   "status": "DAY_TO_DAY",
    "value": 49.2
   },
   "3136196": {
@@ -1373,7 +1373,7 @@
    "return_date": null,
    "season_avg": 21.2,
    "slot": "UT",
-   "status": "OUT",
+   "status": "DAY_TO_DAY",
    "value": 26.9
   },
   "3138196": {
@@ -2581,7 +2581,7 @@
    "return_date": null,
    "season_avg": 14.8,
    "slot": "",
-   "status": "OUT",
+   "status": "DAY_TO_DAY",
    "value": 16.9
   },
   "4277843": {
@@ -3274,7 +3274,7 @@
    "return_date": null,
    "season_avg": 36.4,
    "slot": "PG",
-   "status": "OUT",
+   "status": "DAY_TO_DAY",
    "value": 38.2
   },
   "4395725": {
@@ -3663,8 +3663,8 @@
   "4431671": {
    "fantasy_team": "Lakers x Bortolan 23",
    "id": "4431671",
-   "last15": 42.8,
-   "mpg": 33.5,
+   "last15": 42.9,
+   "mpg": 33.6,
    "name": "Jaden McDaniels",
    "nba_team": "MIN",
    "positions": [
@@ -3672,10 +3672,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 38.2,
+   "season_avg": 38.3,
    "slot": "PF",
    "status": "ACTIVE",
-   "value": 41.2
+   "value": 41.3
   },
   "4431675": {
    "fantasy_team": null,
@@ -3905,7 +3905,7 @@
    "return_date": null,
    "season_avg": 8.2,
    "slot": "",
-   "status": "OUT",
+   "status": "DAY_TO_DAY",
    "value": 3.9
   },
   "4432158": {
@@ -4791,18 +4791,18 @@
   "4592492": {
    "fantasy_team": "Tiki Taka Laranja",
    "id": "4592492",
-   "last15": 24.9,
-   "mpg": 16.0,
+   "last15": 26.0,
+   "mpg": 16.1,
    "name": "Bones Hyland",
    "nba_team": "MIN",
    "positions": [
     "PG"
    ],
    "return_date": null,
-   "season_avg": 22.2,
+   "season_avg": 22.6,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 24.0
+   "value": 24.8
   },
   "4592691": {
    "fantasy_team": null,
@@ -6312,18 +6312,18 @@
   "5075626": {
    "fantasy_team": null,
    "id": "5075626",
-   "last15": 5.9,
-   "mpg": 8.2,
+   "last15": 5.3,
+   "mpg": 8.4,
    "name": "Baba Miller",
    "nba_team": "LAC",
    "positions": [
     "PF"
    ],
    "return_date": null,
-   "season_avg": 9.4,
+   "season_avg": 9.2,
    "slot": "",
    "status": "ACTIVE",
-   "value": 7.1
+   "value": 6.7
   },
   "5081727": {
    "fantasy_team": "Caxias French Fries",
@@ -7304,8 +7304,8 @@
   "5254165": {
    "fantasy_team": null,
    "id": "5254165",
-   "last15": 13.2,
-   "mpg": 21.1,
+   "last15": 13.1,
+   "mpg": 21.2,
    "name": "Keaton Wagler",
    "nba_team": "LAC",
    "positions": [
@@ -7313,10 +7313,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 17.8,
+   "season_avg": 17.7,
    "slot": "",
    "status": "ACTIVE",
-   "value": 14.8
+   "value": 14.7
   },
   "5258459": {
    "fantasy_team": null,
@@ -7371,7 +7371,7 @@
    "fantasy_team": null,
    "id": "5279133",
    "last15": 25.3,
-   "mpg": 17.9,
+   "mpg": 18.0,
    "name": "Joan Beringer",
    "nba_team": "MIN",
    "positions": [

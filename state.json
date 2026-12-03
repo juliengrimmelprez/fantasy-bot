@@ -370,7 +370,7 @@
    "return_date": null,
    "season_avg": 40.4,
    "slot": "SF",
-   "status": "OUT",
+   "status": "DAY_TO_DAY",
    "value": 44.9
   },
   "2326307": {
@@ -883,7 +883,7 @@
    "return_date": null,
    "season_avg": 36.1,
    "slot": "C",
-   "status": "OUT",
+   "status": "DAY_TO_DAY",
    "value": 43.8
   },
   "3062679": {
@@ -1938,8 +1938,8 @@
   "3936099": {
    "fantasy_team": null,
    "id": "3936099",
-   "last15": 19.8,
-   "mpg": 27.6,
+   "last15": 19.9,
+   "mpg": 27.7,
    "name": "Derrick Jones Jr.",
    "nba_team": "LAC",
    "positions": [
@@ -1950,7 +1950,7 @@
    "season_avg": 23.8,
    "slot": "",
    "status": "ACTIVE",
-   "value": 21.2
+   "value": 21.3
   },
   "3936299": {
    "fantasy_team": "Hospital do Gansola",
@@ -4507,7 +4507,7 @@
   "4433247": {
    "fantasy_team": "Hospital do Gansola",
    "id": "4433247",
-   "last15": 27.1,
+   "last15": 27.0,
    "mpg": 31.3,
    "name": "Jonathan Kuminga",
    "nba_team": "MIN",
@@ -4519,7 +4519,7 @@
    "season_avg": 26.9,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 27.1
+   "value": 27.0
   },
   "4433249": {
    "fantasy_team": "Caxias French Fries",
@@ -5730,7 +5730,7 @@
    "return_date": null,
    "season_avg": 28.6,
    "slot": "C",
-   "status": "OUT",
+   "status": "DAY_TO_DAY",
    "value": 28.6
   },
   "4870564": {
@@ -5871,7 +5871,7 @@
    "fantasy_team": null,
    "id": "4895758",
    "last15": 2.5,
-   "mpg": 5.0,
+   "mpg": 5.1,
    "name": "Cody Williams",
    "nba_team": "MIN",
    "positions": [

@@ -280,11 +280,11 @@
   "4712896:20261115",
   "5061568:20261129"
  ],
- "hot_status": "ok: 264 FAs, 3179 games",
+ "hot_status": "ok: 264 FAs, 3188 games",
  "last_activity_ms": 1796240871641,
  "last_digest": 1796257108.180422,
  "last_error_alert": 1794388335.8497355,
- "last_hot_check": 1796257344.4608643,
+ "last_hot_check": 1796258298.7110507,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -552,18 +552,18 @@
   "2596112": {
    "fantasy_team": null,
    "id": "2596112",
-   "last15": 19.6,
-   "mpg": 18.9,
+   "last15": 19.4,
+   "mpg": 19.0,
    "name": "Javonte Green",
    "nba_team": "DET",
    "positions": [
     "SF"
    ],
    "return_date": null,
-   "season_avg": 16.0,
+   "season_avg": 15.9,
    "slot": "",
    "status": "ACTIVE",
-   "value": 18.3
+   "value": 18.2
   },
   "2779": {
    "fantasy_team": null,
@@ -1521,7 +1521,7 @@
    "fantasy_team": "Lucky",
    "id": "3157465",
    "last15": 11.0,
-   "mpg": 28.1,
+   "mpg": 28.2,
    "name": "Duncan Robinson",
    "nba_team": "DET",
    "positions": [
@@ -2411,8 +2411,8 @@
   "4066372": {
    "fantasy_team": null,
    "id": "4066372",
-   "last15": 16.4,
-   "mpg": 25.8,
+   "last15": 16.8,
+   "mpg": 25.9,
    "name": "Kevin Huerter",
    "nba_team": "DET",
    "positions": [
@@ -2420,10 +2420,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 20.9,
+   "season_avg": 21.0,
    "slot": "",
    "status": "ACTIVE",
-   "value": 17.9
+   "value": 18.2
   },
   "4066383": {
    "fantasy_team": "Caxias French Fries",
@@ -2661,7 +2661,7 @@
   "4277848": {
    "fantasy_team": null,
    "id": "4277848",
-   "last15": 11.8,
+   "last15": 12.2,
    "mpg": 11.9,
    "name": "Marvin Bagley III",
    "nba_team": "DEN",
@@ -2670,10 +2670,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 11.7,
+   "season_avg": 11.9,
    "slot": "",
    "status": "ACTIVE",
-   "value": 11.7
+   "value": 12.1
   },
   "4277869": {
    "fantasy_team": null,
@@ -2989,8 +2989,8 @@
   "4278562": {
    "fantasy_team": "Tiki Taka Laranja",
    "id": "4278562",
-   "last15": 28.8,
-   "mpg": 24.7,
+   "last15": 29.0,
+   "mpg": 24.8,
    "name": "Paul Reed",
    "nba_team": "DET",
    "positions": [
@@ -2998,10 +2998,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 27.7,
+   "season_avg": 27.8,
    "slot": "PF",
    "status": "ACTIVE",
-   "value": 28.4
+   "value": 28.6
   },
   "4278572": {
    "fantasy_team": null,
@@ -4399,8 +4399,8 @@
   "4433083": {
    "fantasy_team": "Hospital do Gansola",
    "id": "4433083",
-   "last15": 31.3,
-   "mpg": 22.6,
+   "last15": 31.1,
+   "mpg": 22.7,
    "name": "Cam Spencer",
    "nba_team": "MEM",
    "positions": [
@@ -4408,10 +4408,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 28.7,
+   "season_avg": 28.6,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 30.4
+   "value": 30.2
   },
   "4433134": {
    "fantasy_team": "Lebron GOAT",
@@ -4950,15 +4950,15 @@
   "4594326": {
    "fantasy_team": "Tropa do Nikola",
    "id": "4594326",
-   "last15": 19.2,
-   "mpg": 15.4,
+   "last15": 19.3,
+   "mpg": 15.5,
    "name": "Kris Murray",
    "nba_team": "MEM",
    "positions": [
     "PF"
    ],
    "return_date": null,
-   "season_avg": 13.3,
+   "season_avg": 13.4,
    "slot": "UT",
    "status": "ACTIVE",
    "value": 17.2
@@ -5364,7 +5364,7 @@
    "fantasy_team": null,
    "id": "4684806",
    "last15": 17.1,
-   "mpg": 16.6,
+   "mpg": 16.7,
    "name": "Taylor Hendricks",
    "nba_team": "MEM",
    "positions": [
@@ -5579,7 +5579,7 @@
   "4711297": {
    "fantasy_team": null,
    "id": "4711297",
-   "last15": 6.8,
+   "last15": 7.6,
    "mpg": 5.3,
    "name": "Justin Edwards",
    "nba_team": "PHL",
@@ -5587,10 +5587,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 3.5,
+   "season_avg": 3.8,
    "slot": "",
    "status": "ACTIVE",
-   "value": 5.6
+   "value": 6.3
   },
   "4712849": {
    "fantasy_team": "Contagem Hunters",
@@ -6011,8 +6011,8 @@
   "4903027": {
    "fantasy_team": "Polga Silva",
    "id": "4903027",
-   "last15": 33.0,
-   "mpg": 27.8,
+   "last15": 33.2,
+   "mpg": 27.9,
    "name": "Cedric Coward",
    "nba_team": "MEM",
    "positions": [
@@ -6020,10 +6020,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 34.3,
+   "season_avg": 34.4,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 33.5
+   "value": 33.6
   },
   "4914336": {
    "fantasy_team": null,
@@ -6842,8 +6842,8 @@
   "5124612": {
    "fantasy_team": "Caxias French Fries",
    "id": "5124612",
-   "last15": 34.4,
-   "mpg": 32.9,
+   "last15": 34.2,
+   "mpg": 33.0,
    "name": "VJ Edgecombe",
    "nba_team": "PHL",
    "positions": [
@@ -6853,7 +6853,7 @@
    "season_avg": 33.4,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 34.0
+   "value": 33.9
   },
   "5142620": {
    "fantasy_team": "BL0CK BY ZION",

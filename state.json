@@ -293,7 +293,7 @@
   "4592492:20261031"
  ],
  "hot_status": "ok: 264 FAs, 3254 games",
- "last_activity_ms": 1796297851440,
+ "last_activity_ms": 1796298157129,
  "last_digest": 1796297543.0562248,
  "last_error_alert": 1794388335.8497355,
  "last_hot_check": 1796297665.1962516,
@@ -4508,7 +4508,7 @@
    "value": 10.6
   },
   "4433192": {
-   "fantasy_team": null,
+   "fantasy_team": "Bull Market",
    "id": "4433192",
    "last15": 24.3,
    "mpg": 23.8,
@@ -4520,7 +4520,7 @@
    ],
    "return_date": null,
    "season_avg": 24.1,
-   "slot": "",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 24.2
   },
@@ -5041,7 +5041,7 @@
    "value": 20.1
   },
   "4601023": {
-   "fantasy_team": "Bull Market",
+   "fantasy_team": null,
    "id": "4601023",
    "last15": 21.8,
    "mpg": 23.9,
@@ -5052,7 +5052,7 @@
    ],
    "return_date": null,
    "season_avg": 19.6,
-   "slot": "BE",
+   "slot": "",
    "status": "ACTIVE",
    "value": 21.0
   },
@@ -8105,6 +8105,7 @@
   "trade:3907497:PHO",
   "trade:4437244:NOP",
   "drop:4431679:1796297770865",
-  "drop:4278594:1796297851440"
+  "drop:4278594:1796297851440",
+  "drop:4601023:1796298157129"
  ]
 }

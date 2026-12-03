@@ -285,7 +285,7 @@
  "last_activity_ms": 1796264473341,
  "last_digest": 1796268137.3468182,
  "last_error_alert": 1794388335.8497355,
- "last_hot_check": 1796270778.8963358,
+ "last_hot_check": 1796271738.0525784,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -1587,7 +1587,7 @@
   "3448": {
    "fantasy_team": "Lucky",
    "id": "3448",
-   "last15": 26.2,
+   "last15": 26.3,
    "mpg": 23.3,
    "name": "Brook Lopez",
    "nba_team": "LAC",
@@ -1595,10 +1595,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 27.1,
+   "season_avg": 27.2,
    "slot": "C",
    "status": "ACTIVE",
-   "value": 26.5
+   "value": 26.6
   },
   "3449": {
    "fantasy_team": null,
@@ -1932,7 +1932,7 @@
    "fantasy_team": null,
    "id": "3936099",
    "last15": 17.1,
-   "mpg": 26.8,
+   "mpg": 26.9,
    "name": "Derrick Jones Jr.",
    "nba_team": "LAC",
    "positions": [
@@ -2196,7 +2196,7 @@
   "4065778": {
    "fantasy_team": null,
    "id": "4065778",
-   "last15": 16.0,
+   "last15": 15.9,
    "mpg": 23.5,
    "name": "Max Strus",
    "nba_team": "LAC",
@@ -2207,7 +2207,7 @@
    "season_avg": 18.9,
    "slot": "",
    "status": "ACTIVE",
-   "value": 17.0
+   "value": 16.9
   },
   "4065804": {
    "fantasy_team": null,
@@ -4434,7 +4434,7 @@
   "4433174": {
    "fantasy_team": null,
    "id": "4433174",
-   "last15": 9.4,
+   "last15": 9.2,
    "mpg": 14.6,
    "name": "Dylan Cardwell",
    "nba_team": "SAC",
@@ -4445,7 +4445,7 @@
    "season_avg": 13.4,
    "slot": "",
    "status": "ACTIVE",
-   "value": 10.8
+   "value": 10.7
   },
   "4433192": {
    "fantasy_team": null,
@@ -4818,7 +4818,7 @@
    "fantasy_team": null,
    "id": "4592714",
    "last15": 0,
-   "mpg": 4.5,
+   "mpg": 3.6,
    "name": "Pat Spencer",
    "nba_team": "PHO",
    "positions": [
@@ -4826,10 +4826,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 5.2,
+   "season_avg": 4.2,
    "slot": "",
    "status": "ACTIVE",
-   "value": 5.2
+   "value": 4.2
   },
   "4592829": {
    "fantasy_team": "Polga Silva",
@@ -4934,7 +4934,7 @@
   "4594327": {
    "fantasy_team": "Lebron GOAT",
    "id": "4594327",
-   "last15": 21.1,
+   "last15": 21.0,
    "mpg": 31.1,
    "name": "Keegan Murray",
    "nba_team": "SAC",
@@ -4943,10 +4943,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 20.5,
+   "season_avg": 20.4,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 20.9
+   "value": 20.8
   },
   "4595400": {
    "fantasy_team": null,
@@ -5414,18 +5414,18 @@
   "4702352": {
    "fantasy_team": null,
    "id": "4702352",
-   "last15": 7.0,
-   "mpg": 18.1,
+   "last15": 6.9,
+   "mpg": 18.2,
    "name": "Kobe Sanders",
    "nba_team": "LAC",
    "positions": [
     "SG"
    ],
    "return_date": null,
-   "season_avg": 13.7,
+   "season_avg": 13.6,
    "slot": "",
    "status": "ACTIVE",
-   "value": 9.3
+   "value": 9.2
   },
   "4702382": {
    "fantasy_team": "CCCP  Баскетбол",
@@ -6613,7 +6613,7 @@
   "5106058": {
    "fantasy_team": null,
    "id": "5106058",
-   "last15": 12.9,
+   "last15": 13.0,
    "mpg": 17.7,
    "name": "Emanuel Sharp",
    "nba_team": "SAC",
@@ -6621,10 +6621,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 11.4,
+   "season_avg": 11.5,
    "slot": "",
    "status": "ACTIVE",
-   "value": 12.4
+   "value": 12.5
   },
   "5106060": {
    "fantasy_team": null,
@@ -7105,7 +7105,7 @@
   "5203685": {
    "fantasy_team": null,
    "id": "5203685",
-   "last15": 18.1,
+   "last15": 17.9,
    "mpg": 18.8,
    "name": "Khaman Maluach",
    "nba_team": "PHO",
@@ -7116,7 +7116,7 @@
    "season_avg": 18.9,
    "slot": "",
    "status": "ACTIVE",
-   "value": 18.4
+   "value": 18.2
   },
   "5211175": {
    "fantasy_team": null,

@@ -3307,7 +3307,7 @@
    "return_date": null,
    "season_avg": 32.2,
    "slot": "PG",
-   "status": "ACTIVE",
+   "status": "DAY_TO_DAY",
    "value": 33.2
   },
   "4396909": {
@@ -4507,7 +4507,7 @@
   "4433247": {
    "fantasy_team": "Hospital do Gansola",
    "id": "4433247",
-   "last15": 27.0,
+   "last15": 27.4,
    "mpg": 31.5,
    "name": "Jonathan Kuminga",
    "nba_team": "MIN",
@@ -4516,10 +4516,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 26.9,
+   "season_avg": 27.1,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 27.0
+   "value": 27.3
   },
   "4433249": {
    "fantasy_team": "Caxias French Fries",
@@ -4791,7 +4791,7 @@
   "4592492": {
    "fantasy_team": "Tiki Taka Laranja",
    "id": "4592492",
-   "last15": 24.7,
+   "last15": 24.9,
    "mpg": 16.0,
    "name": "Bones Hyland",
    "nba_team": "MIN",
@@ -4799,10 +4799,10 @@
     "PG"
    ],
    "return_date": null,
-   "season_avg": 22.1,
+   "season_avg": 22.2,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 23.8
+   "value": 24.0
   },
   "4592691": {
    "fantasy_team": null,
@@ -7371,7 +7371,7 @@
    "fantasy_team": null,
    "id": "5279133",
    "last15": 24.7,
-   "mpg": 17.8,
+   "mpg": 17.9,
    "name": "Joan Beringer",
    "nba_team": "MIN",
    "positions": [

@@ -692,7 +692,7 @@
    "fantasy_team": "Caxias French Fries",
    "id": "2991139",
    "last15": 21.6,
-   "mpg": 25.1,
+   "mpg": 25.2,
    "name": "Kris Dunn",
    "nba_team": "LAC",
    "positions": [
@@ -1594,18 +1594,18 @@
   "3448": {
    "fantasy_team": "Lucky",
    "id": "3448",
-   "last15": 27.6,
-   "mpg": 24.1,
+   "last15": 28.0,
+   "mpg": 24.2,
    "name": "Brook Lopez",
    "nba_team": "LAC",
    "positions": [
     "C"
    ],
    "return_date": null,
-   "season_avg": 27.7,
+   "season_avg": 27.9,
    "slot": "C",
    "status": "ACTIVE",
-   "value": 27.6
+   "value": 28.0
   },
   "3449": {
    "fantasy_team": null,
@@ -1938,8 +1938,8 @@
   "3936099": {
    "fantasy_team": null,
    "id": "3936099",
-   "last15": 21.2,
-   "mpg": 27.9,
+   "last15": 21.3,
+   "mpg": 28.0,
    "name": "Derrick Jones Jr.",
    "nba_team": "LAC",
    "positions": [
@@ -1950,7 +1950,7 @@
    "season_avg": 24.4,
    "slot": "",
    "status": "ACTIVE",
-   "value": 22.3
+   "value": 22.4
   },
   "3936299": {
    "fantasy_team": "Hospital do Gansola",
@@ -3364,8 +3364,8 @@
   "4397002": {
    "fantasy_team": "Lakers x Bortolan 23",
    "id": "4397002",
-   "last15": 34.3,
-   "mpg": 32.3,
+   "last15": 34.9,
+   "mpg": 32.4,
    "name": "Ayo Dosunmu",
    "nba_team": "MIN",
    "positions": [
@@ -3373,10 +3373,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 34.0,
+   "season_avg": 34.3,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 34.2
+   "value": 34.7
   },
   "4397014": {
    "fantasy_team": null,
@@ -3757,7 +3757,7 @@
    "return_date": null,
    "season_avg": 11.9,
    "slot": "",
-   "status": "OUT",
+   "status": "DAY_TO_DAY",
    "value": 12.5
   },
   "4431687": {
@@ -4386,7 +4386,7 @@
    "return_date": null,
    "season_avg": 49.7,
    "slot": "SG",
-   "status": "OUT",
+   "status": "DAY_TO_DAY",
    "value": 55.2
   },
   "4433136": {
@@ -4508,7 +4508,7 @@
    "fantasy_team": "Hospital do Gansola",
    "id": "4433247",
    "last15": 27.5,
-   "mpg": 31.5,
+   "mpg": 31.6,
    "name": "Jonathan Kuminga",
    "nba_team": "MIN",
    "positions": [
@@ -4791,18 +4791,18 @@
   "4592492": {
    "fantasy_team": "Tiki Taka Laranja",
    "id": "4592492",
-   "last15": 26.0,
-   "mpg": 16.1,
+   "last15": 26.6,
+   "mpg": 16.2,
    "name": "Bones Hyland",
    "nba_team": "MIN",
    "positions": [
     "PG"
    ],
    "return_date": null,
-   "season_avg": 22.6,
+   "season_avg": 22.9,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 24.8
+   "value": 25.3
   },
   "4592691": {
    "fantasy_team": null,
@@ -5630,7 +5630,7 @@
    "return_date": null,
    "season_avg": 37.1,
    "slot": "UT",
-   "status": "OUT",
+   "status": "DAY_TO_DAY",
    "value": 42.0
   },
   "4845374": {
@@ -6370,7 +6370,7 @@
    "return_date": null,
    "season_avg": 23.8,
    "slot": "UT",
-   "status": "OUT",
+   "status": "DAY_TO_DAY",
    "value": 24.5
   },
   "5095151": {
@@ -7304,7 +7304,7 @@
   "5254165": {
    "fantasy_team": null,
    "id": "5254165",
-   "last15": 13.1,
+   "last15": 12.9,
    "mpg": 21.2,
    "name": "Keaton Wagler",
    "nba_team": "LAC",
@@ -7313,10 +7313,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 17.7,
+   "season_avg": 17.6,
    "slot": "",
    "status": "ACTIVE",
-   "value": 14.7
+   "value": 14.5
   },
   "5258459": {
    "fantasy_team": null,

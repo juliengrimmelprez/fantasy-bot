@@ -292,11 +292,11 @@
   "4277843:20261116",
   "3907498:20261024"
  ],
- "hot_status": "ok: 263 FAs, 3255 games",
+ "hot_status": "ok: 263 FAs, 3262 games",
  "last_activity_ms": 1796350561998,
  "last_digest": 1796352738.2507849,
  "last_error_alert": 1794388335.8497355,
- "last_hot_check": 1796354182.7849305,
+ "last_hot_check": 1796355137.1401606,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -2525,7 +2525,7 @@
   "4066650": {
    "fantasy_team": null,
    "id": "4066650",
-   "last15": 12.6,
+   "last15": 13.6,
    "mpg": 11.4,
    "name": "Zach Collins",
    "nba_team": "CHI",
@@ -2533,10 +2533,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 8.6,
+   "season_avg": 9.0,
    "slot": "",
    "status": "ACTIVE",
-   "value": 11.2
+   "value": 12.0
   },
   "4066731": {
    "fantasy_team": null,
@@ -3833,7 +3833,7 @@
    "fantasy_team": null,
    "id": "4431687",
    "last15": 11.8,
-   "mpg": 19.7,
+   "mpg": 19.8,
    "name": "Patrick Williams",
    "nba_team": "CHI",
    "positions": [
@@ -5224,18 +5224,18 @@
   "4683750": {
    "fantasy_team": null,
    "id": "4683750",
-   "last15": 16.8,
-   "mpg": 14.4,
+   "last15": 17.2,
+   "mpg": 14.5,
    "name": "Jordan Hawkins",
    "nba_team": "CHI",
    "positions": [
     "SG"
    ],
    "return_date": null,
-   "season_avg": 11.4,
+   "season_avg": 11.5,
    "slot": "",
    "status": "ACTIVE",
-   "value": 14.9
+   "value": 15.2
   },
   "4683766": {
    "fantasy_team": null,
@@ -5374,7 +5374,7 @@
    "fantasy_team": null,
    "id": "4684793",
    "last15": 14.9,
-   "mpg": 9.9,
+   "mpg": 10.0,
    "name": "Kyle Filipowski",
    "nba_team": "UTA",
    "positions": [
@@ -5455,7 +5455,7 @@
   "4701233": {
    "fantasy_team": null,
    "id": "4701233",
-   "last15": 3.7,
+   "last15": 4.0,
    "mpg": 10.9,
    "name": "Craig Porter Jr.",
    "nba_team": "CLE",
@@ -5467,7 +5467,7 @@
    "season_avg": 8.5,
    "slot": "",
    "status": "ACTIVE",
-   "value": 5.3
+   "value": 5.6
   },
   "4702177": {
    "fantasy_team": null,
@@ -6267,18 +6267,18 @@
   "5044385": {
    "fantasy_team": null,
    "id": "5044385",
-   "last15": 9.0,
-   "mpg": 13.5,
+   "last15": 8.5,
+   "mpg": 13.6,
    "name": "Leonard Miller",
    "nba_team": "CHI",
    "positions": [
     "SF"
    ],
    "return_date": null,
-   "season_avg": 12.5,
+   "season_avg": 12.4,
    "slot": "",
    "status": "ACTIVE",
-   "value": 10.2
+   "value": 9.9
   },
   "5060701": {
    "fantasy_team": null,

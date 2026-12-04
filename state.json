@@ -293,7 +293,7 @@
   "4432907:20261025"
  ],
  "hot_status": "ok: 264 FAs, 3275 games",
- "last_activity_ms": 1796301173032,
+ "last_activity_ms": 1796350561998,
  "last_digest": 1796349136.024778,
  "last_error_alert": 1794388335.8497355,
  "last_hot_check": 1796350348.7006717,
@@ -358,7 +358,7 @@
   ]
  },
  "matchup_periods_day": "2026-12-03",
- "plan_status": "ok: day 45, matchup 7 [42]..[48], adds left 7, opp Hospital do Gansola",
+ "plan_status": "ok: day 45, matchup 7 [42]..[48], adds left 6, opp Hospital do Gansola",
  "players": {
   "1966": {
    "fantasy_team": "Lucky",
@@ -827,8 +827,8 @@
   "3032977": {
    "fantasy_team": "Fernando  Diniz",
    "id": "3032977",
-   "last15": 51.8,
-   "mpg": 31.9,
+   "last15": 52.0,
+   "mpg": 32.0,
    "name": "Giannis Antetokounmpo",
    "nba_team": "MIA",
    "positions": [
@@ -839,7 +839,7 @@
    "season_avg": 53.5,
    "slot": "PF",
    "status": "ACTIVE",
-   "value": 52.4
+   "value": 52.5
   },
   "3032979": {
    "fantasy_team": null,
@@ -2306,8 +2306,8 @@
   "4066261": {
    "fantasy_team": "Lakers x Bortolan 23",
    "id": "4066261",
-   "last15": 40.0,
-   "mpg": 32.9,
+   "last15": 40.1,
+   "mpg": 33.0,
    "name": "Bam Adebayo",
    "nba_team": "MIA",
    "positions": [
@@ -2315,10 +2315,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 40.4,
+   "season_avg": 40.5,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 40.2
+   "value": 40.3
   },
   "4066262": {
    "fantasy_team": null,
@@ -6510,7 +6510,7 @@
    "fantasy_team": "Contagem Hunters",
    "id": "5104155",
    "last15": 13.9,
-   "mpg": 24.3,
+   "mpg": 24.4,
    "name": "Bilal Coulibaly",
    "nba_team": "WAS",
    "positions": [
@@ -6739,7 +6739,7 @@
    "fantasy_team": null,
    "id": "5107157",
    "last15": 15.7,
-   "mpg": 18.4,
+   "mpg": 18.5,
    "name": "Ryan Conwell",
    "nba_team": "MIA",
    "positions": [
@@ -6902,18 +6902,18 @@
   "5142718": {
    "fantasy_team": "Contagem Hunters",
    "id": "5142718",
-   "last15": 35.4,
-   "mpg": 33.8,
+   "last15": 36.1,
+   "mpg": 33.9,
    "name": "AJ Dybantsa",
    "nba_team": "WAS",
    "positions": [
     "SF"
    ],
    "return_date": null,
-   "season_avg": 29.1,
+   "season_avg": 29.4,
    "slot": "SF",
    "status": "ACTIVE",
-   "value": 33.2
+   "value": 33.8
   },
   "5144091": {
    "fantasy_team": "King Coopa",
@@ -6935,18 +6935,18 @@
   "5144126": {
    "fantasy_team": null,
    "id": "5144126",
-   "last15": 4.0,
-   "mpg": 8.4,
+   "last15": 4.6,
+   "mpg": 8.5,
    "name": "Will Riley",
    "nba_team": "WAS",
    "positions": [
     "SF"
    ],
    "return_date": null,
-   "season_avg": 4.3,
+   "season_avg": 4.5,
    "slot": "",
    "status": "ACTIVE",
-   "value": 4.1
+   "value": 4.5
   },
   "5149077": {
    "fantasy_team": null,
@@ -7177,22 +7177,6 @@
    "status": "ACTIVE",
    "value": 18.2
   },
-  "5211175": {
-   "fantasy_team": null,
-   "id": "5211175",
-   "last15": 18.7,
-   "mpg": 24.1,
-   "name": "Zaccharie Risacher",
-   "nba_team": "DAL",
-   "positions": [
-    "SF"
-   ],
-   "return_date": null,
-   "season_avg": 21.4,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 19.7
-  },
   "5211176": {
    "fantasy_team": null,
    "id": "5211176",
@@ -7276,18 +7260,18 @@
   "5238230": {
    "fantasy_team": null,
    "id": "5238230",
-   "last15": 8.0,
-   "mpg": 19.1,
+   "last15": 9.1,
+   "mpg": 19.2,
    "name": "Tre Johnson",
    "nba_team": "WAS",
    "positions": [
     "SG"
    ],
    "return_date": null,
-   "season_avg": 11.8,
+   "season_avg": 12.2,
    "slot": "",
    "status": "ACTIVE",
-   "value": 9.3
+   "value": 10.2
   },
   "5239561": {
    "fantasy_team": null,
@@ -7537,8 +7521,8 @@
   "6475": {
    "fantasy_team": "Bull Market",
    "id": "6475",
-   "last15": 23.7,
-   "mpg": 24.6,
+   "last15": 23.6,
+   "mpg": 24.7,
    "name": "Klay Thompson",
    "nba_team": "MIA",
    "positions": [
@@ -7549,7 +7533,7 @@
    "season_avg": 24.9,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 24.1
+   "value": 24.0
   },
   "6477": {
    "fantasy_team": null,
@@ -7621,7 +7605,7 @@
    "fantasy_team": "Bull Market",
    "id": "6583",
    "last15": 49.0,
-   "mpg": 33.9,
+   "mpg": 34.0,
    "name": "Anthony Davis",
    "nba_team": "WAS",
    "positions": [

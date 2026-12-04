@@ -292,11 +292,11 @@
   "5241364:20261107",
   "3064482:20261117"
  ],
- "hot_status": "ok: 264 FAs, 3270 games",
+ "hot_status": "ok: 264 FAs, 3274 games",
  "last_activity_ms": 1796301173032,
  "last_digest": 1796345433.0272417,
  "last_error_alert": 1794388335.8497355,
- "last_hot_check": 1796347459.852311,
+ "last_hot_check": 1796348431.5608747,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -2558,7 +2558,7 @@
    "fantasy_team": "Tropa do Nikola",
    "id": "4066757",
    "last15": 16.6,
-   "mpg": 22.5,
+   "mpg": 22.6,
    "name": "Sam Merrill",
    "nba_team": "CLE",
    "positions": [
@@ -2854,7 +2854,7 @@
    "fantasy_team": "BL0CK BY ZION",
    "id": "4278067",
    "last15": 19.3,
-   "mpg": 19.7,
+   "mpg": 19.8,
    "name": "Nic Claxton",
    "nba_team": "CHI",
    "positions": [
@@ -4326,7 +4326,7 @@
   "4432822": {
    "fantasy_team": null,
    "id": "4432822",
-   "last15": 18.0,
+   "last15": 17.9,
    "mpg": 24.1,
    "name": "Isaac Okoro",
    "nba_team": "CHI",
@@ -4338,7 +4338,7 @@
    "season_avg": 15.5,
    "slot": "",
    "status": "ACTIVE",
-   "value": 17.1
+   "value": 17.0
   },
   "4432823": {
    "fantasy_team": null,
@@ -5207,7 +5207,7 @@
   "4683747": {
    "fantasy_team": null,
    "id": "4683747",
-   "last15": 10.4,
+   "last15": 10.6,
    "mpg": 22.8,
    "name": "Jaylon Tyson",
    "nba_team": "CLE",
@@ -5216,10 +5216,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 15.5,
+   "season_avg": 15.6,
    "slot": "",
    "status": "ACTIVE",
-   "value": 12.2
+   "value": 12.4
   },
   "4683750": {
    "fantasy_team": null,

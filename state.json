@@ -295,11 +295,11 @@
   "5107199:20261024",
   "4432107:20261022"
  ],
- "hot_status": "ok: 264 FAs, 3284 games",
+ "hot_status": "ok: 263 FAs, 3261 games",
  "last_activity_ms": 1796435782429,
  "last_digest": 1796433988.8496332,
  "last_error_alert": 1794388335.8497355,
- "last_hot_check": 1796435776.9280403,
+ "last_hot_check": 1796436736.076369,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -3088,7 +3088,7 @@
    "fantasy_team": null,
    "id": "4280151",
    "last15": 16.3,
-   "mpg": 13.4,
+   "mpg": 13.5,
    "name": "Corey Kispert",
    "nba_team": "ATL",
    "positions": [
@@ -3554,8 +3554,8 @@
   "4397183": {
    "fantasy_team": "Lucky",
    "id": "4397183",
-   "last15": 22.0,
-   "mpg": 25.1,
+   "last15": 22.1,
+   "mpg": 25.2,
    "name": "Aaron Wiggins",
    "nba_team": "ATL",
    "positions": [
@@ -3566,7 +3566,7 @@
    "season_avg": 24.3,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 22.8
+   "value": 22.9
   },
   "4397189": {
    "fantasy_team": "Contagem Hunters",
@@ -5758,7 +5758,7 @@
    "fantasy_team": "King Coopa",
    "id": "4869342",
    "last15": 42.3,
-   "mpg": 32.0,
+   "mpg": 32.1,
    "name": "Dyson Daniels",
    "nba_team": "ATL",
    "positions": [
@@ -6956,7 +6956,7 @@
    "fantasy_team": "CCCP  Баскетбол",
    "id": "5149077",
    "last15": 16.2,
-   "mpg": 22.9,
+   "mpg": 23.0,
    "name": "Kingston Flemings",
    "nba_team": "ATL",
    "positions": [

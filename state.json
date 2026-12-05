@@ -295,11 +295,11 @@
   "4601023:20261129",
   "4873153:20261107"
  ],
- "hot_status": "ok: 264 FAs, 3301 games",
- "last_activity_ms": 1796440034767,
+ "hot_status": "ok: 264 FAs, 3285 games",
+ "last_activity_ms": 1796467337630,
  "last_digest": 1796467223.756325,
  "last_error_alert": 1794388335.8497355,
- "last_hot_check": 1796466496.583479,
+ "last_hot_check": 1796467456.902543,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -2241,7 +2241,7 @@
    "value": 15.7
   },
   "4065804": {
-   "fantasy_team": null,
+   "fantasy_team": "Hospital do Gansola",
    "id": "4065804",
    "last15": 16.4,
    "mpg": 21.1,
@@ -2253,7 +2253,7 @@
    ],
    "return_date": null,
    "season_avg": 17.6,
-   "slot": "",
+   "slot": "SF",
    "status": "ACTIVE",
    "value": 16.8
   },
@@ -4588,7 +4588,7 @@
    ],
    "return_date": null,
    "season_avg": 27.1,
-   "slot": "SF",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 26.5
   },
@@ -5787,7 +5787,7 @@
    "value": 27.4
   },
   "4870562": {
-   "fantasy_team": "Hospital do Gansola",
+   "fantasy_team": null,
    "id": "4870562",
    "last15": 28.3,
    "mpg": 19.3,
@@ -5799,7 +5799,7 @@
    ],
    "return_date": null,
    "season_avg": 28.3,
-   "slot": "C",
+   "slot": "",
    "status": "ACTIVE",
    "value": 28.3
   },
@@ -8118,6 +8118,7 @@
   "diag:46",
   "planday:46",
   "drop:3064290:1796399975719",
-  "cold:5211175:20261205"
+  "cold:5211175:20261205",
+  "drop:4870562:1796467337630"
  ]
 }

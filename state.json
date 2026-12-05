@@ -366,7 +366,7 @@
   "1966": {
    "fantasy_team": "Lucky",
    "id": "1966",
-   "last15": 50.2,
+   "last15": 50.0,
    "mpg": 32.7,
    "name": "LeBron James",
    "nba_team": "PHL",
@@ -375,10 +375,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 41.1,
+   "season_avg": 41.0,
    "slot": "SF",
    "status": "ACTIVE",
-   "value": 47.0
+   "value": 46.9
   },
   "2326307": {
    "fantasy_team": null,
@@ -880,7 +880,7 @@
   "3059318": {
    "fantasy_team": "Caxias French Fries",
    "id": "3059318",
-   "last15": 49.0,
+   "last15": 49.2,
    "mpg": 32.1,
    "name": "Joel Embiid",
    "nba_team": "PHL",
@@ -891,7 +891,7 @@
    "season_avg": 37.4,
    "slot": "C",
    "status": "ACTIVE",
-   "value": 44.9
+   "value": 45.1
   },
   "3059319": {
    "fantasy_team": null,
@@ -2441,6 +2441,22 @@
    "status": "ACTIVE",
    "value": 30.0
   },
+  "4066399": {
+   "fantasy_team": null,
+   "id": "4066399",
+   "last15": 11.4,
+   "mpg": 8.8,
+   "name": "Micah Potter",
+   "nba_team": "POR",
+   "positions": [
+    "C"
+   ],
+   "return_date": null,
+   "season_avg": 7.5,
+   "slot": "",
+   "status": "ACTIVE",
+   "value": 10.0
+  },
   "4066421": {
    "fantasy_team": null,
    "id": "4066421",
@@ -3554,7 +3570,7 @@
   "4397183": {
    "fantasy_team": "Lucky",
    "id": "4397183",
-   "last15": 24.9,
+   "last15": 24.7,
    "mpg": 25.5,
    "name": "Aaron Wiggins",
    "nba_team": "ATL",
@@ -3563,10 +3579,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 25.2,
+   "season_avg": 25.1,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 25.0
+   "value": 24.9
   },
   "4397189": {
    "fantasy_team": "Contagem Hunters",
@@ -4676,23 +4692,6 @@
    "slot": "PG",
    "status": "ACTIVE",
    "value": 32.8
-  },
-  "4433629": {
-   "fantasy_team": null,
-   "id": "4433629",
-   "last15": 8.8,
-   "mpg": 11.6,
-   "name": "Ryan Nembhard",
-   "nba_team": "DEN",
-   "positions": [
-    "PG",
-    "SG"
-   ],
-   "return_date": null,
-   "season_avg": 7.0,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 8.1
   },
   "4437244": {
    "fantasy_team": "Lebron GOAT",

@@ -299,7 +299,7 @@
  "last_activity_ms": 1796440034767,
  "last_digest": 1796441298.8714583,
  "last_error_alert": 1794388335.8497355,
- "last_hot_check": 1796441537.0654898,
+ "last_hot_check": 1796442495.5927472,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -2292,7 +2292,7 @@
   "4066259": {
    "fantasy_team": "Lucky",
    "id": "4066259",
-   "last15": 19.7,
+   "last15": 19.9,
    "mpg": 28.6,
    "name": "De'Aaron Fox",
    "nba_team": "SAS",
@@ -2301,10 +2301,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 26.9,
+   "season_avg": 27.0,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 22.2
+   "value": 22.4
   },
   "4066261": {
    "fantasy_team": "Lakers x Bortolan 23",
@@ -5674,7 +5674,7 @@
   "4845367": {
    "fantasy_team": "King Coopa",
    "id": "4845367",
-   "last15": 45.4,
+   "last15": 45.5,
    "mpg": 30.0,
    "name": "Stephon Castle",
    "nba_team": "SAS",
@@ -5686,7 +5686,7 @@
    "season_avg": 36.4,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 42.2
+   "value": 42.3
   },
   "4845374": {
    "fantasy_team": null,
@@ -6513,18 +6513,18 @@
   "5104157": {
    "fantasy_team": "CCCP  Баскетбол",
    "id": "5104157",
-   "last15": 69.4,
-   "mpg": 30.3,
+   "last15": 69.3,
+   "mpg": 30.4,
    "name": "Victor Wembanyama",
    "nba_team": "SAS",
    "positions": [
     "C"
    ],
    "return_date": null,
-   "season_avg": 66.4,
+   "season_avg": 66.3,
    "slot": "C",
    "status": "ACTIVE",
-   "value": 68.4
+   "value": 68.3
   },
   "5105550": {
    "fantasy_team": null,
@@ -7168,7 +7168,7 @@
    "fantasy_team": "King Coopa",
    "id": "5211175",
    "last15": 19.0,
-   "mpg": 23.6,
+   "mpg": 23.7,
    "name": "Zaccharie Risacher",
    "nba_team": "DAL",
    "positions": [

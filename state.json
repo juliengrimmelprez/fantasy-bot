@@ -296,7 +296,7 @@
   "4278402:20261129"
  ],
  "hot_status": "ok: 264 FAs, 3285 games",
- "last_activity_ms": 1796467337630,
+ "last_activity_ms": 1796486655525,
  "last_digest": 1796485821.4805856,
  "last_error_alert": 1794388335.8497355,
  "last_hot_check": 1796486656.4349263,
@@ -514,7 +514,7 @@
    "value": 0.0
   },
   "2581018": {
-   "fantasy_team": "CCCP  Баскетбол",
+   "fantasy_team": null,
    "id": "2581018",
    "last15": 14.6,
    "mpg": 24.0,
@@ -526,7 +526,7 @@
    ],
    "return_date": null,
    "season_avg": 16.1,
-   "slot": "BE",
+   "slot": "",
    "status": "ACTIVE",
    "value": 15.1
   },
@@ -5391,7 +5391,7 @@
    "value": 14.3
   },
   "4684806": {
-   "fantasy_team": null,
+   "fantasy_team": "CCCP  Баскетбол",
    "id": "4684806",
    "last15": 14.0,
    "mpg": 17.6,
@@ -5402,7 +5402,7 @@
    ],
    "return_date": null,
    "season_avg": 16.0,
-   "slot": "",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 14.7
   },

@@ -517,7 +517,7 @@
    "fantasy_team": "CCCP  Баскетбол",
    "id": "2581018",
    "last15": 15.2,
-   "mpg": 23.4,
+   "mpg": 23.5,
    "name": "Kentavious Caldwell-Pope",
    "nba_team": "PHL",
    "positions": [
@@ -881,7 +881,7 @@
    "fantasy_team": "Caxias French Fries",
    "id": "3059318",
    "last15": 44.8,
-   "mpg": 31.5,
+   "mpg": 31.6,
    "name": "Joel Embiid",
    "nba_team": "PHL",
    "positions": [
@@ -2792,7 +2792,7 @@
    "fantasy_team": "Tropa do Nikola",
    "id": "4278039",
    "last15": 25.1,
-   "mpg": 31.1,
+   "mpg": 31.2,
    "name": "Nickeil Alexander-Walker",
    "nba_team": "ATL",
    "positions": [
@@ -3087,7 +3087,7 @@
   "4280151": {
    "fantasy_team": null,
    "id": "4280151",
-   "last15": 15.1,
+   "last15": 15.4,
    "mpg": 12.9,
    "name": "Corey Kispert",
    "nba_team": "ATL",
@@ -3096,10 +3096,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 15.1,
+   "season_avg": 15.3,
    "slot": "",
    "status": "ACTIVE",
-   "value": 15.1
+   "value": 15.4
   },
   "4348700": {
    "fantasy_team": null,
@@ -3120,8 +3120,8 @@
   "4351851": {
    "fantasy_team": null,
    "id": "4351851",
-   "last15": 12.5,
-   "mpg": 21.6,
+   "last15": 12.4,
+   "mpg": 21.7,
    "name": "Anfernee Simons",
    "nba_team": "PHL",
    "positions": [
@@ -3132,7 +3132,7 @@
    "season_avg": 16.0,
    "slot": "",
    "status": "ACTIVE",
-   "value": 13.7
+   "value": 13.6
   },
   "4351852": {
    "fantasy_team": "Fernando  Diniz",
@@ -3555,7 +3555,7 @@
    "fantasy_team": "Lucky",
    "id": "4397183",
    "last15": 20.3,
-   "mpg": 24.7,
+   "mpg": 24.8,
    "name": "Aaron Wiggins",
    "nba_team": "ATL",
    "positions": [
@@ -3754,7 +3754,7 @@
    "fantasy_team": "Tiki Taka Laranja",
    "id": "4431678",
    "last15": 34.4,
-   "mpg": 34.8,
+   "mpg": 34.9,
    "name": "Tyrese Maxey",
    "nba_team": "PHL",
    "positions": [
@@ -4133,7 +4133,7 @@
    "fantasy_team": null,
    "id": "4432446",
    "last15": 13.4,
-   "mpg": 15.2,
+   "mpg": 15.3,
    "name": "Jabari Walker",
    "nba_team": "PHL",
    "positions": [
@@ -5427,18 +5427,18 @@
   "4701230": {
    "fantasy_team": "Tiki Taka Laranja",
    "id": "4701230",
-   "last15": 41.6,
-   "mpg": 33.6,
+   "last15": 42.0,
+   "mpg": 33.7,
    "name": "Jalen Johnson",
    "nba_team": "ATL",
    "positions": [
     "PF"
    ],
    "return_date": null,
-   "season_avg": 40.3,
+   "season_avg": 40.4,
    "slot": "PF",
    "status": "ACTIVE",
-   "value": 41.1
+   "value": 41.4
   },
   "4701232": {
    "fantasy_team": null,
@@ -5757,7 +5757,7 @@
   "4869342": {
    "fantasy_team": "King Coopa",
    "id": "4869342",
-   "last15": 40.1,
+   "last15": 40.9,
    "mpg": 31.7,
    "name": "Dyson Daniels",
    "nba_team": "ATL",
@@ -5766,10 +5766,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 38.0,
+   "season_avg": 38.2,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 39.4
+   "value": 39.9
   },
   "4869780": {
    "fantasy_team": "Lucky",

@@ -296,7 +296,7 @@
   "5279129:20261025"
  ],
  "hot_status": "ok: 263 FAs, 3273 games",
- "last_activity_ms": 1796435782429,
+ "last_activity_ms": 1796440034767,
  "last_digest": 1796437695.0826135,
  "last_error_alert": 1794388335.8497355,
  "last_hot_check": 1796439636.6939266,
@@ -361,7 +361,7 @@
   ]
  },
  "matchup_periods_day": "2026-12-04",
- "plan_status": "ok: day 46, matchup 7 [42]..[48], adds left 7, opp Hospital do Gansola",
+ "plan_status": "ok: day 46, matchup 7 [42]..[48], adds left 6, opp Hospital do Gansola",
  "players": {
   "1966": {
    "fantasy_team": "Lucky",
@@ -4829,8 +4829,8 @@
   "4592479": {
    "fantasy_team": "Lucky",
    "id": "4592479",
-   "last15": 24.0,
-   "mpg": 26.8,
+   "last15": 24.4,
+   "mpg": 26.9,
    "name": "Julian Champagnie",
    "nba_team": "SAS",
    "positions": [
@@ -4838,10 +4838,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 23.3,
+   "season_avg": 23.5,
    "slot": "PF",
    "status": "ACTIVE",
-   "value": 23.8
+   "value": 24.1
   },
   "4592492": {
    "fantasy_team": "Tiki Taka Laranja",
@@ -5025,22 +5025,6 @@
    "slot": "",
    "status": "ACTIVE",
    "value": 9.1
-  },
-  "4600663": {
-   "fantasy_team": null,
-   "id": "4600663",
-   "last15": 19.2,
-   "mpg": 19.9,
-   "name": "Zach Edey",
-   "nba_team": "MEM",
-   "positions": [
-    "C"
-   ],
-   "return_date": null,
-   "season_avg": 20.9,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 19.8
   },
   "4601023": {
    "fantasy_team": null,
@@ -5891,7 +5875,7 @@
   "4873153": {
    "fantasy_team": null,
    "id": "4873153",
-   "last15": 17.1,
+   "last15": 17.3,
    "mpg": 17.2,
    "name": "Morez Johnson Jr.",
    "nba_team": "DAL",
@@ -5900,10 +5884,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 13.5,
+   "season_avg": 13.6,
    "slot": "",
    "status": "ACTIVE",
-   "value": 15.9
+   "value": 16.0
   },
   "4873201": {
    "fantasy_team": null,
@@ -6529,7 +6513,7 @@
   "5104157": {
    "fantasy_team": "CCCP  Баскетбол",
    "id": "5104157",
-   "last15": 66.1,
+   "last15": 66.0,
    "mpg": 29.9,
    "name": "Victor Wembanyama",
    "nba_team": "SAS",
@@ -6540,7 +6524,7 @@
    "season_avg": 65.3,
    "slot": "C",
    "status": "ACTIVE",
-   "value": 65.9
+   "value": 65.7
   },
   "5105550": {
    "fantasy_team": null,

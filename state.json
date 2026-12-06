@@ -296,7 +296,7 @@
   "3912848:20261115"
  ],
  "hot_status": "ok: 263 FAs, 3272 games",
- "last_activity_ms": 1796517533970,
+ "last_activity_ms": 1796527568917,
  "last_digest": 1796526498.4714246,
  "last_error_alert": 1794388335.8497355,
  "last_hot_check": 1796526982.5449824,
@@ -2260,18 +2260,18 @@
   "4066211": {
    "fantasy_team": null,
    "id": "4066211",
-   "last15": 16.4,
-   "mpg": 15.6,
+   "last15": 16.6,
+   "mpg": 15.7,
    "name": "Robert Williams III",
    "nba_team": "POR",
    "positions": [
     "C"
    ],
    "return_date": null,
-   "season_avg": 20.2,
+   "season_avg": 20.3,
    "slot": "",
    "status": "ACTIVE",
-   "value": 17.7
+   "value": 17.9
   },
   "4066218": {
    "fantasy_team": null,
@@ -2444,18 +2444,18 @@
   "4066399": {
    "fantasy_team": null,
    "id": "4066399",
-   "last15": 11.4,
-   "mpg": 8.8,
+   "last15": 9.5,
+   "mpg": 8.3,
    "name": "Micah Potter",
    "nba_team": "POR",
    "positions": [
     "C"
    ],
    "return_date": null,
-   "season_avg": 7.5,
+   "season_avg": 7.0,
    "slot": "",
    "status": "ACTIVE",
-   "value": 10.0
+   "value": 8.6
   },
   "4066421": {
    "fantasy_team": null,
@@ -3088,7 +3088,7 @@
    "fantasy_team": "BL0CK BY ZION",
    "id": "4279888",
    "last15": 19.2,
-   "mpg": 24.0,
+   "mpg": 24.1,
    "name": "Ja Morant",
    "nba_team": "POR",
    "positions": [
@@ -3868,7 +3868,7 @@
    "fantasy_team": "Bull Market",
    "id": "4431736",
    "last15": 22.5,
-   "mpg": 29.6,
+   "mpg": 29.7,
    "name": "Toumani Camara",
    "nba_team": "POR",
    "positions": [
@@ -4029,23 +4029,6 @@
    "slot": "IR",
    "status": "OUT",
    "value": 40.2
-  },
-  "4432170": {
-   "fantasy_team": null,
-   "id": "4432170",
-   "last15": 17.3,
-   "mpg": 16.6,
-   "name": "Isaiah Jackson",
-   "nba_team": "LAC",
-   "positions": [
-    "PF",
-    "C"
-   ],
-   "return_date": null,
-   "season_avg": 21.6,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 18.8
   },
   "4432171": {
    "fantasy_team": null,
@@ -4263,8 +4246,8 @@
   "4432810": {
    "fantasy_team": null,
    "id": "4432810",
-   "last15": 14.9,
-   "mpg": 17.6,
+   "last15": 14.7,
+   "mpg": 17.7,
    "name": "Isaiah Stewart",
    "nba_team": "MEM",
    "positions": [
@@ -4272,10 +4255,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 17.9,
+   "season_avg": 17.8,
    "slot": "",
    "status": "ACTIVE",
-   "value": 15.9
+   "value": 15.8
   },
   "4432811": {
    "fantasy_team": null,
@@ -4431,7 +4414,7 @@
    "fantasy_team": "Hospital do Gansola",
    "id": "4433083",
    "last15": 27.4,
-   "mpg": 22.7,
+   "mpg": 22.8,
    "name": "Cam Spencer",
    "nba_team": "MEM",
    "positions": [
@@ -5110,7 +5093,7 @@
   "4683021": {
    "fantasy_team": "Contagem Hunters",
    "id": "4683021",
-   "last15": 39.2,
+   "last15": 39.6,
    "mpg": 31.0,
    "name": "Deni Avdija",
    "nba_team": "POR",
@@ -5119,10 +5102,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 40.7,
+   "season_avg": 40.9,
    "slot": "SF",
    "status": "ACTIVE",
-   "value": 39.8
+   "value": 40.1
   },
   "4683634": {
    "fantasy_team": null,
@@ -5144,8 +5127,8 @@
   "4683678": {
    "fantasy_team": "Tiki Taka Laranja",
    "id": "4683678",
-   "last15": 26.3,
-   "mpg": 24.7,
+   "last15": 23.9,
+   "mpg": 23.7,
    "name": "Scoot Henderson",
    "nba_team": "POR",
    "positions": [
@@ -5153,10 +5136,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 16.2,
+   "season_avg": 15.8,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 22.8
+   "value": 21.1
   },
   "4683688": {
    "fantasy_team": null,
@@ -5393,18 +5376,18 @@
   "4684806": {
    "fantasy_team": "CCCP  Баскетбол",
    "id": "4684806",
-   "last15": 14.0,
-   "mpg": 17.6,
+   "last15": 12.2,
+   "mpg": 16.7,
    "name": "Taylor Hendricks",
    "nba_team": "MEM",
    "positions": [
     "PF"
    ],
    "return_date": null,
-   "season_avg": 16.0,
+   "season_avg": 15.2,
    "slot": "PF",
    "status": "ACTIVE",
-   "value": 14.7
+   "value": 13.3
   },
   "4698719": {
    "fantasy_team": null,
@@ -6823,7 +6806,7 @@
    "fantasy_team": "Fernando  Diniz",
    "id": "5112087",
    "last15": 18.8,
-   "mpg": 25.3,
+   "mpg": 25.4,
    "name": "Jaylen Wells",
    "nba_team": "MEM",
    "positions": [

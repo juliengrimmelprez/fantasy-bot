@@ -300,7 +300,7 @@
  "last_activity_ms": 1796527568917,
  "last_digest": 1796530222.8984215,
  "last_error_alert": 1794388335.8497355,
- "last_hot_check": 1796531774.9970577,
+ "last_hot_check": 1796532738.061603,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -4964,7 +4964,7 @@
   "4594326": {
    "fantasy_team": "Tropa do Nikola",
    "id": "4594326",
-   "last15": 25.0,
+   "last15": 25.1,
    "mpg": 16.9,
    "name": "Kris Murray",
    "nba_team": "MEM",
@@ -4972,10 +4972,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 14.2,
+   "season_avg": 14.3,
    "slot": "PF",
    "status": "ACTIVE",
-   "value": 21.2
+   "value": 21.3
   },
   "4594327": {
    "fantasy_team": "Lebron GOAT",
@@ -6384,7 +6384,7 @@
    "fantasy_team": "Caxias French Fries",
    "id": "5081727",
    "last15": 17.2,
-   "mpg": 25.4,
+   "mpg": 25.5,
    "name": "Sidy Cissoko",
    "nba_team": "POR",
    "positions": [

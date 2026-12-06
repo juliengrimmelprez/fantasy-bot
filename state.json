@@ -567,7 +567,7 @@
   "2596112": {
    "fantasy_team": "CCCP  Баскетбол",
    "id": "2596112",
-   "last15": 15.1,
+   "last15": 15.0,
    "mpg": 18.5,
    "name": "Javonte Green",
    "nba_team": "DET",
@@ -578,7 +578,7 @@
    "season_avg": 15.1,
    "slot": "SF",
    "status": "ACTIVE",
-   "value": 15.1
+   "value": 15.0
   },
   "2779": {
    "fantasy_team": null,
@@ -1857,7 +1857,7 @@
    "return_date": null,
    "season_avg": 29.4,
    "slot": "SF",
-   "status": "DAY_TO_DAY",
+   "status": "ACTIVE",
    "value": 29.4
   },
   "3914044": {
@@ -2111,7 +2111,7 @@
   "4065648": {
    "fantasy_team": "Caxias French Fries",
    "id": "4065648",
-   "last15": 41.4,
+   "last15": 42.1,
    "mpg": 33.8,
    "name": "Jayson Tatum",
    "nba_team": "BOS",
@@ -2120,10 +2120,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 43.6,
+   "season_avg": 43.8,
    "slot": "SF",
    "status": "ACTIVE",
-   "value": 42.2
+   "value": 42.7
   },
   "4065654": {
    "fantasy_team": null,
@@ -2522,7 +2522,7 @@
    "return_date": null,
    "season_avg": 26.6,
    "slot": "SF",
-   "status": "DAY_TO_DAY",
+   "status": "ACTIVE",
    "value": 31.3
   },
   "4066650": {
@@ -3363,7 +3363,7 @@
    "return_date": null,
    "season_avg": 32.2,
    "slot": "UT",
-   "status": "DAY_TO_DAY",
+   "status": "ACTIVE",
    "value": 31.5
   },
   "4396909": {

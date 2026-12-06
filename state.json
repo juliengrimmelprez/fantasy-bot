@@ -568,7 +568,7 @@
    "value": 29.7
   },
   "2596112": {
-   "fantasy_team": "CCCP  Баскетбол",
+   "fantasy_team": null,
    "id": "2596112",
    "last15": 14.9,
    "mpg": 18.5,
@@ -579,7 +579,7 @@
    ],
    "return_date": null,
    "season_avg": 15.1,
-   "slot": "BE",
+   "slot": "",
    "status": "OUT",
    "value": 15.0
   },
@@ -3420,6 +3420,23 @@
    "slot": "SG",
    "status": "ACTIVE",
    "value": 35.4
+  },
+  "4397014": {
+   "fantasy_team": "CCCP  Баскетбол",
+   "id": "4397014",
+   "last15": 17.0,
+   "mpg": 28.5,
+   "name": "Quentin Grimes",
+   "nba_team": "LAL",
+   "positions": [
+    "SG",
+    "SF"
+   ],
+   "return_date": null,
+   "season_avg": 21.7,
+   "slot": "BE",
+   "status": "ACTIVE",
+   "value": 18.6
   },
   "4397020": {
    "fantasy_team": null,

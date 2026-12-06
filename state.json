@@ -2444,22 +2444,6 @@
    "status": "ACTIVE",
    "value": 30.0
   },
-  "4066399": {
-   "fantasy_team": null,
-   "id": "4066399",
-   "last15": 10.3,
-   "mpg": 8.9,
-   "name": "Micah Potter",
-   "nba_team": "POR",
-   "positions": [
-    "C"
-   ],
-   "return_date": null,
-   "season_avg": 7.4,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 9.3
-  },
   "4066421": {
    "fantasy_team": null,
    "id": "4066421",
@@ -4695,6 +4679,23 @@
    "slot": "PG",
    "status": "ACTIVE",
    "value": 32.8
+  },
+  "4433629": {
+   "fantasy_team": null,
+   "id": "4433629",
+   "last15": 8.8,
+   "mpg": 11.6,
+   "name": "Ryan Nembhard",
+   "nba_team": "DEN",
+   "positions": [
+    "PG",
+    "SG"
+   ],
+   "return_date": null,
+   "season_avg": 7.0,
+   "slot": "",
+   "status": "ACTIVE",
+   "value": 8.1
   },
   "4437244": {
    "fantasy_team": "Lebron GOAT",

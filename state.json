@@ -298,11 +298,11 @@
   "4065778:20261130",
   "4066757:20261124"
  ],
- "hot_status": "ok: 264 FAs, 3312 games",
+ "hot_status": "ok: 264 FAs, 3313 games",
  "last_activity_ms": 1796574974919,
  "last_digest": 1796589620.7412603,
  "last_error_alert": 1794388335.8497355,
- "last_hot_check": 1796589379.092163,
+ "last_hot_check": 1796590335.9451408,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -718,8 +718,8 @@
   "2991230": {
    "fantasy_team": "Hospital do Gansola",
    "id": "2991230",
-   "last15": 26.6,
-   "mpg": 28.7,
+   "last15": 26.4,
+   "mpg": 28.8,
    "name": "Fred VanVleet",
    "nba_team": "HOU",
    "positions": [
@@ -730,7 +730,7 @@
    "season_avg": 31.3,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 28.3
+   "value": 28.1
   },
   "2991235": {
    "fantasy_team": null,
@@ -1488,8 +1488,8 @@
   "3155526": {
    "fantasy_team": "Fernando  Diniz",
    "id": "3155526",
-   "last15": 21.9,
-   "mpg": 28.0,
+   "last15": 22.9,
+   "mpg": 28.1,
    "name": "Dillon Brooks",
    "nba_team": "PHO",
    "positions": [
@@ -1497,10 +1497,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 22.8,
+   "season_avg": 23.1,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 22.2
+   "value": 22.9
   },
   "3155535": {
    "fantasy_team": null,
@@ -2430,8 +2430,8 @@
   "4066383": {
    "fantasy_team": "Caxias French Fries",
    "id": "4066383",
-   "last15": 23.0,
-   "mpg": 28.2,
+   "last15": 23.1,
+   "mpg": 28.3,
    "name": "Miles Bridges",
    "nba_team": "PHO",
    "positions": [
@@ -2439,10 +2439,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 31.1,
+   "season_avg": 31.2,
    "slot": "SF",
    "status": "ACTIVE",
-   "value": 25.8
+   "value": 26.0
   },
   "4066421": {
    "fantasy_team": null,
@@ -3042,7 +3042,7 @@
    "fantasy_team": "Lucky",
    "id": "4278585",
    "last15": 21.7,
-   "mpg": 24.0,
+   "mpg": 24.1,
    "name": "Collin Gillespie",
    "nba_team": "PHO",
    "positions": [
@@ -4200,7 +4200,7 @@
   "4432639": {
    "fantasy_team": "BL0CK BY ZION",
    "id": "4432639",
-   "last15": 25.3,
+   "last15": 25.2,
    "mpg": 31.2,
    "name": "Jabari Smith Jr.",
    "nba_team": "HOU",
@@ -4212,7 +4212,7 @@
    "season_avg": 30.3,
    "slot": "PF",
    "status": "ACTIVE",
-   "value": 27.1
+   "value": 27.0
   },
   "4432808": {
    "fantasy_team": null,
@@ -5828,7 +5828,7 @@
   "4871144": {
    "fantasy_team": "Tiki Taka Laranja",
    "id": "4871144",
-   "last15": 41.5,
+   "last15": 42.0,
    "mpg": 31.9,
    "name": "Alperen Sengun",
    "nba_team": "HOU",
@@ -5836,10 +5836,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 46.5,
+   "season_avg": 46.6,
    "slot": "C",
    "status": "ACTIVE",
-   "value": 43.2
+   "value": 43.6
   },
   "4871145": {
    "fantasy_team": "Lebron GOAT",
@@ -7171,8 +7171,8 @@
   "5203685": {
    "fantasy_team": "CCCP  Баскетбол",
    "id": "5203685",
-   "last15": 16.3,
-   "mpg": 18.1,
+   "last15": 16.1,
+   "mpg": 18.2,
    "name": "Khaman Maluach",
    "nba_team": "PHO",
    "positions": [
@@ -7182,7 +7182,7 @@
    "season_avg": 18.1,
    "slot": "C",
    "status": "ACTIVE",
-   "value": 16.9
+   "value": 16.8
   },
   "5211175": {
    "fantasy_team": null,

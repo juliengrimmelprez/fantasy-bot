@@ -302,7 +302,7 @@
  "last_activity_ms": 1796594024139,
  "last_digest": 1796596945.1205287,
  "last_error_alert": 1794388335.8497355,
- "last_hot_check": 1796596099.148002,
+ "last_hot_check": 1796597055.0177739,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -1048,18 +1048,18 @@
   "3102530": {
    "fantasy_team": "CCCP  Баскетбол",
    "id": "3102530",
-   "last15": 24.6,
-   "mpg": 17.2,
+   "last15": 25.0,
+   "mpg": 17.4,
    "name": "Jusuf Nurkic",
    "nba_team": "UTA",
    "positions": [
     "C"
    ],
    "return_date": null,
-   "season_avg": 24.6,
+   "season_avg": 25.0,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 24.6
+   "value": 25.0
   },
   "3102531": {
    "fantasy_team": null,
@@ -2163,18 +2163,18 @@
   "4065663": {
    "fantasy_team": null,
    "id": "4065663",
-   "last15": 6.3,
-   "mpg": 17.3,
+   "last15": 7.7,
+   "mpg": 17.4,
    "name": "Josh Okogie",
    "nba_team": "UTA",
    "positions": [
     "SF"
    ],
    "return_date": null,
-   "season_avg": 9.9,
+   "season_avg": 10.3,
    "slot": "",
    "status": "ACTIVE",
-   "value": 7.5
+   "value": 8.6
   },
   "4065670": {
    "fantasy_team": null,
@@ -3057,7 +3057,7 @@
   "4278585": {
    "fantasy_team": "Lucky",
    "id": "4278585",
-   "last15": 26.0,
+   "last15": 26.1,
    "mpg": 25.2,
    "name": "Collin Gillespie",
    "nba_team": "PHO",
@@ -3068,7 +3068,7 @@
    "season_avg": 24.4,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 25.4
+   "value": 25.5
   },
   "4278594": {
    "fantasy_team": null,
@@ -3640,7 +3640,7 @@
   "4397475": {
    "fantasy_team": null,
    "id": "4397475",
-   "last15": 10.4,
+   "last15": 10.2,
    "mpg": 14.7,
    "name": "AJ Green",
    "nba_team": "MIL",
@@ -3648,10 +3648,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 10.7,
+   "season_avg": 10.6,
    "slot": "",
    "status": "ACTIVE",
-   "value": 10.5
+   "value": 10.4
   },
   "4397688": {
    "fantasy_team": "Lebron GOAT",
@@ -4055,7 +4055,7 @@
    "fantasy_team": "Bull Market",
    "id": "4432174",
    "last15": 14.3,
-   "mpg": 13.7,
+   "mpg": 14.0,
    "name": "Cam Thomas",
    "nba_team": "UTA",
    "positions": [
@@ -5380,8 +5380,8 @@
   "4684793": {
    "fantasy_team": null,
    "id": "4684793",
-   "last15": 14.7,
-   "mpg": 10.1,
+   "last15": 15.1,
+   "mpg": 10.2,
    "name": "Kyle Filipowski",
    "nba_team": "UTA",
    "positions": [
@@ -5389,10 +5389,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 8.4,
+   "season_avg": 8.6,
    "slot": "",
    "status": "ACTIVE",
-   "value": 12.5
+   "value": 12.8
   },
   "4684806": {
    "fantasy_team": null,
@@ -6079,18 +6079,18 @@
   "4997526": {
    "fantasy_team": "Hospital do Gansola",
    "id": "4997526",
-   "last15": 31.0,
-   "mpg": 15.1,
+   "last15": 30.5,
+   "mpg": 15.2,
    "name": "Ousmane Dieng",
    "nba_team": "MIL",
    "positions": [
     "SF"
    ],
    "return_date": null,
-   "season_avg": 14.0,
+   "season_avg": 13.9,
    "slot": "SF",
    "status": "ACTIVE",
-   "value": 25.1
+   "value": 24.7
   },
   "4997528": {
    "fantasy_team": null,
@@ -6257,7 +6257,7 @@
   "5041955": {
    "fantasy_team": "Hospital do Gansola",
    "id": "5041955",
-   "last15": 29.0,
+   "last15": 29.3,
    "mpg": 30.4,
    "name": "Darryn Peterson",
    "nba_team": "UTA",
@@ -6266,10 +6266,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 30.7,
+   "season_avg": 30.8,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 29.6
+   "value": 29.8
   },
   "5044385": {
    "fantasy_team": null,
@@ -6419,7 +6419,7 @@
   "5082206": {
    "fantasy_team": "Polga Silva",
    "id": "5082206",
-   "last15": 26.9,
+   "last15": 27.0,
    "mpg": 22.6,
    "name": "Brayden Burries",
    "nba_team": "MIL",
@@ -6430,7 +6430,7 @@
    "season_avg": 22.7,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 25.4
+   "value": 25.5
   },
   "5093267": {
    "fantasy_team": "King Coopa",

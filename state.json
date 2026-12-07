@@ -301,11 +301,11 @@
   "4432810:20261101",
   "2581018:20261108"
  ],
- "hot_status": "ok: 264 FAs, 3371 games",
+ "hot_status": "ok: 264 FAs, 3376 games",
  "last_activity_ms": 1796643559749,
  "last_digest": 1796641230.109461,
  "last_error_alert": 1794388335.8497355,
- "last_hot_check": 1796643138.959941,
+ "last_hot_check": 1796644096.27408,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -1862,7 +1862,7 @@
    ],
    "return_date": null,
    "season_avg": 33.0,
-   "slot": "SF",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 33.0
   },
@@ -3685,7 +3685,7 @@
    ],
    "return_date": null,
    "season_avg": 21.6,
-   "slot": "BE",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 25.9
   },
@@ -4099,7 +4099,7 @@
    ],
    "return_date": null,
    "season_avg": 31.5,
-   "slot": "UT",
+   "slot": "C",
    "status": "ACTIVE",
    "value": 36.0
   },
@@ -4115,7 +4115,7 @@
    ],
    "return_date": null,
    "season_avg": 23.1,
-   "slot": "UT",
+   "slot": "PG",
    "status": "ACTIVE",
    "value": 25.6
   },
@@ -4862,7 +4862,7 @@
    ],
    "return_date": null,
    "season_avg": 23.5,
-   "slot": "PG",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 30.2
   },
@@ -5840,7 +5840,7 @@
    ],
    "return_date": null,
    "season_avg": 48.8,
-   "slot": "C",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 49.4
   },
@@ -6987,7 +6987,7 @@
    ],
    "return_date": null,
    "season_avg": 17.1,
-   "slot": "BE",
+   "slot": "SF",
    "status": "ACTIVE",
    "value": 22.9
   },
@@ -7441,7 +7441,7 @@
    ],
    "return_date": null,
    "season_avg": 20.2,
-   "slot": "UT",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 25.6
   },

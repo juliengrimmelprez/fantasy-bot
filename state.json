@@ -2046,7 +2046,7 @@
    "return_date": null,
    "season_avg": 44.1,
    "slot": "UT",
-   "status": "OUT",
+   "status": "ACTIVE",
    "value": 44.1
   },
   "3978": {
@@ -3271,7 +3271,7 @@
    "return_date": null,
    "season_avg": 26.5,
    "slot": "SG",
-   "status": "DAY_TO_DAY",
+   "status": "ACTIVE",
    "value": 36.3
   },
   "4395702": {
@@ -8169,6 +8169,7 @@
   "drop:4433192:1796661187889",
   "drop:3914044:1796669017747",
   "drop:4066757:1796669976237",
-  "drop:4432170:1796669926317"
+  "drop:4432170:1796669926317",
+  "inj:4395651:ACTIVE"
  ]
 }

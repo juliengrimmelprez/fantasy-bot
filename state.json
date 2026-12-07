@@ -302,7 +302,7 @@
   "2581018:20261108"
  ],
  "hot_status": "ok: 264 FAs, 3371 games",
- "last_activity_ms": 1796641887321,
+ "last_activity_ms": 1796643559749,
  "last_digest": 1796641230.109461,
  "last_error_alert": 1794388335.8497355,
  "last_hot_check": 1796643138.959941,
@@ -5034,7 +5034,7 @@
    "value": 6.3
   },
   "4600663": {
-   "fantasy_team": null,
+   "fantasy_team": "Caxias French Fries",
    "id": "4600663",
    "last15": 18.2,
    "mpg": 20.1,
@@ -5045,7 +5045,7 @@
    ],
    "return_date": null,
    "season_avg": 20.6,
-   "slot": "",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 19.0
   },
@@ -6404,7 +6404,7 @@
    "value": 9.2
   },
   "5081727": {
-   "fantasy_team": "Caxias French Fries",
+   "fantasy_team": null,
    "id": "5081727",
    "last15": 17.1,
    "mpg": 25.5,
@@ -6415,7 +6415,7 @@
    ],
    "return_date": null,
    "season_avg": 17.9,
-   "slot": "BE",
+   "slot": "",
    "status": "ACTIVE",
    "value": 17.4
   },

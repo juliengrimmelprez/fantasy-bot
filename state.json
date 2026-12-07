@@ -302,7 +302,7 @@
   "2581018:20261108"
  ],
  "hot_status": "ok: 264 FAs, 3370 games",
- "last_activity_ms": 1796610449178,
+ "last_activity_ms": 1796641279833,
  "last_digest": 1796641230.109461,
  "last_error_alert": 1794388335.8497355,
  "last_hot_check": 1796641230.1079588,
@@ -1321,7 +1321,7 @@
    ],
    "return_date": null,
    "season_avg": 45.6,
-   "slot": "C",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 46.8
   },
@@ -1534,7 +1534,7 @@
    ],
    "return_date": null,
    "season_avg": 35.4,
-   "slot": "PF",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 33.6
   },
@@ -2391,7 +2391,7 @@
    ],
    "return_date": null,
    "season_avg": 32.8,
-   "slot": "C",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 35.2
   },
@@ -2493,7 +2493,7 @@
    ],
    "return_date": null,
    "season_avg": 24.3,
-   "slot": "UT",
+   "slot": "PG",
    "status": "ACTIVE",
    "value": 29.2
   },
@@ -2729,7 +2729,7 @@
    "value": 39.2
   },
   "4277919": {
-   "fantasy_team": "Contagem Hunters",
+   "fantasy_team": null,
    "id": "4277919",
    "last15": 10.0,
    "mpg": 19.4,
@@ -2740,7 +2740,7 @@
    ],
    "return_date": null,
    "season_avg": 22.7,
-   "slot": "BE",
+   "slot": "",
    "status": "ACTIVE",
    "value": 14.4
   },
@@ -2887,7 +2887,7 @@
    ],
    "return_date": null,
    "season_avg": 48.6,
-   "slot": "PG",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 50.4
   },
@@ -3402,7 +3402,7 @@
    ],
    "return_date": null,
    "season_avg": 28.4,
-   "slot": "UT",
+   "slot": "PF",
    "status": "ACTIVE",
    "value": 27.5
   },
@@ -4379,7 +4379,7 @@
    ],
    "return_date": null,
    "season_avg": 24.4,
-   "slot": "UT",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 24.4
   },
@@ -4913,7 +4913,7 @@
    ],
    "return_date": null,
    "season_avg": 22.3,
-   "slot": "BE",
+   "slot": "SG",
    "status": "OUT",
    "value": 20.8
   },
@@ -6431,7 +6431,7 @@
    ],
    "return_date": null,
    "season_avg": 22.9,
-   "slot": "SG",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 24.0
   },
@@ -6577,7 +6577,7 @@
    ],
    "return_date": null,
    "season_avg": 36.5,
-   "slot": "UT",
+   "slot": "C",
    "status": "ACTIVE",
    "value": 37.4
   },
@@ -7661,7 +7661,7 @@
    "value": 11.5
   },
   "6589": {
-   "fantasy_team": null,
+   "fantasy_team": "Contagem Hunters",
    "id": "6589",
    "last15": 17.0,
    "mpg": 25.7,
@@ -7673,7 +7673,7 @@
    ],
    "return_date": null,
    "season_avg": 21.3,
-   "slot": "",
+   "slot": "C",
    "status": "ACTIVE",
    "value": 18.5
   },

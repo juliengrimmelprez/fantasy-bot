@@ -303,7 +303,7 @@
   "4433137:20261112"
  ],
  "hot_status": "ok: 264 FAs, 3378 games",
- "last_activity_ms": 1796652213270,
+ "last_activity_ms": 1796661187889,
  "last_digest": 1796659579.932659,
  "last_error_alert": 1794388335.8497355,
  "last_hot_check": 1796660421.857687,
@@ -2609,7 +2609,7 @@
    ],
    "return_date": null,
    "season_avg": 36.4,
-   "slot": "PF",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 31.1
   },
@@ -3868,7 +3868,7 @@
    ],
    "return_date": null,
    "season_avg": 24.0,
-   "slot": "UT",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 25.3
   },
@@ -4518,7 +4518,7 @@
    "value": 10.3
   },
   "4433192": {
-   "fantasy_team": "Bull Market",
+   "fantasy_team": null,
    "id": "4433192",
    "last15": 24.2,
    "mpg": 23.6,
@@ -4530,7 +4530,7 @@
    ],
    "return_date": null,
    "season_avg": 23.6,
-   "slot": "BE",
+   "slot": "",
    "status": "ACTIVE",
    "value": 24.0
   },
@@ -6780,7 +6780,7 @@
    "value": 16.5
   },
   "5107173": {
-   "fantasy_team": null,
+   "fantasy_team": "Bull Market",
    "id": "5107173",
    "last15": 15.2,
    "mpg": 23.2,
@@ -6792,7 +6792,7 @@
    ],
    "return_date": null,
    "season_avg": 17.9,
-   "slot": "",
+   "slot": "PF",
    "status": "ACTIVE",
    "value": 16.1
   },
@@ -8164,6 +8164,7 @@
   "week:8",
   "recap:7",
   "race:8",
-  "trades:8"
+  "trades:8",
+  "drop:4433192:1796661187889"
  ]
 }

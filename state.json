@@ -302,7 +302,7 @@
   "4066372:20261125"
  ],
  "hot_status": "ok: 264 FAs, 3364 games",
- "last_activity_ms": 1796645503133,
+ "last_activity_ms": 1796645553887,
  "last_digest": 1796644836.7026887,
  "last_error_alert": 1794388335.8497355,
  "last_hot_check": 1796645058.1085694,
@@ -967,7 +967,7 @@
    "value": 31.4
   },
   "3064482": {
-   "fantasy_team": null,
+   "fantasy_team": "Lucky",
    "id": "3064482",
    "last15": 16.5,
    "mpg": 18.9,
@@ -979,7 +979,7 @@
    ],
    "return_date": null,
    "season_avg": 17.5,
-   "slot": "",
+   "slot": "C",
    "status": "ACTIVE",
    "value": 16.9
   },
@@ -3570,7 +3570,7 @@
    ],
    "return_date": null,
    "season_avg": 25.1,
-   "slot": "UT",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 23.6
   },
@@ -3983,7 +3983,7 @@
    ],
    "return_date": null,
    "season_avg": 36.8,
-   "slot": "C",
+   "slot": "UT",
    "status": "OUT",
    "value": 36.8
   },
@@ -6078,6 +6078,23 @@
    "slot": "",
    "status": "OUT",
    "value": 24.8
+  },
+  "4917149": {
+   "fantasy_team": null,
+   "id": "4917149",
+   "last15": -0.5,
+   "mpg": 9.4,
+   "name": "Alex Karaban",
+   "nba_team": "SAC",
+   "positions": [
+    "SF",
+    "PF"
+   ],
+   "return_date": null,
+   "season_avg": 1.6,
+   "slot": "",
+   "status": "ACTIVE",
+   "value": 1.6
   },
   "4997526": {
    "fantasy_team": "Hospital do Gansola",

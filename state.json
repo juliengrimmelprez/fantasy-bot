@@ -304,7 +304,7 @@
  "last_activity_ms": 1796610449178,
  "last_digest": 1796615429.645217,
  "last_error_alert": 1794388335.8497355,
- "last_hot_check": 1796615295.27515,
+ "last_hot_check": 1796616265.008987,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -918,7 +918,7 @@
   "3064290": {
    "fantasy_team": "King Coopa",
    "id": "3064290",
-   "last15": 21.5,
+   "last15": 22.0,
    "mpg": 28.6,
    "name": "Aaron Gordon",
    "nba_team": "DEN",
@@ -926,10 +926,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 21.8,
+   "season_avg": 21.9,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 21.6
+   "value": 22.0
   },
   "3064440": {
    "fantasy_team": "BL0CK BY ZION",
@@ -1083,7 +1083,7 @@
    "fantasy_team": "Tropa do Nikola",
    "id": "3112335",
    "last15": 55.3,
-   "mpg": 36.6,
+   "mpg": 36.7,
    "name": "Nikola Jokic",
    "nba_team": "DEN",
    "positions": [
@@ -1360,7 +1360,7 @@
    "fantasy_team": null,
    "id": "3137259",
    "last15": 10.2,
-   "mpg": 11.2,
+   "mpg": 11.4,
    "name": "Gabe Vincent",
    "nba_team": "SAC",
    "positions": [
@@ -1506,8 +1506,8 @@
   "3155942": {
    "fantasy_team": "Polga Silva",
    "id": "3155942",
-   "last15": 30.9,
-   "mpg": 32.0,
+   "last15": 31.1,
+   "mpg": 32.1,
    "name": "Domantas Sabonis",
    "nba_team": "SAC",
    "positions": [
@@ -1515,10 +1515,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 35.0,
+   "season_avg": 35.1,
    "slot": "PF",
    "status": "ACTIVE",
-   "value": 32.3
+   "value": 32.5
   },
   "3157465": {
    "fantasy_team": "Lucky",
@@ -2033,7 +2033,7 @@
    "fantasy_team": null,
    "id": "3978",
    "last15": 13.5,
-   "mpg": 21.5,
+   "mpg": 21.6,
    "name": "DeMar DeRozan",
    "nba_team": "DEN",
    "positions": [
@@ -4651,8 +4651,8 @@
   "4433629": {
    "fantasy_team": null,
    "id": "4433629",
-   "last15": 8.0,
-   "mpg": 11.5,
+   "last15": 8.6,
+   "mpg": 11.6,
    "name": "Ryan Nembhard",
    "nba_team": "DEN",
    "positions": [
@@ -4660,10 +4660,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 6.8,
+   "season_avg": 7.1,
    "slot": "",
    "status": "ACTIVE",
-   "value": 7.6
+   "value": 8.1
   },
   "4437244": {
    "fantasy_team": "Lebron GOAT",
@@ -6828,7 +6828,7 @@
   "5142620": {
    "fantasy_team": "BL0CK BY ZION",
    "id": "5142620",
-   "last15": 35.6,
+   "last15": 35.4,
    "mpg": 36.5,
    "name": "Darius Acuff Jr.",
    "nba_team": "SAC",
@@ -6839,7 +6839,7 @@
    "season_avg": 37.6,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 36.3
+   "value": 36.2
   },
   "5142621": {
    "fantasy_team": null,

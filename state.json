@@ -367,7 +367,7 @@
   ]
  },
  "matchup_periods_day": "2026-12-07",
- "plan_status": "ok: day 48, matchup 7 [42]..[48], adds left 6, opp Hospital do Gansola",
+ "plan_status": "ok: day 49, matchup 8 [49]..[55], adds left 10, opp Lebron GOAT",
  "players": {
   "1966": {
    "fantasy_team": "Lucky",
@@ -898,6 +898,23 @@
    "slot": "UT",
    "status": "ACTIVE",
    "value": 45.5
+  },
+  "3059319": {
+   "fantasy_team": "BL0CK BY ZION",
+   "id": "3059319",
+   "last15": 16.8,
+   "mpg": 25.3,
+   "name": "Andrew Wiggins",
+   "nba_team": "MIA",
+   "positions": [
+    "SF",
+    "PF"
+   ],
+   "return_date": null,
+   "season_avg": 18.5,
+   "slot": "UT",
+   "status": "ACTIVE",
+   "value": 17.4
   },
   "3062679": {
    "fantasy_team": "King Coopa",
@@ -1734,7 +1751,7 @@
    "value": 29.8
   },
   "3907498": {
-   "fantasy_team": "BL0CK BY ZION",
+   "fantasy_team": null,
    "id": "3907498",
    "last15": 20.2,
    "mpg": 23.9,
@@ -1745,7 +1762,7 @@
    ],
    "return_date": null,
    "season_avg": 22.6,
-   "slot": "UT",
+   "slot": "",
    "status": "ACTIVE",
    "value": 21.0
   },
@@ -4450,6 +4467,23 @@
    "status": "ACTIVE",
    "value": 35.3
   },
+  "4433137": {
+   "fantasy_team": "BL0CK BY ZION",
+   "id": "4433137",
+   "last15": 18.5,
+   "mpg": 22.6,
+   "name": "Ziaire Williams",
+   "nba_team": "LAL",
+   "positions": [
+    "SG",
+    "SF"
+   ],
+   "return_date": null,
+   "season_avg": 20.6,
+   "slot": "UT",
+   "status": "ACTIVE",
+   "value": 19.2
+  },
   "4433144": {
    "fantasy_team": null,
    "id": "4433144",
@@ -6449,6 +6483,22 @@
    "status": "ACTIVE",
    "value": 9.4
   },
+  "5101761": {
+   "fantasy_team": "Tropa do Nikola",
+   "id": "5101761",
+   "last15": 25.5,
+   "mpg": 24.4,
+   "name": "Mikel Brown Jr.",
+   "nba_team": "BKN",
+   "positions": [
+    "PG"
+   ],
+   "return_date": null,
+   "season_avg": 20.4,
+   "slot": "UT",
+   "status": "ACTIVE",
+   "value": 23.7
+  },
   "5101845": {
    "fantasy_team": null,
    "id": "5101845",
@@ -6630,7 +6680,7 @@
    "value": 15.5
   },
   "5106058": {
-   "fantasy_team": "BL0CK BY ZION",
+   "fantasy_team": null,
    "id": "5106058",
    "last15": 12.3,
    "mpg": 17.4,
@@ -6641,7 +6691,7 @@
    ],
    "return_date": null,
    "season_avg": 11.0,
-   "slot": "UT",
+   "slot": "",
    "status": "ACTIVE",
    "value": 11.8
   },
@@ -7314,7 +7364,7 @@
    "value": 14.7
   },
   "5254165": {
-   "fantasy_team": "Tropa do Nikola",
+   "fantasy_team": null,
    "id": "5254165",
    "last15": 12.2,
    "mpg": 21.1,
@@ -7326,7 +7376,7 @@
    ],
    "return_date": null,
    "season_avg": 17.1,
-   "slot": "UT",
+   "slot": "",
    "status": "ACTIVE",
    "value": 14.0
   },

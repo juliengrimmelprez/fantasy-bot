@@ -302,11 +302,11 @@
   "4277919:20261027",
   "3064560:20261124"
  ],
- "hot_status": "ok: 264 FAs, 3385 games",
- "last_activity_ms": 1796661187889,
+ "hot_status": "ok: 264 FAs, 3388 games",
+ "last_activity_ms": 1796669017747,
  "last_digest": 1796667026.2862597,
  "last_error_alert": 1794388335.8497355,
- "last_hot_check": 1796668096.9032044,
+ "last_hot_check": 1796669056.6501725,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -1868,7 +1868,7 @@
    "value": 33.0
   },
   "3914044": {
-   "fantasy_team": "Lebron GOAT",
+   "fantasy_team": null,
    "id": "3914044",
    "last15": 23.3,
    "mpg": 28.0,
@@ -1879,7 +1879,7 @@
    ],
    "return_date": null,
    "season_avg": 20.1,
-   "slot": "BE",
+   "slot": "",
    "status": "ACTIVE",
    "value": 22.2
   },
@@ -5581,7 +5581,7 @@
    "value": 31.6
   },
   "4711272": {
-   "fantasy_team": null,
+   "fantasy_team": "Lebron GOAT",
    "id": "4711272",
    "last15": 24.2,
    "mpg": 19.8,
@@ -5593,7 +5593,7 @@
    ],
    "return_date": null,
    "season_avg": 21.2,
-   "slot": "",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 23.1
   },
@@ -8165,6 +8165,7 @@
   "recap:7",
   "race:8",
   "trades:8",
-  "drop:4433192:1796661187889"
+  "drop:4433192:1796661187889",
+  "drop:3914044:1796669017747"
  ]
 }

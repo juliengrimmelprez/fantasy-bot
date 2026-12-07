@@ -302,7 +302,7 @@
   "4066372:20261125"
  ],
  "hot_status": "ok: 264 FAs, 3364 games",
- "last_activity_ms": 1796645251783,
+ "last_activity_ms": 1796645503133,
  "last_digest": 1796644836.7026887,
  "last_error_alert": 1794388335.8497355,
  "last_hot_check": 1796645058.1085694,
@@ -382,7 +382,7 @@
    ],
    "return_date": null,
    "season_avg": 41.0,
-   "slot": "UT",
+   "slot": "SF",
    "status": "ACTIVE",
    "value": 45.9
   },
@@ -786,7 +786,7 @@
    "value": 9.0
   },
   "2995706": {
-   "fantasy_team": "Lucky",
+   "fantasy_team": null,
    "id": "2995706",
    "last15": 7.0,
    "mpg": 17.9,
@@ -797,7 +797,7 @@
    ],
    "return_date": null,
    "season_avg": 17.4,
-   "slot": "SF",
+   "slot": "",
    "status": "ACTIVE",
    "value": 10.6
   },
@@ -2043,7 +2043,7 @@
    ],
    "return_date": null,
    "season_avg": 44.1,
-   "slot": "IR",
+   "slot": "UT",
    "status": "OUT",
    "value": 44.1
   },
@@ -3069,7 +3069,7 @@
    ],
    "return_date": null,
    "season_avg": 24.5,
-   "slot": "PG",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 25.7
   },
@@ -3201,7 +3201,7 @@
    ],
    "return_date": null,
    "season_avg": 24.8,
-   "slot": "BE",
+   "slot": "PG",
    "status": "ACTIVE",
    "value": 27.6
   },
@@ -3570,7 +3570,7 @@
    ],
    "return_date": null,
    "season_avg": 25.1,
-   "slot": "BE",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 23.6
   },
@@ -4180,7 +4180,7 @@
    ],
    "return_date": null,
    "season_avg": 45.0,
-   "slot": "PF",
+   "slot": "IR",
    "status": "OUT",
    "value": 45.0
   },
@@ -5790,7 +5790,7 @@
    ],
    "return_date": null,
    "season_avg": 25.9,
-   "slot": "UT",
+   "slot": "PF",
    "status": "ACTIVE",
    "value": 28.6
   },
@@ -6078,23 +6078,6 @@
    "slot": "",
    "status": "OUT",
    "value": 24.8
-  },
-  "4917149": {
-   "fantasy_team": null,
-   "id": "4917149",
-   "last15": -0.5,
-   "mpg": 9.4,
-   "name": "Alex Karaban",
-   "nba_team": "SAC",
-   "positions": [
-    "SF",
-    "PF"
-   ],
-   "return_date": null,
-   "season_avg": 1.6,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 1.6
   },
   "4997526": {
    "fantasy_team": "Hospital do Gansola",

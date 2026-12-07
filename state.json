@@ -302,7 +302,7 @@
   "4066372:20261125"
  ],
  "hot_status": "ok: 264 FAs, 3348 games",
- "last_activity_ms": 1796645553887,
+ "last_activity_ms": 1796646827707,
  "last_digest": 1796644836.7026887,
  "last_error_alert": 1794388335.8497355,
  "last_hot_check": 1796646035.9881406,
@@ -1862,7 +1862,7 @@
    ],
    "return_date": null,
    "season_avg": 33.0,
-   "slot": "UT",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 33.0
   },
@@ -3020,7 +3020,7 @@
    ],
    "return_date": null,
    "season_avg": 28.8,
-   "slot": "UT",
+   "slot": "BE",
    "status": "DAY_TO_DAY",
    "value": 28.2
   },
@@ -3373,7 +3373,7 @@
    "value": 31.0
   },
   "4396909": {
-   "fantasy_team": null,
+   "fantasy_team": "Tiki Taka Laranja",
    "id": "4396909",
    "last15": 19.4,
    "mpg": 28.2,
@@ -3385,7 +3385,7 @@
    ],
    "return_date": null,
    "season_avg": 18.9,
-   "slot": "",
+   "slot": "SG",
    "status": "ACTIVE",
    "value": 19.2
   },
@@ -3769,7 +3769,7 @@
    ],
    "return_date": null,
    "season_avg": 42.3,
-   "slot": "SG",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 38.0
   },
@@ -4751,7 +4751,7 @@
    "value": 18.6
   },
   "4576086": {
-   "fantasy_team": null,
+   "fantasy_team": "Tiki Taka Laranja",
    "id": "4576086",
    "last15": 23.8,
    "mpg": 14.2,
@@ -4762,7 +4762,7 @@
    ],
    "return_date": null,
    "season_avg": 14.8,
-   "slot": "",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 20.6
   },
@@ -5149,7 +5149,7 @@
    "value": 7.2
   },
   "4683678": {
-   "fantasy_team": "Tiki Taka Laranja",
+   "fantasy_team": null,
    "id": "4683678",
    "last15": 29.3,
    "mpg": 25.1,
@@ -5161,7 +5161,7 @@
    ],
    "return_date": null,
    "season_avg": 16.3,
-   "slot": "BE",
+   "slot": "",
    "status": "ACTIVE",
    "value": 24.7
   },
@@ -7447,7 +7447,7 @@
    "value": 24.4
   },
   "5279133": {
-   "fantasy_team": "Tiki Taka Laranja",
+   "fantasy_team": null,
    "id": "5279133",
    "last15": 28.6,
    "mpg": 18.0,
@@ -7458,7 +7458,7 @@
    ],
    "return_date": null,
    "season_avg": 20.2,
-   "slot": "BE",
+   "slot": "",
    "status": "ACTIVE",
    "value": 25.6
   },
@@ -8156,6 +8156,8 @@
   "inj:4395651:DAY_TO_DAY",
   "inj:4431671:OUT",
   "hot:4711272:20261206",
-  "drop:3133626:1796641887321"
+  "drop:3133626:1796641887321",
+  "drop:5279133:1796646827707",
+  "drop:4683678:1796646792886"
  ]
 }

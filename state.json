@@ -306,7 +306,7 @@
   "5107199:20261025"
  ],
  "hot_status": "ok: 264 FAs, 3424 games",
- "last_activity_ms": 1796725915755,
+ "last_activity_ms": 1796725965095,
  "last_digest": 1796723774.6648207,
  "last_error_alert": 1794388335.8497355,
  "last_hot_check": 1796725826.1316216,
@@ -2251,7 +2251,7 @@
    "value": 16.7
   },
   "4065804": {
-   "fantasy_team": null,
+   "fantasy_team": "Lucky",
    "id": "4065804",
    "last15": 14.8,
    "mpg": 20.9,
@@ -2263,7 +2263,7 @@
    ],
    "return_date": null,
    "season_avg": 17.0,
-   "slot": "",
+   "slot": "PF",
    "status": "ACTIVE",
    "value": 15.6
   },
@@ -4834,7 +4834,7 @@
    ],
    "return_date": null,
    "season_avg": 24.7,
-   "slot": "PF",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 27.1
   },
@@ -5778,7 +5778,7 @@
    ],
    "return_date": null,
    "season_avg": 25.4,
-   "slot": "UT",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 26.6
   },
@@ -6066,6 +6066,23 @@
    "slot": "",
    "status": "OUT",
    "value": 24.8
+  },
+  "4917149": {
+   "fantasy_team": null,
+   "id": "4917149",
+   "last15": -0.5,
+   "mpg": 9.4,
+   "name": "Alex Karaban",
+   "nba_team": "SAC",
+   "positions": [
+    "SF",
+    "PF"
+   ],
+   "return_date": null,
+   "season_avg": 1.6,
+   "slot": "",
+   "status": "ACTIVE",
+   "value": 1.6
   },
   "4997526": {
    "fantasy_team": "Coringas do Gansola",

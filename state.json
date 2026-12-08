@@ -303,11 +303,11 @@
   "4395702:20261122",
   "4397020:20261122"
  ],
- "hot_status": "ok: 264 FAs, 3407 games",
+ "hot_status": "ok: 264 FAs, 3412 games",
  "last_activity_ms": 1796669976237,
  "last_digest": 1796690420.4212139,
  "last_error_alert": 1794388335.8497355,
- "last_hot_check": 1796691258.6185703,
+ "last_hot_check": 1796692227.3987663,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -1461,7 +1461,7 @@
   "3149673": {
    "fantasy_team": "Coringas do Gansola",
    "id": "3149673",
-   "last15": 32.7,
+   "last15": 32.9,
    "mpg": 31.2,
    "name": "Pascal Siakam",
    "nba_team": "IND",
@@ -1469,10 +1469,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 36.0,
+   "season_avg": 36.1,
    "slot": "PF",
    "status": "ACTIVE",
-   "value": 33.9
+   "value": 34.0
   },
   "3150844": {
    "fantasy_team": null,
@@ -2285,7 +2285,7 @@
    "fantasy_team": null,
    "id": "4066218",
    "last15": 11.6,
-   "mpg": 19.0,
+   "mpg": 19.1,
    "name": "Grant Williams",
    "nba_team": "CHA",
    "positions": [
@@ -2832,7 +2832,7 @@
   "4278053": {
    "fantasy_team": "Tropa do Nikola",
    "id": "4278053",
-   "last15": 33.6,
+   "last15": 33.4,
    "mpg": 35.0,
    "name": "Davion Mitchell",
    "nba_team": "MIA",
@@ -2840,10 +2840,10 @@
     "PG"
    ],
    "return_date": null,
-   "season_avg": 39.9,
+   "season_avg": 39.8,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 35.8
+   "value": 35.7
   },
   "4278067": {
    "fantasy_team": null,
@@ -3244,7 +3244,7 @@
   "4395651": {
    "fantasy_team": "King Coopa",
    "id": "4395651",
-   "last15": 35.8,
+   "last15": 35.5,
    "mpg": 22.4,
    "name": "Coby White",
    "nba_team": "CHA",
@@ -3253,10 +3253,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 25.1,
+   "season_avg": 25.0,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 32.1
+   "value": 31.8
   },
   "4395702": {
    "fantasy_team": "BL0CK BY ZION",
@@ -3927,7 +3927,7 @@
   "4431893": {
    "fantasy_team": null,
    "id": "4431893",
-   "last15": 13.0,
+   "last15": 13.3,
    "mpg": 18.9,
    "name": "Jamison Battle",
    "nba_team": "TOR",
@@ -3935,10 +3935,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 14.2,
+   "season_avg": 14.3,
    "slot": "",
    "status": "ACTIVE",
-   "value": 13.4
+   "value": 13.7
   },
   "4432107": {
    "fantasy_team": null,
@@ -4093,7 +4093,7 @@
    "fantasy_team": "Tiki Taka Laranja",
    "id": "4432241",
    "last15": 22.5,
-   "mpg": 22.5,
+   "mpg": 22.6,
    "name": "Jamal Shead",
    "nba_team": "TOR",
    "positions": [
@@ -4423,8 +4423,8 @@
   "4433134": {
    "fantasy_team": "Lebron GOAT",
    "id": "4433134",
-   "last15": 56.2,
-   "mpg": 33.2,
+   "last15": 56.8,
+   "mpg": 33.3,
    "name": "Scottie Barnes",
    "nba_team": "TOR",
    "positions": [
@@ -4432,10 +4432,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 47.6,
+   "season_avg": 47.8,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 53.2
+   "value": 53.6
   },
   "4433136": {
    "fantasy_team": "Tropa do Nikola",
@@ -5055,7 +5055,7 @@
    "fantasy_team": null,
    "id": "4601025",
    "last15": 21.6,
-   "mpg": 27.3,
+   "mpg": 27.4,
    "name": "Pelle Larsson",
    "nba_team": "MIA",
    "positions": [
@@ -5071,18 +5071,18 @@
   "4602025": {
    "fantasy_team": null,
    "id": "4602025",
-   "last15": 9.8,
-   "mpg": 24.7,
+   "last15": 10.3,
+   "mpg": 24.8,
    "name": "Sion James",
    "nba_team": "CHA",
    "positions": [
     "SF"
    ],
    "return_date": null,
-   "season_avg": 13.3,
+   "season_avg": 13.4,
    "slot": "",
    "status": "ACTIVE",
-   "value": 11.0
+   "value": 11.4
   },
   "4610139": {
    "fantasy_team": null,
@@ -6442,7 +6442,7 @@
    "fantasy_team": "King Coopa",
    "id": "5093267",
    "last15": 25.8,
-   "mpg": 22.9,
+   "mpg": 23.0,
    "name": "Collin Murray-Boyles",
    "nba_team": "TOR",
    "positions": [
@@ -7567,7 +7567,7 @@
    "fantasy_team": "Bull Market",
    "id": "6475",
    "last15": 23.4,
-   "mpg": 24.4,
+   "mpg": 24.5,
    "name": "Klay Thompson",
    "nba_team": "MIA",
    "positions": [

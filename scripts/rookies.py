@@ -42,7 +42,7 @@ def top_picks(year: int) -> list[tuple[int, str, str]]:
     rows = re.findall(r'<tr[^>]*>(.*?)</tr>', html, re.S)
     out = []
     for row in rows:
-        pk = re.search(r'data-stat="pick_overall"[^>]*>(\d+)<', row)
+        pk = re.search(r'data-stat="pick_overall"[^>]*>(?:<a[^>]*>)?(\d+)', row)
         pl = re.search(r'data-stat="player"[^>]*>.*?href="(/players/[a-z]/[a-z0-9]+)\.html">([^<]+)<', row, re.S)
         if pk and pl and int(pk.group(1)) <= TOP:
             out.append((int(pk.group(1)), pl.group(2), pl.group(1)))
@@ -72,7 +72,33 @@ def gamelog(path: str, season: int) -> pd.DataFrame:
     raise RuntimeError(f"no game log table: {path} {season}")
 
 
+def jerome() -> None:
+    """Ty Jerome 2026-27: per-game basic + advanced logs and opponent defensive ratings."""
+    out = {}
+    for kind in ("gamelog", "gamelog-advanced"):
+        html = get(f"{BASE}/players/j/jeromty01/{kind}/2027")
+        best = None
+        for t in pd.read_html(io.StringIO(html)):
+            t.columns = [c if isinstance(c, str) else c[-1] for c in t.columns]
+            if "Date" in t.columns and len(t) > 5 and (best is None or len(t.columns) > len(best.columns)):
+                best = t
+        best = best[pd.to_datetime(best["Date"], errors="coerce").notna()]
+        out[kind] = json.loads(best.to_json(orient="records"))
+    html = get(f"{BASE}/leagues/NBA_2027_ratings.html")
+    for t in pd.read_html(io.StringIO(html)):
+        t.columns = [c if isinstance(c, str) else c[-1] for c in t.columns]
+        if "DRtg" in t.columns:
+            out["ratings"] = json.loads(t.to_json(orient="records"))
+            break
+    Path("reports/jerome.json").write_text(json.dumps(out, indent=1))
+    print("jerome:", {k: len(v) for k, v in out.items()})
+
+
 def main() -> None:
+    try:
+        jerome()
+    except Exception as e:
+        print(f"jerome failed: {e!r}")
     rows = []
     for year in DRAFTS:
         season = year + 1

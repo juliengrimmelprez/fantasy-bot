@@ -303,11 +303,11 @@
   "4431893:20261119",
   "4683678:20261128"
  ],
- "hot_status": "ok: 263 FAs, 3410 games",
+ "hot_status": "ok: 263 FAs, 3414 games",
  "last_activity_ms": 1796693657296,
  "last_digest": 1796694138.3275998,
  "last_error_alert": 1794388335.8497355,
- "last_hot_check": 1796696057.37717,
+ "last_hot_check": 1796697035.8933172,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -855,18 +855,18 @@
   "3032979": {
    "fantasy_team": "Contagem Hunters",
    "id": "3032979",
-   "last15": 10.0,
-   "mpg": 28.4,
+   "last15": 9.0,
+   "mpg": 28.5,
    "name": "Dennis Schroder",
    "nba_team": "CHA",
    "positions": [
     "PG"
    ],
    "return_date": null,
-   "season_avg": 17.4,
+   "season_avg": 17.3,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 12.6
+   "value": 11.9
   },
   "3037789": {
    "fantasy_team": null,
@@ -2285,7 +2285,7 @@
    "fantasy_team": null,
    "id": "4066218",
    "last15": 13.6,
-   "mpg": 20.5,
+   "mpg": 20.6,
    "name": "Grant Williams",
    "nba_team": "CHA",
    "positions": [
@@ -3244,7 +3244,7 @@
   "4395651": {
    "fantasy_team": "King Coopa",
    "id": "4395651",
-   "last15": 37.8,
+   "last15": 37.5,
    "mpg": 23.4,
    "name": "Coby White",
    "nba_team": "CHA",
@@ -3253,10 +3253,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 26.0,
+   "season_avg": 25.9,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 33.7
+   "value": 33.4
   },
   "4395702": {
    "fantasy_team": "BL0CK BY ZION",
@@ -3927,18 +3927,18 @@
   "4431893": {
    "fantasy_team": null,
    "id": "4431893",
-   "last15": 15.7,
-   "mpg": 19.5,
+   "last15": 16.5,
+   "mpg": 19.6,
    "name": "Jamison Battle",
    "nba_team": "TOR",
    "positions": [
     "SF"
    ],
    "return_date": null,
-   "season_avg": 14.9,
+   "season_avg": 15.2,
    "slot": "",
    "status": "ACTIVE",
-   "value": 15.4
+   "value": 16.0
   },
   "4432107": {
    "fantasy_team": null,
@@ -4076,7 +4076,7 @@
   "4432194": {
    "fantasy_team": "Tiki Taka Laranja",
    "id": "4432194",
-   "last15": 36.9,
+   "last15": 37.0,
    "mpg": 24.4,
    "name": "Day'Ron Sharpe",
    "nba_team": "BKN",
@@ -4087,7 +4087,7 @@
    "season_avg": 31.3,
    "slot": "C",
    "status": "ACTIVE",
-   "value": 34.9
+   "value": 35.0
   },
   "4432241": {
    "fantasy_team": "Tiki Taka Laranja",
@@ -4423,7 +4423,7 @@
   "4433134": {
    "fantasy_team": "Lebron GOAT",
    "id": "4433134",
-   "last15": 63.2,
+   "last15": 64.4,
    "mpg": 34.5,
    "name": "Scottie Barnes",
    "nba_team": "TOR",
@@ -4432,10 +4432,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 49.8,
+   "season_avg": 50.1,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 58.5
+   "value": 59.4
   },
   "4433136": {
    "fantasy_team": "Tropa do Nikola",
@@ -6425,18 +6425,18 @@
   "5093267": {
    "fantasy_team": "King Coopa",
    "id": "5093267",
-   "last15": 26.0,
-   "mpg": 23.2,
+   "last15": 26.8,
+   "mpg": 23.3,
    "name": "Collin Murray-Boyles",
    "nba_team": "TOR",
    "positions": [
     "PF"
    ],
    "return_date": null,
-   "season_avg": 23.3,
+   "season_avg": 23.5,
    "slot": "PF",
    "status": "ACTIVE",
-   "value": 25.1
+   "value": 25.7
   },
   "5095151": {
    "fantasy_team": "Tropa do Nikola",
@@ -6701,7 +6701,7 @@
   "5106060": {
    "fantasy_team": null,
    "id": "5106060",
-   "last15": 7.6,
+   "last15": 7.2,
    "mpg": 17.1,
    "name": "Jarace Walker",
    "nba_team": "IND",
@@ -6710,10 +6710,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 12.5,
+   "season_avg": 12.4,
    "slot": "",
    "status": "ACTIVE",
-   "value": 9.3
+   "value": 9.0
   },
   "5106258": {
    "fantasy_team": null,

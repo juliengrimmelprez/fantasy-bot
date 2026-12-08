@@ -2167,22 +2167,6 @@
    "status": "OUT",
    "value": 10.9
   },
-  "4065663": {
-   "fantasy_team": null,
-   "id": "4065663",
-   "last15": 7.7,
-   "mpg": 17.7,
-   "name": "Josh Okogie",
-   "nba_team": "UTA",
-   "positions": [
-    "SF"
-   ],
-   "return_date": null,
-   "season_avg": 10.3,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 8.6
-  },
   "4065670": {
    "fantasy_team": null,
    "id": "4065670",
@@ -6082,6 +6066,23 @@
    "slot": "",
    "status": "OUT",
    "value": 24.8
+  },
+  "4917149": {
+   "fantasy_team": null,
+   "id": "4917149",
+   "last15": -0.5,
+   "mpg": 9.4,
+   "name": "Alex Karaban",
+   "nba_team": "SAC",
+   "positions": [
+    "SF",
+    "PF"
+   ],
+   "return_date": null,
+   "season_avg": 1.6,
+   "slot": "",
+   "status": "ACTIVE",
+   "value": 1.6
   },
   "4997526": {
    "fantasy_team": "Coringas do Gansola",

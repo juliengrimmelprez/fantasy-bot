@@ -38,13 +38,11 @@ def get(url: str) -> str:
 
 def top_picks(year: int) -> list[tuple[int, str, str]]:
     html = get(f"{BASE}/draft/NBA_{year}.html")
-    i = html.find('data-stat="pick_overall"', html.find("<tbody"))
-    print(f"draft page {year}: snippet: {html[max(i-200,0):i+600]!r}")
     rows = re.findall(r'<tr[^>]*>(.*?)</tr>', html, re.S)
     out = []
     for row in rows:
-        pk = re.search(r'data-stat="pick_overall"[^>]*>(?:<a[^>]*>)?(\d+)', row)
-        pl = re.search(r'data-stat="player"[^>]*>.*?href="(/players/[a-z]/[a-z0-9]+)\.html">([^<]+)<', row, re.S)
+        pk = re.search(r'data-stat="pick_overall"[^>]*csk="(\d+)"', row)
+        pl = re.search(r'data-stat="player"[^>]*>\s*<a href=[\'"](/players/[a-z]/[a-z0-9]+)\.html[\'"]>([^<]+)<', row, re.S)
         if pk and pl and int(pk.group(1)) <= TOP:
             out.append((int(pk.group(1)), pl.group(2), pl.group(1)))
     return sorted(set(out))[:TOP]
@@ -60,7 +58,7 @@ def gamelog(path: str, season: int) -> pd.DataFrame:
     html = get(f"{BASE}{path}/gamelog/{season}")
     tables = pd.read_html(io.StringIO(html))
     for t in tables:
-        cols = [c if isinstance(c, str) else c[-1] for c in t.columns]
+        cols = [(c[-1] if isinstance(c, tuple) else str(c)) for c in t.columns]
         t.columns = cols
         if {"Date", "FG", "FGA", "TRB", "AST", "PTS"}.issubset(cols) and len(t) > 5:
             t = t[pd.to_numeric(t["PTS"], errors="coerce").notna()].copy()
@@ -80,14 +78,14 @@ def jerome() -> None:
         html = get(f"{BASE}/players/j/jeromty01/{kind}/2027")
         best = None
         for t in pd.read_html(io.StringIO(html)):
-            t.columns = [c if isinstance(c, str) else c[-1] for c in t.columns]
+            t.columns = [(c[-1] if isinstance(c, tuple) else str(c)) for c in t.columns]
             if "Date" in t.columns and len(t) > 5 and (best is None or len(t.columns) > len(best.columns)):
                 best = t
         best = best[pd.to_datetime(best["Date"], errors="coerce").notna()]
         out[kind] = json.loads(best.to_json(orient="records"))
     html = get(f"{BASE}/leagues/NBA_2027_ratings.html")
     for t in pd.read_html(io.StringIO(html)):
-        t.columns = [c if isinstance(c, str) else c[-1] for c in t.columns]
+        t.columns = [(c[-1] if isinstance(c, tuple) else str(c)) for c in t.columns]
         if "DRtg" in t.columns:
             out["ratings"] = json.loads(t.to_json(orient="records"))
             break

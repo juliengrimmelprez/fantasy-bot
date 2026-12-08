@@ -2165,22 +2165,6 @@
    "status": "OUT",
    "value": 10.9
   },
-  "4065663": {
-   "fantasy_team": null,
-   "id": "4065663",
-   "last15": 7.7,
-   "mpg": 17.7,
-   "name": "Josh Okogie",
-   "nba_team": "UTA",
-   "positions": [
-    "SF"
-   ],
-   "return_date": null,
-   "season_avg": 10.3,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 8.6
-  },
   "4065670": {
    "fantasy_team": null,
    "id": "4065670",
@@ -6664,6 +6648,22 @@
    "slot": "",
    "status": "ACTIVE",
    "value": 7.5
+  },
+  "5105837": {
+   "fantasy_team": null,
+   "id": "5105837",
+   "last15": 4.0,
+   "mpg": 3.8,
+   "name": "Bruce Thornton",
+   "nba_team": "HOU",
+   "positions": [
+    "PG"
+   ],
+   "return_date": null,
+   "season_avg": 2.3,
+   "slot": "",
+   "status": "ACTIVE",
+   "value": 3.4
   },
   "5105839": {
    "fantasy_team": "Lakers x Bortolan 23",

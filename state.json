@@ -306,7 +306,7 @@
   "4711272:20261116"
  ],
  "hot_status": "ok: 264 FAs, 3402 games",
- "last_activity_ms": 1796738118174,
+ "last_activity_ms": 1796739373756,
  "last_digest": 1796738446.8967886,
  "last_error_alert": 1794388335.8497355,
  "last_hot_check": 1796739256.6533003,
@@ -904,7 +904,7 @@
    "value": 43.7
   },
   "3059319": {
-   "fantasy_team": "BL0CK BY ZION",
+   "fantasy_team": null,
    "id": "3059319",
    "last15": 18.3,
    "mpg": 25.1,
@@ -916,7 +916,7 @@
    ],
    "return_date": null,
    "season_avg": 18.7,
-   "slot": "UT",
+   "slot": "",
    "status": "ACTIVE",
    "value": 18.5
   },
@@ -5054,7 +5054,7 @@
    "value": 20.1
   },
   "4601025": {
-   "fantasy_team": null,
+   "fantasy_team": "BL0CK BY ZION",
    "id": "4601025",
    "last15": 18.0,
    "mpg": 28.1,
@@ -5066,7 +5066,7 @@
    ],
    "return_date": null,
    "season_avg": 22.4,
-   "slot": "",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 19.5
   },
@@ -8160,6 +8160,7 @@
   "ltrade:1796718993840",
   "hot:5105839:20261206",
   "drop:6440:1796738118174",
-  "diag:50"
+  "diag:50",
+  "drop:3059319:1796739373756"
  ]
 }

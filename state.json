@@ -1690,18 +1690,18 @@
   "3899664": {
    "fantasy_team": null,
    "id": "3899664",
-   "last15": 10.7,
-   "mpg": 9.6,
+   "last15": 11.3,
+   "mpg": 9.7,
    "name": "Simone Fontecchio",
    "nba_team": "MIA",
    "positions": [
     "SF"
    ],
    "return_date": null,
-   "season_avg": 7.5,
+   "season_avg": 7.7,
    "slot": "",
    "status": "ACTIVE",
-   "value": 9.6
+   "value": 10.0
   },
   "3904625": {
    "fantasy_team": null,
@@ -2165,6 +2165,22 @@
    "status": "OUT",
    "value": 10.9
   },
+  "4065663": {
+   "fantasy_team": null,
+   "id": "4065663",
+   "last15": 7.7,
+   "mpg": 17.7,
+   "name": "Josh Okogie",
+   "nba_team": "UTA",
+   "positions": [
+    "SF"
+   ],
+   "return_date": null,
+   "season_avg": 10.3,
+   "slot": "",
+   "status": "ACTIVE",
+   "value": 8.6
+  },
   "4065670": {
    "fantasy_team": null,
    "id": "4065670",
@@ -2186,7 +2202,7 @@
    "fantasy_team": null,
    "id": "4065731",
    "last15": 10.5,
-   "mpg": 14.6,
+   "mpg": 14.7,
    "name": "Jay Huff",
    "nba_team": "IND",
    "positions": [
@@ -2880,18 +2896,18 @@
   "4278076": {
    "fantasy_team": null,
    "id": "4278076",
-   "last15": 5.0,
-   "mpg": 2.1,
+   "last15": 8.0,
+   "mpg": 2.2,
    "name": "Nick Richards",
    "nba_team": "MIA",
    "positions": [
     "C"
    ],
    "return_date": null,
-   "season_avg": 2.2,
+   "season_avg": 2.6,
    "slot": "",
    "status": "ACTIVE",
-   "value": 4.0
+   "value": 6.1
   },
   "4278077": {
    "fantasy_team": null,
@@ -3563,8 +3579,8 @@
   "4397189": {
    "fantasy_team": "Contagem Hunters",
    "id": "4397189",
-   "last15": 29.5,
-   "mpg": 25.3,
+   "last15": 29.7,
+   "mpg": 25.4,
    "name": "Jalen Smith",
    "nba_team": "CHI",
    "positions": [
@@ -3575,7 +3591,7 @@
    "season_avg": 31.5,
    "slot": "PF",
    "status": "ACTIVE",
-   "value": 30.2
+   "value": 30.3
   },
   "4397227": {
    "fantasy_team": null,
@@ -3679,7 +3695,7 @@
    "fantasy_team": null,
    "id": "4398207",
    "last15": 19.5,
-   "mpg": 13.9,
+   "mpg": 14.0,
    "name": "Jalen Slawson",
    "nba_team": "IND",
    "positions": [
@@ -3811,8 +3827,8 @@
   "4431687": {
    "fantasy_team": null,
    "id": "4431687",
-   "last15": 10.4,
-   "mpg": 19.1,
+   "last15": 10.3,
+   "mpg": 19.3,
    "name": "Patrick Williams",
    "nba_team": "CHI",
    "positions": [
@@ -3822,7 +3838,7 @@
    "season_avg": 14.1,
    "slot": "",
    "status": "ACTIVE",
-   "value": 11.7
+   "value": 11.6
   },
   "4431714": {
    "fantasy_team": null,
@@ -4076,7 +4092,7 @@
   "4432194": {
    "fantasy_team": "Tiki Taka Laranja",
    "id": "4432194",
-   "last15": 37.0,
+   "last15": 36.9,
    "mpg": 24.4,
    "name": "Day'Ron Sharpe",
    "nba_team": "BKN",
@@ -4087,7 +4103,7 @@
    "season_avg": 31.3,
    "slot": "C",
    "status": "ACTIVE",
-   "value": 35.0
+   "value": 34.9
   },
   "4432241": {
    "fantasy_team": "Tiki Taka Laranja",
@@ -6473,18 +6489,18 @@
   "5101761": {
    "fantasy_team": "Tropa do Nikola",
    "id": "5101761",
-   "last15": 24.1,
-   "mpg": 24.0,
+   "last15": 24.0,
+   "mpg": 24.1,
    "name": "Mikel Brown Jr.",
    "nba_team": "BKN",
    "positions": [
     "PG"
    ],
    "return_date": null,
-   "season_avg": 20.2,
+   "season_avg": 20.1,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 22.8
+   "value": 22.6
   },
   "5101845": {
    "fantasy_team": null,
@@ -6633,22 +6649,6 @@
    "status": "ACTIVE",
    "value": 7.5
   },
-  "5105837": {
-   "fantasy_team": null,
-   "id": "5105837",
-   "last15": 4.0,
-   "mpg": 3.8,
-   "name": "Bruce Thornton",
-   "nba_team": "HOU",
-   "positions": [
-    "PG"
-   ],
-   "return_date": null,
-   "season_avg": 2.3,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 3.4
-  },
   "5105839": {
    "fantasy_team": "Lakers x Bortolan 23",
    "id": "5105839",
@@ -6670,7 +6670,7 @@
    "fantasy_team": null,
    "id": "5105854",
    "last15": 13.0,
-   "mpg": 15.1,
+   "mpg": 15.2,
    "name": "Braden Smith",
    "nba_team": "IND",
    "positions": [
@@ -6701,7 +6701,7 @@
   "5106060": {
    "fantasy_team": null,
    "id": "5106060",
-   "last15": 7.2,
+   "last15": 7.0,
    "mpg": 17.1,
    "name": "Jarace Walker",
    "nba_team": "IND",
@@ -6710,10 +6710,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 12.4,
+   "season_avg": 12.3,
    "slot": "",
    "status": "ACTIVE",
-   "value": 9.0
+   "value": 8.9
   },
   "5106258": {
    "fantasy_team": null,
@@ -6751,23 +6751,23 @@
   "5107157": {
    "fantasy_team": null,
    "id": "5107157",
-   "last15": 17.1,
-   "mpg": 19.2,
+   "last15": 17.0,
+   "mpg": 19.4,
    "name": "Ryan Conwell",
    "nba_team": "MIA",
    "positions": [
     "SG"
    ],
    "return_date": null,
-   "season_avg": 14.9,
+   "season_avg": 14.8,
    "slot": "",
    "status": "ACTIVE",
-   "value": 16.4
+   "value": 16.2
   },
   "5107173": {
    "fantasy_team": "Bull Market",
    "id": "5107173",
-   "last15": 18.6,
+   "last15": 18.7,
    "mpg": 22.9,
    "name": "Danny Wolf",
    "nba_team": "BKN",
@@ -6776,10 +6776,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 19.1,
+   "season_avg": 19.2,
    "slot": "PF",
    "status": "ACTIVE",
-   "value": 18.8
+   "value": 18.9
   },
   "5107199": {
    "fantasy_team": "Lakers x Bortolan 23",

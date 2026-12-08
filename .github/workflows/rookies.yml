@@ -1,0 +1,27 @@
+name: Rookie split analysis
+
+on:
+  workflow_dispatch:
+
+jobs:
+  rookies:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests pandas lxml html5lib beautifulsoup4
+      - run: python scripts/rookies.py
+      - name: Save results
+        if: always()
+        run: |
+          git config user.name "fantasy-bot"
+          git config user.email "fantasy-bot@users.noreply.github.com"
+          git add reports/rookies.json || true
+          git diff --cached --quiet || git commit -m "rookie split data" -q
+          git pull --rebase -q || true
+          git push -q

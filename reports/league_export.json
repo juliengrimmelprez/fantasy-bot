@@ -1,0 +1,1898 @@
+{
+ "generated": "2026-12-08T14:50:36+00:00",
+ "current_matchup": 8,
+ "today_period": 50,
+ "n_regular": 15,
+ "playoff_team_count": 8,
+ "playoff_seeding_rule": "H2H_RECORD",
+ "teams": [
+  {
+   "name": "Coringas do Gansola",
+   "id": 1,
+   "wins": 3,
+   "losses": 4,
+   "ties": 0,
+   "points_for": 8083.0,
+   "standing": 9
+  },
+  {
+   "name": "CCCP  Баскетбол",
+   "id": 2,
+   "wins": 2,
+   "losses": 5,
+   "ties": 0,
+   "points_for": 7884.0,
+   "standing": 12
+  },
+  {
+   "name": "Lucky",
+   "id": 3,
+   "wins": 2,
+   "losses": 5,
+   "ties": 0,
+   "points_for": 7139.0,
+   "standing": 13
+  },
+  {
+   "name": "Lebron GOAT",
+   "id": 7,
+   "wins": 3,
+   "losses": 4,
+   "ties": 0,
+   "points_for": 7707.0,
+   "standing": 10
+  },
+  {
+   "name": "Tropa do Nikola",
+   "id": 11,
+   "wins": 7,
+   "losses": 0,
+   "ties": 0,
+   "points_for": 9614.0,
+   "standing": 1
+  },
+  {
+   "name": "Fernando  Diniz",
+   "id": 12,
+   "wins": 1,
+   "losses": 6,
+   "ties": 0,
+   "points_for": 6285.0,
+   "standing": 14
+  },
+  {
+   "name": "Contagem Hunters",
+   "id": 14,
+   "wins": 4,
+   "losses": 3,
+   "ties": 0,
+   "points_for": 8261.0,
+   "standing": 2
+  },
+  {
+   "name": "Lakers x Bortolan 23",
+   "id": 15,
+   "wins": 3,
+   "losses": 4,
+   "ties": 0,
+   "points_for": 7206.0,
+   "standing": 11
+  },
+  {
+   "name": "King Coopa",
+   "id": 16,
+   "wins": 4,
+   "losses": 3,
+   "ties": 0,
+   "points_for": 8927.0,
+   "standing": 3
+  },
+  {
+   "name": "Tiki Taka Laranja",
+   "id": 17,
+   "wins": 4,
+   "losses": 3,
+   "ties": 0,
+   "points_for": 8189.0,
+   "standing": 5
+  },
+  {
+   "name": "Bull Market",
+   "id": 18,
+   "wins": 4,
+   "losses": 3,
+   "ties": 0,
+   "points_for": 8034.0,
+   "standing": 7
+  },
+  {
+   "name": "Polga Silva",
+   "id": 20,
+   "wins": 4,
+   "losses": 3,
+   "ties": 0,
+   "points_for": 8002.0,
+   "standing": 8
+  },
+  {
+   "name": "Caxias French Fries",
+   "id": 21,
+   "wins": 4,
+   "losses": 3,
+   "ties": 0,
+   "points_for": 8097.0,
+   "standing": 6
+  },
+  {
+   "name": "BL0CK BY ZION",
+   "id": 23,
+   "wins": 4,
+   "losses": 3,
+   "ties": 0,
+   "points_for": 8248.0,
+   "standing": 4
+  }
+ ],
+ "matchups": [
+  {
+   "period": 1,
+   "winner": "HOME",
+   "playoff_tier": "NONE",
+   "home": "Bull Market",
+   "away": "Caxias French Fries",
+   "home_pts": 1075.0,
+   "away_pts": 1050.0
+  },
+  {
+   "period": 1,
+   "winner": "HOME",
+   "playoff_tier": "NONE",
+   "home": "Coringas do Gansola",
+   "away": "CCCP  Баскетбол",
+   "home_pts": 937.0,
+   "away_pts": 890.0
+  },
+  {
+   "period": 1,
+   "winner": "HOME",
+   "playoff_tier": "NONE",
+   "home": "Lebron GOAT",
+   "away": "Polga Silva",
+   "home_pts": 1061.0,
+   "away_pts": 987.0
+  },
+  {
+   "period": 1,
+   "winner": "HOME",
+   "playoff_tier": "NONE",
+   "home": "Contagem Hunters",
+   "away": "Tiki Taka Laranja",
+   "home_pts": 987.0,
+   "away_pts": 862.0
+  },
+  {
+   "period": 1,
+   "winner": "AWAY",
+   "playoff_tier": "NONE",
+   "home": "Fernando  Diniz",
+   "away": "King Coopa",
+   "home_pts": 860.0,
+   "away_pts": 1149.0
+  },
+  {
+   "period": 1,
+   "winner": "AWAY",
+   "playoff_tier": "NONE",
+   "home": "Lucky",
+   "away": "BL0CK BY ZION",
+   "home_pts": 1012.0,
+   "away_pts": 1256.0
+  },
+  {
+   "period": 1,
+   "winner": "HOME",
+   "playoff_tier": "NONE",
+   "home": "Tropa do Nikola",
+   "away": "Lakers x Bortolan 23",
+   "home_pts": 1237.0,
+   "away_pts": 981.0
+  },
+  {
+   "period": 2,
+   "winner": "HOME",
+   "playoff_tier": "NONE",
+   "home": "Tropa do Nikola",
+   "away": "Caxias French Fries",
+   "home_pts": 1521.0,
+   "away_pts": 951.0
+  },
+  {
+   "period": 2,
+   "winner": "HOME",
+   "playoff_tier": "NONE",
+   "home": "Bull Market",
+   "away": "Coringas do Gansola",
+   "home_pts": 1303.0,
+   "away_pts": 1150.0
+  },
+  {
+   "period": 2,
+   "winner": "HOME",
+   "playoff_tier": "NONE",
+   "home": "Lebron GOAT",
+   "away": "CCCP  Баскетбол",
+   "home_pts": 1226.0,
+   "away_pts": 1130.0
+  },
+  {
+   "period": 2,
+   "winner": "HOME",
+   "playoff_tier": "NONE",
+   "home": "Polga Silva",
+   "away": "Tiki Taka Laranja",
+   "home_pts": 1178.0,
+   "away_pts": 1172.0
+  },
+  {
+   "period": 2,
+   "winner": "HOME",
+   "playoff_tier": "NONE",
+   "home": "King Coopa",
+   "away": "Contagem Hunters",
+   "home_pts": 1278.0,
+   "away_pts": 1225.0
+  },
+  {
+   "period": 2,
+   "winner": "AWAY",
+   "playoff_tier": "NONE",
+   "home": "Fernando  Diniz",
+   "away": "Lucky",
+   "home_pts": 929.0,
+   "away_pts": 1123.0
+  },
+  {
+   "period": 2,
+   "winner": "HOME",
+   "playoff_tier": "NONE",
+   "home": "BL0CK BY ZION",
+   "away": "Lakers x Bortolan 23",
+   "home_pts": 1304.0,
+   "away_pts": 939.0
+  },
+  {
+   "period": 3,
+   "winner": "AWAY",
+   "playoff_tier": "NONE",
+   "home": "Coringas do Gansola",
+   "away": "Caxias French Fries",
+   "home_pts": 912.0,
+   "away_pts": 1235.0
+  },
+  {
+   "period": 3,
+   "winner": "HOME",
+   "playoff_tier": "NONE",
+   "home": "Lebron GOAT",
+   "away": "Bull Market",
+   "home_pts": 1192.0,
+   "away_pts": 1156.0
+  },
+  {
+   "period": 3,
+   "winner": "AWAY",
+   "playoff_tier": "NONE",
+   "home": "CCCP  Баскетбол",
+   "away": "Tiki Taka Laranja",
+   "home_pts": 1204.0,
+   "away_pts": 1241.0
+  },
+  {
+   "period": 3,
+   "winner": "HOME",
+   "playoff_tier": "NONE",
+   "home": "King Coopa",
+   "away": "Polga Silva",
+   "home_pts": 1365.0,
+   "away_pts": 1121.0
+  },
+  {
+   "period": 3,
+   "winner": "HOME",
+   "playoff_tier": "NONE",
+   "home": "Lucky",
+   "away": "Contagem Hunters",
+   "home_pts": 1287.0,
+   "away_pts": 1199.0
+  },
+  {
+   "period": 3,
+   "winner": "HOME",
+   "playoff_tier": "NONE",
+   "home": "Fernando  Diniz",
+   "away": "Lakers x Bortolan 23",
+   "home_pts": 970.0,
+   "away_pts": 834.0
+  },
+  {
+   "period": 3,
+   "winner": "HOME",
+   "playoff_tier": "NONE",
+   "home": "Tropa do Nikola",
+   "away": "BL0CK BY ZION",
+   "home_pts": 1464.0,
+   "away_pts": 1392.0
+  },
+  {
+   "period": 4,
+   "winner": "HOME",
+   "playoff_tier": "NONE",
+   "home": "Caxias French Fries",
+   "away": "Lebron GOAT",
+   "home_pts": 1206.0,
+   "away_pts": 956.0
+  },
+  {
+   "period": 4,
+   "winner": "HOME",
+   "playoff_tier": "NONE",
+   "home": "Tropa do Nikola",
+   "away": "Coringas do Gansola",
+   "home_pts": 1447.0,
+   "away_pts": 1266.0
+  },
+  {
+   "period": 4,
+   "winner": "AWAY",
+   "playoff_tier": "NONE",
+   "home": "Bull Market",
+   "away": "Tiki Taka Laranja",
+   "home_pts": 1226.0,
+   "away_pts": 1438.0
+  },
+  {
+   "period": 4,
+   "winner": "AWAY",
+   "playoff_tier": "NONE",
+   "home": "King Coopa",
+   "away": "CCCP  Баскетбол",
+   "home_pts": 1330.0,
+   "away_pts": 1398.0
+  },
+  {
+   "period": 4,
+   "winner": "HOME",
+   "playoff_tier": "NONE",
+   "home": "Polga Silva",
+   "away": "Lucky",
+   "home_pts": 1209.0,
+   "away_pts": 1190.0
+  },
+  {
+   "period": 4,
+   "winner": "AWAY",
+   "playoff_tier": "NONE",
+   "home": "Lakers x Bortolan 23",
+   "away": "Contagem Hunters",
+   "home_pts": 905.0,
+   "away_pts": 1396.0
+  },
+  {
+   "period": 4,
+   "winner": "HOME",
+   "playoff_tier": "NONE",
+   "home": "BL0CK BY ZION",
+   "away": "Fernando  Diniz",
+   "home_pts": 1093.0,
+   "away_pts": 1053.0
+  },
+  {
+   "period": 5,
+   "winner": "AWAY",
+   "playoff_tier": "NONE",
+   "home": "Tiki Taka Laranja",
+   "away": "Caxias French Fries",
+   "home_pts": 969.0,
+   "away_pts": 1200.0
+  },
+  {
+   "period": 5,
+   "winner": "HOME",
+   "playoff_tier": "NONE",
+   "home": "Coringas do Gansola",
+   "away": "Lebron GOAT",
+   "home_pts": 1359.0,
+   "away_pts": 1137.0
+  },
+  {
+   "period": 5,
+   "winner": "AWAY",
+   "playoff_tier": "NONE",
+   "home": "King Coopa",
+   "away": "Bull Market",
+   "home_pts": 1214.0,
+   "away_pts": 1335.0
+  },
+  {
+   "period": 5,
+   "winner": "HOME",
+   "playoff_tier": "NONE",
+   "home": "CCCP  Баскетбол",
+   "away": "Lucky",
+   "home_pts": 1192.0,
+   "away_pts": 752.0
+  },
+  {
+   "period": 5,
+   "winner": "HOME",
+   "playoff_tier": "NONE",
+   "home": "Lakers x Bortolan 23",
+   "away": "Polga Silva",
+   "home_pts": 1260.0,
+   "away_pts": 1242.0
+  },
+  {
+   "period": 5,
+   "winner": "HOME",
+   "playoff_tier": "NONE",
+   "home": "Contagem Hunters",
+   "away": "BL0CK BY ZION",
+   "home_pts": 1409.0,
+   "away_pts": 1160.0
+  },
+  {
+   "period": 5,
+   "winner": "HOME",
+   "playoff_tier": "NONE",
+   "home": "Tropa do Nikola",
+   "away": "Fernando  Diniz",
+   "home_pts": 1460.0,
+   "away_pts": 990.0
+  },
+  {
+   "period": 6,
+   "winner": "AWAY",
+   "playoff_tier": "NONE",
+   "home": "Caxias French Fries",
+   "away": "King Coopa",
+   "home_pts": 1241.0,
+   "away_pts": 1328.0
+  },
+  {
+   "period": 6,
+   "winner": "HOME",
+   "playoff_tier": "NONE",
+   "home": "Tiki Taka Laranja",
+   "away": "Coringas do Gansola",
+   "home_pts": 1224.0,
+   "away_pts": 1153.0
+  },
+  {
+   "period": 6,
+   "winner": "HOME",
+   "playoff_tier": "NONE",
+   "home": "Tropa do Nikola",
+   "away": "Lebron GOAT",
+   "home_pts": 1222.0,
+   "away_pts": 1115.0
+  },
+  {
+   "period": 6,
+   "winner": "HOME",
+   "playoff_tier": "NONE",
+   "home": "Bull Market",
+   "away": "Lucky",
+   "home_pts": 974.0,
+   "away_pts": 824.0
+  },
+  {
+   "period": 6,
+   "winner": "HOME",
+   "playoff_tier": "NONE",
+   "home": "Lakers x Bortolan 23",
+   "away": "CCCP  Баскетбол",
+   "home_pts": 1294.0,
+   "away_pts": 1062.0
+  },
+  {
+   "period": 6,
+   "winner": "AWAY",
+   "playoff_tier": "NONE",
+   "home": "BL0CK BY ZION",
+   "away": "Polga Silva",
+   "home_pts": 916.0,
+   "away_pts": 1242.0
+  },
+  {
+   "period": 6,
+   "winner": "HOME",
+   "playoff_tier": "NONE",
+   "home": "Contagem Hunters",
+   "away": "Fernando  Diniz",
+   "home_pts": 1051.0,
+   "away_pts": 913.0
+  },
+  {
+   "period": 7,
+   "winner": "AWAY",
+   "playoff_tier": "NONE",
+   "home": "Lucky",
+   "away": "Caxias French Fries",
+   "home_pts": 816.0,
+   "away_pts": 1134.0
+  },
+  {
+   "period": 7,
+   "winner": "HOME",
+   "playoff_tier": "NONE",
+   "home": "Coringas do Gansola",
+   "away": "King Coopa",
+   "home_pts": 1249.0,
+   "away_pts": 1188.0
+  },
+  {
+   "period": 7,
+   "winner": "AWAY",
+   "playoff_tier": "NONE",
+   "home": "Lebron GOAT",
+   "away": "Tiki Taka Laranja",
+   "home_pts": 751.0,
+   "away_pts": 1153.0
+  },
+  {
+   "period": 7,
+   "winner": "HOME",
+   "playoff_tier": "NONE",
+   "home": "Lakers x Bortolan 23",
+   "away": "Bull Market",
+   "home_pts": 922.0,
+   "away_pts": 887.0
+  },
+  {
+   "period": 7,
+   "winner": "AWAY",
+   "playoff_tier": "NONE",
+   "home": "CCCP  Баскетбол",
+   "away": "BL0CK BY ZION",
+   "home_pts": 926.0,
+   "away_pts": 1057.0
+  },
+  {
+   "period": 7,
+   "winner": "AWAY",
+   "playoff_tier": "NONE",
+   "home": "Fernando  Diniz",
+   "away": "Polga Silva",
+   "home_pts": 536.0,
+   "away_pts": 946.0
+  },
+  {
+   "period": 7,
+   "winner": "HOME",
+   "playoff_tier": "NONE",
+   "home": "Tropa do Nikola",
+   "away": "Contagem Hunters",
+   "home_pts": 1134.0,
+   "away_pts": 963.0
+  },
+  {
+   "period": 8,
+   "winner": "UNDECIDED",
+   "playoff_tier": "NONE",
+   "home": "Caxias French Fries",
+   "away": "Lakers x Bortolan 23",
+   "home_pts": 80.0,
+   "away_pts": 71.0
+  },
+  {
+   "period": 8,
+   "winner": "UNDECIDED",
+   "playoff_tier": "NONE",
+   "home": "Lucky",
+   "away": "Coringas do Gansola",
+   "home_pts": 135.0,
+   "away_pts": 57.0
+  },
+  {
+   "period": 8,
+   "winner": "UNDECIDED",
+   "playoff_tier": "NONE",
+   "home": "King Coopa",
+   "away": "Lebron GOAT",
+   "home_pts": 75.0,
+   "away_pts": 269.0
+  },
+  {
+   "period": 8,
+   "winner": "UNDECIDED",
+   "playoff_tier": "NONE",
+   "home": "Tropa do Nikola",
+   "away": "Tiki Taka Laranja",
+   "home_pts": 129.0,
+   "away_pts": 130.0
+  },
+  {
+   "period": 8,
+   "winner": "UNDECIDED",
+   "playoff_tier": "NONE",
+   "home": "BL0CK BY ZION",
+   "away": "Bull Market",
+   "home_pts": 70.0,
+   "away_pts": 78.0
+  },
+  {
+   "period": 8,
+   "winner": "UNDECIDED",
+   "playoff_tier": "NONE",
+   "home": "Fernando  Diniz",
+   "away": "CCCP  Баскетбол",
+   "home_pts": 34.0,
+   "away_pts": 82.0
+  },
+  {
+   "period": 8,
+   "winner": "UNDECIDED",
+   "playoff_tier": "NONE",
+   "home": "Polga Silva",
+   "away": "Contagem Hunters",
+   "home_pts": 77.0,
+   "away_pts": 31.0
+  },
+  {
+   "period": 9,
+   "winner": "UNDECIDED",
+   "playoff_tier": "NONE",
+   "home": "Caxias French Fries",
+   "away": "BL0CK BY ZION",
+   "home_pts": 0.0,
+   "away_pts": 0.0
+  },
+  {
+   "period": 9,
+   "winner": "UNDECIDED",
+   "playoff_tier": "NONE",
+   "home": "Coringas do Gansola",
+   "away": "Lakers x Bortolan 23",
+   "home_pts": 0.0,
+   "away_pts": 0.0
+  },
+  {
+   "period": 9,
+   "winner": "UNDECIDED",
+   "playoff_tier": "NONE",
+   "home": "Lucky",
+   "away": "Lebron GOAT",
+   "home_pts": 0.0,
+   "away_pts": 0.0
+  },
+  {
+   "period": 9,
+   "winner": "UNDECIDED",
+   "playoff_tier": "NONE",
+   "home": "King Coopa",
+   "away": "Tiki Taka Laranja",
+   "home_pts": 0.0,
+   "away_pts": 0.0
+  },
+  {
+   "period": 9,
+   "winner": "UNDECIDED",
+   "playoff_tier": "NONE",
+   "home": "Fernando  Diniz",
+   "away": "Bull Market",
+   "home_pts": 0.0,
+   "away_pts": 0.0
+  },
+  {
+   "period": 9,
+   "winner": "UNDECIDED",
+   "playoff_tier": "NONE",
+   "home": "CCCP  Баскетбол",
+   "away": "Contagem Hunters",
+   "home_pts": 0.0,
+   "away_pts": 0.0
+  },
+  {
+   "period": 9,
+   "winner": "UNDECIDED",
+   "playoff_tier": "NONE",
+   "home": "Tropa do Nikola",
+   "away": "Polga Silva",
+   "home_pts": 0.0,
+   "away_pts": 0.0
+  },
+  {
+   "period": 10,
+   "winner": "UNDECIDED",
+   "playoff_tier": "NONE",
+   "home": "Caxias French Fries",
+   "away": "Fernando  Diniz",
+   "home_pts": 0.0,
+   "away_pts": 0.0
+  },
+  {
+   "period": 10,
+   "winner": "UNDECIDED",
+   "playoff_tier": "NONE",
+   "home": "BL0CK BY ZION",
+   "away": "Coringas do Gansola",
+   "home_pts": 0.0,
+   "away_pts": 0.0
+  },
+  {
+   "period": 10,
+   "winner": "UNDECIDED",
+   "playoff_tier": "NONE",
+   "home": "Lakers x Bortolan 23",
+   "away": "Lebron GOAT",
+   "home_pts": 0.0,
+   "away_pts": 0.0
+  },
+  {
+   "period": 10,
+   "winner": "UNDECIDED",
+   "playoff_tier": "NONE",
+   "home": "Tiki Taka Laranja",
+   "away": "Lucky",
+   "home_pts": 0.0,
+   "away_pts": 0.0
+  },
+  {
+   "period": 10,
+   "winner": "UNDECIDED",
+   "playoff_tier": "NONE",
+   "home": "Tropa do Nikola",
+   "away": "King Coopa",
+   "home_pts": 0.0,
+   "away_pts": 0.0
+  },
+  {
+   "period": 10,
+   "winner": "UNDECIDED",
+   "playoff_tier": "NONE",
+   "home": "Bull Market",
+   "away": "Contagem Hunters",
+   "home_pts": 0.0,
+   "away_pts": 0.0
+  },
+  {
+   "period": 10,
+   "winner": "UNDECIDED",
+   "playoff_tier": "NONE",
+   "home": "Polga Silva",
+   "away": "CCCP  Баскетбол",
+   "home_pts": 0.0,
+   "away_pts": 0.0
+  },
+  {
+   "period": 11,
+   "winner": "UNDECIDED",
+   "playoff_tier": "NONE",
+   "home": "Contagem Hunters",
+   "away": "Caxias French Fries",
+   "home_pts": 0.0,
+   "away_pts": 0.0
+  },
+  {
+   "period": 11,
+   "winner": "UNDECIDED",
+   "playoff_tier": "NONE",
+   "home": "Coringas do Gansola",
+   "away": "Fernando  Diniz",
+   "home_pts": 0.0,
+   "away_pts": 0.0
+  },
+  {
+   "period": 11,
+   "winner": "UNDECIDED",
+   "playoff_tier": "NONE",
+   "home": "Lebron GOAT",
+   "away": "BL0CK BY ZION",
+   "home_pts": 0.0,
+   "away_pts": 0.0
+  },
+  {
+   "period": 11,
+   "winner": "UNDECIDED",
+   "playoff_tier": "NONE",
+   "home": "Lakers x Bortolan 23",
+   "away": "Tiki Taka Laranja",
+   "home_pts": 0.0,
+   "away_pts": 0.0
+  },
+  {
+   "period": 11,
+   "winner": "UNDECIDED",
+   "playoff_tier": "NONE",
+   "home": "Lucky",
+   "away": "King Coopa",
+   "home_pts": 0.0,
+   "away_pts": 0.0
+  },
+  {
+   "period": 11,
+   "winner": "UNDECIDED",
+   "playoff_tier": "NONE",
+   "home": "Bull Market",
+   "away": "Polga Silva",
+   "home_pts": 0.0,
+   "away_pts": 0.0
+  },
+  {
+   "period": 11,
+   "winner": "UNDECIDED",
+   "playoff_tier": "NONE",
+   "home": "Tropa do Nikola",
+   "away": "CCCP  Баскетбол",
+   "home_pts": 0.0,
+   "away_pts": 0.0
+  },
+  {
+   "period": 12,
+   "winner": "UNDECIDED",
+   "playoff_tier": "NONE",
+   "home": "Caxias French Fries",
+   "away": "Polga Silva",
+   "home_pts": 0.0,
+   "away_pts": 0.0
+  },
+  {
+   "period": 12,
+   "winner": "UNDECIDED",
+   "playoff_tier": "NONE",
+   "home": "Contagem Hunters",
+   "away": "Coringas do Gansola",
+   "home_pts": 0.0,
+   "away_pts": 0.0
+  },
+  {
+   "period": 12,
+   "winner": "UNDECIDED",
+   "playoff_tier": "NONE",
+   "home": "Fernando  Diniz",
+   "away": "Lebron GOAT",
+   "home_pts": 0.0,
+   "away_pts": 0.0
+  },
+  {
+   "period": 12,
+   "winner": "UNDECIDED",
+   "playoff_tier": "NONE",
+   "home": "BL0CK BY ZION",
+   "away": "Tiki Taka Laranja",
+   "home_pts": 0.0,
+   "away_pts": 0.0
+  },
+  {
+   "period": 12,
+   "winner": "UNDECIDED",
+   "playoff_tier": "NONE",
+   "home": "King Coopa",
+   "away": "Lakers x Bortolan 23",
+   "home_pts": 0.0,
+   "away_pts": 0.0
+  },
+  {
+   "period": 12,
+   "winner": "UNDECIDED",
+   "playoff_tier": "NONE",
+   "home": "Tropa do Nikola",
+   "away": "Lucky",
+   "home_pts": 0.0,
+   "away_pts": 0.0
+  },
+  {
+   "period": 12,
+   "winner": "UNDECIDED",
+   "playoff_tier": "NONE",
+   "home": "Bull Market",
+   "away": "CCCP  Баскетбол",
+   "home_pts": 0.0,
+   "away_pts": 0.0
+  },
+  {
+   "period": 13,
+   "winner": "UNDECIDED",
+   "playoff_tier": "NONE",
+   "home": "CCCP  Баскетбол",
+   "away": "Caxias French Fries",
+   "home_pts": 0.0,
+   "away_pts": 0.0
+  },
+  {
+   "period": 13,
+   "winner": "UNDECIDED",
+   "playoff_tier": "NONE",
+   "home": "Coringas do Gansola",
+   "away": "Polga Silva",
+   "home_pts": 0.0,
+   "away_pts": 0.0
+  },
+  {
+   "period": 13,
+   "winner": "UNDECIDED",
+   "playoff_tier": "NONE",
+   "home": "Lebron GOAT",
+   "away": "Contagem Hunters",
+   "home_pts": 0.0,
+   "away_pts": 0.0
+  },
+  {
+   "period": 13,
+   "winner": "UNDECIDED",
+   "playoff_tier": "NONE",
+   "home": "Fernando  Diniz",
+   "away": "Tiki Taka Laranja",
+   "home_pts": 0.0,
+   "away_pts": 0.0
+  },
+  {
+   "period": 13,
+   "winner": "UNDECIDED",
+   "playoff_tier": "NONE",
+   "home": "King Coopa",
+   "away": "BL0CK BY ZION",
+   "home_pts": 0.0,
+   "away_pts": 0.0
+  },
+  {
+   "period": 13,
+   "winner": "UNDECIDED",
+   "playoff_tier": "NONE",
+   "home": "Lucky",
+   "away": "Lakers x Bortolan 23",
+   "home_pts": 0.0,
+   "away_pts": 0.0
+  },
+  {
+   "period": 13,
+   "winner": "UNDECIDED",
+   "playoff_tier": "NONE",
+   "home": "Tropa do Nikola",
+   "away": "Bull Market",
+   "home_pts": 0.0,
+   "away_pts": 0.0
+  },
+  {
+   "period": 14,
+   "winner": "UNDECIDED",
+   "playoff_tier": "NONE",
+   "home": "Caxias French Fries",
+   "away": "Bull Market",
+   "home_pts": 0.0,
+   "away_pts": 0.0
+  },
+  {
+   "period": 14,
+   "winner": "UNDECIDED",
+   "playoff_tier": "NONE",
+   "home": "CCCP  Баскетбол",
+   "away": "Coringas do Gansola",
+   "home_pts": 0.0,
+   "away_pts": 0.0
+  },
+  {
+   "period": 14,
+   "winner": "UNDECIDED",
+   "playoff_tier": "NONE",
+   "home": "Polga Silva",
+   "away": "Lebron GOAT",
+   "home_pts": 0.0,
+   "away_pts": 0.0
+  },
+  {
+   "period": 14,
+   "winner": "UNDECIDED",
+   "playoff_tier": "NONE",
+   "home": "Tiki Taka Laranja",
+   "away": "Contagem Hunters",
+   "home_pts": 0.0,
+   "away_pts": 0.0
+  },
+  {
+   "period": 14,
+   "winner": "UNDECIDED",
+   "playoff_tier": "NONE",
+   "home": "King Coopa",
+   "away": "Fernando  Diniz",
+   "home_pts": 0.0,
+   "away_pts": 0.0
+  },
+  {
+   "period": 14,
+   "winner": "UNDECIDED",
+   "playoff_tier": "NONE",
+   "home": "BL0CK BY ZION",
+   "away": "Lucky",
+   "home_pts": 0.0,
+   "away_pts": 0.0
+  },
+  {
+   "period": 14,
+   "winner": "UNDECIDED",
+   "playoff_tier": "NONE",
+   "home": "Lakers x Bortolan 23",
+   "away": "Tropa do Nikola",
+   "home_pts": 0.0,
+   "away_pts": 0.0
+  },
+  {
+   "period": 15,
+   "winner": "UNDECIDED",
+   "playoff_tier": "NONE",
+   "home": "Caxias French Fries",
+   "away": "Tropa do Nikola",
+   "home_pts": 0.0,
+   "away_pts": 0.0
+  },
+  {
+   "period": 15,
+   "winner": "UNDECIDED",
+   "playoff_tier": "NONE",
+   "home": "Coringas do Gansola",
+   "away": "Bull Market",
+   "home_pts": 0.0,
+   "away_pts": 0.0
+  },
+  {
+   "period": 15,
+   "winner": "UNDECIDED",
+   "playoff_tier": "NONE",
+   "home": "CCCP  Баскетбол",
+   "away": "Lebron GOAT",
+   "home_pts": 0.0,
+   "away_pts": 0.0
+  },
+  {
+   "period": 15,
+   "winner": "UNDECIDED",
+   "playoff_tier": "NONE",
+   "home": "Tiki Taka Laranja",
+   "away": "Polga Silva",
+   "home_pts": 0.0,
+   "away_pts": 0.0
+  },
+  {
+   "period": 15,
+   "winner": "UNDECIDED",
+   "playoff_tier": "NONE",
+   "home": "Contagem Hunters",
+   "away": "King Coopa",
+   "home_pts": 0.0,
+   "away_pts": 0.0
+  },
+  {
+   "period": 15,
+   "winner": "UNDECIDED",
+   "playoff_tier": "NONE",
+   "home": "Lucky",
+   "away": "Fernando  Diniz",
+   "home_pts": 0.0,
+   "away_pts": 0.0
+  },
+  {
+   "period": 15,
+   "winner": "UNDECIDED",
+   "playoff_tier": "NONE",
+   "home": "Lakers x Bortolan 23",
+   "away": "BL0CK BY ZION",
+   "home_pts": 0.0,
+   "away_pts": 0.0
+  }
+ ],
+ "projections": {
+  "Coringas do Gansola": {
+   "8": {
+    "proj_pts": 802.9,
+    "games": 25,
+    "start": "2026-12-07",
+    "end": "2026-12-13",
+    "days_left": 4
+   },
+   "9": {
+    "proj_pts": 1456.5,
+    "games": 45,
+    "start": "2026-12-14",
+    "end": "2026-12-20",
+    "days_left": 7
+   },
+   "10": {
+    "proj_pts": 1307.5,
+    "games": 39,
+    "start": "2026-12-21",
+    "end": "2026-12-27",
+    "days_left": 6
+   },
+   "11": {
+    "proj_pts": 1473.2,
+    "games": 46,
+    "start": "2026-12-28",
+    "end": "2027-01-03",
+    "days_left": 7
+   },
+   "12": {
+    "proj_pts": 1372.7,
+    "games": 42,
+    "start": "2027-01-04",
+    "end": "2027-01-10",
+    "days_left": 7
+   },
+   "13": {
+    "proj_pts": 1547.2,
+    "games": 47,
+    "start": "2027-01-11",
+    "end": "2027-01-17",
+    "days_left": 7
+   },
+   "14": {
+    "proj_pts": 1453.4,
+    "games": 46,
+    "start": "2027-01-18",
+    "end": "2027-01-24",
+    "days_left": 7
+   },
+   "15": {
+    "proj_pts": 1508.5,
+    "games": 47,
+    "start": "2027-01-25",
+    "end": "2027-01-31",
+    "days_left": 7
+   }
+  },
+  "CCCP  Баскетбол": {
+   "8": {
+    "proj_pts": 710.8,
+    "games": 23,
+    "start": "2026-12-07",
+    "end": "2026-12-13",
+    "days_left": 4
+   },
+   "9": {
+    "proj_pts": 1416.5,
+    "games": 47,
+    "start": "2026-12-14",
+    "end": "2026-12-20",
+    "days_left": 7
+   },
+   "10": {
+    "proj_pts": 1317.7,
+    "games": 43,
+    "start": "2026-12-21",
+    "end": "2026-12-27",
+    "days_left": 6
+   },
+   "11": {
+    "proj_pts": 1465.9,
+    "games": 50,
+    "start": "2026-12-28",
+    "end": "2027-01-03",
+    "days_left": 7
+   },
+   "12": {
+    "proj_pts": 1279.8,
+    "games": 44,
+    "start": "2027-01-04",
+    "end": "2027-01-10",
+    "days_left": 7
+   },
+   "13": {
+    "proj_pts": 1281.7,
+    "games": 45,
+    "start": "2027-01-11",
+    "end": "2027-01-17",
+    "days_left": 7
+   },
+   "14": {
+    "proj_pts": 1254.0,
+    "games": 43,
+    "start": "2027-01-18",
+    "end": "2027-01-24",
+    "days_left": 7
+   },
+   "15": {
+    "proj_pts": 1342.3,
+    "games": 47,
+    "start": "2027-01-25",
+    "end": "2027-01-31",
+    "days_left": 7
+   }
+  },
+  "Lucky": {
+   "8": {
+    "proj_pts": 788.2,
+    "games": 26,
+    "start": "2026-12-07",
+    "end": "2026-12-13",
+    "days_left": 4
+   },
+   "9": {
+    "proj_pts": 1413.4,
+    "games": 46,
+    "start": "2026-12-14",
+    "end": "2026-12-20",
+    "days_left": 7
+   },
+   "10": {
+    "proj_pts": 1278.3,
+    "games": 40,
+    "start": "2026-12-21",
+    "end": "2026-12-27",
+    "days_left": 6
+   },
+   "11": {
+    "proj_pts": 1396.9,
+    "games": 47,
+    "start": "2026-12-28",
+    "end": "2027-01-03",
+    "days_left": 7
+   },
+   "12": {
+    "proj_pts": 1384.5,
+    "games": 46,
+    "start": "2027-01-04",
+    "end": "2027-01-10",
+    "days_left": 7
+   },
+   "13": {
+    "proj_pts": 1171.9,
+    "games": 37,
+    "start": "2027-01-11",
+    "end": "2027-01-17",
+    "days_left": 7
+   },
+   "14": {
+    "proj_pts": 1382.8,
+    "games": 45,
+    "start": "2027-01-18",
+    "end": "2027-01-24",
+    "days_left": 7
+   },
+   "15": {
+    "proj_pts": 1398.6,
+    "games": 46,
+    "start": "2027-01-25",
+    "end": "2027-01-31",
+    "days_left": 7
+   }
+  },
+  "Lebron GOAT": {
+   "8": {
+    "proj_pts": 791.8,
+    "games": 24,
+    "start": "2026-12-07",
+    "end": "2026-12-13",
+    "days_left": 4
+   },
+   "9": {
+    "proj_pts": 1492.9,
+    "games": 45,
+    "start": "2026-12-14",
+    "end": "2026-12-20",
+    "days_left": 7
+   },
+   "10": {
+    "proj_pts": 1299.4,
+    "games": 39,
+    "start": "2026-12-21",
+    "end": "2026-12-27",
+    "days_left": 6
+   },
+   "11": {
+    "proj_pts": 1497.8,
+    "games": 47,
+    "start": "2026-12-28",
+    "end": "2027-01-03",
+    "days_left": 7
+   },
+   "12": {
+    "proj_pts": 1655.1,
+    "games": 51,
+    "start": "2027-01-04",
+    "end": "2027-01-10",
+    "days_left": 7
+   },
+   "13": {
+    "proj_pts": 1425.3,
+    "games": 43,
+    "start": "2027-01-11",
+    "end": "2027-01-17",
+    "days_left": 7
+   },
+   "14": {
+    "proj_pts": 1237.9,
+    "games": 38,
+    "start": "2027-01-18",
+    "end": "2027-01-24",
+    "days_left": 7
+   },
+   "15": {
+    "proj_pts": 1563.9,
+    "games": 49,
+    "start": "2027-01-25",
+    "end": "2027-01-31",
+    "days_left": 7
+   }
+  },
+  "Tropa do Nikola": {
+   "8": {
+    "proj_pts": 743.7,
+    "games": 23,
+    "start": "2026-12-07",
+    "end": "2026-12-13",
+    "days_left": 4
+   },
+   "9": {
+    "proj_pts": 1416.4,
+    "games": 44,
+    "start": "2026-12-14",
+    "end": "2026-12-20",
+    "days_left": 7
+   },
+   "10": {
+    "proj_pts": 1372.6,
+    "games": 41,
+    "start": "2026-12-21",
+    "end": "2026-12-27",
+    "days_left": 6
+   },
+   "11": {
+    "proj_pts": 1463.1,
+    "games": 45,
+    "start": "2026-12-28",
+    "end": "2027-01-03",
+    "days_left": 7
+   },
+   "12": {
+    "proj_pts": 1390.8,
+    "games": 44,
+    "start": "2027-01-04",
+    "end": "2027-01-10",
+    "days_left": 7
+   },
+   "13": {
+    "proj_pts": 1549.9,
+    "games": 47,
+    "start": "2027-01-11",
+    "end": "2027-01-17",
+    "days_left": 7
+   },
+   "14": {
+    "proj_pts": 1365.0,
+    "games": 43,
+    "start": "2027-01-18",
+    "end": "2027-01-24",
+    "days_left": 7
+   },
+   "15": {
+    "proj_pts": 1536.0,
+    "games": 48,
+    "start": "2027-01-25",
+    "end": "2027-01-31",
+    "days_left": 7
+   }
+  },
+  "Fernando  Diniz": {
+   "8": {
+    "proj_pts": 717.8,
+    "games": 25,
+    "start": "2026-12-07",
+    "end": "2026-12-13",
+    "days_left": 4
+   },
+   "9": {
+    "proj_pts": 1313.7,
+    "games": 44,
+    "start": "2026-12-14",
+    "end": "2026-12-20",
+    "days_left": 7
+   },
+   "10": {
+    "proj_pts": 1247.5,
+    "games": 42,
+    "start": "2026-12-21",
+    "end": "2026-12-27",
+    "days_left": 6
+   },
+   "11": {
+    "proj_pts": 1291.3,
+    "games": 46,
+    "start": "2026-12-28",
+    "end": "2027-01-03",
+    "days_left": 7
+   },
+   "12": {
+    "proj_pts": 1374.5,
+    "games": 47,
+    "start": "2027-01-04",
+    "end": "2027-01-10",
+    "days_left": 7
+   },
+   "13": {
+    "proj_pts": 1288.4,
+    "games": 44,
+    "start": "2027-01-11",
+    "end": "2027-01-17",
+    "days_left": 7
+   },
+   "14": {
+    "proj_pts": 1260.4,
+    "games": 45,
+    "start": "2027-01-18",
+    "end": "2027-01-24",
+    "days_left": 7
+   },
+   "15": {
+    "proj_pts": 1341.4,
+    "games": 48,
+    "start": "2027-01-25",
+    "end": "2027-01-31",
+    "days_left": 7
+   }
+  },
+  "Contagem Hunters": {
+   "8": {
+    "proj_pts": 704.6,
+    "games": 23,
+    "start": "2026-12-07",
+    "end": "2026-12-13",
+    "days_left": 4
+   },
+   "9": {
+    "proj_pts": 1346.7,
+    "games": 45,
+    "start": "2026-12-14",
+    "end": "2026-12-20",
+    "days_left": 7
+   },
+   "10": {
+    "proj_pts": 1255.9,
+    "games": 42,
+    "start": "2026-12-21",
+    "end": "2026-12-27",
+    "days_left": 6
+   },
+   "11": {
+    "proj_pts": 1268.4,
+    "games": 45,
+    "start": "2026-12-28",
+    "end": "2027-01-03",
+    "days_left": 7
+   },
+   "12": {
+    "proj_pts": 1308.2,
+    "games": 45,
+    "start": "2027-01-04",
+    "end": "2027-01-10",
+    "days_left": 7
+   },
+   "13": {
+    "proj_pts": 1374.6,
+    "games": 47,
+    "start": "2027-01-11",
+    "end": "2027-01-17",
+    "days_left": 7
+   },
+   "14": {
+    "proj_pts": 1308.0,
+    "games": 44,
+    "start": "2027-01-18",
+    "end": "2027-01-24",
+    "days_left": 7
+   },
+   "15": {
+    "proj_pts": 1274.3,
+    "games": 45,
+    "start": "2027-01-25",
+    "end": "2027-01-31",
+    "days_left": 7
+   }
+  },
+  "Lakers x Bortolan 23": {
+   "8": {
+    "proj_pts": 731.3,
+    "games": 24,
+    "start": "2026-12-07",
+    "end": "2026-12-13",
+    "days_left": 4
+   },
+   "9": {
+    "proj_pts": 1337.0,
+    "games": 44,
+    "start": "2026-12-14",
+    "end": "2026-12-20",
+    "days_left": 7
+   },
+   "10": {
+    "proj_pts": 1400.2,
+    "games": 45,
+    "start": "2026-12-21",
+    "end": "2026-12-27",
+    "days_left": 6
+   },
+   "11": {
+    "proj_pts": 1342.6,
+    "games": 44,
+    "start": "2026-12-28",
+    "end": "2027-01-03",
+    "days_left": 7
+   },
+   "12": {
+    "proj_pts": 1314.7,
+    "games": 43,
+    "start": "2027-01-04",
+    "end": "2027-01-10",
+    "days_left": 7
+   },
+   "13": {
+    "proj_pts": 1288.2,
+    "games": 43,
+    "start": "2027-01-11",
+    "end": "2027-01-17",
+    "days_left": 7
+   },
+   "14": {
+    "proj_pts": 1376.3,
+    "games": 45,
+    "start": "2027-01-18",
+    "end": "2027-01-24",
+    "days_left": 7
+   },
+   "15": {
+    "proj_pts": 1396.9,
+    "games": 46,
+    "start": "2027-01-25",
+    "end": "2027-01-31",
+    "days_left": 7
+   }
+  },
+  "King Coopa": {
+   "8": {
+    "proj_pts": 796.7,
+    "games": 24,
+    "start": "2026-12-07",
+    "end": "2026-12-13",
+    "days_left": 4
+   },
+   "9": {
+    "proj_pts": 1682.0,
+    "games": 47,
+    "start": "2026-12-14",
+    "end": "2026-12-20",
+    "days_left": 7
+   },
+   "10": {
+    "proj_pts": 1464.6,
+    "games": 42,
+    "start": "2026-12-21",
+    "end": "2026-12-27",
+    "days_left": 6
+   },
+   "11": {
+    "proj_pts": 1599.7,
+    "games": 46,
+    "start": "2026-12-28",
+    "end": "2027-01-03",
+    "days_left": 7
+   },
+   "12": {
+    "proj_pts": 1587.4,
+    "games": 46,
+    "start": "2027-01-04",
+    "end": "2027-01-10",
+    "days_left": 7
+   },
+   "13": {
+    "proj_pts": 1480.6,
+    "games": 44,
+    "start": "2027-01-11",
+    "end": "2027-01-17",
+    "days_left": 7
+   },
+   "14": {
+    "proj_pts": 1504.7,
+    "games": 43,
+    "start": "2027-01-18",
+    "end": "2027-01-24",
+    "days_left": 7
+   },
+   "15": {
+    "proj_pts": 1631.1,
+    "games": 47,
+    "start": "2027-01-25",
+    "end": "2027-01-31",
+    "days_left": 7
+   }
+  },
+  "Tiki Taka Laranja": {
+   "8": {
+    "proj_pts": 803.4,
+    "games": 26,
+    "start": "2026-12-07",
+    "end": "2026-12-13",
+    "days_left": 4
+   },
+   "9": {
+    "proj_pts": 1430.1,
+    "games": 46,
+    "start": "2026-12-14",
+    "end": "2026-12-20",
+    "days_left": 7
+   },
+   "10": {
+    "proj_pts": 1327.7,
+    "games": 42,
+    "start": "2026-12-21",
+    "end": "2026-12-27",
+    "days_left": 6
+   },
+   "11": {
+    "proj_pts": 1399.5,
+    "games": 45,
+    "start": "2026-12-28",
+    "end": "2027-01-03",
+    "days_left": 7
+   },
+   "12": {
+    "proj_pts": 1417.2,
+    "games": 46,
+    "start": "2027-01-04",
+    "end": "2027-01-10",
+    "days_left": 7
+   },
+   "13": {
+    "proj_pts": 1344.6,
+    "games": 44,
+    "start": "2027-01-11",
+    "end": "2027-01-17",
+    "days_left": 7
+   },
+   "14": {
+    "proj_pts": 1440.5,
+    "games": 46,
+    "start": "2027-01-18",
+    "end": "2027-01-24",
+    "days_left": 7
+   },
+   "15": {
+    "proj_pts": 1431.4,
+    "games": 46,
+    "start": "2027-01-25",
+    "end": "2027-01-31",
+    "days_left": 7
+   }
+  },
+  "Bull Market": {
+   "8": {
+    "proj_pts": 772.0,
+    "games": 25,
+    "start": "2026-12-07",
+    "end": "2026-12-13",
+    "days_left": 4
+   },
+   "9": {
+    "proj_pts": 1394.9,
+    "games": 45,
+    "start": "2026-12-14",
+    "end": "2026-12-20",
+    "days_left": 7
+   },
+   "10": {
+    "proj_pts": 1323.5,
+    "games": 42,
+    "start": "2026-12-21",
+    "end": "2026-12-27",
+    "days_left": 6
+   },
+   "11": {
+    "proj_pts": 1246.7,
+    "games": 41,
+    "start": "2026-12-28",
+    "end": "2027-01-03",
+    "days_left": 7
+   },
+   "12": {
+    "proj_pts": 1415.6,
+    "games": 47,
+    "start": "2027-01-04",
+    "end": "2027-01-10",
+    "days_left": 7
+   },
+   "13": {
+    "proj_pts": 1441.0,
+    "games": 47,
+    "start": "2027-01-11",
+    "end": "2027-01-17",
+    "days_left": 7
+   },
+   "14": {
+    "proj_pts": 1436.3,
+    "games": 46,
+    "start": "2027-01-18",
+    "end": "2027-01-24",
+    "days_left": 7
+   },
+   "15": {
+    "proj_pts": 1346.6,
+    "games": 45,
+    "start": "2027-01-25",
+    "end": "2027-01-31",
+    "days_left": 7
+   }
+  },
+  "Polga Silva": {
+   "8": {
+    "proj_pts": 719.3,
+    "games": 24,
+    "start": "2026-12-07",
+    "end": "2026-12-13",
+    "days_left": 4
+   },
+   "9": {
+    "proj_pts": 1363.5,
+    "games": 47,
+    "start": "2026-12-14",
+    "end": "2026-12-20",
+    "days_left": 7
+   },
+   "10": {
+    "proj_pts": 1318.4,
+    "games": 43,
+    "start": "2026-12-21",
+    "end": "2026-12-27",
+    "days_left": 6
+   },
+   "11": {
+    "proj_pts": 1257.7,
+    "games": 43,
+    "start": "2026-12-28",
+    "end": "2027-01-03",
+    "days_left": 7
+   },
+   "12": {
+    "proj_pts": 1332.7,
+    "games": 45,
+    "start": "2027-01-04",
+    "end": "2027-01-10",
+    "days_left": 7
+   },
+   "13": {
+    "proj_pts": 1337.6,
+    "games": 45,
+    "start": "2027-01-11",
+    "end": "2027-01-17",
+    "days_left": 7
+   },
+   "14": {
+    "proj_pts": 1302.7,
+    "games": 43,
+    "start": "2027-01-18",
+    "end": "2027-01-24",
+    "days_left": 7
+   },
+   "15": {
+    "proj_pts": 1362.5,
+    "games": 46,
+    "start": "2027-01-25",
+    "end": "2027-01-31",
+    "days_left": 7
+   }
+  },
+  "Caxias French Fries": {
+   "8": {
+    "proj_pts": 827.6,
+    "games": 25,
+    "start": "2026-12-07",
+    "end": "2026-12-13",
+    "days_left": 4
+   },
+   "9": {
+    "proj_pts": 1385.4,
+    "games": 42,
+    "start": "2026-12-14",
+    "end": "2026-12-20",
+    "days_left": 7
+   },
+   "10": {
+    "proj_pts": 1449.5,
+    "games": 44,
+    "start": "2026-12-21",
+    "end": "2026-12-27",
+    "days_left": 6
+   },
+   "11": {
+    "proj_pts": 1422.5,
+    "games": 43,
+    "start": "2026-12-28",
+    "end": "2027-01-03",
+    "days_left": 7
+   },
+   "12": {
+    "proj_pts": 1525.3,
+    "games": 47,
+    "start": "2027-01-04",
+    "end": "2027-01-10",
+    "days_left": 7
+   },
+   "13": {
+    "proj_pts": 1367.0,
+    "games": 42,
+    "start": "2027-01-11",
+    "end": "2027-01-17",
+    "days_left": 7
+   },
+   "14": {
+    "proj_pts": 1620.6,
+    "games": 49,
+    "start": "2027-01-18",
+    "end": "2027-01-24",
+    "days_left": 7
+   },
+   "15": {
+    "proj_pts": 1499.7,
+    "games": 45,
+    "start": "2027-01-25",
+    "end": "2027-01-31",
+    "days_left": 7
+   }
+  },
+  "BL0CK BY ZION": {
+   "8": {
+    "proj_pts": 735.5,
+    "games": 22,
+    "start": "2026-12-07",
+    "end": "2026-12-13",
+    "days_left": 4
+   },
+   "9": {
+    "proj_pts": 1526.1,
+    "games": 45,
+    "start": "2026-12-14",
+    "end": "2026-12-20",
+    "days_left": 7
+   },
+   "10": {
+    "proj_pts": 1418.6,
+    "games": 42,
+    "start": "2026-12-21",
+    "end": "2026-12-27",
+    "days_left": 6
+   },
+   "11": {
+    "proj_pts": 1483.9,
+    "games": 45,
+    "start": "2026-12-28",
+    "end": "2027-01-03",
+    "days_left": 7
+   },
+   "12": {
+    "proj_pts": 1496.0,
+    "games": 45,
+    "start": "2027-01-04",
+    "end": "2027-01-10",
+    "days_left": 7
+   },
+   "13": {
+    "proj_pts": 1481.9,
+    "games": 46,
+    "start": "2027-01-11",
+    "end": "2027-01-17",
+    "days_left": 7
+   },
+   "14": {
+    "proj_pts": 1396.0,
+    "games": 42,
+    "start": "2027-01-18",
+    "end": "2027-01-24",
+    "days_left": 7
+   },
+   "15": {
+    "proj_pts": 1580.3,
+    "games": 48,
+    "start": "2027-01-25",
+    "end": "2027-01-31",
+    "days_left": 7
+   }
+  }
+ },
+ "my_team": "King Coopa"
+}

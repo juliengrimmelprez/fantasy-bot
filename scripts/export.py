@@ -71,6 +71,8 @@ def main() -> None:
         "playoff_seeding_rule": settings.get("playoffSeedingRule"),
         "teams": snap["teams"], "matchups": matchups, "projections": proj,
         "my_team": bot.config.MY_TEAM_NAME,
+        "players": players, "sched": sched, "weeks_by_matchup": weeks_by_matchup,
+        "now_ms": now_ms,
     }
     Path("reports").mkdir(exist_ok=True)
     Path("reports/league_export.json").write_text(json.dumps(out, indent=1, ensure_ascii=False))

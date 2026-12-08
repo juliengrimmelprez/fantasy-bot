@@ -38,7 +38,8 @@ def get(url: str) -> str:
 
 def top_picks(year: int) -> list[tuple[int, str, str]]:
     html = get(f"{BASE}/draft/NBA_{year}.html")
-    print(f"draft page {year}: {len(html)} chars, has pick_overall: {'pick_overall' in html}")
+    i = html.find('data-stat="pick_overall"', html.find("<tbody"))
+    print(f"draft page {year}: snippet: {html[max(i-200,0):i+600]!r}")
     rows = re.findall(r'<tr[^>]*>(.*?)</tr>', html, re.S)
     out = []
     for row in rows:

@@ -21,7 +21,7 @@ jobs:
         run: |
           git config user.name "fantasy-bot"
           git config user.email "fantasy-bot@users.noreply.github.com"
-          git add reports/rookies.json reports/rookies_log.txt reports/jerome.json || true
+          git add -A reports
           git diff --cached --quiet || git commit -m "rookie split data" -q
           git pull --rebase -q || true
           git push -q

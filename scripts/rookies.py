@@ -38,6 +38,7 @@ def get(url: str) -> str:
 
 def top_picks(year: int) -> list[tuple[int, str, str]]:
     html = get(f"{BASE}/draft/NBA_{year}.html")
+    print(f"draft page {year}: {len(html)} chars, has pick_overall: {'pick_overall' in html}")
     rows = re.findall(r'<tr[^>]*>(.*?)</tr>', html, re.S)
     out = []
     for row in rows:
@@ -80,6 +81,7 @@ def main() -> None:
         except Exception as e:
             print(f"draft {year} failed: {e!r}")
             continue
+        print(f"draft {year}: {picks}")
         split = pd.Timestamp(season, *SPLIT_MONTH_DAY)
         for pick, name, path in picks:
             try:

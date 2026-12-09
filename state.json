@@ -309,7 +309,7 @@
  "last_activity_ms": 1796824090239,
  "last_digest": 1796853136.4083421,
  "last_error_alert": 1794388335.8497355,
- "last_hot_check": 1796854458.3008494,
+ "last_hot_check": 1796855424.9578068,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -1407,7 +1407,7 @@
    "return_date": null,
    "season_avg": 21.2,
    "slot": "",
-   "status": "OUT",
+   "status": "ACTIVE",
    "value": 31.1
   },
   "3138196": {
@@ -8167,6 +8167,7 @@
   "drop:4432810:1796806494723",
   "drop:4594326:1796811318764",
   "drop:3138196:1796824090239",
-  "diag:51"
+  "diag:51",
+  "back:3138160:20261209"
  ]
 }

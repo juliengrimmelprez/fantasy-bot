@@ -3579,23 +3579,6 @@
    "status": "ACTIVE",
    "value": 26.5
   },
-  "4397227": {
-   "fantasy_team": null,
-   "id": "4397227",
-   "last15": 0,
-   "mpg": null,
-   "name": "Vince Williams Jr.",
-   "nba_team": "FA",
-   "positions": [
-    "PG",
-    "SG"
-   ],
-   "return_date": null,
-   "season_avg": 0,
-   "slot": "",
-   "status": "OUT",
-   "value": 0.0
-  },
   "4397251": {
    "fantasy_team": null,
    "id": "4397251",
@@ -5301,6 +5284,22 @@
    "slot": "BE",
    "status": "ACTIVE",
    "value": 21.3
+  },
+  "4683934": {
+   "fantasy_team": null,
+   "id": "4683934",
+   "last15": 10.8,
+   "mpg": 11.3,
+   "name": "Jahmai Mashack",
+   "nba_team": "MEM",
+   "positions": [
+    "SG"
+   ],
+   "return_date": null,
+   "season_avg": 7.6,
+   "slot": "",
+   "status": "ACTIVE",
+   "value": 9.7
   },
   "4684272": {
    "fantasy_team": "Polga Silva",

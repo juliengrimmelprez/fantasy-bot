@@ -5302,22 +5302,6 @@
    "status": "ACTIVE",
    "value": 21.3
   },
-  "4683934": {
-   "fantasy_team": null,
-   "id": "4683934",
-   "last15": 10.8,
-   "mpg": 11.3,
-   "name": "Jahmai Mashack",
-   "nba_team": "MEM",
-   "positions": [
-    "SG"
-   ],
-   "return_date": null,
-   "season_avg": 7.6,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 9.7
-  },
   "4684272": {
    "fantasy_team": "Polga Silva",
    "id": "4684272",
@@ -6082,6 +6066,23 @@
    "slot": "",
    "status": "OUT",
    "value": 24.8
+  },
+  "4917149": {
+   "fantasy_team": null,
+   "id": "4917149",
+   "last15": -1.0,
+   "mpg": 9.4,
+   "name": "Alex Karaban",
+   "nba_team": "SAC",
+   "positions": [
+    "SF",
+    "PF"
+   ],
+   "return_date": null,
+   "season_avg": 1.6,
+   "slot": "",
+   "status": "ACTIVE",
+   "value": 1.6
   },
   "4997526": {
    "fantasy_team": "Coringas do Gansola",

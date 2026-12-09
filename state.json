@@ -371,7 +371,7 @@
   ]
  },
  "matchup_periods_day": "2026-12-09",
- "plan_status": "ok: day 50, matchup 8 [49]..[55], adds left 8, opp Lebron GOAT",
+ "plan_status": "ok: day 51, matchup 8 [49]..[55], adds left 8, opp Lebron GOAT",
  "players": {
   "1966": {
    "fantasy_team": "Lucky",
@@ -386,7 +386,7 @@
    ],
    "return_date": null,
    "season_avg": 41.0,
-   "slot": "UT",
+   "slot": "SF",
    "status": "ACTIVE",
    "value": 45.9
   },
@@ -718,7 +718,7 @@
    ],
    "return_date": null,
    "season_avg": 24.2,
-   "slot": "BE",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 21.8
   },
@@ -899,7 +899,7 @@
    ],
    "return_date": null,
    "season_avg": 37.5,
-   "slot": "UT",
+   "slot": "C",
    "status": "ACTIVE",
    "value": 43.7
   },
@@ -1032,7 +1032,7 @@
    ],
    "return_date": null,
    "season_avg": 30.0,
-   "slot": "PG",
+   "slot": "SG",
    "status": "ACTIVE",
    "value": 31.7
   },
@@ -1637,7 +1637,7 @@
    ],
    "return_date": null,
    "season_avg": 27.4,
-   "slot": "UT",
+   "slot": "C",
    "status": "ACTIVE",
    "value": 24.4
   },
@@ -1800,7 +1800,7 @@
    ],
    "return_date": null,
    "season_avg": 43.4,
-   "slot": "UT",
+   "slot": "SG",
    "status": "ACTIVE",
    "value": 46.7
   },
@@ -1998,7 +1998,7 @@
    ],
    "return_date": null,
    "season_avg": 47.8,
-   "slot": "UT",
+   "slot": "PG",
    "status": "DAY_TO_DAY",
    "value": 44.2
   },
@@ -2047,7 +2047,7 @@
    ],
    "return_date": null,
    "season_avg": 46.1,
-   "slot": "UT",
+   "slot": "PG",
    "status": "ACTIVE",
    "value": 59.0
   },
@@ -2213,7 +2213,7 @@
    ],
    "return_date": null,
    "season_avg": 23.5,
-   "slot": "BE",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 23.7
   },
@@ -2263,7 +2263,7 @@
    ],
    "return_date": null,
    "season_avg": 16.8,
-   "slot": "PF",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 15.3
   },
@@ -2312,7 +2312,7 @@
    ],
    "return_date": null,
    "season_avg": 28.3,
-   "slot": "SG",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 27.0
   },
@@ -2413,7 +2413,7 @@
    ],
    "return_date": null,
    "season_avg": 25.4,
-   "slot": "SG",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 26.4
   },
@@ -3107,7 +3107,7 @@
    ],
    "return_date": null,
    "season_avg": 15.9,
-   "slot": "SG",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 14.9
   },
@@ -3189,7 +3189,7 @@
    ],
    "return_date": null,
    "season_avg": 25.1,
-   "slot": "BE",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 29.4
   },
@@ -3558,7 +3558,7 @@
    ],
    "return_date": null,
    "season_avg": 25.0,
-   "slot": "SF",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 24.6
   },
@@ -3971,7 +3971,7 @@
    ],
    "return_date": null,
    "season_avg": 36.8,
-   "slot": "C",
+   "slot": "PF",
    "status": "OUT",
    "value": 36.8
   },
@@ -4418,7 +4418,7 @@
    ],
    "return_date": null,
    "season_avg": 30.4,
-   "slot": "PG",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 32.0
   },
@@ -4567,7 +4567,7 @@
    ],
    "return_date": null,
    "season_avg": 27.3,
-   "slot": "BE",
+   "slot": "SF",
    "status": "ACTIVE",
    "value": 27.2
   },
@@ -4718,7 +4718,7 @@
    ],
    "return_date": null,
    "season_avg": 45.9,
-   "slot": "UT",
+   "slot": "PF",
    "status": "ACTIVE",
    "value": 46.2
   },
@@ -4767,7 +4767,7 @@
    ],
    "return_date": null,
    "season_avg": 26.2,
-   "slot": "BE",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 29.7
   },
@@ -4834,7 +4834,7 @@
    ],
    "return_date": null,
    "season_avg": 24.2,
-   "slot": "UT",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 25.7
   },
@@ -5033,7 +5033,7 @@
    ],
    "return_date": null,
    "season_avg": 20.2,
-   "slot": "C",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 18.3
   },
@@ -5170,7 +5170,7 @@
    "value": 27.4
   },
   "4683689": {
-   "fantasy_team": "Coringas do Gansola",
+   "fantasy_team": null,
    "id": "4683689",
    "last15": 17.2,
    "mpg": 14.7,
@@ -5181,7 +5181,7 @@
    ],
    "return_date": null,
    "season_avg": 11.6,
-   "slot": "SF",
+   "slot": "",
    "status": "ACTIVE",
    "value": 15.2
   },
@@ -5397,7 +5397,7 @@
    ],
    "return_date": null,
    "season_avg": 16.2,
-   "slot": "PF",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 16.0
   },
@@ -5778,9 +5778,26 @@
    ],
    "return_date": null,
    "season_avg": 25.4,
-   "slot": "BE",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 26.6
+  },
+  "4870562": {
+   "fantasy_team": "Coringas do Gansola",
+   "id": "4870562",
+   "last15": 29.8,
+   "mpg": 19.3,
+   "name": "Dominick Barlow",
+   "nba_team": "PHL",
+   "positions": [
+    "PF",
+    "C"
+   ],
+   "return_date": null,
+   "season_avg": 28.3,
+   "slot": "C",
+   "status": "ACTIVE",
+   "value": 29.3
   },
   "4870564": {
    "fantasy_team": null,
@@ -6012,7 +6029,7 @@
    ],
    "return_date": null,
    "season_avg": 31.5,
-   "slot": "BE",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 32.6
   },
@@ -7545,7 +7562,7 @@
    ],
    "return_date": null,
    "season_avg": 24.7,
-   "slot": "UT",
+   "slot": "SG",
    "status": "DAY_TO_DAY",
    "value": 23.3
   },

@@ -305,11 +305,11 @@
   "3135045:20261021",
   "4431823:20261112"
  ],
- "hot_status": "ok: 263 FAs, 3418 games",
+ "hot_status": "ok: 263 FAs, 3420 games",
  "last_activity_ms": 1796783474319,
  "last_digest": 1796786660.796282,
  "last_error_alert": 1794388335.8497355,
- "last_hot_check": 1796786298.9848495,
+ "last_hot_check": 1796787270.3616211,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -1250,18 +1250,18 @@
   "3134916": {
    "fantasy_team": null,
    "id": "3134916",
-   "last15": 7.0,
-   "mpg": 10.4,
+   "last15": 5.8,
+   "mpg": 9.9,
    "name": "Jordan McLaughlin",
    "nba_team": "SAS",
    "positions": [
     "PG"
    ],
    "return_date": null,
-   "season_avg": 9.8,
+   "season_avg": 9.2,
    "slot": "",
    "status": "ACTIVE",
-   "value": 8.0
+   "value": 7.0
   },
   "3135045": {
    "fantasy_team": "Fernando  Diniz",
@@ -2303,7 +2303,7 @@
    "fantasy_team": "Lucky",
    "id": "4066259",
    "last15": 22.3,
-   "mpg": 28.6,
+   "mpg": 28.7,
    "name": "De'Aaron Fox",
    "nba_team": "SAS",
    "positions": [
@@ -5008,7 +5008,7 @@
   "4595400": {
    "fantasy_team": null,
    "id": "4595400",
-   "last15": 5.0,
+   "last15": 5.4,
    "mpg": 11.7,
    "name": "Olivier-Maxence Prosper",
    "nba_team": "MEM",
@@ -5016,10 +5016,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 7.8,
+   "season_avg": 7.9,
    "slot": "",
    "status": "ACTIVE",
-   "value": 6.0
+   "value": 6.3
   },
   "4600663": {
    "fantasy_team": "Caxias French Fries",
@@ -6019,8 +6019,8 @@
   "4903027": {
    "fantasy_team": "Polga Silva",
    "id": "4903027",
-   "last15": 26.1,
-   "mpg": 28.0,
+   "last15": 26.5,
+   "mpg": 28.1,
    "name": "Cedric Coward",
    "nba_team": "MEM",
    "positions": [
@@ -6028,10 +6028,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 32.9,
+   "season_avg": 33.0,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 28.5
+   "value": 28.8
   },
   "4914336": {
    "fantasy_team": null,
@@ -6524,7 +6524,7 @@
   "5104157": {
    "fantasy_team": "CCCP  Баскетбол",
    "id": "5104157",
-   "last15": 65.0,
+   "last15": 65.2,
    "mpg": 30.3,
    "name": "Victor Wembanyama",
    "nba_team": "SAS",
@@ -6532,10 +6532,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 66.6,
+   "season_avg": 66.7,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 65.6
+   "value": 65.7
   },
   "5105550": {
    "fantasy_team": null,
@@ -7584,8 +7584,8 @@
   "6578": {
    "fantasy_team": null,
    "id": "6578",
-   "last15": 7.0,
-   "mpg": 14.0,
+   "last15": 6.3,
+   "mpg": 13.4,
    "name": "Harrison Barnes",
    "nba_team": "SAS",
    "positions": [
@@ -7593,10 +7593,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 7.7,
+   "season_avg": 7.4,
    "slot": "",
    "status": "ACTIVE",
-   "value": 7.2
+   "value": 6.7
   },
   "6580": {
    "fantasy_team": null,

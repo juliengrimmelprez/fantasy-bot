@@ -306,7 +306,7 @@
   "5105637:20261025"
  ],
  "hot_status": "ok: 264 FAs, 3481 games",
- "last_activity_ms": 1796930580638,
+ "last_activity_ms": 1796945946712,
  "last_digest": 1796945303.0099297,
  "last_error_alert": 1794388335.8497355,
  "last_hot_check": 1796945661.001724,
@@ -2135,22 +2135,6 @@
    "status": "ACTIVE",
    "value": 44.3
   },
-  "4065663": {
-   "fantasy_team": null,
-   "id": "4065663",
-   "last15": 10.4,
-   "mpg": 17.7,
-   "name": "Josh Okogie",
-   "nba_team": "UTA",
-   "positions": [
-    "SF"
-   ],
-   "return_date": null,
-   "season_avg": 10.3,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 10.4
-  },
   "4065670": {
    "fantasy_team": null,
    "id": "4065670",
@@ -2749,7 +2733,7 @@
    "value": 6.5
   },
   "4277956": {
-   "fantasy_team": "Lebron GOAT",
+   "fantasy_team": null,
    "id": "4277956",
    "last15": 20.2,
    "mpg": 22.3,
@@ -2761,7 +2745,7 @@
    ],
    "return_date": null,
    "season_avg": 22.0,
-   "slot": "UT",
+   "slot": "",
    "status": "ACTIVE",
    "value": 20.8
   },
@@ -3157,7 +3141,7 @@
    ],
    "return_date": null,
    "season_avg": 34.2,
-   "slot": "IR",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 34.2
   },
@@ -3757,7 +3741,7 @@
    ],
    "return_date": null,
    "season_avg": 31.7,
-   "slot": "BE",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 30.3
   },
@@ -4317,7 +4301,7 @@
    ],
    "return_date": null,
    "season_avg": 22.4,
-   "slot": "BE",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 23.5
   },
@@ -4668,7 +4652,7 @@
    ],
    "return_date": null,
    "season_avg": 22.1,
-   "slot": "UT",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 21.4
   },
@@ -4968,7 +4952,7 @@
    ],
    "return_date": null,
    "season_avg": 21.6,
-   "slot": "UT",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 21.1
   },
@@ -8173,6 +8157,7 @@
   "diag:52",
   "planday:52",
   "ltrade:1796930580638",
-  "inj:3934719:OUT"
+  "inj:3934719:OUT",
+  "drop:4277956:1796945946712"
  ]
 }

@@ -1934,7 +1934,7 @@
    "return_date": null,
    "season_avg": 30.7,
    "slot": "UT",
-   "status": "ACTIVE",
+   "status": "OUT",
    "value": 38.7
   },
   "3934723": {
@@ -8172,6 +8172,7 @@
   "drop:4397424:1796903142743",
   "diag:52",
   "planday:52",
-  "ltrade:1796930580638"
+  "ltrade:1796930580638",
+  "inj:3934719:OUT"
  ]
 }

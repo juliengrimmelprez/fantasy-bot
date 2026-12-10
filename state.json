@@ -1362,22 +1362,6 @@
    "status": "ACTIVE",
    "value": 0.0
   },
-  "3136777": {
-   "fantasy_team": null,
-   "id": "3136777",
-   "last15": 1.0,
-   "mpg": 3.7,
-   "name": "Jae'Sean Tate",
-   "nba_team": "HOU",
-   "positions": [
-    "SF"
-   ],
-   "return_date": null,
-   "season_avg": 2.1,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 1.4
-  },
   "3137259": {
    "fantasy_team": null,
    "id": "3137259",
@@ -2118,22 +2102,6 @@
    "status": "ACTIVE",
    "value": 24.0
   },
-  "4017850": {
-   "fantasy_team": null,
-   "id": "4017850",
-   "last15": 0,
-   "mpg": null,
-   "name": "Wang Zhelin",
-   "nba_team": "MEM",
-   "positions": [
-    "C"
-   ],
-   "return_date": null,
-   "season_avg": 0,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 0.0
-  },
   "4065648": {
    "fantasy_team": "Caxias French Fries",
    "id": "4065648",
@@ -2151,21 +2119,21 @@
    "status": "ACTIVE",
    "value": 44.3
   },
-  "4065654": {
+  "4065663": {
    "fantasy_team": null,
-   "id": "4065654",
-   "last15": 0,
-   "mpg": 11.3,
-   "name": "Jonathan Isaac",
-   "nba_team": "ORL",
+   "id": "4065663",
+   "last15": 10.4,
+   "mpg": 17.7,
+   "name": "Josh Okogie",
+   "nba_team": "UTA",
    "positions": [
-    "PF"
+    "SF"
    ],
    "return_date": null,
-   "season_avg": 0,
+   "season_avg": 10.3,
    "slot": "",
-   "status": "OUT",
-   "value": 10.9
+   "status": "ACTIVE",
+   "value": 10.4
   },
   "4065670": {
    "fantasy_team": null,
@@ -3579,23 +3547,6 @@
    "status": "ACTIVE",
    "value": 26.5
   },
-  "4397227": {
-   "fantasy_team": null,
-   "id": "4397227",
-   "last15": 0,
-   "mpg": null,
-   "name": "Vince Williams Jr.",
-   "nba_team": "FA",
-   "positions": [
-    "PG",
-    "SG"
-   ],
-   "return_date": null,
-   "season_avg": 0,
-   "slot": "",
-   "status": "OUT",
-   "value": 0.0
-  },
   "4397251": {
    "fantasy_team": null,
    "id": "4397251",
@@ -4905,6 +4856,23 @@
    "status": "OUT",
    "value": 24.1
   },
+  "4593016": {
+   "fantasy_team": null,
+   "id": "4593016",
+   "last15": 3.0,
+   "mpg": 10.1,
+   "name": "Quinten Post",
+   "nba_team": "MEM",
+   "positions": [
+    "PF",
+    "C"
+   ],
+   "return_date": null,
+   "season_avg": 6.6,
+   "slot": "",
+   "status": "ACTIVE",
+   "value": 4.3
+  },
   "4593125": {
    "fantasy_team": null,
    "id": "4593125",
@@ -5533,6 +5501,22 @@
    "slot": "",
    "status": "ACTIVE",
    "value": 7.9
+  },
+  "4702656": {
+   "fantasy_team": null,
+   "id": "4702656",
+   "last15": 10.2,
+   "mpg": 12.9,
+   "name": "Alijah Martin",
+   "nba_team": "TOR",
+   "positions": [
+    "SG"
+   ],
+   "return_date": null,
+   "season_avg": 9.6,
+   "slot": "",
+   "status": "ACTIVE",
+   "value": 10.0
   },
   "4706557": {
    "fantasy_team": null,
@@ -6650,6 +6634,22 @@
    "slot": "",
    "status": "ACTIVE",
    "value": 2.4
+  },
+  "5105837": {
+   "fantasy_team": null,
+   "id": "5105837",
+   "last15": 4.0,
+   "mpg": 3.8,
+   "name": "Bruce Thornton",
+   "nba_team": "HOU",
+   "positions": [
+    "PG"
+   ],
+   "return_date": null,
+   "season_avg": 2.3,
+   "slot": "",
+   "status": "ACTIVE",
+   "value": 3.4
   },
   "5105839": {
    "fantasy_team": "Bull Market",

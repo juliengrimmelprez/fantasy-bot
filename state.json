@@ -4856,23 +4856,6 @@
    "status": "OUT",
    "value": 24.1
   },
-  "4593016": {
-   "fantasy_team": null,
-   "id": "4593016",
-   "last15": 3.0,
-   "mpg": 10.1,
-   "name": "Quinten Post",
-   "nba_team": "MEM",
-   "positions": [
-    "PF",
-    "C"
-   ],
-   "return_date": null,
-   "season_avg": 6.6,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 4.3
-  },
   "4593125": {
    "fantasy_team": null,
    "id": "4593125",
@@ -6278,6 +6261,22 @@
    "slot": "",
    "status": "ACTIVE",
    "value": 10.1
+  },
+  "5060631": {
+   "fantasy_team": null,
+   "id": "5060631",
+   "last15": 7.5,
+   "mpg": 7.2,
+   "name": "Adou Thiero",
+   "nba_team": "LAL",
+   "positions": [
+    "SF"
+   ],
+   "return_date": null,
+   "season_avg": 7.0,
+   "slot": "",
+   "status": "DAY_TO_DAY",
+   "value": 7.3
   },
   "5060701": {
    "fantasy_team": null,

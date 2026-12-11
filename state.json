@@ -730,8 +730,8 @@
   "2991230": {
    "fantasy_team": "Coringas do Gansola",
    "id": "2991230",
-   "last15": 30.0,
-   "mpg": 29.5,
+   "last15": 31.0,
+   "mpg": 29.6,
    "name": "Fred VanVleet",
    "nba_team": "HOU",
    "positions": [
@@ -739,15 +739,15 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 31.7,
+   "season_avg": 31.9,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 30.6
+   "value": 31.3
   },
   "2991235": {
    "fantasy_team": null,
    "id": "2991235",
-   "last15": 11.5,
+   "last15": 11.2,
    "mpg": 13.3,
    "name": "Steven Adams",
    "nba_team": "HOU",
@@ -755,10 +755,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 10.8,
+   "season_avg": 10.7,
    "slot": "",
    "status": "ACTIVE",
-   "value": 11.2
+   "value": 11.0
   },
   "2991350": {
    "fantasy_team": "CCCP  Баскетбол",
@@ -1550,8 +1550,8 @@
   "3202": {
    "fantasy_team": "Contagem Hunters",
    "id": "3202",
-   "last15": 34.5,
-   "mpg": 33.0,
+   "last15": 34.7,
+   "mpg": 33.1,
    "name": "Kevin Durant",
    "nba_team": "HOU",
    "positions": [
@@ -1562,7 +1562,7 @@
    "season_avg": 35.4,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 34.8
+   "value": 34.9
   },
   "3213": {
    "fantasy_team": null,
@@ -1822,14 +1822,14 @@
    "return_date": null,
    "season_avg": 13.4,
    "slot": "",
-   "status": "OUT",
+   "status": "DAY_TO_DAY",
    "value": 11.2
   },
   "3913176": {
    "fantasy_team": "Tiki Taka Laranja",
    "id": "3913176",
-   "last15": 33.7,
-   "mpg": 30.9,
+   "last15": 34.0,
+   "mpg": 31.1,
    "name": "Brandon Ingram",
    "nba_team": "LAC",
    "positions": [
@@ -1837,10 +1837,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 32.0,
+   "season_avg": 32.3,
    "slot": "PF",
    "status": "ACTIVE",
-   "value": 33.1
+   "value": 33.4
   },
   "3914044": {
    "fantasy_team": null,
@@ -1944,8 +1944,8 @@
   "3936099": {
    "fantasy_team": "Bull Market",
    "id": "3936099",
-   "last15": 26.3,
-   "mpg": 27.8,
+   "last15": 26.4,
+   "mpg": 27.9,
    "name": "Derrick Jones Jr.",
    "nba_team": "LAC",
    "positions": [
@@ -1953,10 +1953,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 24.2,
+   "season_avg": 24.3,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 25.6
+   "value": 25.7
   },
   "3936299": {
    "fantasy_team": "Coringas do Gansola",
@@ -2478,7 +2478,7 @@
    "fantasy_team": "Lakers x Bortolan 23",
    "id": "4066648",
    "last15": 30.5,
-   "mpg": 29.9,
+   "mpg": 30.0,
    "name": "Rui Hachimura",
    "nba_team": "LAC",
    "positions": [
@@ -3319,7 +3319,7 @@
   "4396907": {
    "fantasy_team": "Lakers x Bortolan 23",
    "id": "4396907",
-   "last15": 29.4,
+   "last15": 29.9,
    "mpg": 32.3,
    "name": "Darius Garland",
    "nba_team": "LAC",
@@ -3327,10 +3327,10 @@
     "PG"
    ],
    "return_date": null,
-   "season_avg": 31.9,
+   "season_avg": 32.0,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 30.3
+   "value": 30.6
   },
   "4396909": {
    "fantasy_team": "Tiki Taka Laranja",
@@ -5492,7 +5492,7 @@
    "fantasy_team": "Lebron GOAT",
    "id": "4711272",
    "last15": 25.2,
-   "mpg": 19.6,
+   "mpg": 19.7,
    "name": "Reed Sheppard",
    "nba_team": "HOU",
    "positions": [
@@ -5741,7 +5741,7 @@
    "fantasy_team": "Tiki Taka Laranja",
    "id": "4871144",
    "last15": 49.3,
-   "mpg": 33.2,
+   "mpg": 33.3,
    "name": "Alperen Sengun",
    "nba_team": "HOU",
    "positions": [
@@ -6332,18 +6332,18 @@
   "5075626": {
    "fantasy_team": null,
    "id": "5075626",
-   "last15": 12.2,
-   "mpg": 8.4,
+   "last15": 14.0,
+   "mpg": 8.5,
    "name": "Baba Miller",
    "nba_team": "LAC",
    "positions": [
     "PF"
    ],
    "return_date": null,
-   "season_avg": 9.3,
+   "season_avg": 9.7,
    "slot": "",
    "status": "ACTIVE",
-   "value": 11.2
+   "value": 12.5
   },
   "5081727": {
    "fantasy_team": null,
@@ -7400,7 +7400,7 @@
    "return_date": null,
    "season_avg": 20.1,
    "slot": "",
-   "status": "OUT",
+   "status": "DAY_TO_DAY",
    "value": 24.7
   },
   "5281370": {

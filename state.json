@@ -314,7 +314,7 @@
   "2581018:20261129"
  ],
  "hot_status": "ok: 264 FAs, 3575 games",
- "last_activity_ms": 1797006481780,
+ "last_activity_ms": 1797025542166,
  "last_digest": 1797022695.69977,
  "last_error_alert": 1794388335.8497355,
  "last_hot_check": 1797025338.3106544,
@@ -863,7 +863,7 @@
    "value": 51.9
   },
   "3032979": {
-   "fantasy_team": "Contagem Hunters",
+   "fantasy_team": null,
    "id": "3032979",
    "last15": 4.5,
    "mpg": 27.4,
@@ -874,7 +874,7 @@
    ],
    "return_date": null,
    "season_avg": 15.7,
-   "slot": "BE",
+   "slot": "",
    "status": "ACTIVE",
    "value": 8.4
   },
@@ -1403,7 +1403,7 @@
    "value": 16.3
   },
   "3138196": {
-   "fantasy_team": null,
+   "fantasy_team": "Contagem Hunters",
    "id": "3138196",
    "last15": 21.7,
    "mpg": 28.6,
@@ -1415,7 +1415,7 @@
    ],
    "return_date": null,
    "season_avg": 23.0,
-   "slot": "",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 22.1
   },
@@ -2394,7 +2394,7 @@
    "value": 27.2
   },
   "4066372": {
-   "fantasy_team": null,
+   "fantasy_team": "Contagem Hunters",
    "id": "4066372",
    "last15": 18.6,
    "mpg": 27.4,
@@ -2406,7 +2406,7 @@
    ],
    "return_date": null,
    "season_avg": 21.7,
-   "slot": "",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 19.7
   },
@@ -3005,7 +3005,7 @@
    "value": 6.5
   },
   "4278580": {
-   "fantasy_team": "Contagem Hunters",
+   "fantasy_team": null,
    "id": "4278580",
    "last15": 17.7,
    "mpg": 21.3,
@@ -3017,7 +3017,7 @@
    ],
    "return_date": null,
    "season_avg": 19.4,
-   "slot": "BE",
+   "slot": "",
    "status": "ACTIVE",
    "value": 18.3
   },
@@ -8174,6 +8174,7 @@
   "trade:4277956:BKN",
   "drop:4432165:1796983581847",
   "drop:4433137:1796988037956",
-  "diag:53"
+  "diag:53",
+  "drop:4278580:1797025521790"
  ]
 }

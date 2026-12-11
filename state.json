@@ -305,11 +305,11 @@
   "5254165:20261022",
   "5279130:20261025"
  ],
- "hot_status": "ok: 264 FAs, 3501 games",
+ "hot_status": "ok: 264 FAs, 3509 games",
  "last_activity_ms": 1796945946712,
  "last_digest": 1796949026.7316413,
  "last_error_alert": 1794388335.8497355,
- "last_hot_check": 1796948536.809748,
+ "last_hot_check": 1796949498.6149905,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -1266,7 +1266,7 @@
   "3135045": {
    "fantasy_team": "Fernando  Diniz",
    "id": "3135045",
-   "last15": 19.4,
+   "last15": 19.8,
    "mpg": 26.3,
    "name": "Grayson Allen",
    "nba_team": "CHA",
@@ -1275,10 +1275,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 24.3,
+   "season_avg": 24.4,
    "slot": "BE",
    "status": "ACTIVE",
-   "value": 21.1
+   "value": 21.4
   },
   "3135046": {
    "fantasy_team": null,
@@ -1316,7 +1316,7 @@
   "3136195": {
    "fantasy_team": "Contagem Hunters",
    "id": "3136195",
-   "last15": 38.0,
+   "last15": 37.8,
    "mpg": 31.5,
    "name": "Karl-Anthony Towns",
    "nba_team": "NYK",
@@ -1327,7 +1327,7 @@
    "season_avg": 44.3,
    "slot": "C",
    "status": "ACTIVE",
-   "value": 40.2
+   "value": 40.1
   },
   "3136196": {
    "fantasy_team": null,
@@ -2155,7 +2155,7 @@
   "4065731": {
    "fantasy_team": null,
    "id": "4065731",
-   "last15": 10.8,
+   "last15": 11.0,
    "mpg": 14.1,
    "name": "Jay Huff",
    "nba_team": "IND",
@@ -2166,7 +2166,7 @@
    "season_avg": 12.9,
    "slot": "",
    "status": "ACTIVE",
-   "value": 11.5
+   "value": 11.7
   },
   "4065732": {
    "fantasy_team": "Bull Market",
@@ -2389,7 +2389,7 @@
    "fantasy_team": null,
    "id": "4066372",
    "last15": 16.0,
-   "mpg": 26.2,
+   "mpg": 26.3,
    "name": "Kevin Huerter",
    "nba_team": "DET",
    "positions": [
@@ -3499,8 +3499,8 @@
   "4397140": {
    "fantasy_team": null,
    "id": "4397140",
-   "last15": 8.0,
-   "mpg": 9.7,
+   "last15": 8.7,
+   "mpg": 10.0,
    "name": "Kevin Porter Jr.",
    "nba_team": "ORL",
    "positions": [
@@ -3508,10 +3508,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 8.0,
+   "season_avg": 8.7,
    "slot": "",
    "status": "ACTIVE",
-   "value": 8.0
+   "value": 8.7
   },
   "4397183": {
    "fantasy_team": "Lucky",
@@ -5206,7 +5206,7 @@
    "fantasy_team": null,
    "id": "4683771",
    "last15": 14.0,
-   "mpg": 15.4,
+   "mpg": 15.5,
    "name": "Ronald Holland II",
    "nba_team": "DET",
    "positions": [
@@ -5571,7 +5571,7 @@
   "4712849": {
    "fantasy_team": "Contagem Hunters",
    "id": "4712849",
-   "last15": 18.2,
+   "last15": 19.5,
    "mpg": 30.3,
    "name": "Anthony Black",
    "nba_team": "ORL",
@@ -5580,10 +5580,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 30.1,
+   "season_avg": 30.3,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 22.4
+   "value": 23.3
   },
   "4712863": {
    "fantasy_team": null,
@@ -5736,7 +5736,7 @@
   "4870562": {
    "fantasy_team": "Coringas do Gansola",
    "id": "4870562",
-   "last15": 28.8,
+   "last15": 29.0,
    "mpg": 17.6,
    "name": "Dominick Barlow",
    "nba_team": "PHL",
@@ -5745,10 +5745,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 26.4,
+   "season_avg": 26.6,
    "slot": "C",
    "status": "ACTIVE",
-   "value": 28.0
+   "value": 28.1
   },
   "4870564": {
    "fantasy_team": null,
@@ -7079,7 +7079,7 @@
   "5174563": {
    "fantasy_team": "Caxias French Fries",
    "id": "5174563",
-   "last15": 34.0,
+   "last15": 33.8,
    "mpg": 32.8,
    "name": "Kyshawn George",
    "nba_team": "WAS",
@@ -7091,7 +7091,7 @@
    "season_avg": 34.5,
    "slot": "SF",
    "status": "ACTIVE",
-   "value": 34.2
+   "value": 34.0
   },
   "5174983": {
    "fantasy_team": "Lakers x Bortolan 23",
@@ -7372,7 +7372,7 @@
    "fantasy_team": null,
    "id": "5258459",
    "last15": -2.0,
-   "mpg": 3.8,
+   "mpg": 4.0,
    "name": "Ebuka Okorie",
    "nba_team": "DET",
    "positions": [

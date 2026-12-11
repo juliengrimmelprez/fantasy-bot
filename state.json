@@ -314,7 +314,7 @@
  "last_activity_ms": 1796959365089,
  "last_digest": 1796967499.9470236,
  "last_error_alert": 1794388335.8497355,
- "last_hot_check": 1796966781.3747869,
+ "last_hot_check": 1796967737.243434,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -1043,7 +1043,7 @@
   "3102530": {
    "fantasy_team": "CCCP  Баскетбол",
    "id": "3102530",
-   "last15": 28.8,
+   "last15": 29.5,
    "mpg": 20.3,
    "name": "Jusuf Nurkic",
    "nba_team": "UTA",
@@ -1051,10 +1051,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 28.8,
+   "season_avg": 29.5,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 28.8
+   "value": 29.5
   },
   "3102531": {
    "fantasy_team": null,
@@ -1729,7 +1729,7 @@
   "3907498": {
    "fantasy_team": null,
    "id": "3907498",
-   "last15": 19.7,
+   "last15": 19.3,
    "mpg": 24.0,
    "name": "Matisse Thybulle",
    "nba_team": "LAL",
@@ -1737,10 +1737,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 23.1,
+   "season_avg": 23.0,
    "slot": "",
    "status": "ACTIVE",
-   "value": 20.9
+   "value": 20.6
   },
   "3907823": {
    "fantasy_team": null,
@@ -1829,7 +1829,7 @@
    "fantasy_team": "Tiki Taka Laranja",
    "id": "3913176",
    "last15": 32.8,
-   "mpg": 30.4,
+   "mpg": 30.6,
    "name": "Brandon Ingram",
    "nba_team": "LAC",
    "positions": [
@@ -2209,8 +2209,8 @@
   "4065778": {
    "fantasy_team": null,
    "id": "4065778",
-   "last15": 14.6,
-   "mpg": 24.2,
+   "last15": 14.4,
+   "mpg": 24.3,
    "name": "Max Strus",
    "nba_team": "LAC",
    "positions": [
@@ -2220,7 +2220,7 @@
    "season_avg": 18.4,
    "slot": "",
    "status": "ACTIVE",
-   "value": 15.9
+   "value": 15.8
   },
   "4065804": {
    "fantasy_team": "Lucky",
@@ -2358,7 +2358,7 @@
   "4066336": {
    "fantasy_team": "Fernando  Diniz",
    "id": "4066336",
-   "last15": 28.0,
+   "last15": 29.0,
    "mpg": 30.7,
    "name": "Lauri Markkanen",
    "nba_team": "UTA",
@@ -2367,10 +2367,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 30.1,
+   "season_avg": 30.2,
    "slot": "SF",
    "status": "ACTIVE",
-   "value": 28.7
+   "value": 29.4
   },
   "4066354": {
    "fantasy_team": "Coringas do Gansola",
@@ -3319,7 +3319,7 @@
   "4396907": {
    "fantasy_team": "Lakers x Bortolan 23",
    "id": "4396907",
-   "last15": 28.4,
+   "last15": 28.7,
    "mpg": 32.1,
    "name": "Darius Garland",
    "nba_team": "LAC",
@@ -3327,10 +3327,10 @@
     "PG"
    ],
    "return_date": null,
-   "season_avg": 31.6,
+   "season_avg": 31.7,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 29.5
+   "value": 29.8
   },
   "4396909": {
    "fantasy_team": "Tiki Taka Laranja",
@@ -4445,8 +4445,8 @@
   "4433192": {
    "fantasy_team": "Lakers x Bortolan 23",
    "id": "4433192",
-   "last15": 24.2,
-   "mpg": 23.3,
+   "last15": 25.0,
+   "mpg": 23.4,
    "name": "Tari Eason",
    "nba_team": "HOU",
    "positions": [
@@ -4454,10 +4454,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 23.9,
+   "season_avg": 24.1,
    "slot": "BE",
    "status": "ACTIVE",
-   "value": 24.1
+   "value": 24.7
   },
   "4433218": {
    "fantasy_team": null,
@@ -5491,8 +5491,8 @@
   "4711272": {
    "fantasy_team": "Lebron GOAT",
    "id": "4711272",
-   "last15": 23.3,
-   "mpg": 19.4,
+   "last15": 24.3,
+   "mpg": 19.5,
    "name": "Reed Sheppard",
    "nba_team": "HOU",
    "positions": [
@@ -5500,10 +5500,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 20.9,
+   "season_avg": 21.1,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 22.5
+   "value": 23.2
   },
   "4711294": {
    "fantasy_team": "Fernando  Diniz",
@@ -5740,18 +5740,18 @@
   "4871144": {
    "fantasy_team": "Tiki Taka Laranja",
    "id": "4871144",
-   "last15": 48.0,
-   "mpg": 33.1,
+   "last15": 48.7,
+   "mpg": 33.2,
    "name": "Alperen Sengun",
    "nba_team": "HOU",
    "positions": [
     "C"
    ],
    "return_date": null,
-   "season_avg": 48.0,
+   "season_avg": 48.2,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 48.0
+   "value": 48.5
   },
   "4871145": {
    "fantasy_team": "Lebron GOAT",
@@ -6332,18 +6332,18 @@
   "5075626": {
    "fantasy_team": null,
    "id": "5075626",
-   "last15": 10.5,
-   "mpg": 8.2,
+   "last15": 10.8,
+   "mpg": 8.3,
    "name": "Baba Miller",
    "nba_team": "LAC",
    "positions": [
     "PF"
    ],
    "return_date": null,
-   "season_avg": 8.9,
+   "season_avg": 9.0,
    "slot": "",
    "status": "ACTIVE",
-   "value": 10.0
+   "value": 10.1
   },
   "5081727": {
    "fantasy_team": null,

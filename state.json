@@ -730,7 +730,7 @@
   "2991230": {
    "fantasy_team": "Coringas do Gansola",
    "id": "2991230",
-   "last15": 31.0,
+   "last15": 30.6,
    "mpg": 29.6,
    "name": "Fred VanVleet",
    "nba_team": "HOU",
@@ -742,7 +742,7 @@
    "season_avg": 31.9,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 31.3
+   "value": 31.0
   },
   "2991235": {
    "fantasy_team": null,
@@ -1550,8 +1550,8 @@
   "3202": {
    "fantasy_team": "Contagem Hunters",
    "id": "3202",
-   "last15": 34.7,
-   "mpg": 33.1,
+   "last15": 35.5,
+   "mpg": 33.2,
    "name": "Kevin Durant",
    "nba_team": "HOU",
    "positions": [
@@ -1559,10 +1559,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 35.4,
+   "season_avg": 35.6,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 34.9
+   "value": 35.5
   },
   "3213": {
    "fantasy_team": null,
@@ -1828,8 +1828,8 @@
   "3913176": {
    "fantasy_team": "Tiki Taka Laranja",
    "id": "3913176",
-   "last15": 34.0,
-   "mpg": 31.1,
+   "last15": 34.2,
+   "mpg": 31.3,
    "name": "Brandon Ingram",
    "nba_team": "LAC",
    "positions": [
@@ -1837,10 +1837,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 32.3,
+   "season_avg": 32.4,
    "slot": "PF",
    "status": "ACTIVE",
-   "value": 33.4
+   "value": 33.6
   },
   "3914044": {
    "fantasy_team": null,
@@ -1944,8 +1944,8 @@
   "3936099": {
    "fantasy_team": "Bull Market",
    "id": "3936099",
-   "last15": 26.4,
-   "mpg": 27.9,
+   "last15": 26.3,
+   "mpg": 28.0,
    "name": "Derrick Jones Jr.",
    "nba_team": "LAC",
    "positions": [
@@ -1953,10 +1953,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 24.3,
+   "season_avg": 24.2,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 25.7
+   "value": 25.6
   },
   "3936299": {
    "fantasy_team": "Coringas do Gansola",
@@ -1987,7 +1987,7 @@
    "return_date": null,
    "season_avg": 59.3,
    "slot": "BE",
-   "status": "OUT",
+   "status": "DAY_TO_DAY",
    "value": 59.1
   },
   "3948153": {
@@ -2454,7 +2454,7 @@
    "return_date": null,
    "season_avg": 24.2,
    "slot": "UT",
-   "status": "OUT",
+   "status": "DAY_TO_DAY",
    "value": 29.9
   },
   "4066457": {
@@ -2478,7 +2478,7 @@
    "fantasy_team": "Lakers x Bortolan 23",
    "id": "4066648",
    "last15": 30.5,
-   "mpg": 30.0,
+   "mpg": 30.1,
    "name": "Rui Hachimura",
    "nba_team": "LAC",
    "positions": [
@@ -4130,7 +4130,7 @@
    "fantasy_team": "BL0CK BY ZION",
    "id": "4432639",
    "last15": 29.8,
-   "mpg": 32.3,
+   "mpg": 32.4,
    "name": "Jabari Smith Jr.",
    "nba_team": "HOU",
    "positions": [
@@ -5258,7 +5258,7 @@
   "4684740": {
    "fantasy_team": "King Coopa",
    "id": "4684740",
-   "last15": 31.8,
+   "last15": 32.0,
    "mpg": 32.4,
    "name": "Amen Thompson",
    "nba_team": "HOU",
@@ -5267,10 +5267,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 33.2,
+   "season_avg": 33.3,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 32.3
+   "value": 32.4
   },
   "4684742": {
    "fantasy_team": "BL0CK BY ZION",
@@ -5740,7 +5740,7 @@
   "4871144": {
    "fantasy_team": "Tiki Taka Laranja",
    "id": "4871144",
-   "last15": 49.3,
+   "last15": 49.7,
    "mpg": 33.3,
    "name": "Alperen Sengun",
    "nba_team": "HOU",
@@ -5748,10 +5748,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 48.4,
+   "season_avg": 48.5,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 49.0
+   "value": 49.3
   },
   "4871145": {
    "fantasy_team": "Lebron GOAT",
@@ -6333,7 +6333,7 @@
    "fantasy_team": null,
    "id": "5075626",
    "last15": 14.0,
-   "mpg": 8.5,
+   "mpg": 8.6,
    "name": "Baba Miller",
    "nba_team": "LAC",
    "positions": [
@@ -7632,7 +7632,7 @@
    "return_date": null,
    "season_avg": 21.2,
    "slot": "UT",
-   "status": "OUT",
+   "status": "DAY_TO_DAY",
    "value": 18.9
   },
   "6606": {

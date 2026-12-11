@@ -314,7 +314,7 @@
   "4396909:20261105"
  ],
  "hot_status": "ok: 264 FAs, 3565 games",
- "last_activity_ms": 1796988820816,
+ "last_activity_ms": 1797006481780,
  "last_digest": 1797004337.8274179,
  "last_error_alert": 1794388335.8497355,
  "last_hot_check": 1797006136.4175947,
@@ -2227,7 +2227,7 @@
    "value": 17.1
   },
   "4065804": {
-   "fantasy_team": "Lucky",
+   "fantasy_team": null,
    "id": "4065804",
    "last15": 14.5,
    "mpg": 20.5,
@@ -2239,7 +2239,7 @@
    ],
    "return_date": null,
    "season_avg": 16.8,
-   "slot": "BE",
+   "slot": "",
    "status": "ACTIVE",
    "value": 15.3
   },
@@ -6642,22 +6642,6 @@
    "slot": "",
    "status": "ACTIVE",
    "value": 2.4
-  },
-  "5105837": {
-   "fantasy_team": null,
-   "id": "5105837",
-   "last15": 2.7,
-   "mpg": 3.6,
-   "name": "Bruce Thornton",
-   "nba_team": "HOU",
-   "positions": [
-    "PG"
-   ],
-   "return_date": null,
-   "season_avg": 2.1,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 2.5
   },
   "5105839": {
    "fantasy_team": "Bull Market",

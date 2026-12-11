@@ -314,7 +314,7 @@
   "5105854:20261105"
  ],
  "hot_status": "ok: 264 FAs, 3598 games",
- "last_activity_ms": 1796959365089,
+ "last_activity_ms": 1796983581847,
  "last_digest": 1796982146.3842502,
  "last_error_alert": 1794388335.8497355,
  "last_hot_check": 1796983098.9661689,
@@ -2044,7 +2044,7 @@
    "value": 51.5
   },
   "3978": {
-   "fantasy_team": null,
+   "fantasy_team": "Tropa do Nikola",
    "id": "3978",
    "last15": 19.4,
    "mpg": 21.9,
@@ -2056,7 +2056,7 @@
    ],
    "return_date": null,
    "season_avg": 16.1,
-   "slot": "",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 18.3
   },
@@ -3951,7 +3951,7 @@
    "value": 14.6
   },
   "4432165": {
-   "fantasy_team": "Tropa do Nikola",
+   "fantasy_team": null,
    "id": "4432165",
    "last15": 24.6,
    "mpg": 28.1,
@@ -3963,7 +3963,7 @@
    ],
    "return_date": null,
    "season_avg": 22.4,
-   "slot": "BE",
+   "slot": "",
    "status": "ACTIVE",
    "value": 23.8
   },
@@ -8186,6 +8186,7 @@
   "hot:4997536:20261211",
   "trade:4397688:BKN",
   "trade:4278104:NOP",
-  "trade:4277956:BKN"
+  "trade:4277956:BKN",
+  "drop:4432165:1796983581847"
  ]
 }

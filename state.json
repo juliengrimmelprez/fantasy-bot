@@ -3625,7 +3625,7 @@
    "fantasy_team": null,
    "id": "4397475",
    "last15": 14.7,
-   "mpg": 15.0,
+   "mpg": 15.1,
    "name": "AJ Green",
    "nba_team": "MIL",
    "positions": [
@@ -4234,7 +4234,7 @@
   "4432810": {
    "fantasy_team": null,
    "id": "4432810",
-   "last15": 16.8,
+   "last15": 17.0,
    "mpg": 18.6,
    "name": "Isaiah Stewart",
    "nba_team": "MEM",
@@ -4243,10 +4243,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 19.2,
+   "season_avg": 19.3,
    "slot": "",
    "status": "ACTIVE",
-   "value": 17.7
+   "value": 17.8
   },
   "4432811": {
    "fantasy_team": null,
@@ -4344,7 +4344,7 @@
    "return_date": null,
    "season_avg": 21.8,
    "slot": "BE",
-   "status": "DAY_TO_DAY",
+   "status": "OUT",
    "value": 23.9
   },
   "4432848": {
@@ -4401,7 +4401,7 @@
   "4433083": {
    "fantasy_team": "Coringas do Gansola",
    "id": "4433083",
-   "last15": 34.6,
+   "last15": 35.0,
    "mpg": 24.5,
    "name": "Cam Spencer",
    "nba_team": "MEM",
@@ -4410,10 +4410,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 30.9,
+   "season_avg": 31.0,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 33.3
+   "value": 33.6
   },
   "4433134": {
    "fantasy_team": "Lebron GOAT",
@@ -5017,7 +5017,7 @@
   "4600663": {
    "fantasy_team": "King Coopa",
    "id": "4600663",
-   "last15": 16.4,
+   "last15": 16.6,
    "mpg": 19.9,
    "name": "Zach Edey",
    "nba_team": "MEM",
@@ -5025,10 +5025,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 20.5,
+   "season_avg": 20.6,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 17.8
+   "value": 18.0
   },
   "4601023": {
    "fantasy_team": null,
@@ -5381,7 +5381,7 @@
   "4684806": {
    "fantasy_team": null,
    "id": "4684806",
-   "last15": 16.4,
+   "last15": 16.3,
    "mpg": 18.0,
    "name": "Taylor Hendricks",
    "nba_team": "MEM",
@@ -5389,10 +5389,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 15.7,
+   "season_avg": 15.6,
    "slot": "",
    "status": "ACTIVE",
-   "value": 16.2
+   "value": 16.1
   },
   "4698719": {
    "fantasy_team": null,
@@ -6063,18 +6063,18 @@
   "4997526": {
    "fantasy_team": "BL0CK BY ZION",
    "id": "4997526",
-   "last15": 25.0,
-   "mpg": 16.0,
+   "last15": 24.8,
+   "mpg": 16.1,
    "name": "Ousmane Dieng",
    "nba_team": "MIL",
    "positions": [
     "SF"
    ],
    "return_date": null,
-   "season_avg": 13.9,
+   "season_avg": 13.8,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 21.1
+   "value": 21.0
   },
   "4997528": {
    "fantasy_team": null,
@@ -7089,7 +7089,7 @@
    "fantasy_team": null,
    "id": "5164559",
    "last15": 6.1,
-   "mpg": 18.2,
+   "mpg": 18.3,
    "name": "Nate Ament",
    "nba_team": "MIL",
    "positions": [

@@ -6043,23 +6043,6 @@
    "status": "OUT",
    "value": 24.8
   },
-  "4917149": {
-   "fantasy_team": null,
-   "id": "4917149",
-   "last15": 0,
-   "mpg": 9.4,
-   "name": "Alex Karaban",
-   "nba_team": "SAC",
-   "positions": [
-    "SF",
-    "PF"
-   ],
-   "return_date": null,
-   "season_avg": 1.6,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 1.6
-  },
   "4997526": {
    "fantasy_team": null,
    "id": "4997526",
@@ -6642,6 +6625,22 @@
    "slot": "",
    "status": "ACTIVE",
    "value": 2.4
+  },
+  "5105837": {
+   "fantasy_team": null,
+   "id": "5105837",
+   "last15": 2.7,
+   "mpg": 3.6,
+   "name": "Bruce Thornton",
+   "nba_team": "HOU",
+   "positions": [
+    "PG"
+   ],
+   "return_date": null,
+   "season_avg": 2.1,
+   "slot": "",
+   "status": "ACTIVE",
+   "value": 2.5
   },
   "5105839": {
    "fantasy_team": "Bull Market",

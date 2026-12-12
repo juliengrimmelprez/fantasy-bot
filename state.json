@@ -314,7 +314,7 @@
   "5081727:20261126"
  ],
  "hot_status": "ok: 264 FAs, 3574 games",
- "last_activity_ms": 1797025542166,
+ "last_activity_ms": 1797062526707,
  "last_digest": 1797059299.8751633,
  "last_error_alert": 1794388335.8497355,
  "last_hot_check": 1797061821.6674414,
@@ -2741,7 +2741,7 @@
    "value": 6.5
   },
   "4277956": {
-   "fantasy_team": null,
+   "fantasy_team": "Tropa do Nikola",
    "id": "4277956",
    "last15": 19.3,
    "mpg": 22.1,
@@ -2753,7 +2753,7 @@
    ],
    "return_date": null,
    "season_avg": 21.6,
-   "slot": "",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 20.1
   },
@@ -7491,7 +7491,7 @@
    "value": 38.8
   },
   "6440": {
-   "fantasy_team": "Tropa do Nikola",
+   "fantasy_team": null,
    "id": "6440",
    "last15": 0,
    "mpg": 30.5,
@@ -7503,7 +7503,7 @@
    ],
    "return_date": null,
    "season_avg": 0,
-   "slot": "UT",
+   "slot": "",
    "status": "OUT",
    "value": 30.1
   },
@@ -8174,6 +8174,7 @@
   "drop:4432165:1796983581847",
   "drop:4433137:1796988037956",
   "diag:53",
-  "drop:4278580:1797025521790"
+  "drop:4278580:1797025521790",
+  "drop:6440:1797062526707"
  ]
 }

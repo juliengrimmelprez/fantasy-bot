@@ -315,7 +315,7 @@
   "4397020:20261202"
  ],
  "hot_status": "ok: 264 FAs, 3572 games",
- "last_activity_ms": 1797085527926,
+ "last_activity_ms": 1797089879504,
  "last_digest": 1797088821.5626397,
  "last_error_alert": 1794388335.8497355,
  "last_hot_check": 1797089653.9141855,
@@ -380,7 +380,7 @@
   ]
  },
  "matchup_periods_day": "2026-12-12",
- "plan_status": "ok: day 54, matchup 8 [49]..[55], adds left 10, opp Lebron GOAT",
+ "plan_status": "ok: day 54, matchup 8 [49]..[55], adds left 9, opp Lebron GOAT",
  "players": {
   "1966": {
    "fantasy_team": "Lucky",
@@ -5014,7 +5014,7 @@
    "value": 5.6
   },
   "4600663": {
-   "fantasy_team": null,
+   "fantasy_team": "King Coopa",
    "id": "4600663",
    "last15": 13.8,
    "mpg": 20.0,
@@ -5025,7 +5025,7 @@
    ],
    "return_date": null,
    "season_avg": 20.2,
-   "slot": "",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 16.0
   },
@@ -5378,7 +5378,7 @@
    "value": 11.5
   },
   "4684806": {
-   "fantasy_team": "King Coopa",
+   "fantasy_team": null,
    "id": "4684806",
    "last15": 18.5,
    "mpg": 18.1,
@@ -5389,7 +5389,7 @@
    ],
    "return_date": null,
    "season_avg": 16.2,
-   "slot": "UT",
+   "slot": "",
    "status": "ACTIVE",
    "value": 17.7
   },

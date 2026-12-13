@@ -323,7 +323,7 @@
   "4683678:20261213"
  ],
  "hot_status": "ok: 264 FAs, 3622 games",
- "last_activity_ms": 1797157120076,
+ "last_activity_ms": 1797160218484,
  "last_digest": 1797159138.9140031,
  "last_error_alert": 1794388335.8497355,
  "last_hot_check": 1797159737.8350194,
@@ -6295,22 +6295,6 @@
    "status": "DAY_TO_DAY",
    "value": 10.1
   },
-  "5060631": {
-   "fantasy_team": null,
-   "id": "5060631",
-   "last15": 7.3,
-   "mpg": 7.4,
-   "name": "Adou Thiero",
-   "nba_team": "LAL",
-   "positions": [
-    "SF"
-   ],
-   "return_date": null,
-   "season_avg": 7.0,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 7.2
-  },
   "5060701": {
    "fantasy_team": null,
    "id": "5060701",
@@ -6425,7 +6409,7 @@
    "value": 12.1
   },
   "5081727": {
-   "fantasy_team": "Lucky",
+   "fantasy_team": null,
    "id": "5081727",
    "last15": 19.0,
    "mpg": 25.7,
@@ -6436,7 +6420,7 @@
    ],
    "return_date": null,
    "season_avg": 18.6,
-   "slot": "BE",
+   "slot": "",
    "status": "ACTIVE",
    "value": 18.8
   },

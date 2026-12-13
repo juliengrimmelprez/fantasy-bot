@@ -6453,7 +6453,7 @@
    "return_date": null,
    "season_avg": 23.9,
    "slot": "PF",
-   "status": "DAY_TO_DAY",
+   "status": "OUT",
    "value": 27.4
   },
   "5095151": {
@@ -8199,6 +8199,7 @@
   "drop:4683678:1797157120076",
   "diag:55",
   "planday:55",
-  "inj:4566434:DAY_TO_DAY"
+  "inj:4566434:DAY_TO_DAY",
+  "lineup:55"
  ]
 }

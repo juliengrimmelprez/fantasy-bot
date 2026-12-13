@@ -386,7 +386,7 @@
    "fantasy_team": "Lucky",
    "id": "1966",
    "last15": 32.8,
-   "mpg": 31.4,
+   "mpg": 31.5,
    "name": "LeBron James",
    "nba_team": "PHL",
    "positions": [
@@ -1276,7 +1276,7 @@
    "fantasy_team": "Fernando  Diniz",
    "id": "3135045",
    "last15": 21.7,
-   "mpg": 27.0,
+   "mpg": 27.1,
    "name": "Grayson Allen",
    "nba_team": "CHA",
    "positions": [
@@ -2263,7 +2263,7 @@
   "4066218": {
    "fantasy_team": null,
    "id": "4066218",
-   "last15": 13.0,
+   "last15": 13.5,
    "mpg": 19.9,
    "name": "Grant Williams",
    "nba_team": "CHA",
@@ -2271,10 +2271,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 13.2,
+   "season_avg": 13.5,
    "slot": "",
    "status": "ACTIVE",
-   "value": 13.1
+   "value": 13.5
   },
   "4066259": {
    "fantasy_team": "Lucky",
@@ -4718,7 +4718,7 @@
   "4576060": {
    "fantasy_team": null,
    "id": "4576060",
-   "last15": 14.5,
+   "last15": 14.3,
    "mpg": 17.0,
    "name": "Ryan Kalkbrenner",
    "nba_team": "CHA",
@@ -4729,7 +4729,7 @@
    "season_avg": 15.9,
    "slot": "",
    "status": "ACTIVE",
-   "value": 15.0
+   "value": 14.9
   },
   "4576086": {
    "fantasy_team": null,
@@ -5496,8 +5496,8 @@
   "4702382": {
    "fantasy_team": "CCCP  Баскетбол",
    "id": "4702382",
-   "last15": 24.7,
-   "mpg": 28.4,
+   "last15": 24.5,
+   "mpg": 28.5,
    "name": "Tristan da Silva",
    "nba_team": "ORL",
    "positions": [
@@ -5505,10 +5505,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 23.7,
+   "season_avg": 23.6,
    "slot": "SF",
    "status": "ACTIVE",
-   "value": 24.3
+   "value": 24.2
   },
   "4702384": {
    "fantasy_team": null,
@@ -5613,8 +5613,8 @@
   "4712849": {
    "fantasy_team": "Contagem Hunters",
    "id": "4712849",
-   "last15": 19.8,
-   "mpg": 29.9,
+   "last15": 19.6,
+   "mpg": 30.0,
    "name": "Anthony Black",
    "nba_team": "ORL",
    "positions": [
@@ -5625,7 +5625,7 @@
    "season_avg": 29.8,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 23.3
+   "value": 23.2
   },
   "4712863": {
    "fantasy_team": null,
@@ -6290,7 +6290,7 @@
   "5060701": {
    "fantasy_team": null,
    "id": "5060701",
-   "last15": 13.3,
+   "last15": 13.7,
    "mpg": 15.4,
    "name": "Christian Anderson",
    "nba_team": "CHA",
@@ -6298,10 +6298,10 @@
     "PG"
    ],
    "return_date": null,
-   "season_avg": 13.3,
+   "season_avg": 13.4,
    "slot": "",
    "status": "ACTIVE",
-   "value": 13.3
+   "value": 13.6
   },
   "5061568": {
    "fantasy_team": null,
@@ -6517,7 +6517,7 @@
    "fantasy_team": "Lucky",
    "id": "5104155",
    "last15": 12.5,
-   "mpg": 23.9,
+   "mpg": 24.0,
    "name": "Bilal Coulibaly",
    "nba_team": "WAS",
    "positions": [
@@ -6614,7 +6614,7 @@
   "5105637": {
    "fantasy_team": null,
    "id": "5105637",
-   "last15": 15.9,
+   "last15": 16.4,
    "mpg": 14.1,
    "name": "Adem Bona",
    "nba_team": "PHL",
@@ -6622,10 +6622,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 12.9,
+   "season_avg": 13.1,
    "slot": "",
    "status": "ACTIVE",
-   "value": 14.8
+   "value": 15.3
   },
   "5105809": {
    "fantasy_team": null,
@@ -6876,8 +6876,8 @@
   "5124612": {
    "fantasy_team": "Caxias French Fries",
    "id": "5124612",
-   "last15": 30.3,
-   "mpg": 32.9,
+   "last15": 30.6,
+   "mpg": 33.0,
    "name": "VJ Edgecombe",
    "nba_team": "PHL",
    "positions": [
@@ -6887,7 +6887,7 @@
    "season_avg": 33.6,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 31.4
+   "value": 31.6
   },
   "5142620": {
    "fantasy_team": "Lakers x Bortolan 23",
@@ -7104,7 +7104,7 @@
   "5174563": {
    "fantasy_team": "Caxias French Fries",
    "id": "5174563",
-   "last15": 36.7,
+   "last15": 37.0,
    "mpg": 33.1,
    "name": "Kyshawn George",
    "nba_team": "WAS",
@@ -7113,10 +7113,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 35.1,
+   "season_avg": 35.2,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 36.1
+   "value": 36.4
   },
   "5174983": {
    "fantasy_team": "Lakers x Bortolan 23",
@@ -7593,7 +7593,7 @@
   "6478": {
    "fantasy_team": null,
    "id": "6478",
-   "last15": 7.5,
+   "last15": 7.7,
    "mpg": 12.2,
    "name": "Nikola Vucevic",
    "nba_team": "ORL",
@@ -7601,10 +7601,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 9.6,
+   "season_avg": 9.7,
    "slot": "",
    "status": "ACTIVE",
-   "value": 8.2
+   "value": 8.4
   },
   "6578": {
    "fantasy_team": null,

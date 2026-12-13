@@ -1153,7 +1153,7 @@
   "3133603": {
    "fantasy_team": "Coringas do Gansola",
    "id": "3133603",
-   "last15": 29.0,
+   "last15": 29.7,
    "mpg": 25.4,
    "name": "Kelly Oubre Jr.",
    "nba_team": "IND",
@@ -1162,10 +1162,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 24.2,
+   "season_avg": 24.4,
    "slot": "SF",
    "status": "ACTIVE",
-   "value": 27.3
+   "value": 27.8
   },
   "3133626": {
    "fantasy_team": "BL0CK BY ZION",
@@ -1245,7 +1245,7 @@
    "return_date": null,
    "season_avg": 23.3,
    "slot": "",
-   "status": "OUT",
+   "status": "DAY_TO_DAY",
    "value": 23.6
   },
   "3134908": {
@@ -1480,7 +1480,7 @@
   "3149673": {
    "fantasy_team": "Coringas do Gansola",
    "id": "3149673",
-   "last15": 37.8,
+   "last15": 37.5,
    "mpg": 31.0,
    "name": "Pascal Siakam",
    "nba_team": "IND",
@@ -1488,10 +1488,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 36.5,
+   "season_avg": 36.4,
    "slot": "PF",
    "status": "ACTIVE",
-   "value": 37.4
+   "value": 37.1
   },
   "3150844": {
    "fantasy_team": null,
@@ -1562,7 +1562,7 @@
   "3157465": {
    "fantasy_team": "Lucky",
    "id": "3157465",
-   "last15": 17.8,
+   "last15": 17.4,
    "mpg": 29.2,
    "name": "Duncan Robinson",
    "nba_team": "DET",
@@ -1571,10 +1571,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 26.2,
+   "season_avg": 26.1,
    "slot": "SF",
    "status": "ACTIVE",
-   "value": 20.8
+   "value": 20.5
   },
   "3195": {
    "fantasy_team": null,
@@ -1809,7 +1809,7 @@
    "fantasy_team": "Polga Silva",
    "id": "3908845",
    "last15": 24.7,
-   "mpg": 25.3,
+   "mpg": 25.4,
    "name": "John Collins",
    "nba_team": "DET",
    "positions": [
@@ -2107,7 +2107,7 @@
    "fantasy_team": "Caxias French Fries",
    "id": "4017837",
    "last15": 28.5,
-   "mpg": 25.0,
+   "mpg": 25.1,
    "name": "Ivica Zubac",
    "nba_team": "IND",
    "positions": [
@@ -3264,7 +3264,7 @@
   "4395712": {
    "fantasy_team": "Lakers x Bortolan 23",
    "id": "4395712",
-   "last15": 21.3,
+   "last15": 21.7,
    "mpg": 31.8,
    "name": "Andrew Nembhard",
    "nba_team": "IND",
@@ -3273,10 +3273,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 28.0,
+   "season_avg": 28.1,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 23.7
+   "value": 23.9
   },
   "4395723": {
    "fantasy_team": "Polga Silva",
@@ -3348,8 +3348,8 @@
   "4396909": {
    "fantasy_team": "Tiki Taka Laranja",
    "id": "4396909",
-   "last15": 27.0,
-   "mpg": 28.0,
+   "last15": 27.5,
+   "mpg": 28.1,
    "name": "Aaron Nesmith",
    "nba_team": "IND",
    "positions": [
@@ -3357,10 +3357,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 20.4,
+   "season_avg": 20.6,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 24.7
+   "value": 25.1
   },
   "4396971": {
    "fantasy_team": "Polga Silva",
@@ -3649,18 +3649,18 @@
   "4397882": {
    "fantasy_team": null,
    "id": "4397882",
-   "last15": 14.8,
-   "mpg": 6.9,
+   "last15": 15.4,
+   "mpg": 7.0,
    "name": "Tolu Smith",
    "nba_team": "DET",
    "positions": [
     "PF"
    ],
    "return_date": null,
-   "season_avg": 7.4,
+   "season_avg": 7.6,
    "slot": "",
    "status": "ACTIVE",
-   "value": 12.2
+   "value": 12.7
   },
   "4397886": {
    "fantasy_team": "Tiki Taka Laranja",
@@ -3681,7 +3681,7 @@
   "4398207": {
    "fantasy_team": null,
    "id": "4398207",
-   "last15": 8.2,
+   "last15": 8.4,
    "mpg": 13.4,
    "name": "Jalen Slawson",
    "nba_team": "IND",
@@ -3692,7 +3692,7 @@
    "season_avg": 14.9,
    "slot": "",
    "status": "ACTIVE",
-   "value": 10.5
+   "value": 10.7
   },
   "4398390": {
    "fantasy_team": null,
@@ -6786,18 +6786,18 @@
   "5107199": {
    "fantasy_team": "Lakers x Bortolan 23",
    "id": "5107199",
-   "last15": 23.2,
-   "mpg": 30.7,
+   "last15": 23.0,
+   "mpg": 30.8,
    "name": "Daniss Jenkins",
    "nba_team": "DET",
    "positions": [
     "PG"
    ],
    "return_date": null,
-   "season_avg": 27.1,
+   "season_avg": 27.0,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 24.5
+   "value": 24.4
   },
   "5107897": {
    "fantasy_team": null,

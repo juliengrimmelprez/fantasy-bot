@@ -323,7 +323,7 @@
   "5107199:20261025"
  ],
  "hot_status": "ok: 264 FAs, 3643 games",
- "last_activity_ms": 1797173190511,
+ "last_activity_ms": 1797190020188,
  "last_digest": 1797188654.3128452,
  "last_error_alert": 1794388335.8497355,
  "last_hot_check": 1797189495.98352,
@@ -476,7 +476,7 @@
    "value": 8.8
   },
   "2530530": {
-   "fantasy_team": null,
+   "fantasy_team": "CCCP  Баскетбол",
    "id": "2530530",
    "last15": 23.2,
    "mpg": 14.4,
@@ -487,7 +487,7 @@
    ],
    "return_date": null,
    "season_avg": 20.9,
-   "slot": "",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 22.4
   },
@@ -3905,7 +3905,7 @@
    ],
    "return_date": null,
    "season_avg": 30.6,
-   "slot": "UT",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 24.9
   },
@@ -7177,7 +7177,7 @@
    "value": 40.1
   },
   "5203685": {
-   "fantasy_team": "CCCP  Баскетбол",
+   "fantasy_team": null,
    "id": "5203685",
    "last15": 18.7,
    "mpg": 19.4,
@@ -7188,7 +7188,7 @@
    ],
    "return_date": null,
    "season_avg": 18.5,
-   "slot": "BE",
+   "slot": "",
    "status": "ACTIVE",
    "value": 18.6
   },

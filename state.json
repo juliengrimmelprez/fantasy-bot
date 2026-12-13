@@ -1379,6 +1379,22 @@
    "status": "ACTIVE",
    "value": 0.0
   },
+  "3136777": {
+   "fantasy_team": null,
+   "id": "3136777",
+   "last15": 0.7,
+   "mpg": 3.5,
+   "name": "Jae'Sean Tate",
+   "nba_team": "HOU",
+   "positions": [
+    "SF"
+   ],
+   "return_date": null,
+   "season_avg": 1.9,
+   "slot": "",
+   "status": "ACTIVE",
+   "value": 1.1
+  },
   "3137259": {
    "fantasy_team": null,
    "id": "3137259",
@@ -2119,22 +2135,6 @@
    "status": "ACTIVE",
    "value": 26.0
   },
-  "4017850": {
-   "fantasy_team": null,
-   "id": "4017850",
-   "last15": 0,
-   "mpg": null,
-   "name": "Wang Zhelin",
-   "nba_team": "MEM",
-   "positions": [
-    "C"
-   ],
-   "return_date": null,
-   "season_avg": 0,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 0.0
-  },
   "4065648": {
    "fantasy_team": "Caxias French Fries",
    "id": "4065648",
@@ -2151,6 +2151,22 @@
    "slot": "SF",
    "status": "ACTIVE",
    "value": 44.7
+  },
+  "4065654": {
+   "fantasy_team": null,
+   "id": "4065654",
+   "last15": 0,
+   "mpg": 11.3,
+   "name": "Jonathan Isaac",
+   "nba_team": "ORL",
+   "positions": [
+    "PF"
+   ],
+   "return_date": null,
+   "season_avg": 0,
+   "slot": "",
+   "status": "OUT",
+   "value": 10.9
   },
   "4065670": {
    "fantasy_team": null,
@@ -2551,22 +2567,6 @@
    "slot": "",
    "status": "ACTIVE",
    "value": 22.4
-  },
-  "4066993": {
-   "fantasy_team": null,
-   "id": "4066993",
-   "last15": 13.0,
-   "mpg": 9.3,
-   "name": "Dru Smith",
-   "nba_team": "MIA",
-   "positions": [
-    "PG"
-   ],
-   "return_date": null,
-   "season_avg": 7.7,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 11.1
   },
   "4222252": {
    "fantasy_team": "Fernando  Diniz",

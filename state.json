@@ -4736,7 +4736,7 @@
    "return_date": null,
    "season_avg": 44.7,
    "slot": "UT",
-   "status": "OUT",
+   "status": "DAY_TO_DAY",
    "value": 43.6
   },
   "4576060": {
@@ -5448,7 +5448,7 @@
    "return_date": null,
    "season_avg": 38.2,
    "slot": "BE",
-   "status": "OUT",
+   "status": "DAY_TO_DAY",
    "value": 34.6
   },
   "4701232": {
@@ -8198,6 +8198,7 @@
   "drop:4397140:1797155505685",
   "drop:4683678:1797157120076",
   "diag:55",
-  "planday:55"
+  "planday:55",
+  "inj:4566434:DAY_TO_DAY"
  ]
 }

@@ -322,11 +322,11 @@
   "4712896:20261126",
   "5214640:20261116"
  ],
- "hot_status": "ok: 264 FAs, 3651 games",
+ "hot_status": "ok: 264 FAs, 3664 games",
  "last_activity_ms": 1797192458185,
  "last_digest": 1797192268.1601162,
  "last_error_alert": 1794388335.8497355,
- "last_hot_check": 1797193346.3411136,
+ "last_hot_check": 1797194296.0627708,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -1579,7 +1579,7 @@
   "3195": {
    "fantasy_team": null,
    "id": "3195",
-   "last15": 11.2,
+   "last15": 12.5,
    "mpg": 9.5,
    "name": "Mike Conley",
    "nba_team": "BOS",
@@ -1587,10 +1587,10 @@
     "PG"
    ],
    "return_date": null,
-   "season_avg": 14.5,
+   "season_avg": 15.0,
    "slot": "",
    "status": "ACTIVE",
-   "value": 12.4
+   "value": 13.4
   },
   "3202": {
    "fantasy_team": "Contagem Hunters",
@@ -2122,7 +2122,7 @@
   "4065648": {
    "fantasy_team": "Caxias French Fries",
    "id": "4065648",
-   "last15": 38.2,
+   "last15": 38.5,
    "mpg": 33.8,
    "name": "Jayson Tatum",
    "nba_team": "BOS",
@@ -2131,10 +2131,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 43.9,
+   "season_avg": 44.0,
    "slot": "SF",
    "status": "ACTIVE",
-   "value": 40.2
+   "value": 40.4
   },
   "4065654": {
    "fantasy_team": null,
@@ -3133,7 +3133,7 @@
    "fantasy_team": "Fernando  Diniz",
    "id": "4351852",
    "last15": 15.2,
-   "mpg": 17.4,
+   "mpg": 17.5,
    "name": "Mitchell Robinson",
    "nba_team": "BOS",
    "positions": [
@@ -4944,7 +4944,7 @@
    "fantasy_team": null,
    "id": "4593841",
    "last15": 13.0,
-   "mpg": 17.8,
+   "mpg": 17.9,
    "name": "Baylor Scheierman",
    "nba_team": "BOS",
    "positions": [
@@ -7129,7 +7129,7 @@
   "5175643": {
    "fantasy_team": null,
    "id": "5175643",
-   "last15": 14.7,
+   "last15": 14.8,
    "mpg": 21.3,
    "name": "Egor Demin",
    "nba_team": "BKN",
@@ -7138,10 +7138,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 16.1,
+   "season_avg": 16.2,
    "slot": "",
    "status": "ACTIVE",
-   "value": 15.2
+   "value": 15.3
   },
   "5175647": {
    "fantasy_team": null,

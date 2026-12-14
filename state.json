@@ -677,7 +677,7 @@
    "fantasy_team": null,
    "id": "2990992",
    "last15": 12.5,
-   "mpg": 21.5,
+   "mpg": 21.6,
    "name": "Marcus Smart",
    "nba_team": "HOU",
    "positions": [
@@ -744,7 +744,7 @@
    "fantasy_team": "Coringas do Gansola",
    "id": "2991230",
    "last15": 28.6,
-   "mpg": 29.5,
+   "mpg": 29.6,
    "name": "Fred VanVleet",
    "nba_team": "HOU",
    "positions": [
@@ -1269,7 +1269,7 @@
    "fantasy_team": null,
    "id": "3134916",
    "last15": 7.2,
-   "mpg": 10.1,
+   "mpg": 10.2,
    "name": "Jordan McLaughlin",
    "nba_team": "SAS",
    "positions": [
@@ -1597,7 +1597,7 @@
    "fantasy_team": "Contagem Hunters",
    "id": "3202",
    "last15": 34.8,
-   "mpg": 32.9,
+   "mpg": 33.0,
    "name": "Kevin Durant",
    "nba_team": "HOU",
    "positions": [
@@ -2224,7 +2224,7 @@
    "fantasy_team": null,
    "id": "4065778",
    "last15": 14.2,
-   "mpg": 23.3,
+   "mpg": 23.4,
    "name": "Max Strus",
    "nba_team": "LAC",
    "positions": [
@@ -2837,7 +2837,7 @@
    "fantasy_team": null,
    "id": "4278067",
    "last15": 12.8,
-   "mpg": 20.2,
+   "mpg": 20.3,
    "name": "Nic Claxton",
    "nba_team": "CHI",
    "positions": [
@@ -3167,7 +3167,7 @@
    "fantasy_team": null,
    "id": "4395626",
    "last15": 25.0,
-   "mpg": 20.0,
+   "mpg": 20.1,
    "name": "Tre Jones",
    "nba_team": "CHI",
    "positions": [
@@ -3200,7 +3200,7 @@
    "fantasy_team": "Contagem Hunters",
    "id": "4395630",
    "last15": 33.2,
-   "mpg": 30.1,
+   "mpg": 30.2,
    "name": "Devin Vassell",
    "nba_team": "SAS",
    "positions": [
@@ -3816,7 +3816,7 @@
    "fantasy_team": null,
    "id": "4431687",
    "last15": 11.0,
-   "mpg": 19.1,
+   "mpg": 19.2,
    "name": "Patrick Williams",
    "nba_team": "CHI",
    "positions": [
@@ -4509,7 +4509,7 @@
   "4433192": {
    "fantasy_team": "Lakers x Bortolan 23",
    "id": "4433192",
-   "last15": 25.5,
+   "last15": 26.5,
    "mpg": 23.1,
    "name": "Tari Eason",
    "nba_team": "HOU",
@@ -4518,10 +4518,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 23.7,
+   "season_avg": 23.9,
    "slot": "PF",
    "status": "ACTIVE",
-   "value": 24.9
+   "value": 25.6
   },
   "4433218": {
    "fantasy_team": null,
@@ -5225,7 +5225,7 @@
    "fantasy_team": null,
    "id": "4683750",
    "last15": 17.0,
-   "mpg": 14.6,
+   "mpg": 14.7,
    "name": "Jordan Hawkins",
    "nba_team": "CHI",
    "positions": [
@@ -5339,7 +5339,7 @@
   "4684740": {
    "fantasy_team": "King Coopa",
    "id": "4684740",
-   "last15": 31.0,
+   "last15": 31.3,
    "mpg": 32.1,
    "name": "Amen Thompson",
    "nba_team": "HOU",
@@ -5351,7 +5351,7 @@
    "season_avg": 33.2,
    "slot": "SF",
    "status": "ACTIVE",
-   "value": 31.8
+   "value": 32.0
   },
   "4684742": {
    "fantasy_team": "BL0CK BY ZION",
@@ -5489,18 +5489,18 @@
   "4702352": {
    "fantasy_team": null,
    "id": "4702352",
-   "last15": 9.0,
-   "mpg": 17.7,
+   "last15": 10.0,
+   "mpg": 17.8,
    "name": "Kobe Sanders",
    "nba_team": "LAC",
    "positions": [
     "SG"
    ],
    "return_date": null,
-   "season_avg": 13.2,
+   "season_avg": 13.4,
    "slot": "",
    "status": "ACTIVE",
-   "value": 10.5
+   "value": 11.2
   },
   "4702382": {
    "fantasy_team": "CCCP  Баскетбол",
@@ -6316,7 +6316,7 @@
    "fantasy_team": null,
    "id": "5061568",
    "last15": 14.8,
-   "mpg": 13.1,
+   "mpg": 13.2,
    "name": "Carter Bryant",
    "nba_team": "SAS",
    "positions": [
@@ -7190,7 +7190,7 @@
    "return_date": null,
    "season_avg": 18.5,
    "slot": "",
-   "status": "ACTIVE",
+   "status": "DAY_TO_DAY",
    "value": 18.6
   },
   "5211175": {
@@ -7356,7 +7356,7 @@
   "5242496": {
    "fantasy_team": null,
    "id": "5242496",
-   "last15": 12.7,
+   "last15": 13.0,
    "mpg": 13.3,
    "name": "Noa Essengue",
    "nba_team": "CHI",
@@ -7364,15 +7364,15 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 10.6,
+   "season_avg": 10.7,
    "slot": "",
    "status": "ACTIVE",
-   "value": 11.9
+   "value": 12.2
   },
   "5254165": {
    "fantasy_team": "Lucky",
    "id": "5254165",
-   "last15": 14.2,
+   "last15": 14.5,
    "mpg": 20.2,
    "name": "Keaton Wagler",
    "nba_team": "LAC",
@@ -7381,10 +7381,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 16.5,
+   "season_avg": 16.6,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 15.0
+   "value": 15.2
   },
   "5258459": {
    "fantasy_team": null,

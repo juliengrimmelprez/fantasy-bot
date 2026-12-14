@@ -6478,7 +6478,7 @@
    "return_date": null,
    "season_avg": 23.9,
    "slot": "PF",
-   "status": "DAY_TO_DAY",
+   "status": "OUT",
    "value": 27.4
   },
   "5095151": {
@@ -8251,6 +8251,7 @@
   "week:9",
   "recap:8",
   "race:9",
-  "trades:9"
+  "trades:9",
+  "lineup:56"
  ]
 }

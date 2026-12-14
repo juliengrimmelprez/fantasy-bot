@@ -327,7 +327,7 @@
  "last_activity_ms": 1797192458185,
  "last_digest": 1797207136.4103577,
  "last_error_alert": 1794388335.8497355,
- "last_hot_check": 1797208699.7532237,
+ "last_hot_check": 1797209658.7222333,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -659,7 +659,7 @@
   "2990984": {
    "fantasy_team": "Caxias French Fries",
    "id": "2990984",
-   "last15": 25.3,
+   "last15": 25.8,
    "mpg": 19.8,
    "name": "Buddy Hield",
    "nba_team": "CHI",
@@ -668,15 +668,15 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 21.7,
+   "season_avg": 21.9,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 24.1
+   "value": 24.4
   },
   "2990992": {
    "fantasy_team": null,
    "id": "2990992",
-   "last15": 13.3,
+   "last15": 13.2,
    "mpg": 21.8,
    "name": "Marcus Smart",
    "nba_team": "HOU",
@@ -685,10 +685,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 15.1,
+   "season_avg": 15.0,
    "slot": "",
    "status": "ACTIVE",
-   "value": 13.9
+   "value": 13.8
   },
   "2991043": {
    "fantasy_team": null,
@@ -743,7 +743,7 @@
   "2991230": {
    "fantasy_team": "Coringas do Gansola",
    "id": "2991230",
-   "last15": 28.6,
+   "last15": 29.0,
    "mpg": 29.6,
    "name": "Fred VanVleet",
    "nba_team": "HOU",
@@ -752,10 +752,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 31.6,
+   "season_avg": 31.7,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 29.7
+   "value": 29.9
   },
   "2991235": {
    "fantasy_team": null,
@@ -3551,7 +3551,7 @@
   "4397189": {
    "fantasy_team": "Contagem Hunters",
    "id": "4397189",
-   "last15": 23.5,
+   "last15": 23.7,
    "mpg": 25.2,
    "name": "Jalen Smith",
    "nba_team": "CHI",
@@ -3560,10 +3560,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 30.7,
+   "season_avg": 30.8,
    "slot": "PF",
    "status": "ACTIVE",
-   "value": 26.0
+   "value": 26.2
   },
   "4397227": {
    "fantasy_team": null,
@@ -4509,8 +4509,8 @@
   "4433192": {
    "fantasy_team": "Lakers x Bortolan 23",
    "id": "4433192",
-   "last15": 26.2,
-   "mpg": 23.2,
+   "last15": 25.8,
+   "mpg": 23.3,
    "name": "Tari Eason",
    "nba_team": "HOU",
    "positions": [
@@ -4521,7 +4521,7 @@
    "season_avg": 23.8,
    "slot": "PF",
    "status": "ACTIVE",
-   "value": 25.4
+   "value": 25.1
   },
   "4433218": {
    "fantasy_team": null,
@@ -5339,7 +5339,7 @@
   "4684740": {
    "fantasy_team": "King Coopa",
    "id": "4684740",
-   "last15": 31.8,
+   "last15": 31.7,
    "mpg": 32.2,
    "name": "Amen Thompson",
    "nba_team": "HOU",
@@ -5348,10 +5348,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 33.4,
+   "season_avg": 33.3,
    "slot": "SF",
    "status": "ACTIVE",
-   "value": 32.4
+   "value": 32.3
   },
   "4684742": {
    "fantasy_team": "BL0CK BY ZION",
@@ -5573,7 +5573,7 @@
    "fantasy_team": "Lebron GOAT",
    "id": "4711272",
    "last15": 24.2,
-   "mpg": 19.3,
+   "mpg": 19.4,
    "name": "Reed Sheppard",
    "nba_team": "HOU",
    "positions": [
@@ -5821,7 +5821,7 @@
   "4871144": {
    "fantasy_team": "Tiki Taka Laranja",
    "id": "4871144",
-   "last15": 48.3,
+   "last15": 48.5,
    "mpg": 33.1,
    "name": "Alperen Sengun",
    "nba_team": "HOU",
@@ -5829,16 +5829,16 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 48.2,
+   "season_avg": 48.3,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 48.3
+   "value": 48.4
   },
   "4871145": {
    "fantasy_team": "Lebron GOAT",
    "id": "4871145",
    "last15": 30.8,
-   "mpg": 28.4,
+   "mpg": 28.5,
    "name": "Josh Giddey",
    "nba_team": "CHI",
    "positions": [

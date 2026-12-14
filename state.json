@@ -332,7 +332,7 @@
   "4432847:20261207"
  ],
  "hot_status": "ok: 264 FAs, 3708 games",
- "last_activity_ms": 1797243117655,
+ "last_activity_ms": 1797245995457,
  "last_digest": 1797244097.7519236,
  "last_error_alert": 1794388335.8497355,
  "last_hot_check": 1797245176.36205,
@@ -1892,7 +1892,7 @@
    ],
    "return_date": null,
    "season_avg": 32.9,
-   "slot": "UT",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 36.9
   },
@@ -3383,7 +3383,7 @@
    ],
    "return_date": null,
    "season_avg": 21.4,
-   "slot": "SG",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 26.7
   },
@@ -3698,7 +3698,7 @@
    ],
    "return_date": null,
    "season_avg": 22.3,
-   "slot": "BE",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 25.9
   },
@@ -3782,12 +3782,12 @@
    ],
    "return_date": null,
    "season_avg": 41.8,
-   "slot": "UT",
+   "slot": "SG",
    "status": "ACTIVE",
    "value": 41.9
   },
   "4431679": {
-   "fantasy_team": "Tiki Taka Laranja",
+   "fantasy_team": null,
    "id": "4431679",
    "last15": 17.8,
    "mpg": 23.0,
@@ -3799,7 +3799,7 @@
    ],
    "return_date": null,
    "season_avg": 21.1,
-   "slot": "UT",
+   "slot": "",
    "status": "ACTIVE",
    "value": 19.0
   },
@@ -4858,7 +4858,7 @@
    ],
    "return_date": null,
    "season_avg": 24.6,
-   "slot": "BE",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 33.1
   },
@@ -5455,7 +5455,7 @@
    ],
    "return_date": null,
    "season_avg": 38.2,
-   "slot": "BE",
+   "slot": "UT",
    "status": "OUT",
    "value": 34.6
   },
@@ -6201,7 +6201,7 @@
    ],
    "return_date": null,
    "season_avg": 34.2,
-   "slot": "UT",
+   "slot": "BE",
    "status": "OUT",
    "value": 34.9
   },
@@ -6988,7 +6988,7 @@
    "value": 9.8
   },
   "5149077": {
-   "fantasy_team": null,
+   "fantasy_team": "Tiki Taka Laranja",
    "id": "5149077",
    "last15": 22.0,
    "mpg": 24.1,
@@ -7000,7 +7000,7 @@
    ],
    "return_date": null,
    "season_avg": 19.3,
-   "slot": "",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 21.1
   },

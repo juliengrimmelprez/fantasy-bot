@@ -2177,23 +2177,6 @@
    "status": "OUT",
    "value": 10.9
   },
-  "4065670": {
-   "fantasy_team": null,
-   "id": "4065670",
-   "last15": 0,
-   "mpg": null,
-   "name": "Bruce Brown",
-   "nba_team": "FA",
-   "positions": [
-    "SG",
-    "SF"
-   ],
-   "return_date": null,
-   "season_avg": 0,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 0.0
-  },
   "4065731": {
    "fantasy_team": null,
    "id": "4065731",
@@ -4695,6 +4678,23 @@
    "slot": "BE",
    "status": "ACTIVE",
    "value": 37.9
+  },
+  "4433629": {
+   "fantasy_team": null,
+   "id": "4433629",
+   "last15": 12.0,
+   "mpg": 12.5,
+   "name": "Ryan Nembhard",
+   "nba_team": "DEN",
+   "positions": [
+    "PG",
+    "SG"
+   ],
+   "return_date": null,
+   "season_avg": 9.6,
+   "slot": "",
+   "status": "ACTIVE",
+   "value": 11.2
   },
   "4437244": {
    "fantasy_team": "Lebron GOAT",

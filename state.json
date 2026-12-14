@@ -323,11 +323,11 @@
   "4433137:20261024",
   "4684272:20261213"
  ],
- "hot_status": "ok: 264 FAs, 3693 games",
- "last_activity_ms": 1797192458185,
+ "hot_status": "ok: 263 FAs, 3679 games",
+ "last_activity_ms": 1797210510979,
  "last_digest": 1797207136.4103577,
  "last_error_alert": 1794388335.8497355,
- "last_hot_check": 1797209658.7222333,
+ "last_hot_check": 1797210621.2607753,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -1859,7 +1859,7 @@
    "fantasy_team": "Tiki Taka Laranja",
    "id": "3913176",
    "last15": 36.2,
-   "mpg": 29.8,
+   "mpg": 29.9,
    "name": "Brandon Ingram",
    "nba_team": "LAC",
    "positions": [
@@ -3333,7 +3333,7 @@
   "4396907": {
    "fantasy_team": "Lakers x Bortolan 23",
    "id": "4396907",
-   "last15": 31.5,
+   "last15": 31.3,
    "mpg": 31.8,
    "name": "Darius Garland",
    "nba_team": "LAC",
@@ -3344,7 +3344,7 @@
    "season_avg": 31.9,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 31.6
+   "value": 31.5
   },
   "4396909": {
    "fantasy_team": "Tiki Taka Laranja",
@@ -3976,23 +3976,6 @@
    "slot": "UT",
    "status": "ACTIVE",
    "value": 29.3
-  },
-  "4432165": {
-   "fantasy_team": null,
-   "id": "4432165",
-   "last15": 26.5,
-   "mpg": 28.1,
-   "name": "Jalen Suggs",
-   "nba_team": "ORL",
-   "positions": [
-    "PG",
-    "SG"
-   ],
-   "return_date": null,
-   "season_avg": 23.3,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 25.4
   },
   "4432166": {
    "fantasy_team": "CCCP  Баскетбол",

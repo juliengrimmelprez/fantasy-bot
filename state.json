@@ -333,7 +333,7 @@
  "last_activity_ms": 1797215444781,
  "last_digest": 1797218175.2838113,
  "last_error_alert": 1794388335.8497355,
- "last_hot_check": 1797220222.6532152,
+ "last_hot_check": 1797221180.286894,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -980,8 +980,8 @@
   "3064440": {
    "fantasy_team": "Lakers x Bortolan 23",
    "id": "3064440",
-   "last15": 26.0,
-   "mpg": 32.4,
+   "last15": 33.0,
+   "mpg": 32.5,
    "name": "Zach LaVine",
    "nba_team": "SAC",
    "positions": [
@@ -989,10 +989,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 31.6,
+   "season_avg": 32.1,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 28.0
+   "value": 32.7
   },
   "3064482": {
    "fantasy_team": "Polga Silva",
@@ -2196,7 +2196,7 @@
    "fantasy_team": "Bull Market",
    "id": "4065732",
    "last15": 18.7,
-   "mpg": 34.0,
+   "mpg": 34.1,
    "name": "De'Andre Hunter",
    "nba_team": "SAC",
    "positions": [
@@ -2612,8 +2612,8 @@
   "4277813": {
    "fantasy_team": null,
    "id": "4277813",
-   "last15": 11.8,
-   "mpg": 24.9,
+   "last15": 12.0,
+   "mpg": 25.0,
    "name": "Herbert Jones",
    "nba_team": "NOP",
    "positions": [
@@ -2624,7 +2624,7 @@
    "season_avg": 14.4,
    "slot": "",
    "status": "ACTIVE",
-   "value": 12.7
+   "value": 12.8
   },
   "4277843": {
    "fantasy_team": null,
@@ -2924,8 +2924,8 @@
   "4278104": {
    "fantasy_team": "Tropa do Nikola",
    "id": "4278104",
-   "last15": 42.0,
-   "mpg": 33.5,
+   "last15": 41.8,
+   "mpg": 33.6,
    "name": "Michael Porter Jr.",
    "nba_team": "NOP",
    "positions": [
@@ -2936,7 +2936,7 @@
    "season_avg": 33.9,
    "slot": "PF",
    "status": "ACTIVE",
-   "value": 39.2
+   "value": 39.0
   },
   "4278129": {
    "fantasy_team": null,
@@ -3172,7 +3172,7 @@
    "fantasy_team": "BL0CK BY ZION",
    "id": "4395628",
    "last15": 53.4,
-   "mpg": 33.1,
+   "mpg": 33.2,
    "name": "Zion Williamson",
    "nba_team": "NOP",
    "positions": [
@@ -3754,7 +3754,7 @@
   "4431679": {
    "fantasy_team": "Tiki Taka Laranja",
    "id": "4431679",
-   "last15": 17.2,
+   "last15": 17.3,
    "mpg": 22.9,
    "name": "Precious Achiuwa",
    "nba_team": "SAC",
@@ -3763,10 +3763,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 20.9,
+   "season_avg": 21.0,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 18.5
+   "value": 18.6
   },
   "4431680": {
    "fantasy_team": "Lebron GOAT",
@@ -4697,7 +4697,7 @@
   "4576086": {
    "fantasy_team": null,
    "id": "4576086",
-   "last15": 27.8,
+   "last15": 27.6,
    "mpg": 14.9,
    "name": "Bryce McGowens",
    "nba_team": "NOP",
@@ -4705,10 +4705,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 16.3,
+   "season_avg": 16.2,
    "slot": "",
    "status": "ACTIVE",
-   "value": 23.8
+   "value": 23.6
   },
   "4576087": {
    "fantasy_team": "King Coopa",
@@ -5741,7 +5741,7 @@
   "4869780": {
    "fantasy_team": "Lucky",
    "id": "4869780",
-   "last15": 31.7,
+   "last15": 31.5,
    "mpg": 21.8,
    "name": "Derik Queen",
    "nba_team": "NOP",
@@ -5753,7 +5753,7 @@
    "season_avg": 26.1,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 29.7
+   "value": 29.6
   },
   "4870562": {
    "fantasy_team": "Coringas do Gansola",
@@ -5976,18 +5976,18 @@
   "4898371": {
    "fantasy_team": null,
    "id": "4898371",
-   "last15": 17.5,
-   "mpg": 15.5,
+   "last15": 18.8,
+   "mpg": 16.0,
    "name": "Maxime Raynaud",
    "nba_team": "SAC",
    "positions": [
     "C"
    ],
    "return_date": null,
-   "season_avg": 17.5,
+   "season_avg": 18.8,
    "slot": "",
    "status": "ACTIVE",
-   "value": 17.5
+   "value": 18.8
   },
   "4900671": {
    "fantasy_team": "Coringas do Gansola",
@@ -6856,18 +6856,18 @@
   "5142620": {
    "fantasy_team": "Lakers x Bortolan 23",
    "id": "5142620",
-   "last15": 42.7,
-   "mpg": 36.6,
+   "last15": 43.0,
+   "mpg": 36.7,
    "name": "Darius Acuff Jr.",
    "nba_team": "SAC",
    "positions": [
     "PG"
    ],
    "return_date": null,
-   "season_avg": 38.0,
+   "season_avg": 38.1,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 41.0
+   "value": 41.3
   },
   "5142621": {
    "fantasy_team": null,

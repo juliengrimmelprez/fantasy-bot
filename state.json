@@ -332,7 +332,7 @@
   "3936099:20261203"
  ],
  "hot_status": "ok: 264 FAs, 3719 games",
- "last_activity_ms": 1797252415635,
+ "last_activity_ms": 1797284060697,
  "last_digest": 1797281178.6611466,
  "last_error_alert": 1794388335.8497355,
  "last_hot_check": 1797283581.2108648,
@@ -2176,6 +2176,23 @@
    "slot": "",
    "status": "OUT",
    "value": 10.9
+  },
+  "4065670": {
+   "fantasy_team": null,
+   "id": "4065670",
+   "last15": 0,
+   "mpg": null,
+   "name": "Bruce Brown",
+   "nba_team": "FA",
+   "positions": [
+    "SG",
+    "SF"
+   ],
+   "return_date": null,
+   "season_avg": 0,
+   "slot": "",
+   "status": "ACTIVE",
+   "value": 0.0
   },
   "4065731": {
    "fantasy_team": null,
@@ -6824,7 +6841,7 @@
    "value": 9.6
   },
   "5107968": {
-   "fantasy_team": null,
+   "fantasy_team": "Lebron GOAT",
    "id": "5107968",
    "last15": 26.0,
    "mpg": 8.8,
@@ -6835,7 +6852,7 @@
    ],
    "return_date": null,
    "season_avg": 12.3,
-   "slot": "",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 21.2
   },

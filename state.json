@@ -333,7 +333,7 @@
  "last_activity_ms": 1797215444781,
  "last_digest": 1797221894.0574641,
  "last_error_alert": 1794388335.8497355,
- "last_hot_check": 1797221180.286894,
+ "last_hot_check": 1797222134.9267697,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -980,7 +980,7 @@
   "3064440": {
    "fantasy_team": "Lakers x Bortolan 23",
    "id": "3064440",
-   "last15": 37.0,
+   "last15": 41.0,
    "mpg": 32.7,
    "name": "Zach LaVine",
    "nba_team": "SAC",
@@ -989,10 +989,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 32.3,
+   "season_avg": 32.5,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 35.4
+   "value": 38.0
   },
   "3064482": {
    "fantasy_team": "Polga Silva",
@@ -3171,7 +3171,7 @@
   "4395628": {
    "fantasy_team": "BL0CK BY ZION",
    "id": "4395628",
-   "last15": 53.8,
+   "last15": 53.4,
    "mpg": 33.3,
    "name": "Zion Williamson",
    "nba_team": "NOP",
@@ -3180,10 +3180,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 42.3,
+   "season_avg": 42.2,
    "slot": "C",
    "status": "ACTIVE",
-   "value": 49.8
+   "value": 49.5
   },
   "4395630": {
    "fantasy_team": "Contagem Hunters",
@@ -4648,7 +4648,7 @@
    "fantasy_team": "Lebron GOAT",
    "id": "4437244",
    "last15": 20.0,
-   "mpg": 27.4,
+   "mpg": 27.5,
    "name": "Jalen Green",
    "nba_team": "NOP",
    "positions": [
@@ -6644,7 +6644,7 @@
    "fantasy_team": null,
    "id": "5106058",
    "last15": 14.5,
-   "mpg": 17.0,
+   "mpg": 17.1,
    "name": "Emanuel Sharp",
    "nba_team": "SAC",
    "positions": [
@@ -6856,7 +6856,7 @@
   "5142620": {
    "fantasy_team": "Lakers x Bortolan 23",
    "id": "5142620",
-   "last15": 43.2,
+   "last15": 43.8,
    "mpg": 36.8,
    "name": "Darius Acuff Jr.",
    "nba_team": "SAC",
@@ -6864,10 +6864,10 @@
     "PG"
    ],
    "return_date": null,
-   "season_avg": 38.1,
+   "season_avg": 38.3,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 41.4
+   "value": 41.9
   },
   "5142621": {
    "fantasy_team": null,
@@ -6906,7 +6906,7 @@
    "fantasy_team": "King Coopa",
    "id": "5144091",
    "last15": 28.3,
-   "mpg": 30.3,
+   "mpg": 30.4,
    "name": "Jeremiah Fears",
    "nba_team": "NOP",
    "positions": [

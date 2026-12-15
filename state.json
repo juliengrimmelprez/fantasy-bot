@@ -345,11 +345,11 @@
   "2581018:20261024",
   "4395723:20261112"
  ],
- "hot_status": "ok: 264 FAs, 3889 games",
- "last_activity_ms": 1797342728944,
+ "hot_status": "ok: 264 FAs, 3884 games",
+ "last_activity_ms": 1797372778300,
  "last_digest": 1797369868.8742154,
  "last_error_alert": 1794388335.8497355,
- "last_hot_check": 1797371899.5806506,
+ "last_hot_check": 1797372862.4855661,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -2006,7 +2006,7 @@
    ],
    "return_date": null,
    "season_avg": 24.4,
-   "slot": "UT",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 27.5
   },
@@ -3631,7 +3631,7 @@
    "return_date": null,
    "season_avg": 32.0,
    "slot": "UT",
-   "status": "DAY_TO_DAY",
+   "status": "ACTIVE",
    "value": 28.9
   },
   "4397882": {
@@ -6334,7 +6334,7 @@
    "value": 15.0
   },
   "5061568": {
-   "fantasy_team": null,
+   "fantasy_team": "Bull Market",
    "id": "5061568",
    "last15": 14.4,
    "mpg": 14.1,
@@ -6345,7 +6345,7 @@
    ],
    "return_date": null,
    "season_avg": 9.3,
-   "slot": "",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 12.6
   },
@@ -6789,7 +6789,7 @@
    "value": 18.1
   },
   "5107173": {
-   "fantasy_team": "Bull Market",
+   "fantasy_team": null,
    "id": "5107173",
    "last15": 27.8,
    "mpg": 23.9,
@@ -6801,7 +6801,7 @@
    ],
    "return_date": null,
    "season_avg": 20.2,
-   "slot": "C",
+   "slot": "",
    "status": "ACTIVE",
    "value": 25.2
   },
@@ -7755,7 +7755,6 @@
   }
  },
  "sent_keys": [
-  "inj:5142718:OUT",
   "inj:4395651:OUT",
   "inj:5061575:OUT",
   "inj:4566434:ACTIVE",
@@ -8254,6 +8253,7 @@
   "drop:3907498:1797329074776",
   "drop:4397077:1797329245809",
   "diag:57",
-  "inj:5041955:OUT"
+  "inj:5041955:OUT",
+  "drop:5107173:1797372778300"
  ]
 }

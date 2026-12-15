@@ -73,6 +73,9 @@ def main() -> None:
         "my_team": bot.config.MY_TEAM_NAME,
         "players": players, "sched": sched, "weeks_by_matchup": weeks_by_matchup,
         "now_ms": now_ms,
+        "owners": {t.team_name.strip(): [" ".join(filter(None, [o.get("firstName"), o.get("lastName")]))
+                                          if isinstance(o, dict) else str(o) for o in (getattr(t, "owners", None) or [])]
+                   for t in league.teams},
     }
     Path("reports").mkdir(exist_ok=True)
     Path("reports/league_export.json").write_text(json.dumps(out, indent=1, ensure_ascii=False))

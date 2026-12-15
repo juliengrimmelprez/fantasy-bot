@@ -345,11 +345,11 @@
   "3134908:20261107",
   "2991139:20261022"
  ],
- "hot_status": "ok: 264 FAs, 3887 games",
+ "hot_status": "ok: 264 FAs, 3880 games",
  "last_activity_ms": 1797342728944,
  "last_digest": 1797344057.8245108,
  "last_error_alert": 1794388335.8497355,
- "last_hot_check": 1797344057.8235366,
+ "last_hot_check": 1797345034.3653145,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -1417,22 +1417,6 @@
    "slot": "",
    "status": "ACTIVE",
    "value": 1.9
-  },
-  "3137259": {
-   "fantasy_team": null,
-   "id": "3137259",
-   "last15": 9.0,
-   "mpg": 13.0,
-   "name": "Gabe Vincent",
-   "nba_team": "SAC",
-   "positions": [
-    "PG"
-   ],
-   "return_date": null,
-   "season_avg": 7.6,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 8.5
   },
   "3138160": {
    "fantasy_team": null,
@@ -4242,6 +4226,23 @@
    "slot": "",
    "status": "ACTIVE",
    "value": 9.2
+  },
+  "4432809": {
+   "fantasy_team": null,
+   "id": "4432809",
+   "last15": 0,
+   "mpg": null,
+   "name": "Cole Anthony",
+   "nba_team": "FA",
+   "positions": [
+    "PG",
+    "SG"
+   ],
+   "return_date": null,
+   "season_avg": 0,
+   "slot": "",
+   "status": "ACTIVE",
+   "value": 0.0
   },
   "4432810": {
    "fantasy_team": null,

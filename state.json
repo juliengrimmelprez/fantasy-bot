@@ -2042,23 +2042,6 @@
    "status": "DAY_TO_DAY",
    "value": 58.3
   },
-  "3948153": {
-   "fantasy_team": null,
-   "id": "3948153",
-   "last15": 0,
-   "mpg": null,
-   "name": "Chris Boucher",
-   "nba_team": "FA",
-   "positions": [
-    "PF",
-    "C"
-   ],
-   "return_date": null,
-   "season_avg": 0,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 0.0
-  },
   "3975": {
    "fantasy_team": "Lucky",
    "id": "3975",
@@ -5489,6 +5472,22 @@
    "slot": "",
    "status": "ACTIVE",
    "value": 3.0
+  },
+  "4702134": {
+   "fantasy_team": null,
+   "id": "4702134",
+   "last15": 13.5,
+   "mpg": 13.0,
+   "name": "Norchad Omier",
+   "nba_team": "CLE",
+   "positions": [
+    "PF"
+   ],
+   "return_date": null,
+   "season_avg": 14.0,
+   "slot": "",
+   "status": "ACTIVE",
+   "value": 13.7
   },
   "4702177": {
    "fantasy_team": null,

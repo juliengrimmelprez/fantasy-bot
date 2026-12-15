@@ -1,4 +1,4 @@
-# Backfill — últimos 1 dias (até 15/12 13:30 ET)
+# Backfill — últimos 1 dias (até 15/12 13:34 ET)
 
 Seu pior jogador hoje (referência para drops): Zach Edey (21.4 FP)
 
@@ -46,7 +46,6 @@ Seu pior jogador hoje (referência para drops): Zach Edey (21.4 FP)
 -   silencioso | Cade Cunningham (DET, 47.9 FP, CCCP  Баскетбол) — OUT
     Volta: ~2 semanas (pelas notícias) | 🗓️ Ausência longa → reposição vale por semanas
 -   silencioso | Jayson Tatum (BOS, 47.7 FP, Caxias French Fries) — Day-to-day
-    · 2026-12-15 Stephen A.: Beware, the Celtics are the best team in the East
     · 2026-12-14 Tatum (rest) has been ruled out for Monday's game against the Wizards, Jack Simone of BostonSportsJournal.com reports.
 - 🔔 ALERTA | Paolo Banchero (ORL, 45.0 FP, Lucky) — OUT
     Volta: indefinido | 🗓️ Ausência indefinida → reposição pode valer por semanas
@@ -471,9 +470,9 @@ _Média esperada: 65% últimos 15 dias + 35% média real da temporada (sem proje
 Seus desfalques: Franz Wagner
 Desfalques dele: Paul Reed, Chet Holmgren, Jalen Johnson
 
-## Próxima rodada
+## Rodada +1
 
-🔮 *Prévia da próxima rodada*
+🔮 *Prévia da rodada 10* (próxima)
 🔎 *Diagnóstico do matchup — Rodada 10* (21/12–27/12)
 Você × *Tropa do Nikola* — elencos atuais, sem FAs
 Placar atual: você *0* × *0* (+0)
@@ -518,6 +517,103 @@ _Média esperada: 65% últimos 15 dias + 35% média real da temporada (sem proje
 
 Seus desfalques: Franz Wagner
 Desfalques dele: Caleb Wilson, Jaylen Brown
+
+(prévia enviada ao Telegram)
+## Rodada +2
+
+🔮 *Prévia da rodada 11* (daqui a 2 semanas)
+🔎 *Diagnóstico do matchup — Rodada 11* (28/12–03/01)
+Você × *Lucky* — elencos atuais, sem FAs
+Placar atual: você *0* × *0* (+0)
+Ainda por vir (sem FAs): você ~1441 em 45 jogos × ~1244 em 42 jogos
+*Placar final projetado: ~1441 × ~1244 → vitória provável (+197)*
+Jogos por dia (você×ele): Seg 28 3×6 · Ter 29 7×5 · Qua 30 6×6 · Qui 31 7×7 · Sex 01 6×5 · Sáb 02 8×8 · Dom 03 8×5
+
+*Seu elenco na semana* (jogos × média esperada = pontos):
+1. Cooper Flagg — 3 × 58.4 = *175*
+2. Stephon Castle — 4 × 40.1 = *160*
+3. Austin Reaves — 4 × 38.8 = *155*
+4. Amen Thompson — 4 × 36.8 = *147*
+5. Coby White — 4 × 31.3 = *125*
+6. Jeremiah Fears — 4 × 27.7 = *111*
+7. Dyson Daniels — 3 × 35.1 = *105*
+8. Collin Murray-Boyles — 4 × 25.1 = *100*
+9. Peyton Watson — 4 × 24.3 = *97*
+10. Josh Hart — 3 × 26.6 = *80*
+11. Alex Sarr — 3 × 24.9 = *75*
+12. Jaren Jackson Jr. — 3 × 22.2 = *67*
+13. Zach Edey — 2 × 21.4 = *43*
+14. Franz Wagner (IR) — 0 × 43.6 = *0*
+Total: 45 jogos · ~1441 FP antes do limite de 10 titulares/dia
+
+*Elenco de Lucky*:
+1. Paolo Banchero (OUT) — 4 × 45 = *180*
+2. Stephen Curry — 3 × 49.8 = *149*
+3. Derrick White — 4 × 34.8 = *139*
+4. Evan Mobley — 4 × 29.3 = *117*
+5. Derik Queen — 4 × 28.1 = *112*
+6. LeBron James — 3 × 37.1 = *111*
+7. Collin Gillespie — 4 × 26.4 = *106*
+8. Brook Lopez — 4 × 22.4 = *90*
+9. DeMar DeRozan — 4 × 19.1 = *76*
+10. Aaron Wiggins — 3 × 23.4 = *70*
+11. Duncan Robinson — 3 × 21.1 = *63*
+12. Robert Williams III — 2 × 14.8 = *30*
+13. De'Aaron Fox (IR) — 0 × 33.3 = *0*
+Total: 42 jogos · ~1244 FP antes do limite de 10 titulares/dia
+_Média esperada: 65% últimos 15 dias + 35% média real da temporada (sem projeções da ESPN). Em dias com 10+ jogando, nem todos pontuam._
+
+Seus desfalques: Franz Wagner
+Desfalques dele: Paolo Banchero, De'Aaron Fox
+
+(prévia enviada ao Telegram)
+## Rodada +3
+
+🔮 *Prévia da rodada 12* (daqui a 3 semanas)
+🔎 *Diagnóstico do matchup — Rodada 12* (04/01–10/01)
+Você × *Lakers x Bortolan 23* — elencos atuais, sem FAs
+Placar atual: você *0* × *0* (+0)
+Ainda por vir (sem FAs): você ~1459 em 46 jogos × ~1304 em 42 jogos
+*Placar final projetado: ~1459 × ~1304 → vitória provável (+155)*
+Jogos por dia (você×ele): Seg 04 5×2 · Ter 05 8×10 · Qua 06 4×3 · Qui 07 9×10 · Sex 08 9×6 · Sáb 09 3×6 · Dom 10 8×5
+
+*Seu elenco na semana* (jogos × média esperada = pontos):
+1. Cooper Flagg — 4 × 58.4 = *234*
+2. Dyson Daniels — 4 × 35.1 = *140*
+3. Coby White — 4 × 31.3 = *125*
+4. Stephon Castle — 3 × 40.1 = *120*
+5. Austin Reaves — 3 × 38.8 = *116*
+6. Jeremiah Fears — 4 × 27.7 = *111*
+7. Amen Thompson — 3 × 36.8 = *110*
+8. Collin Murray-Boyles — 4 × 25.1 = *100*
+9. Jaren Jackson Jr. — 4 × 22.2 = *89*
+10. Zach Edey — 4 × 21.4 = *86*
+11. Josh Hart — 3 × 26.6 = *80*
+12. Alex Sarr — 3 × 24.9 = *75*
+13. Peyton Watson — 3 × 24.3 = *73*
+14. Franz Wagner (IR) — 0 × 43.6 = *0*
+Total: 46 jogos · ~1459 FP antes do limite de 10 titulares/dia
+
+*Elenco de Lakers x Bortolan 23*:
+1. Darius Acuff Jr. — 4 × 43.8 = *175*
+2. Bam Adebayo — 4 × 39.3 = *157*
+3. Zach LaVine — 4 × 36.7 = *147*
+4. Daniss Jenkins — 4 × 30.1 = *120*
+5. Jaden McDaniels — 3 × 36 = *108*
+6. Andrew Nembhard — 4 × 26.1 = *104*
+7. Darius Garland — 3 × 33.2 = *100*
+8. Aday Mara — 3 × 30.1 = *90*
+9. Rui Hachimura — 3 × 27.7 = *83*
+10. Ayo Dosunmu — 3 × 27 = *81*
+11. Sam Merrill — 3 × 24.2 = *73*
+12. Aaron Gordon — 3 × 21.4 = *64*
+13. Sidy Cissoko — 4 × 15.6 = *62*
+14. Ty Jerome (IR) — 0 × 29.9 = *0*
+Total: 45 jogos · ~1365 FP antes do limite de 10 titulares/dia
+_Média esperada: 65% últimos 15 dias + 35% média real da temporada (sem projeções da ESPN). Em dias com 10+ jogando, nem todos pontuam._
+
+Seus desfalques: Franz Wagner
+Desfalques dele: Ty Jerome
 
 (prévia enviada ao Telegram)
 ## Volume de alertas de drop por dia

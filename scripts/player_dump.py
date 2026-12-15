@@ -12,7 +12,12 @@ def get(url):
 def tables(html):
     out = []
     for t in pd.read_html(io.StringIO(html)):
-        t.columns = [(c[-1] if isinstance(c, tuple) else str(c)) for c in t.columns]
+        cols, seen = [], {}
+        for c in t.columns:
+            c = c[-1] if isinstance(c, tuple) else str(c)
+            seen[c] = seen.get(c, 0) + 1
+            cols.append(c if seen[c] == 1 else f"{c}.{seen[c]-1}")
+        t.columns = cols
         out.append(t)
     return out
 out = {}

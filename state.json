@@ -2187,23 +2187,6 @@
    "status": "OUT",
    "value": 10.9
   },
-  "4065670": {
-   "fantasy_team": null,
-   "id": "4065670",
-   "last15": 0,
-   "mpg": null,
-   "name": "Bruce Brown",
-   "nba_team": "FA",
-   "positions": [
-    "SG",
-    "SF"
-   ],
-   "return_date": null,
-   "season_avg": 0,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 0.0
-  },
   "4065731": {
    "fantasy_team": null,
    "id": "4065731",
@@ -5585,6 +5568,23 @@
    "slot": "",
    "status": "ACTIVE",
    "value": 5.9
+  },
+  "4703889": {
+   "fantasy_team": null,
+   "id": "4703889",
+   "last15": 6.5,
+   "mpg": 12.1,
+   "name": "Jayson Kent",
+   "nba_team": "POR",
+   "positions": [
+    "PF",
+    "SF"
+   ],
+   "return_date": null,
+   "season_avg": 6.6,
+   "slot": "",
+   "status": "ACTIVE",
+   "value": 6.5
   },
   "4706557": {
    "fantasy_team": null,

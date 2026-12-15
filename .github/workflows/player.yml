@@ -5,7 +5,10 @@ on:
     inputs:
       player:
         description: "Basketball-Reference path, e.g. /players/w/watsope01"
-        required: true
+        default: ""
+      players:
+        description: "Several: path|season;path|season"
+        default: ""
       season:
         default: "2027"
 
@@ -24,6 +27,7 @@ jobs:
       - run: python scripts/player_dump.py 2>&1 | tee reports/player_log.txt
         env:
           PLAYER: ${{ inputs.player }}
+          PLAYERS: ${{ inputs.players }}
           SEASON: ${{ inputs.season }}
       - name: Save
         if: always()

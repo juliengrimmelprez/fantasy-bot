@@ -345,7 +345,7 @@
   "4433192:20261215"
  ],
  "hot_status": "ok: 264 FAs, 3836 games",
- "last_activity_ms": 1797324314436,
+ "last_activity_ms": 1797329039696,
  "last_digest": 1797325470.195759,
  "last_error_alert": 1794388335.8497355,
  "last_hot_check": 1797328698.097746,
@@ -1416,22 +1416,6 @@
    "slot": "",
    "status": "ACTIVE",
    "value": 1.9
-  },
-  "3137259": {
-   "fantasy_team": null,
-   "id": "3137259",
-   "last15": 9.0,
-   "mpg": 13.0,
-   "name": "Gabe Vincent",
-   "nba_team": "SAC",
-   "positions": [
-    "PG"
-   ],
-   "return_date": null,
-   "season_avg": 7.6,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 8.5
   },
   "3138160": {
    "fantasy_team": null,
@@ -2969,7 +2953,7 @@
    "value": 7.0
   },
   "4278355": {
-   "fantasy_team": "Lucky",
+   "fantasy_team": null,
    "id": "4278355",
    "last15": 21.0,
    "mpg": 20.1,
@@ -2980,7 +2964,7 @@
    ],
    "return_date": null,
    "season_avg": 19.1,
-   "slot": "BE",
+   "slot": "",
    "status": "ACTIVE",
    "value": 20.3
   },
@@ -4242,23 +4226,6 @@
    "status": "ACTIVE",
    "value": 9.2
   },
-  "4432809": {
-   "fantasy_team": null,
-   "id": "4432809",
-   "last15": 0,
-   "mpg": null,
-   "name": "Cole Anthony",
-   "nba_team": "FA",
-   "positions": [
-    "PG",
-    "SG"
-   ],
-   "return_date": null,
-   "season_avg": 0,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 0.0
-  },
   "4432810": {
    "fantasy_team": null,
    "id": "4432810",
@@ -5341,7 +5308,7 @@
    "value": 28.2
   },
   "4684272": {
-   "fantasy_team": "Lucky",
+   "fantasy_team": null,
    "id": "4684272",
    "last15": 16.3,
    "mpg": 31.3,
@@ -5352,7 +5319,7 @@
    ],
    "return_date": null,
    "season_avg": 21.6,
-   "slot": "BE",
+   "slot": "",
    "status": "ACTIVE",
    "value": 18.2
   },

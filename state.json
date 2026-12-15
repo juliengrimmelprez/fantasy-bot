@@ -342,7 +342,7 @@
   "3037789:20261029"
  ],
  "hot_status": "ok: 264 FAs, 3825 games",
- "last_activity_ms": 1797324221193,
+ "last_activity_ms": 1797324314436,
  "last_digest": 1797321855.3144834,
  "last_error_alert": 1794388335.8497355,
  "last_hot_check": 1797323901.8755648,
@@ -985,7 +985,7 @@
    ],
    "return_date": null,
    "season_avg": 22.1,
-   "slot": "UT",
+   "slot": "PF",
    "status": "ACTIVE",
    "value": 21.2
   },
@@ -2254,7 +2254,7 @@
    "value": 15.9
   },
   "4065804": {
-   "fantasy_team": "Lakers x Bortolan 23",
+   "fantasy_team": null,
    "id": "4065804",
    "last15": 20.7,
    "mpg": 21.0,
@@ -2266,7 +2266,7 @@
    ],
    "return_date": null,
    "season_avg": 18.3,
-   "slot": "UT",
+   "slot": "",
    "status": "ACTIVE",
    "value": 19.9
   },
@@ -2555,7 +2555,7 @@
    "value": 0.0
   },
   "4066757": {
-   "fantasy_team": null,
+   "fantasy_team": "Lakers x Bortolan 23",
    "id": "4066757",
    "last15": 23.8,
    "mpg": 23.6,
@@ -2566,7 +2566,7 @@
    ],
    "return_date": null,
    "season_avg": 19.4,
-   "slot": "",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 22.3
   },
@@ -4523,7 +4523,7 @@
    "value": 10.6
   },
   "4433192": {
-   "fantasy_team": "Lakers x Bortolan 23",
+   "fantasy_team": null,
    "id": "4433192",
    "last15": 26.8,
    "mpg": 24.0,
@@ -4535,7 +4535,7 @@
    ],
    "return_date": null,
    "season_avg": 24.6,
-   "slot": "PF",
+   "slot": "",
    "status": "ACTIVE",
    "value": 26.1
   },
@@ -6444,7 +6444,7 @@
    "value": 10.4
   },
   "5081727": {
-   "fantasy_team": null,
+   "fantasy_team": "Lakers x Bortolan 23",
    "id": "5081727",
    "last15": 19.0,
    "mpg": 25.7,
@@ -6455,7 +6455,7 @@
    ],
    "return_date": null,
    "season_avg": 18.6,
-   "slot": "",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 18.8
   },
@@ -7768,7 +7768,6 @@
   }
  },
  "sent_keys": [
-  "inj:3062679:ACTIVE",
   "trade:4397140:FA",
   "trade:4896372:FA",
   "week:1",
@@ -8267,6 +8266,7 @@
   "hot:4593841:20261215",
   "cold:4277961:20261215",
   "cold:5144091:20261215",
-  "drop:4870562:1797323553567"
+  "drop:4870562:1797323553567",
+  "drop:4433192:1797324256516"
  ]
 }

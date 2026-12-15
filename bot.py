@@ -776,12 +776,13 @@ def apply_overrides(players: dict, overrides: dict[str, str]) -> list[str]:
     return notes
 
 
-def next_matchup_message(snap: dict, state: dict, ctx: dict, overrides: dict[str, str] | None = None) -> str:
-    """Full diagnosis for the NEXT matchup: both rosters, games, expected points."""
+def next_matchup_message(snap: dict, state: dict, ctx: dict, overrides: dict[str, str] | None = None,
+                         offset: int = 1) -> str:
+    """Full diagnosis for a coming matchup (offset 1 = next): both rosters, games, expected points."""
     notes = apply_overrides(snap["players"], overrides or {})
     if notes:
         ctx = {**ctx, "roster": my_roster(snap["players"])}
-    nxt = ctx["matchup"] + 1
+    nxt = ctx["matchup"] + offset
     periods = matchup_periods(snap["league"], state, nxt, snap["sched"])
     opps = snap.get("team_sched", {}).get(
         next(n for n in snap.get("team_sched", {}) if n.strip().lower() == config.MY_TEAM_NAME.lower()), [])
@@ -792,7 +793,7 @@ def next_matchup_message(snap: dict, state: dict, ctx: dict, overrides: dict[str
             "opp_roster": [p for p in players.values() if opponent
                            and (p["fantasy_team"] or "").strip().lower() == opponent.strip().lower()],
             "my_score": 0.0, "opp_score": 0.0}
-    head = "🔮 *Prévia da próxima rodada*" + (f" — cenário: {', '.join(notes)}" if notes else "")
+    head = (f"🔮 *Prévia da rodada {nxt}*" + (" (próxima)" if offset == 1 else f" (daqui a {offset} semanas)")) + (f" — cenário: {', '.join(notes)}" if notes else "")
     return head + "\n" + diag_message(nctx, periods)
 
 

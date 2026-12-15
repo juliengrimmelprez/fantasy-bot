@@ -265,7 +265,9 @@ def main() -> None:
         import traceback
         print("(prévia semanal falhou)", repr(e)); traceback.print_exc(file=sys.stdout)
 
-    if os.environ.get("SEND_NEXT") == "true":
+    sn = os.environ.get("SEND_NEXT", "false").strip().lower()
+    n_next = 1 if sn == "true" else (int(sn) if sn.isdigit() else 0)
+    if n_next:
         try:
             st = {"players": players}
             ctx = bot.build_context(snap, st, now)
@@ -273,10 +275,11 @@ def main() -> None:
             for item in filter(None, os.environ.get("WHATIF", "").split(";")):
                 name, _, how = item.partition("=")
                 ov[name.strip().lower()] = how.strip().lower()
-            msg = bot.next_matchup_message(snap, st, ctx, ov)
-            print("## Próxima rodada\n\n" + msg + "\n")
-            bot.send_alert(msg)
-            print("(prévia enviada ao Telegram)")
+            for k in range(1, n_next + 1):
+                msg = bot.next_matchup_message(snap, st, ctx, ov, offset=k)
+                print(f"## Rodada +{k}\n\n" + msg + "\n")
+                bot.send_alert(msg)
+                print("(prévia enviada ao Telegram)")
         except Exception as e:
             import traceback
             print("(prévia falhou)", repr(e)); traceback.print_exc(file=sys.stdout)

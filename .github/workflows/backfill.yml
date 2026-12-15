@@ -16,7 +16,7 @@ on:
         description: "Send this week's diagnosis + next 2 matchups to Telegram now"
         default: "false"
       send_next:
-        description: "Send the full preview of next week's matchup to Telegram now"
+        description: "Send full matchup previews to Telegram: true = next week, or a number N = next N weeks"
         default: "false"
       whatif:
         description: "Scenario for the preview, e.g. 'Kyrie Irving=play;Jalen Duren=out'"

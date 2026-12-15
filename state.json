@@ -345,7 +345,7 @@
   "4683678:20261128"
  ],
  "hot_status": "ok: 264 FAs, 3880 games",
- "last_activity_ms": 1797329140821,
+ "last_activity_ms": 1797329245809,
  "last_digest": 1797329177.2351797,
  "last_error_alert": 1794388335.8497355,
  "last_hot_check": 1797328698.097746,
@@ -1417,6 +1417,22 @@
    "status": "ACTIVE",
    "value": 1.9
   },
+  "3137259": {
+   "fantasy_team": null,
+   "id": "3137259",
+   "last15": 9.0,
+   "mpg": 13.0,
+   "name": "Gabe Vincent",
+   "nba_team": "SAC",
+   "positions": [
+    "PG"
+   ],
+   "return_date": null,
+   "season_avg": 7.6,
+   "slot": "",
+   "status": "ACTIVE",
+   "value": 8.5
+  },
   "3138160": {
    "fantasy_team": null,
    "id": "3138160",
@@ -2087,7 +2103,7 @@
    ],
    "return_date": null,
    "season_avg": 16.1,
-   "slot": "BE",
+   "slot": "SF",
    "status": "ACTIVE",
    "value": 19.1
   },
@@ -2258,7 +2274,7 @@
    "value": 20.6
   },
   "4066211": {
-   "fantasy_team": null,
+   "fantasy_team": "Lucky",
    "id": "4066211",
    "last15": 12.0,
    "mpg": 16.5,
@@ -2269,7 +2285,7 @@
    ],
    "return_date": null,
    "season_avg": 20.0,
-   "slot": "",
+   "slot": "C",
    "status": "ACTIVE",
    "value": 14.8
   },
@@ -3047,7 +3063,7 @@
    ],
    "return_date": null,
    "season_avg": 24.9,
-   "slot": "UT",
+   "slot": "BE",
    "status": "DAY_TO_DAY",
    "value": 26.4
   },
@@ -3470,7 +3486,7 @@
    "value": 17.0
   },
   "4397077": {
-   "fantasy_team": "Caxias French Fries",
+   "fantasy_team": null,
    "id": "4397077",
    "last15": 34.0,
    "mpg": 23.5,
@@ -3481,7 +3497,7 @@
    ],
    "return_date": null,
    "season_avg": 26.0,
-   "slot": "UT",
+   "slot": "",
    "status": "ACTIVE",
    "value": 31.2
   },
@@ -3548,7 +3564,7 @@
    ],
    "return_date": null,
    "season_avg": 24.8,
-   "slot": "UT",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 23.4
   },
@@ -4173,7 +4189,7 @@
    ],
    "return_date": null,
    "season_avg": 45.0,
-   "slot": "SF",
+   "slot": "UT",
    "status": "OUT",
    "value": 45.0
   },
@@ -5208,7 +5224,7 @@
    "value": 18.3
   },
   "4683747": {
-   "fantasy_team": null,
+   "fantasy_team": "Caxias French Fries",
    "id": "4683747",
    "last15": 11.8,
    "mpg": 24.6,
@@ -5220,7 +5236,7 @@
    ],
    "return_date": null,
    "season_avg": 15.3,
-   "slot": "",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 13.0
   },
@@ -5800,7 +5816,7 @@
    ],
    "return_date": null,
    "season_avg": 26.4,
-   "slot": "C",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 28.1
   },
@@ -7738,7 +7754,6 @@
   }
  },
  "sent_keys": [
-  "week:1",
   "score:1",
   "diag:1",
   "inj:5142718:OUT",
@@ -8237,6 +8252,7 @@
   "drop:4870562:1797323553567",
   "drop:4433192:1797324256516",
   "hot:4433192:20261215",
-  "drop:3907498:1797329074776"
+  "drop:3907498:1797329074776",
+  "drop:4397077:1797329245809"
  ]
 }

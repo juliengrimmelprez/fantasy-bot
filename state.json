@@ -6299,7 +6299,7 @@
    "return_date": null,
    "season_avg": 30.1,
    "slot": "UT",
-   "status": "DAY_TO_DAY",
+   "status": "OUT",
    "value": 31.1
   },
   "5044385": {
@@ -7756,7 +7756,6 @@
   }
  },
  "sent_keys": [
-  "diag:1",
   "inj:5142718:OUT",
   "inj:4395651:OUT",
   "inj:5061575:OUT",
@@ -8255,6 +8254,7 @@
   "hot:4433192:20261215",
   "drop:3907498:1797329074776",
   "drop:4397077:1797329245809",
-  "diag:57"
+  "diag:57",
+  "inj:5041955:OUT"
  ]
 }

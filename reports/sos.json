@@ -1,0 +1,1170 @@
+{
+ "teams": {
+  "San Antonio Spurs": {
+   "pace": 98.1,
+   "drtg": 108.2,
+   "ortg": 118.5
+  },
+  "Boston Celtics": {
+   "pace": 95.3,
+   "drtg": 107.5,
+   "ortg": 117.4
+  },
+  "Minnesota Timberwolves": {
+   "pace": 99.6,
+   "drtg": 107.2,
+   "ortg": 116.0
+  },
+  "Houston Rockets": {
+   "pace": 97.0,
+   "drtg": 113.1,
+   "ortg": 121.5
+  },
+  "Memphis Grizzlies": {
+   "pace": 97.3,
+   "drtg": 111.7,
+   "ortg": 119.1
+  },
+  "Los Angeles Lakers": {
+   "pace": 98.5,
+   "drtg": 112.9,
+   "ortg": 118.4
+  },
+  "Detroit Pistons": {
+   "pace": 96.1,
+   "drtg": 109.7,
+   "ortg": 114.2
+  },
+  "New York Knicks": {
+   "pace": 95.4,
+   "drtg": 110.9,
+   "ortg": 114.1
+  },
+  "Portland Trail Blazers": {
+   "pace": 99.1,
+   "drtg": 111.9,
+   "ortg": 114.8
+  },
+  "Miami Heat": {
+   "pace": 100.7,
+   "drtg": 115.2,
+   "ortg": 117.7
+  },
+  "Oklahoma City Thunder": {
+   "pace": 97.9,
+   "drtg": 113.1,
+   "ortg": 115.6
+  },
+  "Atlanta Hawks": {
+   "pace": 100.6,
+   "drtg": 111.0,
+   "ortg": 113.0
+  },
+  "Dallas Mavericks": {
+   "pace": 98.5,
+   "drtg": 113.4,
+   "ortg": 114.7
+  },
+  "Toronto Raptors": {
+   "pace": 96.5,
+   "drtg": 115.5,
+   "ortg": 116.3
+  },
+  "Orlando Magic": {
+   "pace": 95.7,
+   "drtg": 113.2,
+   "ortg": 113.8
+  },
+  "Golden State Warriors": {
+   "pace": 98.0,
+   "drtg": 114.8,
+   "ortg": 115.3
+  },
+  "Denver Nuggets": {
+   "pace": 98.1,
+   "drtg": 117.1,
+   "ortg": 116.7
+  },
+  "Indiana Pacers": {
+   "pace": 99.8,
+   "drtg": 114.3,
+   "ortg": 113.6
+  },
+  "Philadelphia 76ers": {
+   "pace": 97.7,
+   "drtg": 115.0,
+   "ortg": 113.9
+  },
+  "Phoenix Suns": {
+   "pace": 97.2,
+   "drtg": 117.5,
+   "ortg": 115.4
+  },
+  "Cleveland Cavaliers": {
+   "pace": 99.1,
+   "drtg": 118.5,
+   "ortg": 115.4
+  },
+  "Utah Jazz": {
+   "pace": 99.4,
+   "drtg": 115.7,
+   "ortg": 110.3
+  },
+  "Chicago Bulls": {
+   "pace": 100.2,
+   "drtg": 118.7,
+   "ortg": 113.3
+  },
+  "New Orleans Pelicans": {
+   "pace": 99.9,
+   "drtg": 117.8,
+   "ortg": 112.2
+  },
+  "Brooklyn Nets": {
+   "pace": 97.0,
+   "drtg": 119.0,
+   "ortg": 113.4
+  },
+  "Los Angeles Clippers": {
+   "pace": 98.2,
+   "drtg": 116.3,
+   "ortg": 110.4
+  },
+  "Washington Wizards": {
+   "pace": 97.3,
+   "drtg": 118.1,
+   "ortg": 111.0
+  },
+  "Charlotte Hornets": {
+   "pace": 93.8,
+   "drtg": 116.2,
+   "ortg": 109.0
+  },
+  "Milwaukee Bucks": {
+   "pace": 99.1,
+   "drtg": 121.8,
+   "ortg": 111.0
+  },
+  "Sacramento Kings": {
+   "pace": 99.2,
+   "drtg": 119.6,
+   "ortg": 107.2
+  }
+ },
+ "league": {
+  "pace": 98.0,
+  "drtg": 114.5
+ },
+ "games": [
+  {
+   "date": "Tue, Dec 1, 2026",
+   "visitor": "Indiana Pacers",
+   "home": "Cleveland Cavaliers"
+  },
+  {
+   "date": "Tue, Dec 1, 2026",
+   "visitor": "Memphis Grizzlies",
+   "home": "Philadelphia 76ers"
+  },
+  {
+   "date": "Tue, Dec 1, 2026",
+   "visitor": "Atlanta Hawks",
+   "home": "Miami Heat"
+  },
+  {
+   "date": "Tue, Dec 1, 2026",
+   "visitor": "New York Knicks",
+   "home": "Chicago Bulls"
+  },
+  {
+   "date": "Tue, Dec 1, 2026",
+   "visitor": "Toronto Raptors",
+   "home": "Houston Rockets"
+  },
+  {
+   "date": "Tue, Dec 1, 2026",
+   "visitor": "Los Angeles Clippers",
+   "home": "Phoenix Suns"
+  },
+  {
+   "date": "Tue, Dec 1, 2026",
+   "visitor": "Utah Jazz",
+   "home": "Golden State Warriors"
+  },
+  {
+   "date": "Tue, Dec 1, 2026",
+   "visitor": "Minnesota Timberwolves",
+   "home": "Portland Trail Blazers"
+  },
+  {
+   "date": "Wed, Dec 2, 2026",
+   "visitor": "Memphis Grizzlies",
+   "home": "Detroit Pistons"
+  },
+  {
+   "date": "Wed, Dec 2, 2026",
+   "visitor": "Denver Nuggets",
+   "home": "Philadelphia 76ers"
+  },
+  {
+   "date": "Wed, Dec 2, 2026",
+   "visitor": "Charlotte Hornets",
+   "home": "Boston Celtics"
+  },
+  {
+   "date": "Wed, Dec 2, 2026",
+   "visitor": "Indiana Pacers",
+   "home": "Atlanta Hawks"
+  },
+  {
+   "date": "Wed, Dec 2, 2026",
+   "visitor": "Orlando Magic",
+   "home": "Dallas Mavericks"
+  },
+  {
+   "date": "Wed, Dec 2, 2026",
+   "visitor": "New York Knicks",
+   "home": "Milwaukee Bucks"
+  },
+  {
+   "date": "Wed, Dec 2, 2026",
+   "visitor": "Los Angeles Lakers",
+   "home": "New Orleans Pelicans"
+  },
+  {
+   "date": "Wed, Dec 2, 2026",
+   "visitor": "Brooklyn Nets",
+   "home": "Oklahoma City Thunder"
+  },
+  {
+   "date": "Wed, Dec 2, 2026",
+   "visitor": "Toronto Raptors",
+   "home": "San Antonio Spurs"
+  },
+  {
+   "date": "Wed, Dec 2, 2026",
+   "visitor": "Sacramento Kings",
+   "home": "Phoenix Suns"
+  },
+  {
+   "date": "Wed, Dec 2, 2026",
+   "visitor": "Minnesota Timberwolves",
+   "home": "Los Angeles Clippers"
+  },
+  {
+   "date": "Thu, Dec 3, 2026",
+   "visitor": "Washington Wizards",
+   "home": "Miami Heat"
+  },
+  {
+   "date": "Thu, Dec 3, 2026",
+   "visitor": "Cleveland Cavaliers",
+   "home": "Chicago Bulls"
+  },
+  {
+   "date": "Thu, Dec 3, 2026",
+   "visitor": "Utah Jazz",
+   "home": "Portland Trail Blazers"
+  },
+  {
+   "date": "Fri, Dec 4, 2026",
+   "visitor": "Philadelphia 76ers",
+   "home": "Atlanta Hawks"
+  },
+  {
+   "date": "Fri, Dec 4, 2026",
+   "visitor": "San Antonio Spurs",
+   "home": "Dallas Mavericks"
+  },
+  {
+   "date": "Sat, Dec 5, 2026",
+   "visitor": "Boston Celtics",
+   "home": "Detroit Pistons"
+  },
+  {
+   "date": "Sat, Dec 5, 2026",
+   "visitor": "Memphis Grizzlies",
+   "home": "Portland Trail Blazers"
+  },
+  {
+   "date": "Sun, Dec 6, 2026",
+   "visitor": "Phoenix Suns",
+   "home": "Houston Rockets"
+  },
+  {
+   "date": "Sun, Dec 6, 2026",
+   "visitor": "Milwaukee Bucks",
+   "home": "Utah Jazz"
+  },
+  {
+   "date": "Sun, Dec 6, 2026",
+   "visitor": "Orlando Magic",
+   "home": "Cleveland Cavaliers"
+  },
+  {
+   "date": "Sun, Dec 6, 2026",
+   "visitor": "Washington Wizards",
+   "home": "New York Knicks"
+  },
+  {
+   "date": "Sun, Dec 6, 2026",
+   "visitor": "Los Angeles Clippers",
+   "home": "Minnesota Timberwolves"
+  },
+  {
+   "date": "Sun, Dec 6, 2026",
+   "visitor": "Los Angeles Lakers",
+   "home": "Oklahoma City Thunder"
+  },
+  {
+   "date": "Sun, Dec 6, 2026",
+   "visitor": "Sacramento Kings",
+   "home": "Denver Nuggets"
+  },
+  {
+   "date": "Mon, Dec 7, 2026",
+   "visitor": "Miami Heat",
+   "home": "Indiana Pacers"
+  },
+  {
+   "date": "Mon, Dec 7, 2026",
+   "visitor": "Charlotte Hornets",
+   "home": "Toronto Raptors"
+  },
+  {
+   "date": "Mon, Dec 7, 2026",
+   "visitor": "Brooklyn Nets",
+   "home": "Chicago Bulls"
+  },
+  {
+   "date": "Mon, Dec 7, 2026",
+   "visitor": "Golden State Warriors",
+   "home": "New Orleans Pelicans"
+  },
+  {
+   "date": "Tue, Dec 8, 2026",
+   "visitor": "Boston Celtics",
+   "home": "Atlanta Hawks"
+  },
+  {
+   "date": "Tue, Dec 8, 2026",
+   "visitor": "San Antonio Spurs",
+   "home": "Memphis Grizzlies"
+  },
+  {
+   "date": "Thu, Dec 10, 2026",
+   "visitor": "New York Knicks",
+   "home": "Charlotte Hornets"
+  },
+  {
+   "date": "Thu, Dec 10, 2026",
+   "visitor": "Chicago Bulls",
+   "home": "Orlando Magic"
+  },
+  {
+   "date": "Thu, Dec 10, 2026",
+   "visitor": "Detroit Pistons",
+   "home": "Philadelphia 76ers"
+  },
+  {
+   "date": "Thu, Dec 10, 2026",
+   "visitor": "Indiana Pacers",
+   "home": "Washington Wizards"
+  },
+  {
+   "date": "Thu, Dec 10, 2026",
+   "visitor": "New Orleans Pelicans",
+   "home": "Brooklyn Nets"
+  },
+  {
+   "date": "Thu, Dec 10, 2026",
+   "visitor": "Cleveland Cavaliers",
+   "home": "Miami Heat"
+  },
+  {
+   "date": "Thu, Dec 10, 2026",
+   "visitor": "Portland Trail Blazers",
+   "home": "Dallas Mavericks"
+  },
+  {
+   "date": "Thu, Dec 10, 2026",
+   "visitor": "Toronto Raptors",
+   "home": "Milwaukee Bucks"
+  },
+  {
+   "date": "Thu, Dec 10, 2026",
+   "visitor": "Oklahoma City Thunder",
+   "home": "Phoenix Suns"
+  },
+  {
+   "date": "Thu, Dec 10, 2026",
+   "visitor": "Denver Nuggets",
+   "home": "Golden State Warriors"
+  },
+  {
+   "date": "Thu, Dec 10, 2026",
+   "visitor": "Utah Jazz",
+   "home": "Los Angeles Lakers"
+  },
+  {
+   "date": "Thu, Dec 10, 2026",
+   "visitor": "Minnesota Timberwolves",
+   "home": "Sacramento Kings"
+  },
+  {
+   "date": "Thu, Dec 10, 2026",
+   "visitor": "Houston Rockets",
+   "home": "Los Angeles Clippers"
+  },
+  {
+   "date": "Sat, Dec 12, 2026",
+   "visitor": "Milwaukee Bucks",
+   "home": "Memphis Grizzlies"
+  },
+  {
+   "date": "Sat, Dec 12, 2026",
+   "visitor": "Charlotte Hornets",
+   "home": "Washington Wizards"
+  },
+  {
+   "date": "Sat, Dec 12, 2026",
+   "visitor": "Orlando Magic",
+   "home": "Philadelphia 76ers"
+  },
+  {
+   "date": "Sat, Dec 12, 2026",
+   "visitor": "Golden State Warriors",
+   "home": "Cleveland Cavaliers"
+  },
+  {
+   "date": "Sat, Dec 12, 2026",
+   "visitor": "New York Knicks",
+   "home": "Miami Heat"
+  },
+  {
+   "date": "Sat, Dec 12, 2026",
+   "visitor": "Minnesota Timberwolves",
+   "home": "Phoenix Suns"
+  },
+  {
+   "date": "Sat, Dec 12, 2026",
+   "visitor": "Denver Nuggets",
+   "home": "Utah Jazz"
+  },
+  {
+   "date": "Sat, Dec 12, 2026",
+   "visitor": "Atlanta Hawks",
+   "home": "Portland Trail Blazers"
+  },
+  {
+   "date": "Sun, Dec 13, 2026",
+   "visitor": "Boston Celtics",
+   "home": "Brooklyn Nets"
+  },
+  {
+   "date": "Sun, Dec 13, 2026",
+   "visitor": "Toronto Raptors",
+   "home": "Oklahoma City Thunder"
+  },
+  {
+   "date": "Sun, Dec 13, 2026",
+   "visitor": "Detroit Pistons",
+   "home": "Indiana Pacers"
+  },
+  {
+   "date": "Sun, Dec 13, 2026",
+   "visitor": "Houston Rockets",
+   "home": "Chicago Bulls"
+  },
+  {
+   "date": "Sun, Dec 13, 2026",
+   "visitor": "Los Angeles Clippers",
+   "home": "San Antonio Spurs"
+  },
+  {
+   "date": "Sun, Dec 13, 2026",
+   "visitor": "New Orleans Pelicans",
+   "home": "Sacramento Kings"
+  },
+  {
+   "date": "Mon, Dec 14, 2026",
+   "visitor": "Toronto Raptors",
+   "home": "Charlotte Hornets"
+  },
+  {
+   "date": "Mon, Dec 14, 2026",
+   "visitor": "Brooklyn Nets",
+   "home": "Detroit Pistons"
+  },
+  {
+   "date": "Mon, Dec 14, 2026",
+   "visitor": "Philadelphia 76ers",
+   "home": "Orlando Magic"
+  },
+  {
+   "date": "Mon, Dec 14, 2026",
+   "visitor": "Washington Wizards",
+   "home": "Boston Celtics"
+  },
+  {
+   "date": "Mon, Dec 14, 2026",
+   "visitor": "Miami Heat",
+   "home": "Chicago Bulls"
+  },
+  {
+   "date": "Mon, Dec 14, 2026",
+   "visitor": "Milwaukee Bucks",
+   "home": "Dallas Mavericks"
+  },
+  {
+   "date": "Mon, Dec 14, 2026",
+   "visitor": "Golden State Warriors",
+   "home": "Memphis Grizzlies"
+  },
+  {
+   "date": "Mon, Dec 14, 2026",
+   "visitor": "New York Knicks",
+   "home": "Houston Rockets"
+  },
+  {
+   "date": "Mon, Dec 14, 2026",
+   "visitor": "Atlanta Hawks",
+   "home": "Phoenix Suns"
+  },
+  {
+   "date": "Mon, Dec 14, 2026",
+   "visitor": "Minnesota Timberwolves",
+   "home": "Utah Jazz"
+  },
+  {
+   "date": "Mon, Dec 14, 2026",
+   "visitor": "New Orleans Pelicans",
+   "home": "Los Angeles Lakers"
+  },
+  {
+   "date": "Tue, Dec 15, 2026",
+   "visitor": "San Antonio Spurs",
+   "home": "Cleveland Cavaliers"
+  },
+  {
+   "date": "Tue, Dec 15, 2026",
+   "visitor": "Denver Nuggets",
+   "home": "Portland Trail Blazers"
+  },
+  {
+   "date": "Wed, Dec 16, 2026",
+   "visitor": "Washington Wizards",
+   "home": "Boston Celtics"
+  },
+  {
+   "date": "Wed, Dec 16, 2026",
+   "visitor": "Los Angeles Clippers",
+   "home": "Charlotte Hornets"
+  },
+  {
+   "date": "Wed, Dec 16, 2026",
+   "visitor": "Phoenix Suns",
+   "home": "Detroit Pistons"
+  },
+  {
+   "date": "Wed, Dec 16, 2026",
+   "visitor": "Golden State Warriors",
+   "home": "Indiana Pacers"
+  },
+  {
+   "date": "Wed, Dec 16, 2026",
+   "visitor": "Cleveland Cavaliers",
+   "home": "Orlando Magic"
+  },
+  {
+   "date": "Wed, Dec 16, 2026",
+   "visitor": "Dallas Mavericks",
+   "home": "Brooklyn Nets"
+  },
+  {
+   "date": "Wed, Dec 16, 2026",
+   "visitor": "San Antonio Spurs",
+   "home": "Toronto Raptors"
+  },
+  {
+   "date": "Wed, Dec 16, 2026",
+   "visitor": "Utah Jazz",
+   "home": "Chicago Bulls"
+  },
+  {
+   "date": "Wed, Dec 16, 2026",
+   "visitor": "Miami Heat",
+   "home": "Memphis Grizzlies"
+  },
+  {
+   "date": "Wed, Dec 16, 2026",
+   "visitor": "New York Knicks",
+   "home": "New Orleans Pelicans"
+  },
+  {
+   "date": "Wed, Dec 16, 2026",
+   "visitor": "Sacramento Kings",
+   "home": "Oklahoma City Thunder"
+  },
+  {
+   "date": "Wed, Dec 16, 2026",
+   "visitor": "Milwaukee Bucks",
+   "home": "Houston Rockets"
+  },
+  {
+   "date": "Wed, Dec 16, 2026",
+   "visitor": "Los Angeles Lakers",
+   "home": "Minnesota Timberwolves"
+  },
+  {
+   "date": "Thu, Dec 17, 2026",
+   "visitor": "Portland Trail Blazers",
+   "home": "Indiana Pacers"
+  },
+  {
+   "date": "Thu, Dec 17, 2026",
+   "visitor": "Dallas Mavericks",
+   "home": "Philadelphia 76ers"
+  },
+  {
+   "date": "Thu, Dec 17, 2026",
+   "visitor": "Atlanta Hawks",
+   "home": "Denver Nuggets"
+  },
+  {
+   "date": "Fri, Dec 18, 2026",
+   "visitor": "Oklahoma City Thunder",
+   "home": "Charlotte Hornets"
+  },
+  {
+   "date": "Fri, Dec 18, 2026",
+   "visitor": "Golden State Warriors",
+   "home": "Toronto Raptors"
+  },
+  {
+   "date": "Fri, Dec 18, 2026",
+   "visitor": "New York Knicks",
+   "home": "Washington Wizards"
+  },
+  {
+   "date": "Fri, Dec 18, 2026",
+   "visitor": "Utah Jazz",
+   "home": "Boston Celtics"
+  },
+  {
+   "date": "Fri, Dec 18, 2026",
+   "visitor": "Orlando Magic",
+   "home": "Brooklyn Nets"
+  },
+  {
+   "date": "Fri, Dec 18, 2026",
+   "visitor": "Cleveland Cavaliers",
+   "home": "Detroit Pistons"
+  },
+  {
+   "date": "Fri, Dec 18, 2026",
+   "visitor": "Houston Rockets",
+   "home": "Memphis Grizzlies"
+  },
+  {
+   "date": "Fri, Dec 18, 2026",
+   "visitor": "Los Angeles Clippers",
+   "home": "Miami Heat"
+  },
+  {
+   "date": "Fri, Dec 18, 2026",
+   "visitor": "Phoenix Suns",
+   "home": "Milwaukee Bucks"
+  },
+  {
+   "date": "Fri, Dec 18, 2026",
+   "visitor": "Los Angeles Lakers",
+   "home": "Minnesota Timberwolves"
+  },
+  {
+   "date": "Fri, Dec 18, 2026",
+   "visitor": "Sacramento Kings",
+   "home": "New Orleans Pelicans"
+  },
+  {
+   "date": "Fri, Dec 18, 2026",
+   "visitor": "Chicago Bulls",
+   "home": "San Antonio Spurs"
+  },
+  {
+   "date": "Sat, Dec 19, 2026",
+   "visitor": "Portland Trail Blazers",
+   "home": "Charlotte Hornets"
+  },
+  {
+   "date": "Sat, Dec 19, 2026",
+   "visitor": "Orlando Magic",
+   "home": "Atlanta Hawks"
+  },
+  {
+   "date": "Sat, Dec 19, 2026",
+   "visitor": "Chicago Bulls",
+   "home": "Dallas Mavericks"
+  },
+  {
+   "date": "Sat, Dec 19, 2026",
+   "visitor": "Los Angeles Lakers",
+   "home": "Denver Nuggets"
+  },
+  {
+   "date": "Sun, Dec 20, 2026",
+   "visitor": "Washington Wizards",
+   "home": "Brooklyn Nets"
+  },
+  {
+   "date": "Sun, Dec 20, 2026",
+   "visitor": "Houston Rockets",
+   "home": "Toronto Raptors"
+  },
+  {
+   "date": "Sun, Dec 20, 2026",
+   "visitor": "Phoenix Suns",
+   "home": "Memphis Grizzlies"
+  },
+  {
+   "date": "Sun, Dec 20, 2026",
+   "visitor": "Utah Jazz",
+   "home": "Cleveland Cavaliers"
+  },
+  {
+   "date": "Sun, Dec 20, 2026",
+   "visitor": "Sacramento Kings",
+   "home": "Miami Heat"
+  },
+  {
+   "date": "Sun, Dec 20, 2026",
+   "visitor": "Oklahoma City Thunder",
+   "home": "Atlanta Hawks"
+  },
+  {
+   "date": "Sun, Dec 20, 2026",
+   "visitor": "San Antonio Spurs",
+   "home": "New Orleans Pelicans"
+  },
+  {
+   "date": "Sun, Dec 20, 2026",
+   "visitor": "Detroit Pistons",
+   "home": "Boston Celtics"
+  },
+  {
+   "date": "Sun, Dec 20, 2026",
+   "visitor": "Golden State Warriors",
+   "home": "Milwaukee Bucks"
+  },
+  {
+   "date": "Sun, Dec 20, 2026",
+   "visitor": "Indiana Pacers",
+   "home": "Los Angeles Clippers"
+  },
+  {
+   "date": "Mon, Dec 21, 2026",
+   "visitor": "Philadelphia 76ers",
+   "home": "Charlotte Hornets"
+  },
+  {
+   "date": "Mon, Dec 21, 2026",
+   "visitor": "New York Knicks",
+   "home": "Cleveland Cavaliers"
+  },
+  {
+   "date": "Mon, Dec 21, 2026",
+   "visitor": "Sacramento Kings",
+   "home": "Orlando Magic"
+  },
+  {
+   "date": "Mon, Dec 21, 2026",
+   "visitor": "Portland Trail Blazers",
+   "home": "Brooklyn Nets"
+  },
+  {
+   "date": "Mon, Dec 21, 2026",
+   "visitor": "Chicago Bulls",
+   "home": "Miami Heat"
+  },
+  {
+   "date": "Mon, Dec 21, 2026",
+   "visitor": "Phoenix Suns",
+   "home": "Minnesota Timberwolves"
+  },
+  {
+   "date": "Mon, Dec 21, 2026",
+   "visitor": "Memphis Grizzlies",
+   "home": "New Orleans Pelicans"
+  },
+  {
+   "date": "Mon, Dec 21, 2026",
+   "visitor": "Milwaukee Bucks",
+   "home": "San Antonio Spurs"
+  },
+  {
+   "date": "Mon, Dec 21, 2026",
+   "visitor": "Indiana Pacers",
+   "home": "Los Angeles Lakers"
+  },
+  {
+   "date": "Mon, Dec 21, 2026",
+   "visitor": "Denver Nuggets",
+   "home": "Los Angeles Clippers"
+  },
+  {
+   "date": "Tue, Dec 22, 2026",
+   "visitor": "Toronto Raptors",
+   "home": "Washington Wizards"
+  },
+  {
+   "date": "Tue, Dec 22, 2026",
+   "visitor": "Detroit Pistons",
+   "home": "Oklahoma City Thunder"
+  },
+  {
+   "date": "Tue, Dec 22, 2026",
+   "visitor": "Dallas Mavericks",
+   "home": "Golden State Warriors"
+  },
+  {
+   "date": "Wed, Dec 23, 2026",
+   "visitor": "Detroit Pistons",
+   "home": "Atlanta Hawks"
+  },
+  {
+   "date": "Wed, Dec 23, 2026",
+   "visitor": "Charlotte Hornets",
+   "home": "Orlando Magic"
+  },
+  {
+   "date": "Wed, Dec 23, 2026",
+   "visitor": "Cleveland Cavaliers",
+   "home": "Washington Wizards"
+  },
+  {
+   "date": "Wed, Dec 23, 2026",
+   "visitor": "Portland Trail Blazers",
+   "home": "Boston Celtics"
+  },
+  {
+   "date": "Wed, Dec 23, 2026",
+   "visitor": "San Antonio Spurs",
+   "home": "Brooklyn Nets"
+  },
+  {
+   "date": "Wed, Dec 23, 2026",
+   "visitor": "Chicago Bulls",
+   "home": "Miami Heat"
+  },
+  {
+   "date": "Wed, Dec 23, 2026",
+   "visitor": "Utah Jazz",
+   "home": "New York Knicks"
+  },
+  {
+   "date": "Wed, Dec 23, 2026",
+   "visitor": "Houston Rockets",
+   "home": "Philadelphia 76ers"
+  },
+  {
+   "date": "Wed, Dec 23, 2026",
+   "visitor": "Toronto Raptors",
+   "home": "Memphis Grizzlies"
+  },
+  {
+   "date": "Wed, Dec 23, 2026",
+   "visitor": "Minnesota Timberwolves",
+   "home": "Milwaukee Bucks"
+  },
+  {
+   "date": "Wed, Dec 23, 2026",
+   "visitor": "Oklahoma City Thunder",
+   "home": "New Orleans Pelicans"
+  },
+  {
+   "date": "Wed, Dec 23, 2026",
+   "visitor": "Indiana Pacers",
+   "home": "Phoenix Suns"
+  },
+  {
+   "date": "Wed, Dec 23, 2026",
+   "visitor": "Denver Nuggets",
+   "home": "Los Angeles Lakers"
+  },
+  {
+   "date": "Wed, Dec 23, 2026",
+   "visitor": "Dallas Mavericks",
+   "home": "Sacramento Kings"
+  },
+  {
+   "date": "Wed, Dec 23, 2026",
+   "visitor": "Golden State Warriors",
+   "home": "Los Angeles Clippers"
+  },
+  {
+   "date": "Fri, Dec 25, 2026",
+   "visitor": "San Antonio Spurs",
+   "home": "New York Knicks"
+  },
+  {
+   "date": "Fri, Dec 25, 2026",
+   "visitor": "Miami Heat",
+   "home": "Boston Celtics"
+  },
+  {
+   "date": "Fri, Dec 25, 2026",
+   "visitor": "Philadelphia 76ers",
+   "home": "Los Angeles Lakers"
+  },
+  {
+   "date": "Fri, Dec 25, 2026",
+   "visitor": "Oklahoma City Thunder",
+   "home": "Minnesota Timberwolves"
+  },
+  {
+   "date": "Fri, Dec 25, 2026",
+   "visitor": "Denver Nuggets",
+   "home": "Golden State Warriors"
+  },
+  {
+   "date": "Sat, Dec 26, 2026",
+   "visitor": "Portland Trail Blazers",
+   "home": "Washington Wizards"
+  },
+  {
+   "date": "Sat, Dec 26, 2026",
+   "visitor": "Charlotte Hornets",
+   "home": "Atlanta Hawks"
+  },
+  {
+   "date": "Sat, Dec 26, 2026",
+   "visitor": "Indiana Pacers",
+   "home": "Utah Jazz"
+  },
+  {
+   "date": "Sat, Dec 26, 2026",
+   "visitor": "New Orleans Pelicans",
+   "home": "Brooklyn Nets"
+  },
+  {
+   "date": "Sat, Dec 26, 2026",
+   "visitor": "Toronto Raptors",
+   "home": "Orlando Magic"
+  },
+  {
+   "date": "Sat, Dec 26, 2026",
+   "visitor": "Detroit Pistons",
+   "home": "Chicago Bulls"
+  },
+  {
+   "date": "Sat, Dec 26, 2026",
+   "visitor": "Phoenix Suns",
+   "home": "Dallas Mavericks"
+  },
+  {
+   "date": "Sat, Dec 26, 2026",
+   "visitor": "Memphis Grizzlies",
+   "home": "Los Angeles Clippers"
+  },
+  {
+   "date": "Sun, Dec 27, 2026",
+   "visitor": "Oklahoma City Thunder",
+   "home": "Houston Rockets"
+  },
+  {
+   "date": "Sun, Dec 27, 2026",
+   "visitor": "Washington Wizards",
+   "home": "Cleveland Cavaliers"
+  },
+  {
+   "date": "Sun, Dec 27, 2026",
+   "visitor": "Charlotte Hornets",
+   "home": "Miami Heat"
+  },
+  {
+   "date": "Sun, Dec 27, 2026",
+   "visitor": "Brooklyn Nets",
+   "home": "New York Knicks"
+  },
+  {
+   "date": "Sun, Dec 27, 2026",
+   "visitor": "Milwaukee Bucks",
+   "home": "Orlando Magic"
+  },
+  {
+   "date": "Sun, Dec 27, 2026",
+   "visitor": "Utah Jazz",
+   "home": "Sacramento Kings"
+  },
+  {
+   "date": "Sun, Dec 27, 2026",
+   "visitor": "Portland Trail Blazers",
+   "home": "Detroit Pistons"
+  },
+  {
+   "date": "Sun, Dec 27, 2026",
+   "visitor": "Atlanta Hawks",
+   "home": "San Antonio Spurs"
+  },
+  {
+   "date": "Sun, Dec 27, 2026",
+   "visitor": "Indiana Pacers",
+   "home": "Denver Nuggets"
+  },
+  {
+   "date": "Sun, Dec 27, 2026",
+   "visitor": "Minnesota Timberwolves",
+   "home": "Golden State Warriors"
+  },
+  {
+   "date": "Sun, Dec 27, 2026",
+   "visitor": "Philadelphia 76ers",
+   "home": "Los Angeles Clippers"
+  },
+  {
+   "date": "Sun, Dec 27, 2026",
+   "visitor": "Memphis Grizzlies",
+   "home": "Los Angeles Lakers"
+  },
+  {
+   "date": "Mon, Dec 28, 2026",
+   "visitor": "New Orleans Pelicans",
+   "home": "Toronto Raptors"
+  },
+  {
+   "date": "Mon, Dec 28, 2026",
+   "visitor": "Cleveland Cavaliers",
+   "home": "Boston Celtics"
+  },
+  {
+   "date": "Mon, Dec 28, 2026",
+   "visitor": "Golden State Warriors",
+   "home": "Phoenix Suns"
+  },
+  {
+   "date": "Mon, Dec 28, 2026",
+   "visitor": "Minnesota Timberwolves",
+   "home": "Denver Nuggets"
+  },
+  {
+   "date": "Tue, Dec 29, 2026",
+   "visitor": "Chicago Bulls",
+   "home": "Atlanta Hawks"
+  },
+  {
+   "date": "Tue, Dec 29, 2026",
+   "visitor": "Orlando Magic",
+   "home": "Charlotte Hornets"
+  },
+  {
+   "date": "Tue, Dec 29, 2026",
+   "visitor": "Los Angeles Clippers",
+   "home": "Indiana Pacers"
+  },
+  {
+   "date": "Tue, Dec 29, 2026",
+   "visitor": "Miami Heat",
+   "home": "Dallas Mavericks"
+  },
+  {
+   "date": "Tue, Dec 29, 2026",
+   "visitor": "San Antonio Spurs",
+   "home": "Memphis Grizzlies"
+  },
+  {
+   "date": "Tue, Dec 29, 2026",
+   "visitor": "Milwaukee Bucks",
+   "home": "Oklahoma City Thunder"
+  },
+  {
+   "date": "Tue, Dec 29, 2026",
+   "visitor": "Brooklyn Nets",
+   "home": "Portland Trail Blazers"
+  },
+  {
+   "date": "Tue, Dec 29, 2026",
+   "visitor": "Philadelphia 76ers",
+   "home": "Sacramento Kings"
+  },
+  {
+   "date": "Tue, Dec 29, 2026",
+   "visitor": "Houston Rockets",
+   "home": "Los Angeles Lakers"
+  },
+  {
+   "date": "Wed, Dec 30, 2026",
+   "visitor": "New Orleans Pelicans",
+   "home": "Detroit Pistons"
+  },
+  {
+   "date": "Wed, Dec 30, 2026",
+   "visitor": "Washington Wizards",
+   "home": "Toronto Raptors"
+  },
+  {
+   "date": "Wed, Dec 30, 2026",
+   "visitor": "Boston Celtics",
+   "home": "Chicago Bulls"
+  },
+  {
+   "date": "Wed, Dec 30, 2026",
+   "visitor": "Philadelphia 76ers",
+   "home": "Phoenix Suns"
+  },
+  {
+   "date": "Wed, Dec 30, 2026",
+   "visitor": "New York Knicks",
+   "home": "Utah Jazz"
+  },
+  {
+   "date": "Wed, Dec 30, 2026",
+   "visitor": "Houston Rockets",
+   "home": "Golden State Warriors"
+  },
+  {
+   "date": "Thu, Dec 31, 2026",
+   "visitor": "San Antonio Spurs",
+   "home": "Charlotte Hornets"
+  },
+  {
+   "date": "Thu, Dec 31, 2026",
+   "visitor": "Milwaukee Bucks",
+   "home": "Atlanta Hawks"
+  },
+  {
+   "date": "Thu, Dec 31, 2026",
+   "visitor": "Los Angeles Clippers",
+   "home": "Cleveland Cavaliers"
+  },
+  {
+   "date": "Thu, Dec 31, 2026",
+   "visitor": "Orlando Magic",
+   "home": "Indiana Pacers"
+  },
+  {
+   "date": "Thu, Dec 31, 2026",
+   "visitor": "Denver Nuggets",
+   "home": "Minnesota Timberwolves"
+  },
+  {
+   "date": "Thu, Dec 31, 2026",
+   "visitor": "Brooklyn Nets",
+   "home": "Sacramento Kings"
+  },
+  {
+   "date": "Thu, Dec 31, 2026",
+   "visitor": "Los Angeles Lakers",
+   "home": "New Orleans Pelicans"
+  },
+  {
+   "date": "Thu, Dec 31, 2026",
+   "visitor": "Miami Heat",
+   "home": "Oklahoma City Thunder"
+  },
+  {
+   "date": "Thu, Dec 31, 2026",
+   "visitor": "New York Knicks",
+   "home": "Phoenix Suns"
+  }
+ ]
+}

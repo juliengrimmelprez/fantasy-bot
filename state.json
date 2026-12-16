@@ -346,7 +346,7 @@
   "4593841:20261115"
  ],
  "hot_status": "ok: 264 FAs, 3906 games",
- "last_activity_ms": 1797416453822,
+ "last_activity_ms": 1797416659473,
  "last_digest": 1797414145.005681,
  "last_error_alert": 1794388335.8497355,
  "last_hot_check": 1797416067.7292805,
@@ -1402,22 +1402,6 @@
    "status": "ACTIVE",
    "value": 0.0
   },
-  "3136777": {
-   "fantasy_team": null,
-   "id": "3136777",
-   "last15": 0,
-   "mpg": 3.5,
-   "name": "Jae'Sean Tate",
-   "nba_team": "HOU",
-   "positions": [
-    "SF"
-   ],
-   "return_date": null,
-   "season_avg": 1.9,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 1.9
-  },
   "3138160": {
    "fantasy_team": null,
    "id": "3138160",
@@ -2059,7 +2043,7 @@
    "value": 49.8
   },
   "3978": {
-   "fantasy_team": "Lucky",
+   "fantasy_team": null,
    "id": "3978",
    "last15": 21.4,
    "mpg": 21.9,
@@ -2071,7 +2055,7 @@
    ],
    "return_date": null,
    "season_avg": 16.4,
-   "slot": "BE",
+   "slot": "",
    "status": "ACTIVE",
    "value": 19.7
   },

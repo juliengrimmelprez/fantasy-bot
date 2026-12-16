@@ -2917,7 +2917,7 @@
    "return_date": null,
    "season_avg": 26.8,
    "slot": "SF",
-   "status": "DAY_TO_DAY",
+   "status": "OUT",
    "value": 30.8
   },
   "4278104": {
@@ -7755,7 +7755,6 @@
   }
  },
  "sent_keys": [
-  "inj:4709138:OUT",
   "diag:2",
   "planday:2",
   "trade:4896372:DAL",
@@ -8254,6 +8253,7 @@
   "drop:5107173:1797372778300",
   "cold:4576087:20261216",
   "drop:4066757:1797410879082",
-  "diag:58"
+  "diag:58",
+  "inj:4278078:OUT"
  ]
 }

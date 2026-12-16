@@ -345,11 +345,11 @@
   "4395626:20261115",
   "4397020:20261202"
  ],
- "hot_status": "ok: 264 FAs, 3892 games",
+ "hot_status": "ok: 264 FAs, 3893 games",
  "last_activity_ms": 1797372778300,
  "last_digest": 1797395777.7265894,
  "last_error_alert": 1794388335.8497355,
- "last_hot_check": 1797394938.6397014,
+ "last_hot_check": 1797395896.8349552,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -1144,8 +1144,8 @@
   "3112335": {
    "fantasy_team": "Tropa do Nikola",
    "id": "3112335",
-   "last15": 45.0,
-   "mpg": 35.2,
+   "last15": 45.2,
+   "mpg": 35.3,
    "name": "Nikola Jokic",
    "nba_team": "DEN",
    "positions": [
@@ -1155,7 +1155,7 @@
    "season_avg": 54.3,
    "slot": "C",
    "status": "ACTIVE",
-   "value": 48.3
+   "value": 48.4
   },
   "3133602": {
    "fantasy_team": null,
@@ -2061,7 +2061,7 @@
   "3978": {
    "fantasy_team": "Lucky",
    "id": "3978",
-   "last15": 16.2,
+   "last15": 16.8,
    "mpg": 21.0,
    "name": "DeMar DeRozan",
    "nba_team": "DEN",
@@ -2070,10 +2070,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 15.2,
+   "season_avg": 15.4,
    "slot": "SF",
    "status": "ACTIVE",
-   "value": 15.9
+   "value": 16.3
   },
   "3992": {
    "fantasy_team": "Tropa do Nikola",
@@ -3834,7 +3834,7 @@
   "4431736": {
    "fantasy_team": "Bull Market",
    "id": "4431736",
-   "last15": 29.2,
+   "last15": 28.5,
    "mpg": 30.4,
    "name": "Toumani Camara",
    "nba_team": "POR",
@@ -3843,10 +3843,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 24.3,
+   "season_avg": 24.1,
    "slot": "SF",
    "status": "ACTIVE",
-   "value": 27.5
+   "value": 27.0
   },
   "4431752": {
    "fantasy_team": null,
@@ -4051,18 +4051,18 @@
   "4432181": {
    "fantasy_team": "CCCP  Баскетбол",
    "id": "4432181",
-   "last15": 21.0,
-   "mpg": 18.6,
+   "last15": 18.2,
+   "mpg": 16.2,
    "name": "Julian Strawther",
    "nba_team": "DEN",
    "positions": [
     "SF"
    ],
    "return_date": null,
-   "season_avg": 18.4,
+   "season_avg": 16.6,
    "slot": "SF",
    "status": "ACTIVE",
-   "value": 20.1
+   "value": 17.6
   },
   "4432194": {
    "fantasy_team": "Tiki Taka Laranja",
@@ -4663,8 +4663,8 @@
   "4433629": {
    "fantasy_team": null,
    "id": "4433629",
-   "last15": 13.6,
-   "mpg": 12.5,
+   "last15": 11.3,
+   "mpg": 11.5,
    "name": "Ryan Nembhard",
    "nba_team": "DEN",
    "positions": [
@@ -4672,10 +4672,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 9.6,
+   "season_avg": 8.7,
    "slot": "",
    "status": "ACTIVE",
-   "value": 12.2
+   "value": 10.4
   },
   "4437244": {
    "fantasy_team": "Lebron GOAT",
@@ -5111,7 +5111,7 @@
   "4683021": {
    "fantasy_team": "Contagem Hunters",
    "id": "4683021",
-   "last15": 40.2,
+   "last15": 40.0,
    "mpg": 31.7,
    "name": "Deni Avdija",
    "nba_team": "POR",
@@ -5123,7 +5123,7 @@
    "season_avg": 41.2,
    "slot": "SF",
    "status": "ACTIVE",
-   "value": 40.5
+   "value": 40.4
   },
   "4683634": {
    "fantasy_team": null,
@@ -5146,7 +5146,7 @@
    "fantasy_team": "Coringas do Gansola",
    "id": "4683678",
    "last15": 23.7,
-   "mpg": 24.1,
+   "mpg": 24.2,
    "name": "Scoot Henderson",
    "nba_team": "POR",
    "positions": [
@@ -5411,7 +5411,7 @@
    "fantasy_team": "Caxias French Fries",
    "id": "4698719",
    "last15": 17.8,
-   "mpg": 16.7,
+   "mpg": 16.8,
    "name": "Trevon Brazile",
    "nba_team": "DEN",
    "positions": [
@@ -5560,7 +5560,7 @@
    "fantasy_team": null,
    "id": "4703889",
    "last15": 7.2,
-   "mpg": 11.7,
+   "mpg": 11.8,
    "name": "Jayson Kent",
    "nba_team": "POR",
    "positions": [
@@ -6433,7 +6433,7 @@
   "5081727": {
    "fantasy_team": "Lakers x Bortolan 23",
    "id": "5081727",
-   "last15": 12.0,
+   "last15": 12.3,
    "mpg": 24.8,
    "name": "Sidy Cissoko",
    "nba_team": "POR",
@@ -6441,10 +6441,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 17.9,
+   "season_avg": 18.0,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 14.1
+   "value": 14.3
   },
   "5082206": {
    "fantasy_team": "Polga Silva",
@@ -6596,7 +6596,7 @@
    "fantasy_team": "Polga Silva",
    "id": "5105565",
    "last15": 29.3,
-   "mpg": 26.6,
+   "mpg": 26.7,
    "name": "Donovan Clingan",
    "nba_team": "POR",
    "positions": [

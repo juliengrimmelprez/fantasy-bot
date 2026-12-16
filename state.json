@@ -345,11 +345,11 @@
   "4432847:20261117",
   "4593841:20261115"
  ],
- "hot_status": "ok: 264 FAs, 3906 games",
- "last_activity_ms": 1797416659473,
+ "hot_status": "ok: 264 FAs, 3899 games",
+ "last_activity_ms": 1797416994452,
  "last_digest": 1797414145.005681,
  "last_error_alert": 1794388335.8497355,
- "last_hot_check": 1797416067.7292805,
+ "last_hot_check": 1797417025.2745333,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -426,7 +426,7 @@
    ],
    "return_date": null,
    "season_avg": 39.2,
-   "slot": "UT",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 37.1
   },
@@ -1402,6 +1402,22 @@
    "status": "ACTIVE",
    "value": 0.0
   },
+  "3136777": {
+   "fantasy_team": null,
+   "id": "3136777",
+   "last15": 0,
+   "mpg": 3.5,
+   "name": "Jae'Sean Tate",
+   "nba_team": "HOU",
+   "positions": [
+    "SF"
+   ],
+   "return_date": null,
+   "season_avg": 1.9,
+   "slot": "",
+   "status": "ACTIVE",
+   "value": 1.9
+  },
   "3138160": {
    "fantasy_team": null,
    "id": "3138160",
@@ -1879,7 +1895,7 @@
    "value": 39.6
   },
   "3914044": {
-   "fantasy_team": null,
+   "fantasy_team": "Lucky",
    "id": "3914044",
    "last15": 22.8,
    "mpg": 28.4,
@@ -1890,7 +1906,7 @@
    ],
    "return_date": null,
    "season_avg": 20.4,
-   "slot": "",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 22.0
   },
@@ -3516,7 +3532,7 @@
    ],
    "return_date": null,
    "season_avg": 24.8,
-   "slot": "UT",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 23.4
   },
@@ -3982,7 +3998,7 @@
    "value": 47.9
   },
   "4432170": {
-   "fantasy_team": null,
+   "fantasy_team": "Lucky",
    "id": "4432170",
    "last15": 23.2,
    "mpg": 17.0,
@@ -3994,7 +4010,7 @@
    ],
    "return_date": null,
    "season_avg": 21.6,
-   "slot": "",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 22.6
   },
@@ -4594,6 +4610,22 @@
    "slot": "SF",
    "status": "ACTIVE",
    "value": 28.6
+  },
+  "4433569": {
+   "fantasy_team": null,
+   "id": "4433569",
+   "last15": 4.0,
+   "mpg": 7.8,
+   "name": "Johni Broome",
+   "nba_team": "MIN",
+   "positions": [
+    "PF"
+   ],
+   "return_date": null,
+   "season_avg": 3.2,
+   "slot": "",
+   "status": "ACTIVE",
+   "value": 3.7
   },
   "4433621": {
    "fantasy_team": "Coringas do Gansola",

@@ -123,3 +123,27 @@ STATUS_LABELS = {
 ERROR_ALERT_HOURS = 6
 # Network errors (ESPN down, connection reset) only alert after this long.
 ESPN_DOWN_ALERT_MINUTES = 30
+
+# Real-NBA trades to watch: if the key player changes NBA team, the trade
+# alert lists who should gain a role (owner, season avg, last 15) plus a note.
+TRADE_WATCH = {
+    "Anthony Davis": [("Alex Sarr", "vira o pivô titular (se o Embiid NÃO vier no lugar)"),
+                      ("Kyshawn George", "mais arremessos"), ("AJ Dybantsa", "mais arremessos")],
+    "Joel Embiid": [("Dominick Barlow", "minutos de pivô no PHI"), ("Adem Bona", "minutos de pivô no PHI"),
+                    ("Alex Sarr", "⚠️ se Embiid for para o WAS, Sarr volta a ser reserva")],
+    "Domantas Sabonis": [("Maxime Raynaud", "provável pivô titular"), ("Precious Achiuwa", "minutos de garrafão")],
+    "Zach LaVine": [("Keegan Murray", "mais arremessos"), ("Emanuel Sharp", "minutos no perímetro")],
+    "Aaron Gordon": [("Trevon Brazile", "minutos de ala-pivô"), ("Cameron Johnson", "titular fixo")],
+    "Jamal Murray": [("Ryan Nembhard", "armador"), ("Christian Braun", "mais bola"), ("Nikola Jokic", "mais assistências")],
+    "Draymond Green": [("Gui Santos", "minutos de ala-pivô"), ("Yaxel Lendeborg", "mais minutos")],
+    "Kristaps Porzingis": [("Gui Santos", "minutos no garrafão")],
+    "Yves Missi": [("Derik Queen", "minutos de pivô reserva")],
+    "Zion Williamson": [("Derik Queen", "vira titular"), ("Jeremiah Fears", "mais uso"), ("Michael Porter Jr.", "mais uso")],
+    "Herbert Jones": [("Saddiq Bey", "mais minutos"), ("Trendon Watford", "minutos de ala")],
+    "Lauri Markkanen": [("Ace Bailey", "mais arremessos"), ("Brice Sensabaugh", "mais minutos"),
+                        ("Jaren Jackson Jr.", "mais minutos de ala-pivô")],
+    "Kyrie Irving": [("Cooper Flagg", "ainda mais bola"), ("Walter Clayton Jr.", "armador")],
+    "Miles McBride": [("Tyler Kolek", "armador reserva")],
+    "Kawhi Leonard": [("Collin Murray-Boyles", "mais minutos"), ("Ja'Kobe Walter", "mais minutos")],
+    "Dejounte Murray": [("Collin Gillespie", "armador titular")],
+}

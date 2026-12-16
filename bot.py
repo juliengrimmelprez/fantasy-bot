@@ -444,6 +444,27 @@ def drop_alerts(new_players: dict, activity: list[dict], since_ms: int) -> list[
     return out
 
 
+def watch_text(watch: list[tuple[str, str]], players: dict) -> str:
+    """'Who benefits' lines for a watched trade: owner, averages, note."""
+    by_name = {q["name"]: q for q in players.values()}
+    lines = ["\n📌 *Quem ganha (lista de observação):*"]
+    for name, note in watch:
+        q = by_name.get(name)
+        if not q:
+            lines.append(f"• {name}: {note}")
+            continue
+        team = q["fantasy_team"]
+        if team and team.lower() == config.MY_TEAM_NAME.lower():
+            tag = "✅ SEU"
+        elif team:
+            tag = f"time: {team.strip()}"
+        else:
+            tag = "🟢 LIVRE"
+        lines.append(f"• *{name}* ({q['nba_team']}) — {tag} — média {q.get('season_avg', 0):.1f}, "
+                     f"últ. 15d {q.get('last15', 0):.1f} — {note}")
+    return "\n".join(lines)
+
+
 def trade_alerts(old: dict, new: dict) -> list[tuple[str, str]]:
     out = []
     for pid, p in new.items():
@@ -451,7 +472,8 @@ def trade_alerts(old: dict, new: dict) -> list[tuple[str, str]]:
         if not prev or prev["nba_team"] == p["nba_team"]:
             continue
         mine = (p["fantasy_team"] or "").lower() == config.MY_TEAM_NAME.lower()
-        if not mine and max(p["value"], prev["value"]) < config.TRADE_MIN_FP:
+        watch = getattr(config, "TRADE_WATCH", {}).get(p["name"])
+        if not mine and not watch and max(p["value"], prev["value"]) < config.TRADE_MIN_FP:
             continue
         verb = "dispensado (sem time)" if p["nba_team"] == "FA" else f"vai para *{p['nba_team']}*"
         who = "Seu jogador " if mine else ""
@@ -460,6 +482,8 @@ def trade_alerts(old: dict, new: dict) -> list[tuple[str, str]]:
         bens = beneficiaries({**prev, "id": pid}, new)
         for b in bens:
             msg += f"\nGanha minutos no {prev['nba_team']}: {ben_text(b)} — LIVRE"
+        if watch:
+            msg += watch_text(watch, new)
         out.append((f"trade:{pid}:{p['nba_team']}", msg))
     return out
 

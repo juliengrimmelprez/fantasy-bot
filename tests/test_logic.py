@@ -232,3 +232,19 @@ def test_classify_espn_error():
     assert bot.classify_espn_error(ConnectionResetError(104, "Connection reset by peer")) == "network"
     assert bot.classify_espn_error(Exception("401 Client Error: Unauthorized")) == "auth"
     assert bot.classify_espn_error(Exception("ESPNAccessDenied 403")) == "auth"
+
+
+def test_trade_watch_lists_beneficiaries(monkeypatch):
+    import bot, config
+    monkeypatch.setattr(config, "TRADE_WATCH", {"Star Guy": [("Backup Big", "vira titular"), ("Ghost", "x")]})
+    base = {"status": "ACTIVE", "positions": ["C"], "slot": "", "mpg": 20, "return_date": None}
+    old = {"1": {**base, "id": "1", "name": "Star Guy", "nba_team": "WAS", "fantasy_team": "Other", "value": 10,
+                 "season_avg": 10, "last15": 10},
+           "2": {**base, "id": "2", "name": "Backup Big", "nba_team": "WAS", "fantasy_team": None, "value": 15,
+                 "season_avg": 15.0, "last15": 18.0}}
+    new = {k: dict(v) for k, v in old.items()}
+    new["1"]["nba_team"] = "GSW"
+    out = bot.trade_alerts(old, new)
+    assert len(out) == 1            # alerts even below TRADE_MIN_FP because it's watched
+    msg = out[0][1]
+    assert "Backup Big" in msg and "LIVRE" in msg and "vira titular" in msg and "Ghost" in msg

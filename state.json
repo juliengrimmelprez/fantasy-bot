@@ -345,11 +345,11 @@
   "4278402:20261025",
   "3064560:20261124"
  ],
- "hot_status": "ok: 264 FAs, 3889 games",
+ "hot_status": "ok: 264 FAs, 3891 games",
  "last_activity_ms": 1797372778300,
  "last_digest": 1797384626.1197023,
  "last_error_alert": 1794388335.8497355,
- "last_hot_check": 1797385336.8090868,
+ "last_hot_check": 1797386296.6402874,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -2079,7 +2079,7 @@
    "fantasy_team": "Tropa do Nikola",
    "id": "3992",
    "last15": 29.6,
-   "mpg": 32.6,
+   "mpg": 32.7,
    "name": "James Harden",
    "nba_team": "CLE",
    "positions": [
@@ -3188,7 +3188,7 @@
    "fantasy_team": "Contagem Hunters",
    "id": "4395630",
    "last15": 36.0,
-   "mpg": 30.6,
+   "mpg": 30.7,
    "name": "Devin Vassell",
    "nba_team": "SAS",
    "positions": [
@@ -3950,8 +3950,8 @@
   "4432158": {
    "fantasy_team": "Lucky",
    "id": "4432158",
-   "last15": 21.3,
-   "mpg": 30.5,
+   "last15": 22.0,
+   "mpg": 30.6,
    "name": "Evan Mobley",
    "nba_team": "CLE",
    "positions": [
@@ -3959,10 +3959,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 33.7,
+   "season_avg": 33.9,
    "slot": "PF",
    "status": "ACTIVE",
-   "value": 25.7
+   "value": 26.2
   },
   "4432165": {
    "fantasy_team": "BL0CK BY ZION",
@@ -4746,7 +4746,7 @@
   "4576087": {
    "fantasy_team": "King Coopa",
    "id": "4576087",
-   "last15": 21.2,
+   "last15": 21.0,
    "mpg": 26.8,
    "name": "Peyton Watson",
    "nba_team": "CLE",
@@ -4755,10 +4755,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 23.8,
+   "season_avg": 23.7,
    "slot": "SF",
    "status": "ACTIVE",
-   "value": 22.1
+   "value": 22.0
   },
   "4578893": {
    "fantasy_team": null,
@@ -5476,18 +5476,18 @@
   "4702134": {
    "fantasy_team": null,
    "id": "4702134",
-   "last15": 9.3,
-   "mpg": 12.1,
+   "last15": 12.3,
+   "mpg": 12.2,
    "name": "Norchad Omier",
    "nba_team": "CLE",
    "positions": [
     "PF"
    ],
    "return_date": null,
-   "season_avg": 12.7,
+   "season_avg": 13.6,
    "slot": "",
    "status": "ACTIVE",
-   "value": 10.5
+   "value": 12.8
   },
   "4702177": {
    "fantasy_team": null,
@@ -5724,7 +5724,7 @@
   "4845367": {
    "fantasy_team": "King Coopa",
    "id": "4845367",
-   "last15": 38.6,
+   "last15": 38.2,
    "mpg": 30.5,
    "name": "Stephon Castle",
    "nba_team": "SAS",
@@ -5733,10 +5733,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 36.5,
+   "season_avg": 36.4,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 37.9
+   "value": 37.6
   },
   "4845374": {
    "fantasy_team": null,
@@ -6189,7 +6189,7 @@
   "5023693": {
    "fantasy_team": null,
    "id": "5023693",
-   "last15": 2.2,
+   "last15": 3.0,
    "mpg": 19.2,
    "name": "Tyrese Proctor",
    "nba_team": "CLE",
@@ -6197,10 +6197,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 14.5,
+   "season_avg": 14.7,
    "slot": "",
    "status": "ACTIVE",
-   "value": 6.5
+   "value": 7.1
   },
   "5037871": {
    "fantasy_team": "Tiki Taka Laranja",
@@ -6840,18 +6840,18 @@
   "5107968": {
    "fantasy_team": "Lebron GOAT",
    "id": "5107968",
-   "last15": 17.3,
-   "mpg": 8.1,
+   "last15": 17.7,
+   "mpg": 8.3,
    "name": "Ja'Kobi Gillespie",
    "nba_team": "SAS",
    "positions": [
     "PG"
    ],
    "return_date": null,
-   "season_avg": 10.6,
+   "season_avg": 10.7,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 15.0
+   "value": 15.2
   },
   "5108024": {
    "fantasy_team": null,

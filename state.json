@@ -346,7 +346,7 @@
   "4593841:20261115"
  ],
  "hot_status": "ok: 264 FAs, 3906 games",
- "last_activity_ms": 1797410879082,
+ "last_activity_ms": 1797416453822,
  "last_digest": 1797414145.005681,
  "last_error_alert": 1794388335.8497355,
  "last_hot_check": 1797416067.7292805,
@@ -2242,7 +2242,7 @@
    "value": 21.7
   },
   "4066211": {
-   "fantasy_team": "Lucky",
+   "fantasy_team": null,
    "id": "4066211",
    "last15": 8.8,
    "mpg": 16.4,
@@ -2253,7 +2253,7 @@
    ],
    "return_date": null,
    "season_avg": 18.9,
-   "slot": "BE",
+   "slot": "",
    "status": "ACTIVE",
    "value": 12.3
   },
@@ -4610,22 +4610,6 @@
    "slot": "SF",
    "status": "ACTIVE",
    "value": 28.6
-  },
-  "4433569": {
-   "fantasy_team": null,
-   "id": "4433569",
-   "last15": 4.0,
-   "mpg": 7.8,
-   "name": "Johni Broome",
-   "nba_team": "MIN",
-   "positions": [
-    "PF"
-   ],
-   "return_date": null,
-   "season_avg": 3.2,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 3.7
   },
   "4433621": {
    "fantasy_team": "Coringas do Gansola",

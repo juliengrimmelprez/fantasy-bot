@@ -360,7 +360,7 @@
   "4433192:20261027"
  ],
  "hot_status": "ok: 264 FAs, 4012 games",
- "last_activity_ms": 1797547569772,
+ "last_activity_ms": 1797551063679,
  "last_digest": 1797550459.6422837,
  "last_error_alert": 1797541371.2895603,
  "last_hot_check": 1797550459.6412544,
@@ -2016,7 +2016,7 @@
    "value": 30.9
   },
   "3914044": {
-   "fantasy_team": null,
+   "fantasy_team": "Tiki Taka Laranja",
    "id": "3914044",
    "last15": 24.3,
    "last30": 23.9,
@@ -2028,7 +2028,7 @@
    ],
    "return_date": null,
    "season_avg": 20.9,
-   "slot": "",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 23.1
   },
@@ -3896,7 +3896,7 @@
    "value": 13.3
   },
   "4397886": {
-   "fantasy_team": "Tiki Taka Laranja",
+   "fantasy_team": null,
    "id": "4397886",
    "last15": 20.0,
    "last30": 25.2,
@@ -3908,7 +3908,7 @@
    ],
    "return_date": null,
    "season_avg": 21.3,
-   "slot": "BE",
+   "slot": "",
    "status": "ACTIVE",
    "value": 20.5
   },
@@ -4352,7 +4352,7 @@
    "value": 32.6
   },
   "4432241": {
-   "fantasy_team": "Tiki Taka Laranja",
+   "fantasy_team": null,
    "id": "4432241",
    "last15": 21.0,
    "last30": 19.6,
@@ -4364,7 +4364,7 @@
    ],
    "return_date": null,
    "season_avg": 21.6,
-   "slot": "BE",
+   "slot": "",
    "status": "ACTIVE",
    "value": 21.2
   },
@@ -5161,7 +5161,7 @@
    "value": 36.0
   },
   "4592691": {
-   "fantasy_team": null,
+   "fantasy_team": "Tiki Taka Laranja",
    "id": "4592691",
    "last15": 23.0,
    "last30": 20.8,
@@ -5174,7 +5174,7 @@
    ],
    "return_date": null,
    "season_avg": 20.4,
-   "slot": "",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 22.1
   },
@@ -8215,7 +8215,6 @@
   }
  },
  "sent_keys": [
-  "drop:2581018:1792752460765",
   "drop:4432823:1792752403940",
   "drop:4576087:1792755294763",
   "drop:4351851:1792755623984",
@@ -8714,6 +8713,7 @@
   "planday:59",
   "drop:3064290:1797538231528",
   "inj:4395651:OUT",
-  "drop:4592829:1797547504242"
+  "drop:4592829:1797547504242",
+  "drop:4432241:1797551063679"
  ]
 }

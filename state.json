@@ -359,11 +359,11 @@
   "4277843:20261116",
   "4397886:20261103"
  ],
- "hot_status": "ok: 264 FAs, 4026 games",
+ "hot_status": "ok: 264 FAs, 4022 games",
  "last_activity_ms": 1797519816488,
  "last_digest": 1797517234.6762779,
  "last_error_alert": 1794388335.8497355,
- "last_hot_check": 1797519745.0728743,
+ "last_hot_check": 1797520696.6796045,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -794,7 +794,7 @@
    "return_date": null,
    "season_avg": 22.2,
    "slot": "BE",
-   "status": "ACTIVE",
+   "status": "DAY_TO_DAY",
    "value": 14.2
   },
   "2991230": {
@@ -2135,7 +2135,7 @@
    "return_date": null,
    "season_avg": 24.0,
    "slot": "UT",
-   "status": "ACTIVE",
+   "status": "DAY_TO_DAY",
    "value": 26.2
   },
   "3936299": {
@@ -2665,7 +2665,7 @@
    "return_date": null,
    "season_avg": 25.8,
    "slot": "SF",
-   "status": "ACTIVE",
+   "status": "DAY_TO_DAY",
    "value": 23.3
   },
   "4066650": {

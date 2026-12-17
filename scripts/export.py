@@ -73,6 +73,9 @@ def main() -> None:
         "my_team": bot.config.MY_TEAM_NAME,
         "players": players, "sched": sched, "weeks_by_matchup": weeks_by_matchup,
         "now_ms": now_ms,
+        "draft": [{"player": pk.playerName, "player_id": pk.playerId, "team": getattr(pk.team, "team_name", str(pk.team)).strip(),
+                   "round": pk.round_num, "pick": pk.round_pick, "bid": getattr(pk, "bid_amount", 0),
+                   "keeper": getattr(pk, "keeper_status", False)} for pk in (league.draft or [])],
         "owners": {t.team_name.strip(): [" ".join(filter(None, [o.get("firstName"), o.get("lastName")]))
                                           if isinstance(o, dict) else str(o) for o in (getattr(t, "owners", None) or [])]
                    for t in league.teams},

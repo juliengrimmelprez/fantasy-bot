@@ -359,7 +359,7 @@
  "last_activity_ms": 1797422378746,
  "last_digest": 1797480500.5777783,
  "last_error_alert": 1794388335.8497355,
- "last_hot_check": 1797480381.1148672,
+ "last_hot_check": 1797481339.2593017,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -2154,8 +2154,8 @@
   "3945274": {
    "fantasy_team": "BL0CK BY ZION",
    "id": "3945274",
-   "last15": 62.0,
-   "last30": 50.3,
+   "last15": 61.7,
+   "last30": 50.2,
    "mpg": 35.9,
    "name": "Luka Doncic",
    "nba_team": "LAL",
@@ -2166,7 +2166,7 @@
    "season_avg": 58.7,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 60.9
+   "value": 60.6
   },
   "3948153": {
    "fantasy_team": null,
@@ -3613,8 +3613,8 @@
   "4397002": {
    "fantasy_team": "Lakers x Bortolan 23",
    "id": "4397002",
-   "last15": 26.4,
-   "last30": 32.7,
+   "last15": 26.1,
+   "last30": 32.5,
    "mpg": 32.6,
    "name": "Ayo Dosunmu",
    "nba_team": "MIN",
@@ -3623,16 +3623,16 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 34.0,
+   "season_avg": 33.9,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 29.1
+   "value": 28.9
   },
   "4397014": {
    "fantasy_team": "Lebron GOAT",
    "id": "4397014",
-   "last15": 23.4,
-   "last30": 25.5,
+   "last15": 23.8,
+   "last30": 25.7,
    "mpg": 28.5,
    "name": "Quentin Grimes",
    "nba_team": "LAL",
@@ -3641,10 +3641,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 21.9,
+   "season_avg": 22.0,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 22.9
+   "value": 23.2
   },
   "4397020": {
    "fantasy_team": null,
@@ -4543,7 +4543,7 @@
    "id": "4432816",
    "last15": 43.5,
    "last30": 31.9,
-   "mpg": 28.3,
+   "mpg": 28.4,
    "name": "LaMelo Ball",
    "nba_team": "MIN",
    "positions": [

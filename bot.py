@@ -102,6 +102,7 @@ def _to_dict(p, fantasy_team: str | None, slot: str = "") -> dict:
         "mpg": _mpg(p),
         "season_avg": round(p.avg_points or 0, 1),
         "last15": round(last15, 1),
+        "last30": round(p.stats.get(f"{year}_last_30", {}).get("applied_avg", 0) or 0, 1),
         "return_date": p.expected_return_date.isoformat() if getattr(p, "expected_return_date", None) else None,
     }
 

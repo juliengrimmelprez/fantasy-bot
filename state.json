@@ -1127,7 +1127,7 @@
    "return_date": null,
    "season_avg": 30.6,
    "slot": "UT",
-   "status": "DAY_TO_DAY",
+   "status": "ACTIVE",
    "value": 35.8
   },
   "3102529": {
@@ -3451,7 +3451,7 @@
    "return_date": null,
    "season_avg": 27.6,
    "slot": "UT",
-   "status": "ACTIVE",
+   "status": "OUT",
    "value": 30.2
   },
   "4395702": {
@@ -8215,7 +8215,6 @@
   }
  },
  "sent_keys": [
-  "diag:3",
   "planday:3",
   "drop:2581018:1792752460765",
   "drop:4432823:1792752403940",
@@ -8714,6 +8713,7 @@
   "drop:3914044:1797499956545",
   "diag:59",
   "planday:59",
-  "drop:3064290:1797538231528"
+  "drop:3064290:1797538231528",
+  "inj:4395651:OUT"
  ]
 }

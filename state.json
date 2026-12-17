@@ -1977,7 +1977,7 @@
    "return_date": null,
    "season_avg": 18.0,
    "slot": "",
-   "status": "OUT",
+   "status": "ACTIVE",
    "value": 18.0
   },
   "3913174": {
@@ -2151,7 +2151,7 @@
    ],
    "return_date": null,
    "season_avg": 47.6,
-   "slot": "UT",
+   "slot": "PG",
    "status": "ACTIVE",
    "value": 47.2
   },
@@ -8015,7 +8015,7 @@
    ],
    "return_date": null,
    "season_avg": 35.5,
-   "slot": "PG",
+   "slot": "UT",
    "status": "OUT",
    "value": 30.3
   },

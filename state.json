@@ -1028,7 +1028,7 @@
    "last30": 22.4,
    "mpg": 28.2,
    "name": "Aaron Gordon",
-   "nba_team": "DEN",
+   "nba_team": "LAC",
    "positions": [
     "PF"
    ],
@@ -2631,8 +2631,8 @@
   "4066457": {
    "fantasy_team": "King Coopa",
    "id": "4066457",
-   "last15": 43.8,
-   "last30": 38.1,
+   "last15": 44.2,
+   "last30": 38.4,
    "mpg": 35.5,
    "name": "Austin Reaves",
    "nba_team": "LAL",
@@ -2641,10 +2641,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 38.4,
+   "season_avg": 38.5,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 41.9
+   "value": 42.2
   },
   "4066648": {
    "fantasy_team": "Lakers x Bortolan 23",
@@ -3207,8 +3207,8 @@
   "4278580": {
    "fantasy_team": null,
    "id": "4278580",
-   "last15": 14.0,
-   "last30": 13.9,
+   "last15": 14.6,
+   "last30": 14.2,
    "mpg": 20.9,
    "name": "Sandro Mamukelashvili",
    "nba_team": "LAL",
@@ -3217,10 +3217,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 18.5,
+   "season_avg": 18.6,
    "slot": "",
    "status": "ACTIVE",
-   "value": 15.6
+   "value": 16.0
   },
   "4278585": {
    "fantasy_team": "Lucky",
@@ -3615,7 +3615,7 @@
    "id": "4397002",
    "last15": 27.0,
    "last30": 32.9,
-   "mpg": 32.7,
+   "mpg": 32.8,
    "name": "Ayo Dosunmu",
    "nba_team": "MIN",
    "positions": [
@@ -3631,8 +3631,8 @@
   "4397014": {
    "fantasy_team": "Lebron GOAT",
    "id": "4397014",
-   "last15": 23.8,
-   "last30": 25.7,
+   "last15": 24.0,
+   "last30": 25.8,
    "mpg": 28.6,
    "name": "Quentin Grimes",
    "nba_team": "LAL",
@@ -3644,7 +3644,7 @@
    "season_avg": 22.0,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 23.2
+   "value": 23.3
   },
   "4397020": {
    "fantasy_team": null,
@@ -4367,19 +4367,19 @@
   "4432247": {
    "fantasy_team": null,
    "id": "4432247",
-   "last15": 11.0,
-   "last30": 11.0,
-   "mpg": 13.2,
+   "last15": 9.0,
+   "last30": 9.0,
+   "mpg": 13.3,
    "name": "Jaylen Clark",
    "nba_team": "MIN",
    "positions": [
     "SG"
    ],
    "return_date": null,
-   "season_avg": 11.2,
+   "season_avg": 11.0,
    "slot": "",
    "status": "ACTIVE",
-   "value": 11.1
+   "value": 9.7
   },
   "4432446": {
    "fantasy_team": null,
@@ -5197,7 +5197,7 @@
    "id": "4592979",
    "last15": 16.0,
    "last30": 12.4,
-   "mpg": 10.9,
+   "mpg": 11.0,
    "name": "Zyon Pullin",
    "nba_team": "MIN",
    "positions": [
@@ -8211,7 +8211,6 @@
   }
  },
  "sent_keys": [
-  "drop:4997528:1792659524285",
   "drop:4397140:1792659850033",
   "drop:3155526:1792673007582",
   "drop:6475:1792673231550",
@@ -8710,6 +8709,7 @@
   "inj:4278078:OUT",
   "inj:4066354:OUT",
   "inj:4592492:OUT",
-  "hot:4781746:20261217"
+  "hot:4781746:20261217",
+  "trade:3064290:LAC"
  ]
 }

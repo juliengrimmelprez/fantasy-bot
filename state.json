@@ -360,7 +360,7 @@
   "4066648:20261124"
  ],
  "hot_status": "ok: 264 FAs, 4030 games",
- "last_activity_ms": 1797535260154,
+ "last_activity_ms": 1797538231528,
  "last_digest": 1797535707.1810179,
  "last_error_alert": 1794388335.8497355,
  "last_hot_check": 1797537980.6180825,
@@ -587,7 +587,7 @@
    "value": 0.0
   },
   "2581018": {
-   "fantasy_team": null,
+   "fantasy_team": "Lakers x Bortolan 23",
    "id": "2581018",
    "last15": 9.6,
    "last30": 15.6,
@@ -600,7 +600,7 @@
    ],
    "return_date": null,
    "season_avg": 15.8,
-   "slot": "",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 11.8
   },
@@ -1026,7 +1026,7 @@
    "value": 27.4
   },
   "3064290": {
-   "fantasy_team": "Lakers x Bortolan 23",
+   "fantasy_team": null,
    "id": "3064290",
    "last15": 22.0,
    "last30": 23.3,
@@ -1038,7 +1038,7 @@
    ],
    "return_date": null,
    "season_avg": 22.2,
-   "slot": "PF",
+   "slot": "",
    "status": "DAY_TO_DAY",
    "value": 22.1
   },
@@ -2467,7 +2467,7 @@
    ],
    "return_date": null,
    "season_avg": 41.1,
-   "slot": "C",
+   "slot": "PF",
    "status": "ACTIVE",
    "value": 42.0
   },
@@ -7341,7 +7341,7 @@
    ],
    "return_date": null,
    "season_avg": 37.9,
-   "slot": "UT",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 38.6
   },
@@ -7584,7 +7584,7 @@
    ],
    "return_date": null,
    "season_avg": 28.8,
-   "slot": "BE",
+   "slot": "C",
    "status": "ACTIVE",
    "value": 34.8
   },
@@ -8215,7 +8215,6 @@
   }
  },
  "sent_keys": [
-  "drop:4601023:1792675306555",
   "diag:3",
   "planday:3",
   "drop:2581018:1792752460765",
@@ -8714,6 +8713,7 @@
   "drop:4432170:1797499964173",
   "drop:3914044:1797499956545",
   "diag:59",
-  "planday:59"
+  "planday:59",
+  "drop:3064290:1797538231528"
  ]
 }

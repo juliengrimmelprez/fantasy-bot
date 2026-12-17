@@ -4489,6 +4489,24 @@
    "status": "ACTIVE",
    "value": 8.3
   },
+  "4432809": {
+   "fantasy_team": null,
+   "id": "4432809",
+   "last15": 0,
+   "last30": 0,
+   "mpg": null,
+   "name": "Cole Anthony",
+   "nba_team": "FA",
+   "positions": [
+    "PG",
+    "SG"
+   ],
+   "return_date": null,
+   "season_avg": 0,
+   "slot": "",
+   "status": "ACTIVE",
+   "value": 0.0
+  },
   "4432810": {
    "fantasy_team": null,
    "id": "4432810",
@@ -5159,24 +5177,6 @@
    "slot": "",
    "status": "ACTIVE",
    "value": 22.1
-  },
-  "4592714": {
-   "fantasy_team": null,
-   "id": "4592714",
-   "last15": 2.2,
-   "last30": 2.2,
-   "mpg": 3.2,
-   "name": "Pat Spencer",
-   "nba_team": "PHO",
-   "positions": [
-    "PG",
-    "SG"
-   ],
-   "return_date": null,
-   "season_avg": 3.8,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 2.8
   },
   "4592829": {
    "fantasy_team": "Polga Silva",

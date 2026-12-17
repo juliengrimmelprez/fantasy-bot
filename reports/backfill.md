@@ -1,155 +1,149 @@
-# Backfill — últimos 1 dias (até 15/12 13:34 ET)
+# Backfill — últimos 1 dias (até 17/12 01:30 ET)
 
-Seu pior jogador hoje (referência para drops): Zach Edey (21.4 FP)
+Seu pior jogador hoje (referência para drops): Zach Edey (20.6 FP)
 
-## Movimentação da liga: 22 ações — FA ADDED: 10, WAIVER ADDED: 1, DROPPED: 11
+## Movimentação da liga: 8 ações — DROPPED: 4, FA ADDED: 4
 
 ## Drops (todos), com quem pegou depois e em quanto tempo
 
-- Tue 15/12 04:32 | 🔔 ALERTA | Coringas do Gansola dropou Dominick Barlow (24.3 FP) → ainda livre
-- Tue 15/12 04:43 |   silencioso | Lakers x Bortolan 23 dropou Jamison Battle (20.8 FP) → ainda livre
-- Tue 15/12 04:44 | 🔔 ALERTA | Lakers x Bortolan 23 dropou Tari Eason (26.1 FP) → ainda livre
-- Tue 15/12 04:45 |   silencioso | Lakers x Bortolan 23 dropou Sam Hauser (20.6 FP) → ainda livre
-- Tue 15/12 06:03 |   silencioso | Lucky dropou Ja'Kobe Walter (18.2 FP) → ainda livre
-- Tue 15/12 06:03 |   silencioso | Lucky dropou Obi Toppin (20.3 FP) → ainda livre
-- Tue 15/12 06:04 | 🔔 ALERTA | Lucky dropou Matisse Thybulle (22.8 FP) → ainda livre
-- Tue 15/12 06:05 |   silencioso | Caxias French Fries dropou Buddy Hield (20.7 FP) → ainda livre
-- Tue 15/12 06:07 | 🔔 ALERTA | Caxias French Fries dropou Jaxson Hayes (31.2 FP) → ainda livre
-- Tue 15/12 06:35 |   silencioso | Tropa do Nikola dropou Jordan Poole (16.7 FP) → ainda livre
-- Tue 15/12 09:52 |   silencioso | Lebron GOAT dropou Reed Sheppard (19.3 FP) → ainda livre
+- Wed 16/12 04:47 | 🔔 ALERTA | Lakers x Bortolan 23 dropou Sam Merrill (25.1 FP) → ainda livre
+- Wed 16/12 06:20 |   silencioso | Lucky dropou Robert Williams III (12.3 FP) → ainda livre
+- Wed 16/12 06:24 |   silencioso | Lucky dropou DeMar DeRozan (19.7 FP) → ainda livre
+- Wed 16/12 07:59 |   silencioso | Bull Market dropou Carter Bryant (11.2 FP) → ainda livre
 
 ## Adds mais disputados (FA/waiver)
 
-- Tue 15/12 09:52 | Lebron GOAT pegou Quentin Grimes (24.6 FP, FA ADDED)
-- Tue 15/12 04:45 | Lakers x Bortolan 23 pegou Sam Merrill (24.2 FP, FA ADDED)
-- Tue 15/12 04:32 | Coringas do Gansola pegou Scoot Henderson (23.5 FP, WAIVER ADDED)
-- Tue 15/12 04:43 | Lakers x Bortolan 23 pegou Aaron Gordon (21.4 FP, FA ADDED)
-- Mon 14/12 17:34 | Lebron GOAT pegou Ja'Kobi Gillespie (21.2 FP, FA ADDED)
-- Tue 15/12 06:35 | Tropa do Nikola pegou Maxime Raynaud (21.0 FP, FA ADDED)
-- Tue 15/12 06:05 | Caxias French Fries pegou Trevon Brazile (19.5 FP, FA ADDED)
-- Tue 15/12 06:05 | Lucky pegou DeMar DeRozan (19.1 FP, FA ADDED)
-- Tue 15/12 04:44 | Lakers x Bortolan 23 pegou Sidy Cissoko (15.6 FP, FA ADDED)
-- Tue 15/12 06:06 | Lucky pegou Robert Williams III (14.8 FP, FA ADDED)
-- Tue 15/12 06:07 | Caxias French Fries pegou Jaylon Tyson (13.0 FP, FA ADDED)
+- Wed 16/12 04:47 | Lakers x Bortolan 23 pegou Dominick Barlow (24.3 FP, FA ADDED)
+- Wed 16/12 06:29 | Lucky pegou Landry Shamet (23.1 FP, FA ADDED)
+- Wed 16/12 06:29 | Lucky pegou Isaiah Jackson (22.0 FP, FA ADDED)
+- Wed 16/12 07:59 | Bull Market pegou Isaac Okoro (20.3 FP, FA ADDED)
 
-## Lesões/status hoje: 88 jogadores não-ativos entre os 445 acompanhados
+## Lesões/status hoje: 89 jogadores não-ativos entre os 445 acompanhados
 
--   silencioso | Luka Doncic (LAL, 58.3 FP, BL0CK BY ZION) — Day-to-day
-    · 2026-12-15 Doncic (calf) is expected to practice Tuesday, and the team is hopeful he'll be cleared to return at some point during the upcoming three-game road trip, Broderick Turner of the Los Angeles Times reports.
-    · 2026-12-14 Doncic (calf) is out for Monday's game against the Pelicans.
 - 🔔 ALERTA | Anthony Edwards (MIN, 51.2 FP, Bull Market) — OUT
     Volta: ~2 meses (pelas notícias) | 🗓️ Ausência longa → reposição vale por semanas
--   silencioso | Alperen Sengun (HOU, 49.7 FP, Tiki Taka Laranja) — Day-to-day
-    Volta: ~1 mês (pelas notícias) | 🗓️ Ausência longa → reposição vale por semanas
-    · 2026-12-15 Sengun (illness) is listed as out for Monday's game against New York.
-    · 2026-12-14 Sengun (illness) is listed as questionable for Monday's game against New York.
+- 🔔 ALERTA | Stephen Curry (GSW, 49.8 FP, Lucky) — OUT
+    · 2026-12-16 Curry (elbow) won't play in Wednesday's game against the Pacers, Brett Siegel of ClutchPoints.com reports.
+    · 2026-12-16 Curry (elbow) has been downgraded to questionable for Wednesday's game against the Pacers.
 -   silencioso | Cade Cunningham (DET, 47.9 FP, CCCP  Баскетбол) — OUT
     Volta: ~2 semanas (pelas notícias) | 🗓️ Ausência longa → reposição vale por semanas
--   silencioso | Jayson Tatum (BOS, 47.7 FP, Caxias French Fries) — Day-to-day
-    · 2026-12-14 Tatum (rest) has been ruled out for Monday's game against the Wizards, Jack Simone of BostonSportsJournal.com reports.
 - 🔔 ALERTA | Paolo Banchero (ORL, 45.0 FP, Lucky) — OUT
     Volta: indefinido | 🗓️ Ausência indefinida → reposição pode valer por semanas
 - 🔔 ALERTA | Franz Wagner (ORL, 43.6 FP, King Coopa) — OUT
--   silencioso | Tyrese Haliburton (IND, 40.4 FP, Lebron GOAT) — Day-to-day
+    Volta: oct/2027 (pelas notícias) | 🗓️ Ausência longa → reposição vale por semanas
 - 🔔 ALERTA | Jimmy Butler III (GSW, 38.8 FP, livre) — OUT
     Volta: jan/2027 (pelas notícias) | 🗓️ Ausência longa → reposição vale por semanas
+-   silencioso | Tyrese Haliburton (IND, 38.0 FP, Lebron GOAT) — Day-to-day
+    · 2026-12-17 Golden State Warriors vs. Indiana Pacers: Game Highlights
+    · 2026-12-17 Tyrese Haliburton exits with a sore left leg
 - 🔔 ALERTA | Kawhi Leonard (TOR, 37.5 FP, Fernando  Diniz) — OUT
-    · 2026-12-15 Leonard (knee) was recalled from the G League's Raptors 905 on Monday.
-    · 2026-12-14 Toronto assigned Leonard (knee) to the G League's Raptors 905 on Sunday, Esfandiar Baraheni of The Athletic reports.
 - 🔔 ALERTA | Kristaps Porzingis (GSW, 37.0 FP, livre) — OUT
     Volta: indefinido | 🗓️ Ausência indefinida → reposição pode valer por semanas
-- 🔔 ALERTA | Jaylen Brown (PHL, 36.4 FP, Tropa do Nikola) — OUT
-    · 2026-12-14 Brown (hamstring) is targeting Thursday's game against Dallas for his return to game action, Shams Charania of ESPN reports.
+-   silencioso | Jaylen Brown (PHL, 36.4 FP, Tropa do Nikola) — OUT
+    · 2026-12-16 Brown (hamstring) is listed as questionable for Thursday's game against the Mavericks, Adam Aaronson of PhillyVoice.com reports.
+    · 2026-12-16 Brown (hamstring) was a full participant in Wednesday's practice, Noah Levick of NBC Sports Philadelphia reports.
+- 🔔 ALERTA | Derrick White (BOS, 35.8 FP, Lucky) — OUT
+    · 2026-12-16 White (rest) has been ruled out for Wednesday's game against Washington, Bobby Manning of CLNS Media Network reports.
+-   silencioso | De'Aaron Fox (SAS, 35.7 FP, Lucky) — OUT
+    Volta: ~4 semanas (pelas notícias) | 🗓️ Ausência longa → reposição vale por semanas
 - 🔔 ALERTA | Cameron Boozer (MEM, 35.7 FP, BL0CK BY ZION) — OUT
     Volta: ~4 semanas (pelas notícias) | 🗓️ Ausência longa → reposição vale por semanas
+- 🔔 ALERTA | Bones Hyland (MIN, 35.4 FP, Tiki Taka Laranja) — OUT
+    · 2026-12-16 Hyland (shin) is listed as questionable for Wednesday's game against the Lakers.
+    · 2026-12-16 Fantasy adds, NBA bets to make for Wednesday: Hyland, Brown locked in as scorers
 -   silencioso | Kon Knueppel (CHA, 35.2 FP, Bull Market) — OUT
     Volta: indefinido | 🗓️ Ausência indefinida → reposição pode valer por semanas
 -   silencioso | Chet Holmgren (OKC, 34.3 FP, Tiki Taka Laranja) — OUT
     Volta: ~10 semanas (pelas notícias) | 🗓️ Ausência longa → reposição vale por semanas
--   silencioso | De'Aaron Fox (SAS, 33.3 FP, Lucky) — OUT
-    Volta: ~4 semanas (pelas notícias) | 🗓️ Ausência longa → reposição vale por semanas
-    · 2026-12-14 Fox is expected to miss several weeks due to a right hamstring strain, Shams Charania of ESPN reports.
 - 🔔 ALERTA | Caleb Wilson (CHI, 32.9 FP, Tropa do Nikola) — OUT
-    Volta: ~4 semanas (pelas notícias) | 🗓️ Ausência longa → reposição vale por semanas
--   silencioso | Kyrie Irving (DAL, 32.6 FP, Coringas do Gansola) — Day-to-day
-    Volta: dia a dia
-    · 2026-12-14 Irving (thumb) has been ruled out for Monday's game against Milwaukee.
--   silencioso | Dylan Harper (SAS, 32.6 FP, Tiki Taka Laranja) — Day-to-day
-    · 2026-12-14 Harper (ankle) is questionable for Tuesday's game versus Cleveland, Jared Weiss of The Athletic reports.
+    Volta: ~2 semanas (pelas notícias) | 🗓️ Ausência longa → reposição vale por semanas
+    · 2026-12-16 Wilson (hand) has been cleared for controlled contact and will be re-evaluated in approximately two weeks, Brett Siegel of ClutchPoints.com reports.
+    · 2026-12-16 Wilson (hand) was recalled from the G League's Windy City Bulls on Wednesday, Joe Cowley of the Chicago Sun-Times reports.
 - 🔔 ALERTA | Jalen Johnson (ATL, 32.0 FP, Tiki Taka Laranja) — OUT
-    · 2026-12-14 Jalen Johnson throws down the hammer
-    · 2026-12-14 Johnson will be re-evaluated in approximately 10-14 days due to a sprained left ankle, Kevin Chouinard of the Hawks' official site reports.
-- 🔔 ALERTA | Jalen Duren (DET, 31.5 FP, Coringas do Gansola) — OUT
-    Volta: dia a dia
-    · 2026-12-14 Duren (hamstring/ankle) is listed as out for Monday's game versus Brooklyn.
-    · 2026-12-14 Duren (hamstring/ankle) is doubtful for Monday's game against the Nets.
 - 🔔 ALERTA | Darryn Peterson (UTA, 31.1 FP, Coringas do Gansola) — OUT
-    · 2026-12-15 LaMelo Ball gets a flagrant for tripping Darryn Peterson
-    · 2026-12-15 Peterson has been ruled out for the remainder of Monday's game against Minnesota due to a right adductor injury. He'll end with one point (0-1 FG, 0-1 3Pt, 1-2 FT), one rebound, two assists, one steal and one block in 10 minutes.
+    Volta: ~1 semana (pelas notícias)
 -   silencioso | Damian Lillard (POR, 31.1 FP, Bull Market) — OUT
-    · 2026-12-15 Lillard (calf) is listed as doubtful for Tuesday's game versus Denver.
--   silencioso | Toumani Camara (POR, 31.0 FP, Bull Market) — Day-to-day
-    · 2026-12-15 Camara (illness) is listed as questionable for Tuesday's game against the Nuggets.
+- 🔔 ALERTA | Payton Pritchard (BOS, 31.0 FP, Coringas do Gansola) — OUT
+    · 2026-12-17 Pritchard is now out for Wednesday's game against the Wizards due to personal reasons, Zack Cox of the Boston Herald reports.
+    · 2026-12-16 Pritchard will start Wednesday's game against the Wizards, Justin Turpin of WEEI.com reports.
 - 🔔 ALERTA | Mark Williams (PHO, 31.0 FP, livre) — OUT
     Volta: ~5 meses (pelas notícias) | 🗓️ Ausência longa → reposição vale por semanas
--   silencioso | Fred VanVleet (HOU, 30.3 FP, Coringas do Gansola) — Day-to-day
-    · 2026-12-14 VanVleet (knee) has been ruled out for Monday's game against the Knicks.
+- 🔔 ALERTA | P.J. Washington (DAL, 30.8 FP, Polga Silva) — OUT
+    Volta: ~1 semana (pelas notícias)
+    · 2026-12-16 Washington (finger) will miss at least one week, Mike Curtis of The Dallas Morning News reports.
+    · 2026-12-16 Washington (finger) has been ruled out for Wednesday's game at Brooklyn.
 -   silencioso | Ty Jerome (MEM, 29.9 FP, Lakers x Bortolan 23) — OUT
--   silencioso | Payton Pritchard (BOS, 29.2 FP, Coringas do Gansola) — Day-to-day
--   silencioso | P.J. Washington (DAL, 29.0 FP, Polga Silva) — Day-to-day
--   silencioso | Trey Murphy III (BKN, 28.9 FP, Lebron GOAT) — Day-to-day
+-   silencioso | Isaiah Joe (DET, 29.5 FP, BL0CK BY ZION) — OUT
 -   silencioso | CJ McCollum (ATL, 28.0 FP, Contagem Hunters) — OUT
--   silencioso | Keegan Murray (SAC, 27.7 FP, Lebron GOAT) — Day-to-day
+-   silencioso | De'Anthony Melton (GSW, 27.6 FP, Polga Silva) — OUT
 -   silencioso | Dereck Lively II (DAL, 27.4 FP, livre) — OUT
--   silencioso | Jaime Jaquez Jr. (MIL, 27.0 FP, Contagem Hunters) — Day-to-day
--   silencioso | RJ Barrett (TOR, 26.8 FP, Lebron GOAT) — Day-to-day
--   silencioso | Collin Gillespie (PHO, 26.4 FP, Lucky) — Day-to-day
+-   silencioso | Paul George (BOS, 27.1 FP, Bull Market) — OUT
+-   silencioso | Jaime Jaquez Jr. (MIL, 27.0 FP, Contagem Hunters) — OUT
+-   silencioso | Collin Gillespie (PHO, 26.4 FP, Lucky) — OUT
 -   silencioso | Paul Reed (DET, 26.3 FP, Tiki Taka Laranja) — OUT
 -   silencioso | Jalen Williams (OKC, 26.3 FP, livre) — OUT
--   silencioso | Isaiah Hartenstein (OKC, 26.1 FP, Fernando  Diniz) — Day-to-day
 -   silencioso | Myles Turner (MIL, 25.9 FP, Caxias French Fries) — OUT
--   silencioso | Joan Beringer (MIN, 25.7 FP, livre) — Day-to-day
+-   silencioso | Joan Beringer (MIN, 25.7 FP, livre) — OUT
 -   silencioso | Bradley Beal (LAC, 25.6 FP, livre) — OUT
-- 🔔 ALERTA | Collin Murray-Boyles (TOR, 25.1 FP, King Coopa) — Day-to-day
-    · 2026-12-14 Murray-Boyles (leg) has been ruled out for Monday's game against the Hornets, Sam Perley of the Hornets' official site reports.
-    · 2026-12-14 Murray-Boyles is questionable for Monday's game against the Hornets, Josh Lewenberg of TSN.ca reports.
+-   silencioso | Isaiah Hartenstein (OKC, 25.5 FP, Fernando  Diniz) — OUT
+- 🔔 ALERTA | Collin Murray-Boyles (TOR, 25.1 FP, King Coopa) — OUT
+    · 2026-12-16 Murray-Boyles (shin) won't play Wednesday versus the Spurs, Blake Murphy of Sportsnet.ca reports.
 -   silencioso | Shaedon Sharpe (POR, 24.8 FP, livre) — OUT
 -   silencioso | Quenton Jackson (IND, 24.4 FP, Polga Silva) — OUT
 -   silencioso | Nolan Traore (BKN, 24.4 FP, livre) — OUT
--   silencioso | Kyle Kuzma (MIL, 23.6 FP, livre) — Day-to-day
 -   silencioso | Donte DiVincenzo (MIN, 23.0 FP, livre) — OUT
 -   silencioso | Justin Champagnie (WAS, 22.8 FP, livre) — OUT
--   silencioso | Terrence Shannon Jr. (MIN, 22.6 FP, Lebron GOAT) — Day-to-day
+-   silencioso | Terrence Shannon Jr. (MIN, 22.6 FP, Lebron GOAT) — OUT
+-   silencioso | Kyle Kuzma (MIL, 22.5 FP, livre) — OUT
 -   silencioso | Moses Moody (GSW, 22.4 FP, livre) — OUT
 -   silencioso | Ben Simmons (SAC, 22.0 FP, livre) — OUT
 -   silencioso | Jrue Holiday (POR, 21.2 FP, Polga Silva) — OUT
+-   silencioso | Tobias Harris (SAS, 21.0 FP, Tropa do Nikola) — OUT
+-   silencioso | Jamison Battle (TOR, 20.8 FP, livre) — OUT
+-   silencioso | Alex Caruso (OKC, 20.4 FP, CCCP  Баскетбол) — Day-to-day
 -   silencioso | Cason Wallace (OKC, 18.3 FP, livre) — OUT
 -   silencioso | Dean Wade (PHL, 18.0 FP, livre) — OUT
 -   silencioso | Moritz Wagner (BKN, 18.0 FP, livre) — OUT
--   silencioso | Mitchell Robinson (BOS, 17.8 FP, Fernando  Diniz) — Day-to-day
 -   silencioso | Tristan Vukcevic (WAS, 16.9 FP, livre) — OUT
--   silencioso | Keldon Johnson (SAS, 16.4 FP, Polga Silva) — OUT
 
 ## Mensagens que o bot teria mandado (18)
 
 (Lesões: data real desconhecida — reconstruídas do status atual.)
 
 ---
-🚨 *Jalen Duren (DET) → OUT*
-(Coringas do Gansola, 31.5 FP)
-Volta: dia a dia
-ADD: *Tolu Smith* (PF, 16.6 → ~22.7 FP com +3 min) — LIVRE
-alt.: *Ronald Holland II* (SF/PF, 16.5 → ~19.7 FP com +3 min) — LIVRE
-Drop sugerido: *Zach Edey* (21.4 FP)
+🚨 *Payton Pritchard (BOS) → OUT*
+(Coringas do Gansola, 31.0 FP)
+Volta: sem previsão
+ADD: *Baylor Scheierman* (SG/SF, 20.0 → ~24.9 FP com +5 min) — LIVRE
+alt.: *Mike Conley* (PG, 17.0 → ~23.9 FP com +5 min) — LIVRE
+Drop sugerido: *Zach Edey* (20.6 FP)
 https://fantasy.espn.com/basketball/players/add?leagueId=41791233
 
 ---
 🚨 *Darryn Peterson (UTA) → OUT*
 (Coringas do Gansola, 31.1 FP)
+Volta: ~1 semana (pelas notícias)
+ADD: *Jaxson Hayes* (C, 27.7 FP) — LIVRE
+alt.: *Isaiah Collier* (PG, 17.3 → ~22.2 FP com +4 min) — LIVRE
+Drop sugerido: *Zach Edey* (20.6 FP)
+https://fantasy.espn.com/basketball/players/add?leagueId=41791233
+
+---
+🚨 *Stephen Curry (GSW) → OUT*
+(Lucky, 49.8 FP)
 Volta: sem previsão
-ADD: *Jaxson Hayes* (C, 31.2 FP) — LIVRE
-alt.: *Isaiah Collier* (PG, 19.5 → ~25 FP com +4 min) — LIVRE
-Drop sugerido: *Zach Edey* (21.4 FP)
+ADD: *Brandon Williams* (PG/SG, 17.3 → ~24.8 FP com +7 min) — LIVRE
+alt.: *Gui Santos* (SF, 20.1 → ~21.8 FP com +2 min) — LIVRE
+Drop sugerido: *Zach Edey* (20.6 FP)
+https://fantasy.espn.com/basketball/players/add?leagueId=41791233
+
+---
+🚨 *Derrick White (BOS) → OUT*
+(Lucky, 35.8 FP)
+Volta: sem previsão
+ADD: *Baylor Scheierman* (SG/SF, 20.0 → ~25.2 FP com +5 min) — LIVRE
+alt.: *Mike Conley* (PG, 17.0 → ~24.3 FP com +5 min) — LIVRE
+Drop sugerido: *Zach Edey* (20.6 FP)
 https://fantasy.espn.com/basketball/players/add?leagueId=41791233
 
 ---
@@ -157,47 +151,41 @@ https://fantasy.espn.com/basketball/players/add?leagueId=41791233
 (Lucky, 45.0 FP)
 Volta: indefinido
 🗓️ Ausência indefinida → reposição pode valer por semanas
-ADD: *Kevin Porter Jr.* (PG/SG, 18.6 → ~21.5 FP com +3 min) — LIVRE
-Drop sugerido: *Zach Edey* (21.4 FP)
+ADD: *Kevin Porter Jr.* (PG/SG, 20.7 → ~23.8 FP com +3 min) — LIVRE
+Drop sugerido: *Zach Edey* (20.6 FP)
 https://fantasy.espn.com/basketball/players/add?leagueId=41791233
 
 ---
 🚨 *Caleb Wilson (CHI) → OUT*
 (Tropa do Nikola, 32.9 FP)
-Volta: ~4 semanas (pelas notícias)
+Volta: ~2 semanas (pelas notícias)
 🗓️ Ausência longa → reposição vale por semanas
-ADD: *Buddy Hield* (SG/SF, 20.7 → ~24 FP com +3 min) — LIVRE
-alt.: *Isaac Okoro* (SG/SF, 18.6 → ~20.9 FP com +3 min) — LIVRE
-Drop sugerido: *Zach Edey* (21.4 FP)
-https://fantasy.espn.com/basketball/players/add?leagueId=41791233
-
----
-🚨 *Jaylen Brown (PHL) → OUT*
-(Tropa do Nikola, 36.4 FP)
-Volta: sem previsão
-ADD: *Dominick Barlow* (PF/C, 24.3 → ~26.6 FP com +2 min) — LIVRE
-alt.: *Adem Bona* (C, 15.2 FP) — LIVRE
-Drop sugerido: *Zach Edey* (21.4 FP)
+ADD: *Buddy Hield* (SG/SF, 22.2 → ~25.5 FP com +3 min) — LIVRE
+alt.: *Jordan Hawkins* (SG, 17.7 → ~19.7 FP com +2 min) — LIVRE
+Drop sugerido: *Zach Edey* (20.6 FP)
 https://fantasy.espn.com/basketball/players/add?leagueId=41791233
 
 ---
 🚨 *Kawhi Leonard (TOR) → OUT*
 (Fernando  Diniz, 37.5 FP)
 Volta: sem previsão
-ADD: *Jamison Battle* (SF, 20.8 → ~24.1 FP com +3 min) — LIVRE
-alt.: *Allen Graves* (SF, 16.9 → ~19.8 FP com +3 min) — LIVRE
-Drop sugerido: *Zach Edey* (21.4 FP)
+ADD: *Ja'Kobe Walter* (SG, 19.0 → ~20.6 FP com +3 min) — LIVRE
+alt.: *Allen Graves* (SF, 15.8 → ~19.3 FP com +4 min) — LIVRE
 https://fantasy.espn.com/basketball/players/add?leagueId=41791233
 
 ---
 🚑 *Seu jogador: Franz Wagner* (ORL)
 Ativo → *OUT*
-Volta: sem previsão
-Reposição livre: *Kevin Porter Jr.* (PG/SG, 18.6 → ~21.7 FP com +3 min)
+Volta: oct/2027 (pelas notícias)
+🗓️ Ausência longa → reposição vale por semanas
+Reposição livre: *Kevin Porter Jr.* (PG/SG, 20.7 → ~24 FP com +3 min)
 
 ---
-⚠️ *Seu jogador: Collin Murray-Boyles* (TOR)
-Ativo → *Day-to-day*
+🚑 *Seu jogador: Collin Murray-Boyles* (TOR)
+Ativo → *OUT*
+Volta: sem previsão
+Reposição livre: *Ja'Kobe Walter* (SG, 19.0 FP)
+Reposição livre: *Allen Graves* (SF, 15.8 → ~18.7 FP com +4 min)
 
 ---
 🚨 *Jalen Johnson (ATL) → OUT*
@@ -205,7 +193,16 @@ Ativo → *Day-to-day*
 Volta: sem previsão
 ADD: *Jalen Wilson* (PF, 11.0 → ~28.9 FP com +5 min) — LIVRE
 alt.: *Jock Landale* (C, 18.3 → ~21.9 FP com +3 min) — LIVRE
-Drop sugerido: *Zach Edey* (21.4 FP)
+Drop sugerido: *Zach Edey* (20.6 FP)
+https://fantasy.espn.com/basketball/players/add?leagueId=41791233
+
+---
+🚨 *Bones Hyland (MIN) → OUT*
+(Tiki Taka Laranja, 35.4 FP)
+Volta: sem previsão
+ADD: *Trey Lyles* (PF, 20.5 FP) — LIVRE
+alt.: *Zyon Pullin* (PG/SG, 15.5 → ~19.8 FP com +3 min) — LIVRE
+Drop sugerido: *Zach Edey* (20.6 FP)
 https://fantasy.espn.com/basketball/players/add?leagueId=41791233
 
 ---
@@ -213,9 +210,18 @@ https://fantasy.espn.com/basketball/players/add?leagueId=41791233
 (Bull Market, 51.2 FP)
 Volta: ~2 meses (pelas notícias)
 🗓️ Ausência longa → reposição vale por semanas
-ADD: *Joan Beringer* (C, 25.7 → ~26.9 FP com +1 min) — LIVRE
-alt.: *Zyon Pullin* (PG/SG, 15.6 → ~20.3 FP com +3 min) — LIVRE
-Drop sugerido: *Zach Edey* (21.4 FP)
+ADD: *Trey Lyles* (PF, 20.5 → ~22.6 FP com +2 min) — LIVRE
+alt.: *Zyon Pullin* (PG/SG, 15.5 → ~20.4 FP com +4 min) — LIVRE
+Drop sugerido: *Zach Edey* (20.6 FP)
+https://fantasy.espn.com/basketball/players/add?leagueId=41791233
+
+---
+🚨 *P.J. Washington (DAL) → OUT*
+(Polga Silva, 30.8 FP)
+Volta: ~1 semana (pelas notícias)
+ADD: *Zaccharie Risacher* (SF, 19.7 → ~22.9 FP com +4 min) — LIVRE
+alt.: *Caleb Martin* (SG, 19.2 → ~21.2 FP com +2 min) — LIVRE
+Drop sugerido: *Zach Edey* (20.6 FP)
 https://fantasy.espn.com/basketball/players/add?leagueId=41791233
 
 ---
@@ -223,9 +229,9 @@ https://fantasy.espn.com/basketball/players/add?leagueId=41791233
 (BL0CK BY ZION, 35.7 FP)
 Volta: ~4 semanas (pelas notícias)
 🗓️ Ausência longa → reposição vale por semanas
-ADD: *Isaiah Stewart* (PF/C, 20.2 → ~24.3 FP com +4 min) — LIVRE
-alt.: *Kris Murray* (PF, 19.2 → ~23.2 FP com +4 min) — LIVRE
-Drop sugerido: *Zach Edey* (21.4 FP)
+ADD: *Isaiah Stewart* (PF/C, 20.6 → ~25.1 FP com +4 min) — LIVRE
+alt.: *Kris Murray* (PF, 19.3 → ~23.6 FP com +4 min) — LIVRE
+Drop sugerido: *Zach Edey* (20.6 FP)
 https://fantasy.espn.com/basketball/players/add?leagueId=41791233
 
 ---
@@ -233,9 +239,9 @@ https://fantasy.espn.com/basketball/players/add?leagueId=41791233
 (free agent, 37.0 FP)
 Volta: indefinido
 🗓️ Ausência indefinida → reposição pode valer por semanas
-ADD: *Gui Santos* (SF, 19.7 → ~22 FP com +2 min) — LIVRE
-alt.: *Brandon Williams* (PG/SG, 17.0 → ~18 FP com +1 min) — LIVRE
-Drop sugerido: *Zach Edey* (21.4 FP)
+ADD: *Gui Santos* (SF, 20.1 → ~22.5 FP com +2 min) — LIVRE
+alt.: *Brandon Williams* (PG/SG, 17.3 → ~18.4 FP com +1 min) — LIVRE
+Drop sugerido: *Zach Edey* (20.6 FP)
 https://fantasy.espn.com/basketball/players/add?leagueId=41791233
 
 ---
@@ -243,9 +249,9 @@ https://fantasy.espn.com/basketball/players/add?leagueId=41791233
 (free agent, 38.8 FP)
 Volta: jan/2027 (pelas notícias)
 🗓️ Ausência longa → reposição vale por semanas
-ADD: *Gui Santos* (SF, 19.7 → ~23 FP com +3 min) — LIVRE
-alt.: *Brandon Williams* (PG/SG, 17.0 → ~20.7 FP com +3 min) — LIVRE
-Drop sugerido: *Zach Edey* (21.4 FP)
+ADD: *Gui Santos* (SF, 20.1 → ~24.1 FP com +4 min) — LIVRE
+alt.: *Brandon Williams* (PG/SG, 17.3 → ~21.7 FP com +4 min) — LIVRE
+Drop sugerido: *Zach Edey* (20.6 FP)
 https://fantasy.espn.com/basketball/players/add?leagueId=41791233
 
 ---
@@ -253,114 +259,98 @@ https://fantasy.espn.com/basketball/players/add?leagueId=41791233
 (free agent, 31.0 FP)
 Volta: ~5 meses (pelas notícias)
 🗓️ Ausência longa → reposição vale por semanas
-ADD: *Khaman Maluach* (C, 18.9 → ~24.8 FP com +6 min) — LIVRE
-alt.: *Oso Ighodaro* (PF, 15.5 → ~18 FP com +4 min) — LIVRE
-Drop sugerido: *Zach Edey* (21.4 FP)
+ADD: *Khaman Maluach* (C, 19.8 → ~27.1 FP com +7 min) — LIVRE
+alt.: *Oso Ighodaro* (PF, 17.8 → ~21.2 FP com +4 min) — LIVRE
+Drop sugerido: *Zach Edey* (20.6 FP)
 https://fantasy.espn.com/basketball/players/add?leagueId=41791233
 
---- [Tue 15/12 04:32]
-🔁 *Coringas do Gansola dropou Dominick Barlow* (PHL, 24.3 FP)
+--- [Wed 16/12 04:47]
+🔁 *Lakers x Bortolan 23 dropou Sam Merrill* (CLE, 25.1 FP)
 Waiver de 1 dia: faça o claim.
-Drop sugerido: *Zach Edey* (21.4 FP)
-_[ainda livre]_
-
---- [Tue 15/12 04:44]
-🔁 *Lakers x Bortolan 23 dropou Tari Eason* (HOU, 26.1 FP)
-Waiver de 1 dia: faça o claim.
-Drop sugerido: *Zach Edey* (21.4 FP)
-_[ainda livre]_
-
---- [Tue 15/12 06:04]
-🔁 *Lucky dropou Matisse Thybulle* (LAL, 22.8 FP)
-Waiver de 1 dia: faça o claim.
-Drop sugerido: *Zach Edey* (21.4 FP)
-_[ainda livre]_
-
---- [Tue 15/12 06:07]
-🔁 *Caxias French Fries dropou Jaxson Hayes* (UTA, 31.2 FP)
-Waiver de 1 dia: faça o claim.
-Drop sugerido: *Zach Edey* (21.4 FP)
+Drop sugerido: *Zach Edey* (20.6 FP)
 _[ainda livre]_
 
 ## Prévia do planejamento da semana
 
-(dia 57, rodada 9: períodos [56, 57, 58, 59, 60, 61, 62], adversário Tiki Taka Laranja, adds restantes 10)
+(dia 58, rodada 9: períodos [56, 57, 58, 59, 60, 61, 62], adversário Tiki Taka Laranja, adds restantes 10)
 
 🗓️ *Plano da rodada*
-Seu pior jogador da semana: *Josh Hart* — 2 jogos × 26.6 = ~53 FP
-Com esta estratégia: *+90 FP* (usa 6 de 10 adds restantes)
+Seu pior jogador da semana: *Collin Murray-Boyles* — 2 jogos × 25.1 = ~50 FP
+Com esta estratégia: *+118 FP* (usa 7 de 10 adds restantes)
 
-_Vaga do Josh Hart: +64 FP_
-• *Qui 17*: dropar Josh Hart → pegar *Jock Landale* (ATL, 18.3 FP; joga Qui 17)
-• *Sáb 19*: dropar Jock Landale → pegar *Jake LaRavia* (LAL, 21.7 FP; joga Sáb 19)
-• *Dom 20*: dropar Jake LaRavia → pegar *Kyle Kuzma* (MIL, 23.6 FP; joga Dom 20)
+_Vaga do Collin Murray-Boyles: +48 FP_
+• *Qui 17*: dropar Collin Murray-Boyles → pegar *Obi Toppin* (IND, 22.4 FP; joga Qui 17)
+• *Sáb 19*: dropar Obi Toppin → pegar *Buddy Hield* (CHI, 22.2 FP; joga Sáb 19)
+• *Dom 20*: dropar Buddy Hield → pegar *Tari Eason* (HOU, 28.7 FP; joga Dom 20)
 
-_Vaga do Zach Edey: +27 FP_
-• *Sex 18*: dropar Zach Edey → pegar *Joan Beringer* (MIN, 25.7 FP; joga Sex 18)
-• *Sáb 19*: dropar Joan Beringer → pegar *Ziaire Williams* (LAL, 21.2 FP; joga Sáb 19)
-• *Dom 20*: dropar Ziaire Williams → pegar *Isaiah Jackson* (LAC, 22.6 FP; joga Dom 20)
+_Vaga do Josh Hart: +70 FP_
+• *Qui 17*: dropar Josh Hart → pegar *Zaccharie Risacher* (DAL, 19.7 FP; joga Qui 17)
+• *Sex 18*: dropar Zaccharie Risacher → pegar *Jaxson Hayes* (UTA, 27.7 FP; joga Sex 18)
+• *Sáb 19*: dropar Jaxson Hayes → pegar *Jake LaRavia* (LAL, 22.1 FP; joga Sáb 19)
+• *Dom 20*: dropar Jake LaRavia → pegar *Jaxson Hayes* (UTA, 27.7 FP; joga Dom 20)
 
 🔎 *Diagnóstico do matchup — Rodada 9* (14/12–20/12)
 Você × *Tiki Taka Laranja* — elencos atuais, sem FAs
-Placar atual: você *382* × *144* (+238)
-Ainda por vir (sem FAs): você ~1211 em 37 jogos × ~1095 em 36 jogos
-*Placar final projetado: ~1593 × ~1239 → vitória provável (+354)*
-Jogos por dia (você×ele): Qua 16 2×1 · Qua 16 10×10 · Qui 17 2×4 · Sex 18 10×9 · Sáb 19 4×2 · Dom 20 9×10
+Placar atual: você *799* × *315* (+484)
+Ainda por vir (sem FAs): você ~830 em 25 jogos × ~705 em 24 jogos
+*Placar final projetado: ~1629 × ~1020 → vitória provável (+609)*
+Jogos por dia (você×ele): Qua 16 0×0 · Qui 17 2×3 · Sex 18 10×9 · Sáb 19 4×2 · Dom 20 9×10
 
 *Seu elenco na semana* (jogos × média esperada = pontos):
-1. Cooper Flagg — 3 × 58.4 = *175*
-2. Stephon Castle — 4 × 40.1 = *160*
-3. Austin Reaves — 3 × 38.8 = *116*
-4. Amen Thompson — 3 × 36.8 = *110*
-5. Dyson Daniels — 3 × 35.1 = *105*
-6. Peyton Watson — 4 × 24.3 = *97*
-7. Coby White — 3 × 31.3 = *94*
-8. Jeremiah Fears — 3 × 27.7 = *83*
-9. Collin Murray-Boyles — 3 × 25.1 = *75*
-10. Alex Sarr — 3 × 24.9 = *75*
-11. Jaren Jackson Jr. — 3 × 22.2 = *67*
-12. Zach Edey — 3 × 21.4 = *64*
-13. Josh Hart — 2 × 26.6 = *53*
+1. Cooper Flagg — 2 × 63 = *126*
+2. Dyson Daniels — 3 × 35.1 = *105*
+3. Austin Reaves — 2 × 43.5 = *87*
+4. Stephon Castle — 2 × 39.7 = *79*
+5. Amen Thompson — 2 × 35.4 = *71*
+6. Coby White — 2 × 30.2 = *60*
+7. Jaren Jackson Jr. — 2 × 28.1 = *56*
+8. Jeremiah Fears — 2 × 28 = *56*
+9. Collin Murray-Boyles (OUT) — 2 × 25.1 = *50*
+10. Alex Sarr — 2 × 23.6 = *47*
+11. Peyton Watson — 2 × 21.7 = *43*
+12. Zach Edey — 2 × 20.6 = *41*
+13. Josh Hart — 1 × 27.4 = *27*
 14. Franz Wagner (IR) — 0 × 43.6 = *0*
-Total: 40 jogos · ~1276 FP antes do limite de 10 titulares/dia
+Total: 26 jogos · ~850 FP antes do limite de 10 titulares/dia
 
 *Elenco de Tiki Taka Laranja*:
-1. Alperen Sengun — 3 × 49.7 = *149*
-2. Dylan Harper — 4 × 32.6 = *130*
-3. Brandon Ingram — 3 × 39.6 = *119*
-4. Day'Ron Sharpe — 3 × 32.3 = *97*
-5. Jalen Johnson (OUT) — 3 × 32 = *96*
-6. Aaron Nesmith — 3 × 26.7 = *80*
-7. Paul Reed (OUT) — 3 × 26.3 = *79*
-8. Bones Hyland — 2 × 34.9 = *70*
-9. Kingston Flemings — 3 × 22.9 = *69*
-10. Charles Bassey — 3 × 22.4 = *67*
-11. Jamal Shead — 3 × 21.5 = *64*
-12. Andrew Wiggins — 3 × 17.1 = *51*
-13. Tyrese Maxey — 1 × 40.1 = *40*
+1. Alperen Sengun — 2 × 47.5 = *95*
+2. Kingston Flemings — 3 × 22.9 = *69*
+3. Brandon Ingram — 2 × 34.2 = *68*
+4. Dylan Harper — 2 × 32.6 = *65*
+5. Day'Ron Sharpe — 2 × 32.6 = *65*
+6. Jalen Johnson (OUT) — 2 × 32 = *64*
+7. Paul Reed (OUT) — 2 × 26.3 = *53*
+8. Aaron Nesmith — 2 × 25.2 = *50*
+9. Jamal Shead — 2 × 21.4 = *43*
+10. Charles Bassey — 2 × 21 = *42*
+11. Tyrese Maxey — 1 × 40.1 = *40*
+12. Bones Hyland (OUT) — 1 × 35.4 = *35*
+13. Andrew Wiggins — 2 × 15.4 = *31*
 14. Chet Holmgren (IR) — 0 × 34.3 = *0*
-Total: 37 jogos · ~1112 FP antes do limite de 10 titulares/dia
+Total: 25 jogos · ~721 FP antes do limite de 10 titulares/dia
 _Média esperada: 65% últimos 15 dias + 35% média real da temporada (sem projeções da ESPN). Em dias com 10+ jogando, nem todos pontuam._
 
-Seus desfalques: Franz Wagner
-Desfalques dele: Paul Reed, Chet Holmgren, Jalen Johnson
+Seus desfalques: Franz Wagner, Collin Murray-Boyles
+Desfalques dele: Paul Reed, Chet Holmgren, Jalen Johnson, Bones Hyland
 
 🗓️ *Plano de FAs — Rodada 9* (14/12–20/12)
-Seu pior jogador da semana: *Josh Hart* — 2 jogos × 26.6 = ~53 FP
-Com esta estratégia: *+90 FP* (usa 6 de 10 adds restantes)
+Seu pior jogador da semana: *Collin Murray-Boyles* — 2 jogos × 25.1 = ~50 FP
+Com esta estratégia: *+118 FP* (usa 7 de 10 adds restantes)
 
-_Vaga do Josh Hart: +64 FP_
-• *Qui 17*: dropar Josh Hart → pegar *Jock Landale* (ATL, 18.3 FP; joga Qui 17)
-• *Sáb 19*: dropar Jock Landale → pegar *Jake LaRavia* (LAL, 21.7 FP; joga Sáb 19)
-• *Dom 20*: dropar Jake LaRavia → pegar *Kyle Kuzma* (MIL, 23.6 FP; joga Dom 20)
+_Vaga do Collin Murray-Boyles: +48 FP_
+• *Qui 17*: dropar Collin Murray-Boyles → pegar *Obi Toppin* (IND, 22.4 FP; joga Qui 17)
+• *Sáb 19*: dropar Obi Toppin → pegar *Buddy Hield* (CHI, 22.2 FP; joga Sáb 19)
+• *Dom 20*: dropar Buddy Hield → pegar *Tari Eason* (HOU, 28.7 FP; joga Dom 20)
 
-_Vaga do Zach Edey: +27 FP_
-• *Sex 18*: dropar Zach Edey → pegar *Joan Beringer* (MIN, 25.7 FP; joga Sex 18)
-• *Sáb 19*: dropar Joan Beringer → pegar *Ziaire Williams* (LAL, 21.2 FP; joga Sáb 19)
-• *Dom 20*: dropar Ziaire Williams → pegar *Isaiah Jackson* (LAC, 22.6 FP; joga Dom 20)
+_Vaga do Josh Hart: +70 FP_
+• *Qui 17*: dropar Josh Hart → pegar *Zaccharie Risacher* (DAL, 19.7 FP; joga Qui 17)
+• *Sex 18*: dropar Zaccharie Risacher → pegar *Jaxson Hayes* (UTA, 27.7 FP; joga Sex 18)
+• *Sáb 19*: dropar Jaxson Hayes → pegar *Jake LaRavia* (LAL, 22.1 FP; joga Sáb 19)
+• *Dom 20*: dropar Jake LaRavia → pegar *Jaxson Hayes* (UTA, 27.7 FP; joga Dom 20)
 
-Com o plano de FAs: ~1683 → vitória provável (+445)
-Seus jogadores jogando por dia: Qua 16: 2, Qua 16: 12, Qui 17: 2, Sex 18: 11, Sáb 19: 4, Dom 20: 9
+Com o plano de FAs: ~1747 → vitória provável (+727)
+Seus jogadores jogando por dia: Qua 16: 11, Qui 17: 2, Sex 18: 11, Sáb 19: 4, Dom 20: 9
 
 Checagem de lineup hoje: ok
 
@@ -389,233 +379,87 @@ Checagem de lineup hoje: ok
 
 --- [race:9]
 🏁 *Corrida pelos playoffs* (top 8 de 14)
-Você: *4º* — 4-4 · 9991 pts (1249/rodada)
+Você: *4º* — 4-4 · 10051 pts (1256/rodada)
 Folga sobre o 1º fora (Polga Silva, 4-4): +0 vitórias
-Agenda restante (7 rodadas): adversários fazem 1100/rodada vs 1114 da liga → *na média*
+Agenda restante (7 rodadas): adversários fazem 1107/rodada vs 1120 da liga → *na média*
 
-1. Tropa do Nikola 8-0 · 10597
-2. Contagem Hunters 5-3 · 9276
-3. Bull Market 5-3 · 8892
-👉 4. King Coopa 4-4 · 9991
-5. BL0CK BY ZION 4-4 · 9277
-6. Caxias French Fries 4-4 · 9184
-7. Coringas do Gansola 4-4 · 8978
+1. Tropa do Nikola 8-0 · 10710
+2. Contagem Hunters 5-3 · 9362
+3. Bull Market 5-3 · 8923
+👉 4. King Coopa 4-4 · 10051
+5. BL0CK BY ZION 4-4 · 9325
+6. Caxias French Fries 4-4 · 9188
+7. Coringas do Gansola 4-4 · 9072
 8. Tiki Taka Laranja 4-4 · 8950
 — linha dos playoffs —
-9. Polga Silva 4-4 · 8731
-10. Lebron GOAT 4-4 · 8602
-11. Lakers x Bortolan 23 4-4 · 8325
-12. CCCP  Баскетбол 3-5 · 8751
-13. Lucky 2-6 · 8078
-14. Fernando  Diniz 1-7 · 7099
+9. Polga Silva 4-4 · 8794
+10. Lebron GOAT 4-4 · 8605
+11. Lakers x Bortolan 23 4-4 · 8393
+12. CCCP  Баскетбол 3-5 · 8854
+13. Lucky 2-6 · 8129
+14. Fernando  Diniz 1-7 · 7119
 
 --- [trades:9]
 🤝 *Ideias de troca* (prazo da liga: 25/01)
 
 *Vender em alta* (seus jogadores acima do normal):
-• Cooper Flagg — últimos 15d 61.8 vs temporada 52.2
-• Coby White — últimos 15d 33.3 vs temporada 27.5
+• Cooper Flagg — últimos 15d 68.2 vs temporada 53.4
+• Austin Reaves — últimos 15d 46 vs temporada 39
 
 *Comprar em baixa* (de outros times):
-• Domantas Sabonis (Polga Silva) — últimos 15d 19.6 vs temporada 33.7
-• Paul George (Bull Market) — últimos 15d 23 vs temporada 34.7
-• Christian Braun (CCCP  Баскетбол) — últimos 15d 19.8 vs temporada 30.6
-• Ayo Dosunmu (Lakers x Bortolan 23) — últimos 15d 23.5 vs temporada 33.6
-• RJ Barrett (Lebron GOAT) — últimos 15d 23.5 vs temporada 32.9
+• Domantas Sabonis (Polga Silva) — últimos 15d 20.4 vs temporada 33.1
+• RJ Barrett (Lebron GOAT) — últimos 15d 21.3 vs temporada 31.9
+• Christian Braun (CCCP  Баскетбол) — últimos 15d 19.6 vs temporada 30
+• Tyler Herro (Contagem Hunters) — últimos 15d 23.7 vs temporada 33.4
+• Kyrie Irving (Coringas do Gansola) — últimos 15d 27.5 vs temporada 35.5
 _Sinais estatísticos, não certezas: confira o contexto (lesão, papel no time)._
 
 --- [diag]
 🔎 *Diagnóstico do matchup — Rodada 9* (14/12–20/12)
 Você × *Tiki Taka Laranja* — elencos atuais, sem FAs
-Placar atual: você *382* × *144* (+238)
-Ainda por vir (sem FAs): você ~1211 em 37 jogos × ~1095 em 36 jogos
-*Placar final projetado: ~1593 × ~1239 → vitória provável (+354)*
-Jogos por dia (você×ele): Qua 16 2×1 · Qua 16 10×10 · Qui 17 2×4 · Sex 18 10×9 · Sáb 19 4×2 · Dom 20 9×10
+Placar atual: você *799* × *315* (+484)
+Ainda por vir (sem FAs): você ~830 em 25 jogos × ~705 em 24 jogos
+*Placar final projetado: ~1629 × ~1020 → vitória provável (+609)*
+Jogos por dia (você×ele): Qua 16 0×0 · Qui 17 2×3 · Sex 18 10×9 · Sáb 19 4×2 · Dom 20 9×10
 
 *Seu elenco na semana* (jogos × média esperada = pontos):
-1. Cooper Flagg — 3 × 58.4 = *175*
-2. Stephon Castle — 4 × 40.1 = *160*
-3. Austin Reaves — 3 × 38.8 = *116*
-4. Amen Thompson — 3 × 36.8 = *110*
-5. Dyson Daniels — 3 × 35.1 = *105*
-6. Peyton Watson — 4 × 24.3 = *97*
-7. Coby White — 3 × 31.3 = *94*
-8. Jeremiah Fears — 3 × 27.7 = *83*
-9. Collin Murray-Boyles — 3 × 25.1 = *75*
-10. Alex Sarr — 3 × 24.9 = *75*
-11. Jaren Jackson Jr. — 3 × 22.2 = *67*
-12. Zach Edey — 3 × 21.4 = *64*
-13. Josh Hart — 2 × 26.6 = *53*
+1. Cooper Flagg — 2 × 63 = *126*
+2. Dyson Daniels — 3 × 35.1 = *105*
+3. Austin Reaves — 2 × 43.5 = *87*
+4. Stephon Castle — 2 × 39.7 = *79*
+5. Amen Thompson — 2 × 35.4 = *71*
+6. Coby White — 2 × 30.2 = *60*
+7. Jaren Jackson Jr. — 2 × 28.1 = *56*
+8. Jeremiah Fears — 2 × 28 = *56*
+9. Collin Murray-Boyles (OUT) — 2 × 25.1 = *50*
+10. Alex Sarr — 2 × 23.6 = *47*
+11. Peyton Watson — 2 × 21.7 = *43*
+12. Zach Edey — 2 × 20.6 = *41*
+13. Josh Hart — 1 × 27.4 = *27*
 14. Franz Wagner (IR) — 0 × 43.6 = *0*
-Total: 40 jogos · ~1276 FP antes do limite de 10 titulares/dia
+Total: 26 jogos · ~850 FP antes do limite de 10 titulares/dia
 
 *Elenco de Tiki Taka Laranja*:
-1. Alperen Sengun — 3 × 49.7 = *149*
-2. Dylan Harper — 4 × 32.6 = *130*
-3. Brandon Ingram — 3 × 39.6 = *119*
-4. Day'Ron Sharpe — 3 × 32.3 = *97*
-5. Jalen Johnson (OUT) — 3 × 32 = *96*
-6. Aaron Nesmith — 3 × 26.7 = *80*
-7. Paul Reed (OUT) — 3 × 26.3 = *79*
-8. Bones Hyland — 2 × 34.9 = *70*
-9. Kingston Flemings — 3 × 22.9 = *69*
-10. Charles Bassey — 3 × 22.4 = *67*
-11. Jamal Shead — 3 × 21.5 = *64*
-12. Andrew Wiggins — 3 × 17.1 = *51*
-13. Tyrese Maxey — 1 × 40.1 = *40*
+1. Alperen Sengun — 2 × 47.5 = *95*
+2. Kingston Flemings — 3 × 22.9 = *69*
+3. Brandon Ingram — 2 × 34.2 = *68*
+4. Dylan Harper — 2 × 32.6 = *65*
+5. Day'Ron Sharpe — 2 × 32.6 = *65*
+6. Jalen Johnson (OUT) — 2 × 32 = *64*
+7. Paul Reed (OUT) — 2 × 26.3 = *53*
+8. Aaron Nesmith — 2 × 25.2 = *50*
+9. Jamal Shead — 2 × 21.4 = *43*
+10. Charles Bassey — 2 × 21 = *42*
+11. Tyrese Maxey — 1 × 40.1 = *40*
+12. Bones Hyland (OUT) — 1 × 35.4 = *35*
+13. Andrew Wiggins — 2 × 15.4 = *31*
 14. Chet Holmgren (IR) — 0 × 34.3 = *0*
-Total: 37 jogos · ~1112 FP antes do limite de 10 titulares/dia
+Total: 25 jogos · ~721 FP antes do limite de 10 titulares/dia
 _Média esperada: 65% últimos 15 dias + 35% média real da temporada (sem projeções da ESPN). Em dias com 10+ jogando, nem todos pontuam._
 
-Seus desfalques: Franz Wagner
-Desfalques dele: Paul Reed, Chet Holmgren, Jalen Johnson
+Seus desfalques: Franz Wagner, Collin Murray-Boyles
+Desfalques dele: Paul Reed, Chet Holmgren, Jalen Johnson, Bones Hyland
 
-## Rodada +1
-
-🔮 *Prévia da rodada 10* (próxima)
-🔎 *Diagnóstico do matchup — Rodada 10* (21/12–27/12)
-Você × *Tropa do Nikola* — elencos atuais, sem FAs
-Placar atual: você *0* × *0* (+0)
-Ainda por vir (sem FAs): você ~1316 em 41 jogos × ~1480 em 40 jogos
-*Placar final projetado: ~1316 × ~1480 → derrota provável (-163)*
-Jogos por dia (você×ele): Seg 21 7×10 · Ter 22 3×0 · Qua 23 10×10 · Sex 25 3×7 · Sáb 26 8×3 · Dom 27 10×10
-
-*Seu elenco na semana* (jogos × média esperada = pontos):
-1. Cooper Flagg — 3 × 58.4 = *175*
-2. Stephon Castle — 4 × 40.1 = *160*
-3. Austin Reaves — 4 × 38.8 = *155*
-4. Coby White — 4 × 31.3 = *125*
-5. Josh Hart — 4 × 26.6 = *106*
-6. Dyson Daniels — 3 × 35.1 = *105*
-7. Alex Sarr — 4 × 24.9 = *100*
-8. Zach Edey — 4 × 21.4 = *86*
-9. Jeremiah Fears — 3 × 27.7 = *83*
-10. Collin Murray-Boyles — 3 × 25.1 = *75*
-11. Amen Thompson — 2 × 36.8 = *74*
-12. Peyton Watson — 3 × 24.3 = *73*
-13. Jaren Jackson Jr. — 3 × 22.2 = *67*
-14. Franz Wagner (IR) — 0 × 43.6 = *0*
-Total: 44 jogos · ~1384 FP antes do limite de 10 titulares/dia
-
-*Elenco de Tropa do Nikola*:
-1. Nikola Jokic — 4 × 54.1 = *216*
-2. LaMelo Ball — 4 × 47.2 = *189*
-3. Walker Kessler — 4 × 39.3 = *157*
-4. Jaylen Brown (OUT) — 4 × 36.4 = *146*
-5. Davion Mitchell — 4 × 35.4 = *142*
-6. Brandon Miller — 4 × 30.2 = *121*
-7. Mikel Brown Jr. — 4 × 30.1 = *120*
-8. Michael Porter Jr. — 3 × 38.3 = *115*
-9. Rudy Gobert — 4 × 28.6 = *114*
-10. James Harden — 3 × 34.1 = *102*
-11. Kel'el Ware — 3 × 33.2 = *100*
-12. Maxime Raynaud — 3 × 21 = *63*
-13. Tobias Harris — 4 × 15 = *60*
-14. Caleb Wilson (IR) — 0 × 32.9 = *0*
-Total: 48 jogos · ~1645 FP antes do limite de 10 titulares/dia
-_Média esperada: 65% últimos 15 dias + 35% média real da temporada (sem projeções da ESPN). Em dias com 10+ jogando, nem todos pontuam._
-
-Seus desfalques: Franz Wagner
-Desfalques dele: Caleb Wilson, Jaylen Brown
-
-(prévia enviada ao Telegram)
-## Rodada +2
-
-🔮 *Prévia da rodada 11* (daqui a 2 semanas)
-🔎 *Diagnóstico do matchup — Rodada 11* (28/12–03/01)
-Você × *Lucky* — elencos atuais, sem FAs
-Placar atual: você *0* × *0* (+0)
-Ainda por vir (sem FAs): você ~1441 em 45 jogos × ~1244 em 42 jogos
-*Placar final projetado: ~1441 × ~1244 → vitória provável (+197)*
-Jogos por dia (você×ele): Seg 28 3×6 · Ter 29 7×5 · Qua 30 6×6 · Qui 31 7×7 · Sex 01 6×5 · Sáb 02 8×8 · Dom 03 8×5
-
-*Seu elenco na semana* (jogos × média esperada = pontos):
-1. Cooper Flagg — 3 × 58.4 = *175*
-2. Stephon Castle — 4 × 40.1 = *160*
-3. Austin Reaves — 4 × 38.8 = *155*
-4. Amen Thompson — 4 × 36.8 = *147*
-5. Coby White — 4 × 31.3 = *125*
-6. Jeremiah Fears — 4 × 27.7 = *111*
-7. Dyson Daniels — 3 × 35.1 = *105*
-8. Collin Murray-Boyles — 4 × 25.1 = *100*
-9. Peyton Watson — 4 × 24.3 = *97*
-10. Josh Hart — 3 × 26.6 = *80*
-11. Alex Sarr — 3 × 24.9 = *75*
-12. Jaren Jackson Jr. — 3 × 22.2 = *67*
-13. Zach Edey — 2 × 21.4 = *43*
-14. Franz Wagner (IR) — 0 × 43.6 = *0*
-Total: 45 jogos · ~1441 FP antes do limite de 10 titulares/dia
-
-*Elenco de Lucky*:
-1. Paolo Banchero (OUT) — 4 × 45 = *180*
-2. Stephen Curry — 3 × 49.8 = *149*
-3. Derrick White — 4 × 34.8 = *139*
-4. Evan Mobley — 4 × 29.3 = *117*
-5. Derik Queen — 4 × 28.1 = *112*
-6. LeBron James — 3 × 37.1 = *111*
-7. Collin Gillespie — 4 × 26.4 = *106*
-8. Brook Lopez — 4 × 22.4 = *90*
-9. DeMar DeRozan — 4 × 19.1 = *76*
-10. Aaron Wiggins — 3 × 23.4 = *70*
-11. Duncan Robinson — 3 × 21.1 = *63*
-12. Robert Williams III — 2 × 14.8 = *30*
-13. De'Aaron Fox (IR) — 0 × 33.3 = *0*
-Total: 42 jogos · ~1244 FP antes do limite de 10 titulares/dia
-_Média esperada: 65% últimos 15 dias + 35% média real da temporada (sem projeções da ESPN). Em dias com 10+ jogando, nem todos pontuam._
-
-Seus desfalques: Franz Wagner
-Desfalques dele: Paolo Banchero, De'Aaron Fox
-
-(prévia enviada ao Telegram)
-## Rodada +3
-
-🔮 *Prévia da rodada 12* (daqui a 3 semanas)
-🔎 *Diagnóstico do matchup — Rodada 12* (04/01–10/01)
-Você × *Lakers x Bortolan 23* — elencos atuais, sem FAs
-Placar atual: você *0* × *0* (+0)
-Ainda por vir (sem FAs): você ~1459 em 46 jogos × ~1304 em 42 jogos
-*Placar final projetado: ~1459 × ~1304 → vitória provável (+155)*
-Jogos por dia (você×ele): Seg 04 5×2 · Ter 05 8×10 · Qua 06 4×3 · Qui 07 9×10 · Sex 08 9×6 · Sáb 09 3×6 · Dom 10 8×5
-
-*Seu elenco na semana* (jogos × média esperada = pontos):
-1. Cooper Flagg — 4 × 58.4 = *234*
-2. Dyson Daniels — 4 × 35.1 = *140*
-3. Coby White — 4 × 31.3 = *125*
-4. Stephon Castle — 3 × 40.1 = *120*
-5. Austin Reaves — 3 × 38.8 = *116*
-6. Jeremiah Fears — 4 × 27.7 = *111*
-7. Amen Thompson — 3 × 36.8 = *110*
-8. Collin Murray-Boyles — 4 × 25.1 = *100*
-9. Jaren Jackson Jr. — 4 × 22.2 = *89*
-10. Zach Edey — 4 × 21.4 = *86*
-11. Josh Hart — 3 × 26.6 = *80*
-12. Alex Sarr — 3 × 24.9 = *75*
-13. Peyton Watson — 3 × 24.3 = *73*
-14. Franz Wagner (IR) — 0 × 43.6 = *0*
-Total: 46 jogos · ~1459 FP antes do limite de 10 titulares/dia
-
-*Elenco de Lakers x Bortolan 23*:
-1. Darius Acuff Jr. — 4 × 43.8 = *175*
-2. Bam Adebayo — 4 × 39.3 = *157*
-3. Zach LaVine — 4 × 36.7 = *147*
-4. Daniss Jenkins — 4 × 30.1 = *120*
-5. Jaden McDaniels — 3 × 36 = *108*
-6. Andrew Nembhard — 4 × 26.1 = *104*
-7. Darius Garland — 3 × 33.2 = *100*
-8. Aday Mara — 3 × 30.1 = *90*
-9. Rui Hachimura — 3 × 27.7 = *83*
-10. Ayo Dosunmu — 3 × 27 = *81*
-11. Sam Merrill — 3 × 24.2 = *73*
-12. Aaron Gordon — 3 × 21.4 = *64*
-13. Sidy Cissoko — 4 × 15.6 = *62*
-14. Ty Jerome (IR) — 0 × 29.9 = *0*
-Total: 45 jogos · ~1365 FP antes do limite de 10 titulares/dia
-_Média esperada: 65% últimos 15 dias + 35% média real da temporada (sem projeções da ESPN). Em dias com 10+ jogando, nem todos pontuam._
-
-Seus desfalques: Franz Wagner
-Desfalques dele: Ty Jerome
-
-(prévia enviada ao Telegram)
 ## Volume de alertas de drop por dia
 
-- Tue 15/12: 4
+- Wed 16/12: 1

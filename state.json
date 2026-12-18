@@ -362,11 +362,11 @@
   "4433137:20261024",
   "3133635:20261128"
  ],
- "hot_status": "ok: 264 FAs, 4045 games",
- "last_activity_ms": 1797592561211,
+ "hot_status": "ok: 264 FAs, 4046 games",
+ "last_activity_ms": 1797593636682,
  "last_digest": 1797591145.483004,
  "last_error_alert": 1797541371.2895603,
- "last_hot_check": 1797592704.8565161,
+ "last_hot_check": 1797593659.8717577,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -1666,7 +1666,7 @@
    ],
    "return_date": null,
    "season_avg": 33.1,
-   "slot": "PF",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 22.8
   },
@@ -1896,7 +1896,7 @@
    "value": 18.2
   },
   "3907498": {
-   "fantasy_team": null,
+   "fantasy_team": "Polga Silva",
    "id": "3907498",
    "last15": 21.2,
    "last30": 22.9,
@@ -1908,7 +1908,7 @@
    ],
    "return_date": null,
    "season_avg": 22.9,
-   "slot": "",
+   "slot": "SF",
    "status": "ACTIVE",
    "value": 21.8
   },
@@ -1962,7 +1962,7 @@
    ],
    "return_date": null,
    "season_avg": 23.4,
-   "slot": "BE",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 25.6
   },
@@ -2505,7 +2505,7 @@
    ],
    "return_date": null,
    "season_avg": 30.8,
-   "slot": "UT",
+   "slot": "C",
    "status": "ACTIVE",
    "value": 29.6
   },
@@ -2613,7 +2613,7 @@
    ],
    "return_date": null,
    "season_avg": 25.0,
-   "slot": "UT",
+   "slot": "SG",
    "status": "DAY_TO_DAY",
    "value": 28.0
   },
@@ -3031,7 +3031,7 @@
    ],
    "return_date": null,
    "season_avg": 47.6,
-   "slot": "UT",
+   "slot": "PG",
    "status": "ACTIVE",
    "value": 44.6
   },
@@ -3084,7 +3084,7 @@
    ],
    "return_date": null,
    "season_avg": 26.8,
-   "slot": "SF",
+   "slot": "BE",
    "status": "OUT",
    "value": 30.0
   },
@@ -3594,7 +3594,7 @@
    ],
    "return_date": null,
    "season_avg": 27.2,
-   "slot": "UT",
+   "slot": "PF",
    "status": "ACTIVE",
    "value": 24.4
   },
@@ -3653,7 +3653,7 @@
    "value": 26.7
   },
   "4397020": {
-   "fantasy_team": "Polga Silva",
+   "fantasy_team": null,
    "id": "4397020",
    "last15": 13.0,
    "last30": 19.4,
@@ -3666,7 +3666,7 @@
    ],
    "return_date": null,
    "season_avg": 18.5,
-   "slot": "SG",
+   "slot": "",
    "status": "ACTIVE",
    "value": 14.9
   },
@@ -4004,7 +4004,7 @@
    "value": 37.4
   },
   "4431679": {
-   "fantasy_team": null,
+   "fantasy_team": "Polga Silva",
    "id": "4431679",
    "last15": 17.8,
    "last30": 16.8,
@@ -4017,7 +4017,7 @@
    ],
    "return_date": null,
    "season_avg": 21.3,
-   "slot": "",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 19.0
   },
@@ -6343,7 +6343,7 @@
    "value": 0.6
   },
   "4896372": {
-   "fantasy_team": "Polga Silva",
+   "fantasy_team": null,
    "id": "4896372",
    "last15": 13.8,
    "last30": 14.2,
@@ -6356,7 +6356,7 @@
    ],
    "return_date": null,
    "season_avg": 15.6,
-   "slot": "PG",
+   "slot": "",
    "status": "ACTIVE",
    "value": 14.4
   },
@@ -6841,7 +6841,7 @@
    ],
    "return_date": null,
    "season_avg": 24.8,
-   "slot": "BE",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 29.1
   },
@@ -6996,7 +6996,7 @@
    ],
    "return_date": null,
    "season_avg": 35.5,
-   "slot": "C",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 32.4
   },

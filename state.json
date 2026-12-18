@@ -363,7 +363,7 @@
   "4433192:20261215"
  ],
  "hot_status": "ok: 264 FAs, 4046 games",
- "last_activity_ms": 1797593636682,
+ "last_activity_ms": 1797596145033,
  "last_digest": 1797594865.220812,
  "last_error_alert": 1797541371.2895603,
  "last_hot_check": 1797595604.9332564,
@@ -521,7 +521,7 @@
    "value": 8.5
   },
   "2530530": {
-   "fantasy_team": "CCCP  Баскетбол",
+   "fantasy_team": null,
    "id": "2530530",
    "last15": 18.4,
    "last30": 21.6,
@@ -533,7 +533,7 @@
    ],
    "return_date": null,
    "season_avg": 20.9,
-   "slot": "BE",
+   "slot": "",
    "status": "ACTIVE",
    "value": 19.3
   },
@@ -712,7 +712,7 @@
    "value": 8.3
   },
   "2990984": {
-   "fantasy_team": null,
+   "fantasy_team": "CCCP  Баскетбол",
    "id": "2990984",
    "last15": 24.3,
    "last30": 28.1,
@@ -725,7 +725,7 @@
    ],
    "return_date": null,
    "season_avg": 22.2,
-   "slot": "",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 23.6
   },
@@ -3229,7 +3229,7 @@
    "value": 29.0
   },
   "4278594": {
-   "fantasy_team": "CCCP  Баскетбол",
+   "fantasy_team": null,
    "id": "4278594",
    "last15": 17.2,
    "last30": 19.9,
@@ -3242,7 +3242,7 @@
    ],
    "return_date": null,
    "season_avg": 21.8,
-   "slot": "BE",
+   "slot": "",
    "status": "ACTIVE",
    "value": 18.8
   },
@@ -4138,7 +4138,7 @@
    ],
    "return_date": null,
    "season_avg": 29.4,
-   "slot": "SG",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 23.4
   },
@@ -4266,7 +4266,7 @@
    "value": 47.9
   },
   "4432170": {
-   "fantasy_team": null,
+   "fantasy_team": "CCCP  Баскетбол",
    "id": "4432170",
    "last15": 20.5,
    "last30": 19.8,
@@ -4279,7 +4279,7 @@
    ],
    "return_date": null,
    "season_avg": 21.5,
-   "slot": "",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 20.8
   },
@@ -4302,7 +4302,7 @@
    "value": 22.4
   },
   "4432174": {
-   "fantasy_team": null,
+   "fantasy_team": "CCCP  Баскетбол",
    "id": "4432174",
    "last15": 18.3,
    "last30": 17.1,
@@ -4315,7 +4315,7 @@
    ],
    "return_date": null,
    "season_avg": 17.1,
-   "slot": "",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 17.9
   },
@@ -4332,7 +4332,7 @@
    ],
    "return_date": null,
    "season_avg": 18.8,
-   "slot": "UT",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 20.7
   },
@@ -5105,7 +5105,7 @@
    ],
    "return_date": null,
    "season_avg": 24.9,
-   "slot": "UT",
+   "slot": "SG",
    "status": "ACTIVE",
    "value": 25.5
   },
@@ -6273,7 +6273,7 @@
    "value": 29.1
   },
   "4873153": {
-   "fantasy_team": "CCCP  Баскетбол",
+   "fantasy_team": null,
    "id": "4873153",
    "last15": 14.8,
    "last30": 15.9,
@@ -6286,7 +6286,7 @@
    ],
    "return_date": null,
    "season_avg": 14.3,
-   "slot": "BE",
+   "slot": "",
    "status": "ACTIVE",
    "value": 14.6
   },

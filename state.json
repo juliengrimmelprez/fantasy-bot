@@ -2175,6 +2175,24 @@
    "status": "DAY_TO_DAY",
    "value": 51.1
   },
+  "3948153": {
+   "fantasy_team": null,
+   "id": "3948153",
+   "last15": 0,
+   "last30": 0,
+   "mpg": null,
+   "name": "Chris Boucher",
+   "nba_team": "FA",
+   "positions": [
+    "PF",
+    "C"
+   ],
+   "return_date": null,
+   "season_avg": 0,
+   "slot": "",
+   "status": "ACTIVE",
+   "value": 0.0
+  },
   "3975": {
    "fantasy_team": "Lucky",
    "id": "3975",
@@ -3528,23 +3546,6 @@
    "status": "DAY_TO_DAY",
    "value": 26.3
   },
-  "4396818": {
-   "fantasy_team": null,
-   "id": "4396818",
-   "last15": 0,
-   "last30": 0,
-   "mpg": null,
-   "name": "Jordan Miller",
-   "nba_team": "LAC",
-   "positions": [
-    "SF"
-   ],
-   "return_date": null,
-   "season_avg": 0,
-   "slot": "",
-   "status": "OUT",
-   "value": 0.0
-  },
   "4396907": {
    "fantasy_team": "Lucky",
    "id": "4396907",
@@ -3966,24 +3967,6 @@
    "slot": "UT",
    "status": "ACTIVE",
    "value": 36.3
-  },
-  "4431675": {
-   "fantasy_team": null,
-   "id": "4431675",
-   "last15": 11.4,
-   "last30": 13.6,
-   "mpg": 17.5,
-   "name": "Trendon Watford",
-   "nba_team": "NOP",
-   "positions": [
-    "SF",
-    "PF"
-   ],
-   "return_date": null,
-   "season_avg": 14.5,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 12.5
   },
   "4431678": {
    "fantasy_team": "Tiki Taka Laranja",
@@ -5179,6 +5162,24 @@
    "slot": "BE",
    "status": "ACTIVE",
    "value": 23.9
+  },
+  "4592714": {
+   "fantasy_team": null,
+   "id": "4592714",
+   "last15": 3.0,
+   "last30": 2.2,
+   "mpg": 3.2,
+   "name": "Pat Spencer",
+   "nba_team": "PHO",
+   "positions": [
+    "PG",
+    "SG"
+   ],
+   "return_date": null,
+   "season_avg": 3.8,
+   "slot": "",
+   "status": "ACTIVE",
+   "value": 3.3
   },
   "4592829": {
    "fantasy_team": null,

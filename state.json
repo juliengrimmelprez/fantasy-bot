@@ -363,7 +363,7 @@
   "3133635:20261128"
  ],
  "hot_status": "ok: 264 FAs, 4045 games",
- "last_activity_ms": 1797584175724,
+ "last_activity_ms": 1797592561211,
  "last_digest": 1797591145.483004,
  "last_error_alert": 1797541371.2895603,
  "last_hot_check": 1797591737.9379432,
@@ -431,7 +431,7 @@
  "plan_status": "ok: day 60, matchup 9 [56]..[62], adds left 10, opp Tiki Taka Laranja",
  "players": {
   "1966": {
-   "fantasy_team": "Lucky",
+   "fantasy_team": "Lakers x Bortolan 23",
    "id": "1966",
    "last15": 37.0,
    "last30": 42.6,
@@ -444,7 +444,7 @@
    ],
    "return_date": null,
    "season_avg": 39.6,
-   "slot": "UT",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 37.9
   },
@@ -2636,7 +2636,7 @@
    "value": 46.9
   },
   "4066648": {
-   "fantasy_team": "Lakers x Bortolan 23",
+   "fantasy_team": "Lucky",
    "id": "4066648",
    "last15": 22.2,
    "last30": 29.6,
@@ -2649,7 +2649,7 @@
    ],
    "return_date": null,
    "season_avg": 25.8,
-   "slot": "BE",
+   "slot": "UT",
    "status": "DAY_TO_DAY",
    "value": 23.5
   },
@@ -3546,7 +3546,7 @@
    "value": 0.0
   },
   "4396907": {
-   "fantasy_team": "Lakers x Bortolan 23",
+   "fantasy_team": "Lucky",
    "id": "4396907",
    "last15": 31.2,
    "last30": 32.3,
@@ -3950,7 +3950,7 @@
    "value": 5.3
   },
   "4431671": {
-   "fantasy_team": "Lakers x Bortolan 23",
+   "fantasy_team": "Lucky",
    "id": "4431671",
    "last15": 35.5,
    "last30": 39.6,
@@ -3963,7 +3963,7 @@
    ],
    "return_date": null,
    "season_avg": 37.9,
-   "slot": "BE",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 36.3
   },
@@ -4422,7 +4422,7 @@
    "value": 0.0
   },
   "4432573": {
-   "fantasy_team": "Lucky",
+   "fantasy_team": "Lakers x Bortolan 23",
    "id": "4432573",
    "last15": 0,
    "last30": 0,
@@ -4435,7 +4435,7 @@
    ],
    "return_date": null,
    "season_avg": 45.0,
-   "slot": "UT",
+   "slot": "BE",
    "status": "OUT",
    "value": 45.0
   },
@@ -8217,7 +8217,6 @@
   }
  },
  "sent_keys": [
-  "drop:4432823:1792752403940",
   "drop:4576087:1792755294763",
   "drop:4351851:1792755623984",
   "drop:4900671:1792761760036",
@@ -8716,6 +8715,7 @@
   "drop:3064290:1797538231528",
   "inj:4395651:OUT",
   "drop:4592829:1797547504242",
-  "drop:4432241:1797551063679"
+  "drop:4432241:1797551063679",
+  "ltrade:1797592561211"
  ]
 }

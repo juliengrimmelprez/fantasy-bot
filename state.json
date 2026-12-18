@@ -363,7 +363,7 @@
   "4683678:20261213"
  ],
  "hot_status": "ok: 264 FAs, 4053 games",
- "last_activity_ms": 1797596145033,
+ "last_activity_ms": 1797601200680,
  "last_digest": 1797598579.3210125,
  "last_error_alert": 1797541371.2895603,
  "last_hot_check": 1797600381.8102167,
@@ -2315,6 +2315,24 @@
    "slot": "",
    "status": "OUT",
    "value": 10.9
+  },
+  "4065670": {
+   "fantasy_team": null,
+   "id": "4065670",
+   "last15": 0,
+   "last30": 0,
+   "mpg": null,
+   "name": "Bruce Brown",
+   "nba_team": "FA",
+   "positions": [
+    "SG",
+    "SF"
+   ],
+   "return_date": null,
+   "season_avg": 0,
+   "slot": "",
+   "status": "ACTIVE",
+   "value": 0.0
   },
   "4065731": {
    "fantasy_team": null,
@@ -6469,7 +6487,7 @@
    "value": 24.8
   },
   "4997526": {
-   "fantasy_team": null,
+   "fantasy_team": "Lakers x Bortolan 23",
    "id": "4997526",
    "last15": 17.8,
    "last30": 25.1,
@@ -6481,7 +6499,7 @@
    ],
    "return_date": null,
    "season_avg": 15.2,
-   "slot": "",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 16.9
   },

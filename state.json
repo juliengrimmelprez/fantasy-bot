@@ -363,7 +363,7 @@
   "4845374:20261108"
  ],
  "hot_status": "ok: 264 FAs, 4053 games",
- "last_activity_ms": 1797564327501,
+ "last_activity_ms": 1797582179173,
  "last_digest": 1797579984.458318,
  "last_error_alert": 1797541371.2895603,
  "last_hot_check": 1797582145.283484,
@@ -2193,7 +2193,7 @@
    "value": 49.8
   },
   "3978": {
-   "fantasy_team": null,
+   "fantasy_team": "Polga Silva",
    "id": "3978",
    "last15": 21.7,
    "last30": 18.1,
@@ -2206,7 +2206,7 @@
    ],
    "return_date": null,
    "season_avg": 16.7,
-   "slot": "",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 19.9
   },
@@ -3475,7 +3475,7 @@
    "value": 27.5
   },
   "4395723": {
-   "fantasy_team": "Polga Silva",
+   "fantasy_team": null,
    "id": "4395723",
    "last15": 12.7,
    "last30": 15.2,
@@ -3488,7 +3488,7 @@
    ],
    "return_date": null,
    "season_avg": 17.6,
-   "slot": "BE",
+   "slot": "",
    "status": "OUT",
    "value": 14.4
   },

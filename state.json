@@ -4484,24 +4484,6 @@
    "status": "ACTIVE",
    "value": 8.2
   },
-  "4432809": {
-   "fantasy_team": null,
-   "id": "4432809",
-   "last15": 0,
-   "last30": 0,
-   "mpg": null,
-   "name": "Cole Anthony",
-   "nba_team": "FA",
-   "positions": [
-    "PG",
-    "SG"
-   ],
-   "return_date": null,
-   "season_avg": 0,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 0.0
-  },
   "4432810": {
    "fantasy_team": null,
    "id": "4432810",
@@ -6406,6 +6388,23 @@
    "slot": "",
    "status": "ACTIVE",
    "value": 3.4
+  },
+  "4898010": {
+   "fantasy_team": null,
+   "id": "4898010",
+   "last15": 31.0,
+   "last30": 30.5,
+   "mpg": 11.9,
+   "name": "Jaylin Sellers",
+   "nba_team": "CHI",
+   "positions": [
+    "PG"
+   ],
+   "return_date": null,
+   "season_avg": 13.9,
+   "slot": "",
+   "status": "ACTIVE",
+   "value": 25.0
   },
   "4898371": {
    "fantasy_team": "Tropa do Nikola",

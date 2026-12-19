@@ -372,11 +372,11 @@
   "4593841:20261112",
   "3936099:20261203"
  ],
- "hot_status": "ok: 264 FAs, 4153 games",
+ "hot_status": "ok: 264 FAs, 4159 games",
  "last_activity_ms": 1797709629570,
  "last_digest": 1797720383.2705464,
  "last_error_alert": 1797541371.2895603,
- "last_hot_check": 1797722663.1911461,
+ "last_hot_check": 1797723622.3787804,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -1387,8 +1387,8 @@
   "3135045": {
    "fantasy_team": "Fernando  Diniz",
    "id": "3135045",
-   "last15": 25.1,
-   "last30": 23.8,
+   "last15": 25.6,
+   "last30": 24.1,
    "mpg": 27.3,
    "name": "Grayson Allen",
    "nba_team": "CHA",
@@ -1397,10 +1397,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 25.1,
+   "season_avg": 25.3,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 25.1
+   "value": 25.5
   },
   "3135046": {
    "fantasy_team": null,
@@ -2434,7 +2434,7 @@
   "4066218": {
    "fantasy_team": null,
    "id": "4066218",
-   "last15": 14.3,
+   "last15": 14.1,
    "last30": 14.4,
    "mpg": 20.1,
    "name": "Grant Williams",
@@ -2443,10 +2443,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 15.3,
+   "season_avg": 15.2,
    "slot": "",
    "status": "ACTIVE",
-   "value": 14.6
+   "value": 14.5
   },
   "4066259": {
    "fantasy_team": "Lucky",
@@ -3393,7 +3393,7 @@
    "return_date": null,
    "season_avg": 25.4,
    "slot": "PG",
-   "status": "DAY_TO_DAY",
+   "status": "ACTIVE",
    "value": 26.9
   },
   "4395628": {
@@ -5000,8 +5000,8 @@
   "4576060": {
    "fantasy_team": null,
    "id": "4576060",
-   "last15": 14.9,
-   "last30": 16.0,
+   "last15": 15.7,
+   "last30": 16.5,
    "mpg": 17.2,
    "name": "Ryan Kalkbrenner",
    "nba_team": "CHA",
@@ -5009,10 +5009,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 17.0,
+   "season_avg": 17.2,
    "slot": "",
    "status": "ACTIVE",
-   "value": 15.6
+   "value": 16.2
   },
   "4576086": {
    "fantasy_team": null,
@@ -5422,9 +5422,9 @@
   "4683021": {
    "fantasy_team": "Contagem Hunters",
    "id": "4683021",
-   "last15": 35.0,
-   "last30": 39.5,
-   "mpg": 32.1,
+   "last15": 34.7,
+   "last30": 39.3,
+   "mpg": 32.2,
    "name": "Deni Avdija",
    "nba_team": "POR",
    "positions": [
@@ -5435,7 +5435,7 @@
    "season_avg": 40.5,
    "slot": "SF",
    "status": "ACTIVE",
-   "value": 36.9
+   "value": 36.7
   },
   "4683634": {
    "fantasy_team": null,
@@ -5458,8 +5458,8 @@
   "4683678": {
    "fantasy_team": "Coringas do Gansola",
    "id": "4683678",
-   "last15": 17.5,
-   "last30": 24.2,
+   "last15": 18.3,
+   "last30": 24.6,
    "mpg": 24.4,
    "name": "Scoot Henderson",
    "nba_team": "POR",
@@ -5468,10 +5468,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 16.5,
+   "season_avg": 16.7,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 17.1
+   "value": 17.8
   },
   "4683688": {
    "fantasy_team": null,
@@ -5880,9 +5880,9 @@
   "4703889": {
    "fantasy_team": null,
    "id": "4703889",
-   "last15": 9.3,
+   "last15": 9.2,
    "last30": 7.2,
-   "mpg": 13.9,
+   "mpg": 14.0,
    "name": "Jayson Kent",
    "nba_team": "POR",
    "positions": [
@@ -5890,10 +5890,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 7.7,
+   "season_avg": 7.6,
    "slot": "",
    "status": "ACTIVE",
-   "value": 8.7
+   "value": 8.6
   },
   "4706557": {
    "fantasy_team": null,
@@ -6841,8 +6841,8 @@
   "5081727": {
    "fantasy_team": null,
    "id": "5081727",
-   "last15": 14.7,
-   "last30": 18.7,
+   "last15": 15.0,
+   "last30": 18.9,
    "mpg": 24.9,
    "name": "Sidy Cissoko",
    "nba_team": "POR",
@@ -6853,7 +6853,7 @@
    "season_avg": 17.8,
    "slot": "",
    "status": "ACTIVE",
-   "value": 15.7
+   "value": 16.0
   },
   "5082206": {
    "fantasy_team": "Polga Silva",

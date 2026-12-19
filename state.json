@@ -2325,24 +2325,6 @@
    "status": "OUT",
    "value": 10.9
   },
-  "4065670": {
-   "fantasy_team": null,
-   "id": "4065670",
-   "last15": 0,
-   "last30": 0,
-   "mpg": null,
-   "name": "Bruce Brown",
-   "nba_team": "FA",
-   "positions": [
-    "SG",
-    "SF"
-   ],
-   "return_date": null,
-   "season_avg": 0,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 0.0
-  },
   "4065731": {
    "fantasy_team": null,
    "id": "4065731",
@@ -6700,6 +6682,23 @@
    "slot": "",
    "status": "ACTIVE",
    "value": 9.5
+  },
+  "5060631": {
+   "fantasy_team": null,
+   "id": "5060631",
+   "last15": 11.6,
+   "last30": 10.1,
+   "mpg": 8.8,
+   "name": "Adou Thiero",
+   "nba_team": "LAL",
+   "positions": [
+    "SF"
+   ],
+   "return_date": null,
+   "season_avg": 8.9,
+   "slot": "",
+   "status": "ACTIVE",
+   "value": 10.7
   },
   "5060701": {
    "fantasy_team": null,

@@ -373,7 +373,7 @@
   "4066436:20261025"
  ],
  "hot_status": "ok: 264 FAs, 4146 games",
- "last_activity_ms": 1797708574005,
+ "last_activity_ms": 1797709629570,
  "last_digest": 1797709346.728475,
  "last_error_alert": 1797541371.2895603,
  "last_hot_check": 1797709224.5604017,
@@ -1398,7 +1398,7 @@
    ],
    "return_date": null,
    "season_avg": 25.9,
-   "slot": "UT",
+   "slot": "PG",
    "status": "ACTIVE",
    "value": 27.3
   },
@@ -2516,7 +2516,7 @@
    ],
    "return_date": null,
    "season_avg": 32.3,
-   "slot": "UT",
+   "slot": "SG",
    "status": "ACTIVE",
    "value": 33.0
   },
@@ -3534,7 +3534,7 @@
    ],
    "return_date": null,
    "season_avg": 34.6,
-   "slot": "PG",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 31.1
   },
@@ -5645,7 +5645,7 @@
    ],
    "return_date": null,
    "season_avg": 23.2,
-   "slot": "BE",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 29.6
   },
@@ -5980,7 +5980,7 @@
    ],
    "return_date": null,
    "season_avg": 26.7,
-   "slot": "UT",
+   "slot": "SF",
    "status": "ACTIVE",
    "value": 27.0
   },
@@ -6634,7 +6634,7 @@
    "value": 59.1
   },
   "5041951": {
-   "fantasy_team": "Fernando  Diniz",
+   "fantasy_team": null,
    "id": "5041951",
    "last15": 16.0,
    "last30": 19.4,
@@ -6646,7 +6646,7 @@
    ],
    "return_date": null,
    "season_avg": 22.3,
-   "slot": "SG",
+   "slot": "",
    "status": "ACTIVE",
    "value": 18.2
   },
@@ -7667,12 +7667,12 @@
    ],
    "return_date": null,
    "season_avg": 33.8,
-   "slot": "SF",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 32.6
   },
   "5203685": {
-   "fantasy_team": null,
+   "fantasy_team": "Fernando  Diniz",
    "id": "5203685",
    "last15": 23.5,
    "last30": 21.0,
@@ -7684,7 +7684,7 @@
    ],
    "return_date": null,
    "season_avg": 19.9,
-   "slot": "",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 22.2
   },

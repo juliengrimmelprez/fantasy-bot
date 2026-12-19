@@ -372,7 +372,7 @@
   "2581018:20261113"
  ],
  "hot_status": "ok: 264 FAs, 4143 games",
- "last_activity_ms": 1797649915508,
+ "last_activity_ms": 1797669585091,
  "last_digest": 1797668798.0384498,
  "last_error_alert": 1797541371.2895603,
  "last_hot_check": 1797668900.3751638,
@@ -437,7 +437,7 @@
   ]
  },
  "matchup_periods_day": "2026-12-19",
- "plan_status": "ok: day 61, matchup 9 [56]..[62], adds left 10, opp Tiki Taka Laranja",
+ "plan_status": "ok: day 61, matchup 9 [56]..[62], adds left 9, opp Tiki Taka Laranja",
  "players": {
   "1966": {
    "fantasy_team": "Lakers x Bortolan 23",
@@ -1038,7 +1038,7 @@
    "value": 27.0
   },
   "3064290": {
-   "fantasy_team": null,
+   "fantasy_team": "King Coopa",
    "id": "3064290",
    "last15": 25.5,
    "last30": 23.3,
@@ -1050,7 +1050,7 @@
    ],
    "return_date": null,
    "season_avg": 22.2,
-   "slot": "",
+   "slot": "BE",
    "status": "DAY_TO_DAY",
    "value": 24.4
   },
@@ -5049,7 +5049,7 @@
    "value": 14.0
   },
   "4576087": {
-   "fantasy_team": "King Coopa",
+   "fantasy_team": null,
    "id": "4576087",
    "last15": 22.1,
    "last30": 25.2,
@@ -5062,7 +5062,7 @@
    ],
    "return_date": null,
    "season_avg": 24.0,
-   "slot": "BE",
+   "slot": "",
    "status": "ACTIVE",
    "value": 22.8
   },

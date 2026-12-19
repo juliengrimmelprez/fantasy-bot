@@ -437,7 +437,7 @@
   ]
  },
  "matchup_periods_day": "2026-12-19",
- "plan_status": "ok: day 60, matchup 9 [56]..[62], adds left 10, opp Tiki Taka Laranja",
+ "plan_status": "ok: day 61, matchup 9 [56]..[62], adds left 10, opp Tiki Taka Laranja",
  "players": {
   "1966": {
    "fantasy_team": "Lakers x Bortolan 23",
@@ -453,7 +453,7 @@
    ],
    "return_date": null,
    "season_avg": 39.6,
-   "slot": "BE",
+   "slot": "PF",
    "status": "ACTIVE",
    "value": 37.9
   },
@@ -648,7 +648,7 @@
    ],
    "return_date": null,
    "season_avg": 28.6,
-   "slot": "UT",
+   "slot": "SG",
    "status": "ACTIVE",
    "value": 26.4
   },
@@ -734,7 +734,7 @@
    ],
    "return_date": null,
    "season_avg": 22.2,
-   "slot": "UT",
+   "slot": "SF",
    "status": "ACTIVE",
    "value": 23.4
   },
@@ -805,7 +805,7 @@
    ],
    "return_date": null,
    "season_avg": 22.2,
-   "slot": "BE",
+   "slot": "PG",
    "status": "DAY_TO_DAY",
    "value": 13.1
   },
@@ -927,7 +927,7 @@
    ],
    "return_date": null,
    "season_avg": 24.8,
-   "slot": "UT",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 26.6
   },
@@ -997,7 +997,7 @@
    ],
    "return_date": null,
    "season_avg": 37.5,
-   "slot": "UT",
+   "slot": "C",
    "status": "ACTIVE",
    "value": 40.4
   },
@@ -1033,7 +1033,7 @@
    ],
    "return_date": null,
    "season_avg": 26.4,
-   "slot": "SG",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 27.0
   },
@@ -1138,7 +1138,7 @@
    ],
    "return_date": null,
    "season_avg": 31.1,
-   "slot": "SG",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 37.1
   },
@@ -1172,7 +1172,7 @@
    ],
    "return_date": null,
    "season_avg": 30.5,
-   "slot": "C",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 28.5
   },
@@ -1224,7 +1224,7 @@
    ],
    "return_date": null,
    "season_avg": 55.7,
-   "slot": "BE",
+   "slot": "C",
    "status": "ACTIVE",
    "value": 51.5
   },
@@ -1345,7 +1345,7 @@
    ],
    "return_date": null,
    "season_avg": 23.8,
-   "slot": "PF",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 19.4
   },
@@ -1432,7 +1432,7 @@
    ],
    "return_date": null,
    "season_avg": 38.0,
-   "slot": "PG",
+   "slot": "SG",
    "status": "ACTIVE",
    "value": 37.6
   },
@@ -1449,7 +1449,7 @@
    ],
    "return_date": null,
    "season_avg": 45.3,
-   "slot": "C",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 42.9
   },
@@ -1553,7 +1553,7 @@
    ],
    "return_date": null,
    "season_avg": 24.2,
-   "slot": "BE",
+   "slot": "PF",
    "status": "ACTIVE",
    "value": 24.6
   },
@@ -1588,7 +1588,7 @@
    ],
    "return_date": null,
    "season_avg": 24.6,
-   "slot": "SF",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 30.9
   },
@@ -1693,7 +1693,7 @@
    ],
    "return_date": null,
    "season_avg": 25.6,
-   "slot": "SF",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 22.8
   },
@@ -1780,7 +1780,7 @@
    ],
    "return_date": null,
    "season_avg": 25.4,
-   "slot": "UT",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 18.0
   },
@@ -1900,7 +1900,7 @@
    ],
    "return_date": null,
    "season_avg": 24.1,
-   "slot": "SG",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 17.4
   },
@@ -1953,7 +1953,7 @@
    ],
    "return_date": null,
    "season_avg": 43.4,
-   "slot": "SG",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 44.3
   },
@@ -2023,12 +2023,12 @@
    ],
    "return_date": null,
    "season_avg": 28.6,
-   "slot": "SF",
+   "slot": "UT",
    "status": "DAY_TO_DAY",
    "value": 28.1
   },
   "3914044": {
-   "fantasy_team": "Tiki Taka Laranja",
+   "fantasy_team": null,
    "id": "3914044",
    "last15": 24.4,
    "last30": 24.3,
@@ -2040,7 +2040,7 @@
    ],
    "return_date": null,
    "season_avg": 20.9,
-   "slot": "SG",
+   "slot": "",
    "status": "DAY_TO_DAY",
    "value": 23.2
   },
@@ -2075,7 +2075,7 @@
    ],
    "return_date": null,
    "season_avg": 38.4,
-   "slot": "PG",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 37.4
   },
@@ -2111,7 +2111,7 @@
    ],
    "return_date": null,
    "season_avg": 30.6,
-   "slot": "PF",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 30.0
   },
@@ -2146,7 +2146,7 @@
    ],
    "return_date": null,
    "season_avg": 24.0,
-   "slot": "BE",
+   "slot": "PF",
    "status": "DAY_TO_DAY",
    "value": 22.5
   },
@@ -2163,7 +2163,7 @@
    ],
    "return_date": null,
    "season_avg": 48.2,
-   "slot": "BE",
+   "slot": "PG",
    "status": "ACTIVE",
    "value": 47.6
   },
@@ -2286,7 +2286,7 @@
    ],
    "return_date": null,
    "season_avg": 25.6,
-   "slot": "BE",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 31.3
   },
@@ -2304,7 +2304,7 @@
    ],
    "return_date": null,
    "season_avg": 47.3,
-   "slot": "UT",
+   "slot": "SF",
    "status": "ACTIVE",
    "value": 54.5
   },
@@ -2356,7 +2356,7 @@
    ],
    "return_date": null,
    "season_avg": 23.9,
-   "slot": "UT",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 28.4
   },
@@ -2409,7 +2409,7 @@
    ],
    "return_date": null,
    "season_avg": 18.5,
-   "slot": "PF",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 20.5
   },
@@ -2568,7 +2568,7 @@
    ],
    "return_date": null,
    "season_avg": 25.7,
-   "slot": "UT",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 31.5
   },
@@ -2586,7 +2586,7 @@
    ],
    "return_date": null,
    "season_avg": 22.0,
-   "slot": "UT",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 22.2
   },
@@ -2676,7 +2676,7 @@
    ],
    "return_date": null,
    "season_avg": 25.8,
-   "slot": "UT",
+   "slot": "PF",
    "status": "DAY_TO_DAY",
    "value": 23.5
   },
@@ -2727,7 +2727,7 @@
    ],
    "return_date": null,
    "season_avg": 20.5,
-   "slot": "UT",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 23.2
   },
@@ -2833,7 +2833,7 @@
    ],
    "return_date": null,
    "season_avg": 28.3,
-   "slot": "C",
+   "slot": "UT",
    "status": "DAY_TO_DAY",
    "value": 24.8
   },
@@ -2972,7 +2972,7 @@
    ],
    "return_date": null,
    "season_avg": 25.6,
-   "slot": "UT",
+   "slot": "C",
    "status": "ACTIVE",
    "value": 25.8
   },
@@ -2990,7 +2990,7 @@
    ],
    "return_date": null,
    "season_avg": 32.2,
-   "slot": "BE",
+   "slot": "SG",
    "status": "ACTIVE",
    "value": 34.3
   },
@@ -3007,7 +3007,7 @@
    ],
    "return_date": null,
    "season_avg": 29.8,
-   "slot": "BE",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 42.4
   },
@@ -3024,7 +3024,7 @@
    ],
    "return_date": null,
    "season_avg": 38.8,
-   "slot": "BE",
+   "slot": "UT",
    "status": "DAY_TO_DAY",
    "value": 35.7
   },
@@ -3181,7 +3181,7 @@
    ],
    "return_date": null,
    "season_avg": 21.4,
-   "slot": "UT",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 20.1
   },
@@ -3251,7 +3251,7 @@
    ],
    "return_date": null,
    "season_avg": 24.9,
-   "slot": "UT",
+   "slot": "BE",
    "status": "DAY_TO_DAY",
    "value": 29.0
   },
@@ -3286,7 +3286,7 @@
    ],
    "return_date": null,
    "season_avg": 31.0,
-   "slot": "BE",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 30.7
   },
@@ -3374,7 +3374,7 @@
    ],
    "return_date": null,
    "season_avg": 32.0,
-   "slot": "SF",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 27.0
   },
@@ -3391,7 +3391,7 @@
    ],
    "return_date": null,
    "season_avg": 25.4,
-   "slot": "UT",
+   "slot": "PG",
    "status": "ACTIVE",
    "value": 26.3
   },
@@ -3462,7 +3462,7 @@
    ],
    "return_date": null,
    "season_avg": 27.6,
-   "slot": "BE",
+   "slot": "PG",
    "status": "ACTIVE",
    "value": 29.4
   },
@@ -3479,7 +3479,7 @@
    ],
    "return_date": null,
    "season_avg": 27.7,
-   "slot": "UT",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 27.6
   },
@@ -3551,7 +3551,7 @@
    ],
    "return_date": null,
    "season_avg": 33.4,
-   "slot": "PG",
+   "slot": "UT",
    "status": "DAY_TO_DAY",
    "value": 26.3
   },
@@ -3622,7 +3622,7 @@
    ],
    "return_date": null,
    "season_avg": 43.2,
-   "slot": "BE",
+   "slot": "UT",
    "status": "OUT",
    "value": 40.1
   },
@@ -3658,7 +3658,7 @@
    ],
    "return_date": null,
    "season_avg": 22.6,
-   "slot": "UT",
+   "slot": "SG",
    "status": "ACTIVE",
    "value": 25.1
   },
@@ -3711,7 +3711,7 @@
    ],
    "return_date": null,
    "season_avg": 24.0,
-   "slot": "UT",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 24.9
   },
@@ -3746,7 +3746,7 @@
    ],
    "return_date": null,
    "season_avg": 26.2,
-   "slot": "SF",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 24.3
   },
@@ -3764,7 +3764,7 @@
    ],
    "return_date": null,
    "season_avg": 17.9,
-   "slot": "UT",
+   "slot": "SG",
    "status": "ACTIVE",
    "value": 19.1
   },
@@ -3782,7 +3782,7 @@
    ],
    "return_date": null,
    "season_avg": 23.9,
-   "slot": "BE",
+   "slot": "SG",
    "status": "OUT",
    "value": 21.6
   },
@@ -3800,7 +3800,7 @@
    ],
    "return_date": null,
    "season_avg": 29.9,
-   "slot": "UT",
+   "slot": "C",
    "status": "ACTIVE",
    "value": 24.7
   },
@@ -3851,7 +3851,7 @@
    ],
    "return_date": null,
    "season_avg": 25.5,
-   "slot": "UT",
+   "slot": "BE",
    "status": "DAY_TO_DAY",
    "value": 28.9
   },
@@ -3991,7 +3991,7 @@
    ],
    "return_date": null,
    "season_avg": 41.5,
-   "slot": "UT",
+   "slot": "SG",
    "status": "ACTIVE",
    "value": 37.4
   },
@@ -4026,7 +4026,7 @@
    ],
    "return_date": null,
    "season_avg": 33.0,
-   "slot": "BE",
+   "slot": "C",
    "status": "ACTIVE",
    "value": 36.6
   },
@@ -4095,7 +4095,7 @@
    ],
    "return_date": null,
    "season_avg": 24.8,
-   "slot": "BE",
+   "slot": "SF",
    "status": "ACTIVE",
    "value": 27.2
   },
@@ -4130,7 +4130,7 @@
    ],
    "return_date": null,
    "season_avg": 29.4,
-   "slot": "BE",
+   "slot": "SG",
    "status": "ACTIVE",
    "value": 23.4
   },
@@ -4218,7 +4218,7 @@
    ],
    "return_date": null,
    "season_avg": 34.4,
-   "slot": "PF",
+   "slot": "C",
    "status": "ACTIVE",
    "value": 30.6
   },
@@ -4271,7 +4271,7 @@
    ],
    "return_date": null,
    "season_avg": 20.7,
-   "slot": "UT",
+   "slot": "BE",
    "status": "DAY_TO_DAY",
    "value": 18.2
   },
@@ -4324,7 +4324,7 @@
    ],
    "return_date": null,
    "season_avg": 18.8,
-   "slot": "BE",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 20.7
   },
@@ -4341,7 +4341,7 @@
    ],
    "return_date": null,
    "season_avg": 31.9,
-   "slot": "C",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 32.7
   },
@@ -4427,7 +4427,7 @@
    ],
    "return_date": null,
    "season_avg": 45.0,
-   "slot": "BE",
+   "slot": "SF",
    "status": "OUT",
    "value": 45.0
   },
@@ -4549,7 +4549,7 @@
    ],
    "return_date": null,
    "season_avg": 35.8,
-   "slot": "PG",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 45.0
   },
@@ -4692,7 +4692,7 @@
    ],
    "return_date": null,
    "season_avg": 32.2,
-   "slot": "PG",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 39.1
   },
@@ -4710,7 +4710,7 @@
    ],
    "return_date": null,
    "season_avg": 50.7,
-   "slot": "SG",
+   "slot": "SF",
    "status": "DAY_TO_DAY",
    "value": 52.7
   },
@@ -4797,7 +4797,7 @@
    ],
    "return_date": null,
    "season_avg": 25.9,
-   "slot": "UT",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 30.3
   },
@@ -4868,7 +4868,7 @@
    ],
    "return_date": null,
    "season_avg": 30.5,
-   "slot": "C",
+   "slot": "PF",
    "status": "ACTIVE",
    "value": 29.5
   },
@@ -4956,7 +4956,7 @@
    ],
    "return_date": null,
    "season_avg": 34.1,
-   "slot": "PG",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 31.2
   },
@@ -4992,7 +4992,7 @@
    ],
    "return_date": null,
    "season_avg": 23.5,
-   "slot": "UT",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 27.5
   },
@@ -5062,7 +5062,7 @@
    ],
    "return_date": null,
    "season_avg": 24.0,
-   "slot": "SF",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 22.8
   },
@@ -5097,7 +5097,7 @@
    ],
    "return_date": null,
    "season_avg": 25.3,
-   "slot": "SG",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 26.5
   },
@@ -5133,7 +5133,7 @@
    ],
    "return_date": null,
    "season_avg": 22.9,
-   "slot": "UT",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 19.6
   },
@@ -5168,7 +5168,7 @@
    ],
    "return_date": null,
    "season_avg": 20.6,
-   "slot": "UT",
+   "slot": "SF",
    "status": "ACTIVE",
    "value": 24.0
   },
@@ -5225,6 +5225,24 @@
    "slot": "",
    "status": "ACTIVE",
    "value": 15.1
+  },
+  "4593125": {
+   "fantasy_team": "Lebron GOAT",
+   "id": "4593125",
+   "last15": 25.2,
+   "last30": 15.2,
+   "mpg": 16.0,
+   "name": "Santi Aldama",
+   "nba_team": "DAL",
+   "positions": [
+    "SF",
+    "PF"
+   ],
+   "return_date": null,
+   "season_avg": 14.7,
+   "slot": "BE",
+   "status": "ACTIVE",
+   "value": 21.5
   },
   "4593803": {
    "fantasy_team": null,
@@ -5345,7 +5363,7 @@
    ],
    "return_date": null,
    "season_avg": 20.9,
-   "slot": "C",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 20.8
   },
@@ -5380,7 +5398,7 @@
    ],
    "return_date": null,
    "season_avg": 22.2,
-   "slot": "SF",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 20.8
   },
@@ -5432,7 +5450,7 @@
    ],
    "return_date": null,
    "season_avg": 41.9,
-   "slot": "BE",
+   "slot": "SF",
    "status": "ACTIVE",
    "value": 42.3
   },
@@ -5643,7 +5661,7 @@
    ],
    "return_date": null,
    "season_avg": 22.2,
-   "slot": "UT",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 21.4
   },
@@ -5766,7 +5784,7 @@
    ],
    "return_date": null,
    "season_avg": 38.2,
-   "slot": "BE",
+   "slot": "PF",
    "status": "OUT",
    "value": 26.2
   },
@@ -5925,7 +5943,7 @@
    ],
    "return_date": null,
    "season_avg": 32.2,
-   "slot": "PG",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 33.6
   },
@@ -5996,7 +6014,7 @@
    ],
    "return_date": null,
    "season_avg": 32.1,
-   "slot": "SG",
+   "slot": "PG",
    "status": "ACTIVE",
    "value": 32.9
   },
@@ -6135,7 +6153,7 @@
    ],
    "return_date": null,
    "season_avg": 38.7,
-   "slot": "BE",
+   "slot": "SG",
    "status": "ACTIVE",
    "value": 38.2
   },
@@ -6153,7 +6171,7 @@
    ],
    "return_date": null,
    "season_avg": 25.7,
-   "slot": "C",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 25.4
   },
@@ -6206,7 +6224,7 @@
    ],
    "return_date": null,
    "season_avg": 48.2,
-   "slot": "UT",
+   "slot": "C",
    "status": "ACTIVE",
    "value": 48.8
   },
@@ -6224,7 +6242,7 @@
    ],
    "return_date": null,
    "season_avg": 32.2,
-   "slot": "UT",
+   "slot": "PG",
    "status": "ACTIVE",
    "value": 33.6
   },
@@ -6260,7 +6278,7 @@
    ],
    "return_date": null,
    "season_avg": 28.6,
-   "slot": "PF",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 29.9
   },
@@ -6575,7 +6593,7 @@
    ],
    "return_date": null,
    "season_avg": 34.4,
-   "slot": "PG",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 32.7
   },
@@ -6610,7 +6628,7 @@
    ],
    "return_date": null,
    "season_avg": 53.0,
-   "slot": "BE",
+   "slot": "SF",
    "status": "ACTIVE",
    "value": 59.1
   },
@@ -6748,7 +6766,7 @@
    ],
    "return_date": null,
    "season_avg": -2.0,
-   "slot": "SF",
+   "slot": "SG",
    "status": "OUT",
    "value": 35.2
   },
@@ -6867,7 +6885,7 @@
    ],
    "return_date": null,
    "season_avg": 25.8,
-   "slot": "UT",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 33.5
   },
@@ -6918,7 +6936,7 @@
    ],
    "return_date": null,
    "season_avg": 23.7,
-   "slot": "UT",
+   "slot": "PG",
    "status": "ACTIVE",
    "value": 29.7
   },
@@ -6971,7 +6989,7 @@
    ],
    "return_date": null,
    "season_avg": 68.8,
-   "slot": "UT",
+   "slot": "C",
    "status": "ACTIVE",
    "value": 69.6
   },
@@ -7040,7 +7058,7 @@
    ],
    "return_date": null,
    "season_avg": 26.8,
-   "slot": "C",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 27.4
   },
@@ -7092,7 +7110,7 @@
    ],
    "return_date": null,
    "season_avg": 21.6,
-   "slot": "SG",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 26.1
   },
@@ -7214,7 +7232,7 @@
    ],
    "return_date": null,
    "season_avg": 20.0,
-   "slot": "PF",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 23.7
   },
@@ -7231,7 +7249,7 @@
    ],
    "return_date": null,
    "season_avg": 28.4,
-   "slot": "UT",
+   "slot": "PG",
    "status": "ACTIVE",
    "value": 32.4
   },
@@ -7253,7 +7271,7 @@
    "value": 9.6
   },
   "5107968": {
-   "fantasy_team": "Lebron GOAT",
+   "fantasy_team": null,
    "id": "5107968",
    "last15": 15.2,
    "last30": 10.9,
@@ -7265,7 +7283,7 @@
    ],
    "return_date": null,
    "season_avg": 9.1,
-   "slot": "UT",
+   "slot": "",
    "status": "ACTIVE",
    "value": 13.1
   },
@@ -7335,7 +7353,7 @@
    ],
    "return_date": null,
    "season_avg": 34.0,
-   "slot": "BE",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 30.6
   },
@@ -7352,7 +7370,7 @@
    ],
    "return_date": null,
    "season_avg": 37.6,
-   "slot": "PG",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 37.4
   },
@@ -7387,7 +7405,7 @@
    ],
    "return_date": null,
    "season_avg": 28.8,
-   "slot": "SF",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 28.8
   },
@@ -7405,7 +7423,7 @@
    ],
    "return_date": null,
    "season_avg": 29.2,
-   "slot": "PG",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 24.0
   },
@@ -7440,7 +7458,7 @@
    ],
    "return_date": null,
    "season_avg": 20.4,
-   "slot": "BE",
+   "slot": "PG",
    "status": "ACTIVE",
    "value": 27.3
   },
@@ -7578,7 +7596,7 @@
    ],
    "return_date": null,
    "season_avg": 35.2,
-   "slot": "SG",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 37.0
   },
@@ -7595,7 +7613,7 @@
    ],
    "return_date": null,
    "season_avg": 27.9,
-   "slot": "UT",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 31.7
   },
@@ -7682,7 +7700,7 @@
    ],
    "return_date": null,
    "season_avg": 21.4,
-   "slot": "BE",
+   "slot": "SF",
    "status": "ACTIVE",
    "value": 21.3
   },
@@ -7821,6 +7839,23 @@
    "slot": "",
    "status": "ACTIVE",
    "value": 3.4
+  },
+  "5241364": {
+   "fantasy_team": "Tiki Taka Laranja",
+   "id": "5241364",
+   "last15": 20.2,
+   "last30": 21.6,
+   "mpg": 20.0,
+   "name": "Bennett Stirtz",
+   "nba_team": "OKC",
+   "positions": [
+    "PG"
+   ],
+   "return_date": null,
+   "season_avg": 17.7,
+   "slot": "BE",
+   "status": "ACTIVE",
+   "value": 19.3
   },
   "5242496": {
    "fantasy_team": null,
@@ -7992,7 +8027,7 @@
    ],
    "return_date": null,
    "season_avg": 22.7,
-   "slot": "UT",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 22.7
   },
@@ -8009,7 +8044,7 @@
    ],
    "return_date": null,
    "season_avg": 35.5,
-   "slot": "BE",
+   "slot": "UT",
    "status": "OUT",
    "value": 28.2
   },
@@ -8185,7 +8220,7 @@
    ],
    "return_date": null,
    "season_avg": 31.1,
-   "slot": "BE",
+   "slot": "PG",
    "status": "OUT",
    "value": 31.1
   },

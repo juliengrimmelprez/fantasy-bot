@@ -378,11 +378,11 @@
   "2580365:20261031",
   "4592829:20261031"
  ],
- "hot_status": "ok: 262 FAs, 4195 games",
+ "hot_status": "ok: 262 FAs, 4197 games",
  "last_activity_ms": 1797798868378,
  "last_digest": 1797801381.8170023,
  "last_error_alert": 1797541371.2895603,
- "last_hot_check": 1797800545.5979288,
+ "last_hot_check": 1797801504.3190846,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -748,8 +748,8 @@
   "2990992": {
    "fantasy_team": null,
    "id": "2990992",
-   "last15": 15.4,
-   "last30": 13.9,
+   "last15": 15.9,
+   "last30": 14.2,
    "mpg": 21.7,
    "name": "Marcus Smart",
    "nba_team": "HOU",
@@ -758,10 +758,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 15.2,
+   "season_avg": 15.3,
    "slot": "",
    "status": "ACTIVE",
-   "value": 15.4
+   "value": 15.7
   },
   "2991043": {
    "fantasy_team": null,
@@ -2565,9 +2565,9 @@
   "4066383": {
    "fantasy_team": "Caxias French Fries",
    "id": "4066383",
-   "last15": 27.6,
+   "last15": 27.4,
    "last30": 28.1,
-   "mpg": 28.3,
+   "mpg": 28.4,
    "name": "Miles Bridges",
    "nba_team": "PHO",
    "positions": [
@@ -2575,10 +2575,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 31.2,
+   "season_avg": 31.1,
    "slot": "PF",
    "status": "ACTIVE",
-   "value": 28.8
+   "value": 28.7
   },
   "4066421": {
    "fantasy_team": null,
@@ -3337,7 +3337,7 @@
    "id": "4395625",
    "last15": 21.8,
    "last30": 21.8,
-   "mpg": 32.1,
+   "mpg": 32.2,
    "name": "RJ Barrett",
    "nba_team": "TOR",
    "positions": [
@@ -3496,7 +3496,7 @@
    "id": "4395724",
    "last15": 27.6,
    "last30": 33.4,
-   "mpg": 31.7,
+   "mpg": 31.8,
    "name": "Immanuel Quickley",
    "nba_team": "TOR",
    "positions": [
@@ -4423,8 +4423,8 @@
   "4432639": {
    "fantasy_team": "BL0CK BY ZION",
    "id": "4432639",
-   "last15": 25.3,
-   "last30": 27.5,
+   "last15": 25.7,
+   "last30": 27.8,
    "mpg": 31.5,
    "name": "Jabari Smith Jr.",
    "nba_team": "HOU",
@@ -4433,10 +4433,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 29.9,
+   "season_avg": 30.0,
    "slot": "PF",
    "status": "ACTIVE",
-   "value": 26.9
+   "value": 27.2
   },
   "4432808": {
    "fantasy_team": null,
@@ -5307,19 +5307,19 @@
   "4601023": {
    "fantasy_team": null,
    "id": "4601023",
-   "last15": 15.7,
-   "last30": 18.8,
-   "mpg": 22.7,
+   "last15": 13.6,
+   "last30": 17.5,
+   "mpg": 21.8,
    "name": "Oso Ighodaro",
    "nba_team": "PHO",
    "positions": [
     "PF"
    ],
    "return_date": null,
-   "season_avg": 18.6,
+   "season_avg": 18.0,
    "slot": "",
    "status": "ACTIVE",
-   "value": 16.7
+   "value": 15.1
   },
   "4601025": {
    "fantasy_team": "Lakers x Bortolan 23",
@@ -5676,19 +5676,19 @@
   "4684806": {
    "fantasy_team": null,
    "id": "4684806",
-   "last15": 14.5,
-   "last30": 14.2,
-   "mpg": 18.0,
+   "last15": 12.3,
+   "last30": 13.1,
+   "mpg": 17.3,
    "name": "Taylor Hendricks",
    "nba_team": "MEM",
    "positions": [
     "PF"
    ],
    "return_date": null,
-   "season_avg": 15.6,
+   "season_avg": 15.0,
    "slot": "",
    "status": "ACTIVE",
-   "value": 14.9
+   "value": 13.2
   },
   "4698719": {
    "fantasy_team": null,
@@ -6151,19 +6151,19 @@
   "4871144": {
    "fantasy_team": "Tiki Taka Laranja",
    "id": "4871144",
-   "last15": 42.8,
-   "last30": 45.8,
-   "mpg": 32.2,
+   "last15": 43.7,
+   "last30": 46.2,
+   "mpg": 32.3,
    "name": "Alperen Sengun",
    "nba_team": "HOU",
    "positions": [
     "C"
    ],
    "return_date": null,
-   "season_avg": 46.7,
+   "season_avg": 46.9,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 44.2
+   "value": 44.8
   },
   "4871145": {
    "fantasy_team": "Lebron GOAT",
@@ -6812,19 +6812,19 @@
   "5093267": {
    "fantasy_team": "King Coopa",
    "id": "5093267",
-   "last15": 33.5,
-   "last30": 31.2,
-   "mpg": 23.1,
+   "last15": 34.0,
+   "last30": 31.5,
+   "mpg": 23.2,
    "name": "Collin Murray-Boyles",
    "nba_team": "TOR",
    "positions": [
     "PF"
    ],
    "return_date": null,
-   "season_avg": 25.6,
+   "season_avg": 25.7,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 30.7
+   "value": 31.1
   },
   "5095151": {
    "fantasy_team": "Tropa do Nikola",

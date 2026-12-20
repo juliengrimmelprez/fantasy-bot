@@ -8,6 +8,9 @@ import pandas as pd, requests
 
 HDR = {"User-Agent": "Mozilla/5.0 (research script; low volume)"}
 OUT = Path("reports/boxscores.json")
+def cell(x):
+    if isinstance(x, tuple) and len(x) == 2: return x
+    return (x, None)
 def get(url):
     for i in range(5):
         r = requests.get(url, headers=HDR, timeout=30)
@@ -18,6 +21,30 @@ def get(url):
         r.raise_for_status(); r.encoding = "utf-8"; time.sleep(3.2)
         return r.text.replace("<!--", "").replace("-->", "")
     raise RuntimeError(url)
+def parse(gid, html):
+    teams = re.findall(r'id="box-([A-Z]{3})-game-basic"', html)
+    ff = pd.read_html(io.StringIO(html), attrs={"id": "four_factors"})[0]
+    ff.columns = [c[-1] if isinstance(c, tuple) else c for c in ff.columns]
+    pace = float(ff["Pace"].iloc[0])
+    g = {"date": gid[:8], "home": gid[9:], "teams": teams, "pace": pace, "players": [], "score": {}}
+    for t in teams:
+        tb = pd.read_html(io.StringIO(html), attrs={"id": f"box-{t}-game-basic"}, extract_links="body")[0]
+        tb.columns = [c[-1] if isinstance(c, tuple) else c for c in tb.columns]
+        for _, r in tb.iterrows():
+            name, link = cell(r.iloc[0])
+            if not link or "players" not in str(link): 
+                if name == "Team Totals": g["score"][t] = float(cell(r["PTS"])[0])
+                continue
+            rec = {"pid": link.rsplit("/", 1)[-1].replace(".html", ""), "name": name, "team": t, "opp": [x for x in teams if x != t][0]}
+            mp = cell(r["MP"])[0]
+            if not mp or ":" not in str(mp): continue
+            mm, ss = str(mp).split(":"); rec["MIN"] = int(mm) + int(ss) / 60
+            for c in num[1:]:
+                try: rec[c] = float(cell(r[c])[0])
+                except Exception: rec[c] = 0.0
+            g["players"].append(rec)
+    return g
+
 data = json.loads(OUT.read_text()) if OUT.exists() else {"games": {}}
 links = []
 for m in ("october", "november", "december", "january", "february", "march", "april"):
@@ -33,28 +60,12 @@ for gid, href in links:
     if gid in data["games"]: continue
     html = get("https://www.basketball-reference.com" + href)
     if not html: continue
-    teams = re.findall(r'id="box-([A-Z]{3})-game-basic"', html)
-    ff = pd.read_html(io.StringIO(html), attrs={"id": "four_factors"})[0]
-    ff.columns = [c[-1] if isinstance(c, tuple) else c for c in ff.columns]
-    pace = float(ff["Pace"].iloc[0])
-    g = {"date": gid[:8], "home": gid[9:], "teams": teams, "pace": pace, "players": [], "score": {}}
-    for t in teams:
-        tb = pd.read_html(io.StringIO(html), attrs={"id": f"box-{t}-game-basic"}, extract_links="body")[0]
-        tb.columns = [c[-1] if isinstance(c, tuple) else c for c in tb.columns]
-        for _, r in tb.iterrows():
-            name, link = r.iloc[0]
-            if not link or "players" not in str(link): 
-                if name == "Team Totals": g["score"][t] = float(r["PTS"][0])
-                continue
-            rec = {"pid": link.rsplit("/", 1)[-1].replace(".html", ""), "name": name, "team": t, "opp": [x for x in teams if x != t][0]}
-            mp = r["MP"][0]
-            if not mp or ":" not in str(mp): continue
-            mm, ss = str(mp).split(":"); rec["MIN"] = int(mm) + int(ss) / 60
-            for c in num[1:]:
-                try: rec[c] = float(r[c][0])
-                except Exception: rec[c] = 0.0
-            g["players"].append(rec)
+    try:
+        g = parse(gid, html)
+    except Exception as e:  # noqa: BLE001
+        print("skip", gid, repr(e)); continue
     data["games"][gid] = g; n += 1
     if n % 25 == 0:
         OUT.write_text(json.dumps(data)); print(n, "fetched")
 OUT.write_text(json.dumps(data)); print("done", len(data["games"]), "games")
+

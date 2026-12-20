@@ -786,7 +786,7 @@
    "id": "2991070",
    "last15": 17.0,
    "last30": 17.0,
-   "mpg": 21.2,
+   "mpg": 21.3,
    "name": "Jerami Grant",
    "nba_team": "MEM",
    "positions": [
@@ -819,8 +819,8 @@
   "2991230": {
    "fantasy_team": "Coringas do Gansola",
    "id": "2991230",
-   "last15": 30.5,
-   "last30": 31.9,
+   "last15": 30.7,
+   "last30": 32.0,
    "mpg": 29.4,
    "name": "Fred VanVleet",
    "nba_team": "HOU",
@@ -832,7 +832,7 @@
    "season_avg": 32.1,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 31.1
+   "value": 31.2
   },
   "2991235": {
    "fantasy_team": null,
@@ -1428,8 +1428,8 @@
   "3136193": {
    "fantasy_team": "Caxias French Fries",
    "id": "3136193",
-   "last15": 37.3,
-   "last30": 35.8,
+   "last15": 38.9,
+   "last30": 36.6,
    "mpg": 34.8,
    "name": "Devin Booker",
    "nba_team": "PHO",
@@ -1438,10 +1438,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 38.0,
+   "season_avg": 38.4,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 37.5
+   "value": 38.7
   },
   "3136195": {
    "fantasy_team": "Contagem Hunters",
@@ -1879,9 +1879,9 @@
   "3907497": {
    "fantasy_team": "BL0CK BY ZION",
    "id": "3907497",
-   "last15": 14.7,
-   "last30": 14.7,
-   "mpg": 27.6,
+   "last15": 15.3,
+   "last30": 15.3,
+   "mpg": 27.7,
    "name": "Dejounte Murray",
    "nba_team": "PHO",
    "positions": [
@@ -1889,10 +1889,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 23.7,
+   "season_avg": 24.0,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 17.8
+   "value": 18.4
   },
   "3907498": {
    "fantasy_team": "Polga Silva",
@@ -2066,7 +2066,7 @@
    "return_date": null,
    "season_avg": 38.4,
    "slot": "PG",
-   "status": "ACTIVE",
+   "status": "OUT",
    "value": 37.4
   },
   "3934673": {
@@ -2565,8 +2565,8 @@
   "4066383": {
    "fantasy_team": "Caxias French Fries",
    "id": "4066383",
-   "last15": 30.0,
-   "last30": 29.4,
+   "last15": 31.7,
+   "last30": 30.2,
    "mpg": 29.0,
    "name": "Miles Bridges",
    "nba_team": "PHO",
@@ -2575,10 +2575,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 31.8,
+   "season_avg": 32.2,
    "slot": "PF",
    "status": "ACTIVE",
-   "value": 30.6
+   "value": 31.9
   },
   "4066421": {
    "fantasy_team": null,
@@ -3144,7 +3144,7 @@
    "id": "4278402",
    "last15": 20.9,
    "last30": 20.2,
-   "mpg": 20.9,
+   "mpg": 21.0,
    "name": "Jordan Goodwin",
    "nba_team": "PHO",
    "positions": [
@@ -4109,9 +4109,9 @@
   "4431785": {
    "fantasy_team": null,
    "id": "4431785",
-   "last15": 11.2,
-   "last30": 11.2,
-   "mpg": 15.1,
+   "last15": 10.7,
+   "last30": 10.7,
+   "mpg": 15.3,
    "name": "Scotty Pippen Jr.",
    "nba_team": "MEM",
    "positions": [
@@ -4119,10 +4119,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 12.0,
+   "season_avg": 11.7,
    "slot": "",
    "status": "ACTIVE",
-   "value": 11.5
+   "value": 11.0
   },
   "4431823": {
    "fantasy_team": null,
@@ -4145,8 +4145,8 @@
   "4431893": {
    "fantasy_team": null,
    "id": "4431893",
-   "last15": 25.2,
-   "last30": 19.6,
+   "last15": 25.0,
+   "last30": 19.4,
    "mpg": 20.2,
    "name": "Jamison Battle",
    "nba_team": "TOR",
@@ -4157,7 +4157,7 @@
    "season_avg": 16.6,
    "slot": "",
    "status": "ACTIVE",
-   "value": 22.2
+   "value": 22.1
   },
   "4432107": {
    "fantasy_team": null,
@@ -4458,9 +4458,9 @@
   "4432810": {
    "fantasy_team": "Lucky",
    "id": "4432810",
-   "last15": 21.3,
-   "last30": 19.4,
-   "mpg": 18.8,
+   "last15": 21.0,
+   "last30": 19.2,
+   "mpg": 18.9,
    "name": "Isaiah Stewart",
    "nba_team": "MEM",
    "positions": [
@@ -4468,10 +4468,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 19.6,
+   "season_avg": 19.5,
    "slot": "C",
    "status": "ACTIVE",
-   "value": 20.7
+   "value": 20.5
   },
   "4432811": {
    "fantasy_team": null,
@@ -5307,8 +5307,8 @@
   "4601023": {
    "fantasy_team": null,
    "id": "4601023",
-   "last15": 15.0,
-   "last30": 18.2,
+   "last15": 15.3,
+   "last30": 18.4,
    "mpg": 22.5,
    "name": "Oso Ighodaro",
    "nba_team": "PHO",
@@ -5319,7 +5319,7 @@
    "season_avg": 18.4,
    "slot": "",
    "status": "ACTIVE",
-   "value": 16.2
+   "value": 16.4
   },
   "4601025": {
    "fantasy_team": "Lakers x Bortolan 23",
@@ -5992,9 +5992,9 @@
   "4781746": {
    "fantasy_team": null,
    "id": "4781746",
-   "last15": 19.0,
-   "last30": 17.4,
-   "mpg": 18.0,
+   "last15": 19.1,
+   "last30": 17.5,
+   "mpg": 18.1,
    "name": "Javon Small",
    "nba_team": "MEM",
    "positions": [
@@ -6004,7 +6004,7 @@
    "season_avg": 19.4,
    "slot": "",
    "status": "ACTIVE",
-   "value": 19.1
+   "value": 19.2
   },
   "4845367": {
    "fantasy_team": "King Coopa",
@@ -7332,8 +7332,8 @@
   "5142718": {
    "fantasy_team": "Contagem Hunters",
    "id": "5142718",
-   "last15": 26.7,
-   "last30": 31.4,
+   "last15": 26.6,
+   "last30": 31.3,
    "mpg": 34.5,
    "name": "AJ Dybantsa",
    "nba_team": "WAS",
@@ -7344,7 +7344,7 @@
    "season_avg": 28.9,
    "slot": "SF",
    "status": "ACTIVE",
-   "value": 27.5
+   "value": 27.4
   },
   "5144091": {
    "fantasy_team": "King Coopa",
@@ -7522,8 +7522,8 @@
   "5174563": {
    "fantasy_team": "Caxias French Fries",
    "id": "5174563",
-   "last15": 34.0,
-   "last30": 35.2,
+   "last15": 34.1,
+   "last30": 35.3,
    "mpg": 33.6,
    "name": "Kyshawn George",
    "nba_team": "WAS",
@@ -7532,10 +7532,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 34.6,
+   "season_avg": 34.7,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 34.2
+   "value": 34.3
   },
   "5174983": {
    "fantasy_team": "Lakers x Bortolan 23",
@@ -8181,7 +8181,6 @@
   }
  },
  "sent_keys": [
-  "inj:2991230:OUT",
   "inj:6440:OUT",
   "inj:5061589:OUT",
   "inj:4433621:OUT",
@@ -8680,6 +8679,7 @@
   "planday:62",
   "drop:2990984:1797784189771",
   "drop:3138196:1797785501445",
-  "lineup:62"
+  "lineup:62",
+  "inj:3934672:OUT"
  ]
 }

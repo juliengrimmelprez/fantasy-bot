@@ -377,7 +377,7 @@
  "last_activity_ms": 1797709629570,
  "last_digest": 1797738742.4493234,
  "last_error_alert": 1797541371.2895603,
- "last_hot_check": 1797738990.77898,
+ "last_hot_check": 1797739939.192745,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -2157,7 +2157,7 @@
    "id": "3936299",
    "last15": 48.3,
    "last30": 48.2,
-   "mpg": 36.0,
+   "mpg": 36.1,
    "name": "Jamal Murray",
    "nba_team": "DEN",
    "positions": [
@@ -4720,7 +4720,7 @@
    "id": "4433137",
    "last15": 16.7,
    "last30": 14.9,
-   "mpg": 21.9,
+   "mpg": 22.0,
    "name": "Ziaire Williams",
    "nba_team": "LAL",
    "positions": [
@@ -8245,7 +8245,6 @@
   }
  },
  "sent_keys": [
-  "drop:4066262:1792843129790",
   "drop:2991070:1792846142629",
   "drop:3936099:1792849715579",
   "diag:5",
@@ -8744,6 +8743,7 @@
   "planday:61",
   "inj:4900671:OUT",
   "drop:4900671:1797708532801",
-  "inj:3064290:OUT"
+  "inj:3064290:OUT",
+  "hot:4873153:20261220"
  ]
 }

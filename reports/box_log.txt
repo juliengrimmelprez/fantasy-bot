@@ -1,0 +1,6 @@
+411 played games listed; 0 cached
+Traceback (most recent call last):
+  File "/home/runner/work/fantasy-bot/fantasy-bot/scripts/boxscores.py", line 45, in <module>
+    name, link = r.iloc[0]
+    ^^^^^^^^^^
+ValueError: too many values to unpack (expected 2)

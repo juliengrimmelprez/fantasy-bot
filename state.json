@@ -379,7 +379,7 @@
   "4433174:20261201"
  ],
  "hot_status": "ok: 263 FAs, 4205 games",
- "last_activity_ms": 1797797770795,
+ "last_activity_ms": 1797798868378,
  "last_digest": 1797797683.1071784,
  "last_error_alert": 1797541371.2895603,
  "last_hot_check": 1797798630.5191324,
@@ -1100,19 +1100,19 @@
   "3064514": {
    "fantasy_team": "Lebron GOAT",
    "id": "3064514",
-   "last15": 34.4,
-   "last30": 36.1,
-   "mpg": 33.0,
+   "last15": 34.9,
+   "last30": 36.3,
+   "mpg": 33.1,
    "name": "Julius Randle",
    "nba_team": "BKN",
    "positions": [
     "PF"
    ],
    "return_date": null,
-   "season_avg": 34.4,
+   "season_avg": 34.5,
    "slot": "PF",
    "status": "ACTIVE",
-   "value": 34.4
+   "value": 34.7
   },
   "3064560": {
    "fantasy_team": null,
@@ -1602,19 +1602,19 @@
   "3150844": {
    "fantasy_team": null,
    "id": "3150844",
-   "last15": -2.0,
-   "last30": 8.0,
-   "mpg": 16.4,
+   "last15": 4.5,
+   "last30": 8.6,
+   "mpg": 15.6,
    "name": "Moritz Wagner",
    "nba_team": "BKN",
    "positions": [
     "C"
    ],
    "return_date": null,
-   "season_avg": 16.9,
+   "season_avg": 16.6,
    "slot": "",
    "status": "ACTIVE",
-   "value": 16.9
+   "value": 8.7
   },
   "3155526": {
    "fantasy_team": "Fernando  Diniz",
@@ -2849,7 +2849,7 @@
    "id": "4277905",
    "last15": 32.6,
    "last30": 36.4,
-   "mpg": 33.0,
+   "mpg": 33.1,
    "name": "Trae Young",
    "nba_team": "WAS",
    "positions": [
@@ -2915,9 +2915,9 @@
   "4277956": {
    "fantasy_team": null,
    "id": "4277956",
-   "last15": 11.0,
-   "last30": 17.2,
-   "mpg": 20.3,
+   "last15": 11.7,
+   "last30": 17.6,
+   "mpg": 20.4,
    "name": "Jordan Poole",
    "nba_team": "BKN",
    "positions": [
@@ -2925,10 +2925,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 18.6,
+   "season_avg": 18.8,
    "slot": "",
    "status": "ACTIVE",
-   "value": 13.7
+   "value": 14.2
   },
   "4277961": {
    "fantasy_team": "King Coopa",
@@ -4968,23 +4968,6 @@
    "status": "OUT",
    "value": 44.3
   },
-  "4576060": {
-   "fantasy_team": null,
-   "id": "4576060",
-   "last15": 18.6,
-   "last30": 18.2,
-   "mpg": 17.7,
-   "name": "Ryan Kalkbrenner",
-   "nba_team": "CHA",
-   "positions": [
-    "C"
-   ],
-   "return_date": null,
-   "season_avg": 18.0,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 18.4
-  },
   "4576086": {
    "fantasy_team": null,
    "id": "4576086",
@@ -5994,7 +5977,7 @@
    "id": "4712896",
    "last15": 16.7,
    "last30": 18.5,
-   "mpg": 22.7,
+   "mpg": 22.8,
    "name": "Noah Clowney",
    "nba_team": "BKN",
    "positions": [
@@ -6044,8 +6027,8 @@
   "4845374": {
    "fantasy_team": null,
    "id": "4845374",
-   "last15": 7.5,
-   "last30": 5.4,
+   "last15": 8.8,
+   "last30": 6.0,
    "mpg": 14.5,
    "name": "Bub Carrington",
    "nba_team": "WAS",
@@ -6054,10 +6037,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 9.8,
+   "season_avg": 10.0,
    "slot": "",
    "status": "ACTIVE",
-   "value": 8.3
+   "value": 9.2
   },
   "4848625": {
    "fantasy_team": null,
@@ -7539,9 +7522,9 @@
   "5174563": {
    "fantasy_team": "Caxias French Fries",
    "id": "5174563",
-   "last15": 31.1,
-   "last30": 33.7,
-   "mpg": 32.7,
+   "last15": 30.9,
+   "last30": 33.5,
+   "mpg": 32.8,
    "name": "Kyshawn George",
    "nba_team": "WAS",
    "positions": [
@@ -7552,7 +7535,7 @@
    "season_avg": 33.9,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 32.1
+   "value": 31.9
   },
   "5174983": {
    "fantasy_team": "Lakers x Bortolan 23",
@@ -7576,7 +7559,7 @@
    "id": "5175643",
    "last15": 14.0,
    "last30": 15.3,
-   "mpg": 21.2,
+   "mpg": 21.3,
    "name": "Egor Demin",
    "nba_team": "BKN",
    "positions": [
@@ -8111,8 +8094,8 @@
   "6583": {
    "fantasy_team": "Bull Market",
    "id": "6583",
-   "last15": 48.8,
-   "last30": 49.7,
+   "last15": 49.0,
+   "last30": 49.8,
    "mpg": 33.7,
    "name": "Anthony Davis",
    "nba_team": "WAS",
@@ -8121,10 +8104,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 47.0,
+   "season_avg": 47.1,
    "slot": "C",
    "status": "ACTIVE",
-   "value": 48.2
+   "value": 48.3
   },
   "6585": {
    "fantasy_team": null,

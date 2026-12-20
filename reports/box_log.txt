@@ -1,6 +1,18 @@
 411 played games listed; 0 cached
-Traceback (most recent call last):
-  File "/home/runner/work/fantasy-bot/fantasy-bot/scripts/boxscores.py", line 45, in <module>
-    name, link = r.iloc[0]
-    ^^^^^^^^^^
-ValueError: too many values to unpack (expected 2)
+25 fetched
+50 fetched
+75 fetched
+100 fetched
+125 fetched
+150 fetched
+175 fetched
+200 fetched
+225 fetched
+250 fetched
+275 fetched
+300 fetched
+325 fetched
+350 fetched
+375 fetched
+400 fetched
+done 411 games

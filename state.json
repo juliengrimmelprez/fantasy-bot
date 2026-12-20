@@ -378,7 +378,7 @@
   "4711272:20261119"
  ],
  "hot_status": "ok: 264 FAs, 4233 games",
- "last_activity_ms": 1797763728252,
+ "last_activity_ms": 1797763977887,
  "last_digest": 1797760711.9065003,
  "last_error_alert": 1797541371.2895603,
  "last_hot_check": 1797763943.2211359,
@@ -1144,7 +1144,7 @@
    ],
    "return_date": null,
    "season_avg": 31.1,
-   "slot": "UT",
+   "slot": "SG",
    "status": "ACTIVE",
    "value": 37.1
   },
@@ -3757,7 +3757,7 @@
    "value": 18.2
   },
   "4397183": {
-   "fantasy_team": "Lucky",
+   "fantasy_team": null,
    "id": "4397183",
    "last15": 17.2,
    "last30": 22.0,
@@ -3770,7 +3770,7 @@
    ],
    "return_date": null,
    "season_avg": 23.9,
-   "slot": "SG",
+   "slot": "",
    "status": "OUT",
    "value": 19.6
   },
@@ -4472,7 +4472,7 @@
    "value": 8.2
   },
   "4432810": {
-   "fantasy_team": null,
+   "fantasy_team": "Lucky",
    "id": "4432810",
    "last15": 20.8,
    "last30": 19.0,
@@ -4485,7 +4485,7 @@
    ],
    "return_date": null,
    "season_avg": 19.4,
-   "slot": "",
+   "slot": "C",
    "status": "ACTIVE",
    "value": 20.3
   },
@@ -6141,7 +6141,7 @@
    ],
    "return_date": null,
    "season_avg": 25.7,
-   "slot": "C",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 25.4
   },

@@ -1,0 +1,12 @@
+sp 10 tx so far 819
+sp 20 tx so far 1265
+sp 30 tx so far 2008
+sp 40 tx so far 2544
+sp 50 tx so far 3118
+sp 60 tx so far 3809
+Traceback (most recent call last):
+  File "/home/runner/work/fantasy-bot/fantasy-bot/scripts/league_db.py", line 117, in <module>
+    main()
+  File "/home/runner/work/fantasy-bot/fantasy-bot/scripts/league_db.py", line 91, in main
+    db.execute("INSERT OR REPLACE INTO players VALUES(?,?,?,?,?,?,?,?,?,?)",
+sqlite3.ProgrammingError: Error binding parameter 6: type 'list' is not supported

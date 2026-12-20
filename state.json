@@ -5301,7 +5301,7 @@
    "return_date": null,
    "season_avg": 7.8,
    "slot": "",
-   "status": "DAY_TO_DAY",
+   "status": "ACTIVE",
    "value": 5.8
   },
   "4600663": {
@@ -7574,8 +7574,8 @@
   "5175643": {
    "fantasy_team": null,
    "id": "5175643",
-   "last15": 14.2,
-   "last30": 15.4,
+   "last15": 14.0,
+   "last30": 15.3,
    "mpg": 21.2,
    "name": "Egor Demin",
    "nba_team": "BKN",
@@ -7587,7 +7587,7 @@
    "season_avg": 16.5,
    "slot": "",
    "status": "ACTIVE",
-   "value": 15.0
+   "value": 14.9
   },
   "5175647": {
    "fantasy_team": null,
@@ -8111,9 +8111,9 @@
   "6583": {
    "fantasy_team": "Bull Market",
    "id": "6583",
-   "last15": 48.3,
-   "last30": 49.5,
-   "mpg": 33.6,
+   "last15": 48.8,
+   "last30": 49.7,
+   "mpg": 33.7,
    "name": "Anthony Davis",
    "nba_team": "WAS",
    "positions": [
@@ -8121,10 +8121,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 46.9,
+   "season_avg": 47.0,
    "slot": "C",
    "status": "ACTIVE",
-   "value": 47.8
+   "value": 48.2
   },
   "6585": {
    "fantasy_team": null,

@@ -379,11 +379,11 @@
   "2530530:20261202",
   "5175643:20261220"
  ],
- "hot_status": "ok: 262 FAs, 4210 games",
+ "hot_status": "ok: 262 FAs, 4214 games",
  "last_activity_ms": 1797798868378,
  "last_digest": 1797808830.974586,
  "last_error_alert": 1797541371.2895603,
- "last_hot_check": 1797809301.4001167,
+ "last_hot_check": 1797810262.1893997,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -504,9 +504,9 @@
   "2528210": {
    "fantasy_team": null,
    "id": "2528210",
-   "last15": 8.5,
-   "last30": 4.8,
-   "mpg": 13.6,
+   "last15": 11.0,
+   "last30": 6.0,
+   "mpg": 13.7,
    "name": "Tim Hardaway Jr.",
    "nba_team": "MIA",
    "positions": [
@@ -514,10 +514,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 6.1,
+   "season_avg": 6.5,
    "slot": "",
    "status": "ACTIVE",
-   "value": 7.7
+   "value": 9.4
   },
   "2528426": {
    "fantasy_team": null,
@@ -1065,8 +1065,8 @@
   "3064440": {
    "fantasy_team": "Lakers x Bortolan 23",
    "id": "3064440",
-   "last15": 27.8,
-   "last30": 28.7,
+   "last15": 29.2,
+   "last30": 29.6,
    "mpg": 31.1,
    "name": "Zach LaVine",
    "nba_team": "SAC",
@@ -1075,17 +1075,17 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 31.1,
+   "season_avg": 31.4,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 28.9
+   "value": 30.0
   },
   "3064482": {
    "fantasy_team": null,
    "id": "3064482",
    "last15": 13.6,
    "last30": 14.9,
-   "mpg": 17.9,
+   "mpg": 18.0,
    "name": "Bobby Portis",
    "nba_team": "MIA",
    "positions": [
@@ -1501,7 +1501,7 @@
    "id": "3137259",
    "last15": 6.5,
    "last30": 6.9,
-   "mpg": 12.3,
+   "mpg": 12.4,
    "name": "Gabe Vincent",
    "nba_team": "SAC",
    "positions": [
@@ -2441,9 +2441,9 @@
   "4066261": {
    "fantasy_team": "Lakers x Bortolan 23",
    "id": "4066261",
-   "last15": 35.6,
-   "last30": 39.5,
-   "mpg": 32.5,
+   "last15": 36.0,
+   "last30": 39.7,
+   "mpg": 32.6,
    "name": "Bam Adebayo",
    "nba_team": "MIA",
    "positions": [
@@ -2451,16 +2451,16 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 39.9,
+   "season_avg": 40.0,
    "slot": "C",
    "status": "ACTIVE",
-   "value": 37.1
+   "value": 37.4
   },
   "4066262": {
    "fantasy_team": null,
    "id": "4066262",
-   "last15": 7.0,
-   "last30": 11.4,
+   "last15": 7.6,
+   "last30": 11.7,
    "mpg": 15.3,
    "name": "Malik Monk",
    "nba_team": "SAC",
@@ -2469,10 +2469,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 13.6,
+   "season_avg": 13.7,
    "slot": "",
    "status": "ACTIVE",
-   "value": 9.3
+   "value": 9.7
   },
   "4066320": {
    "fantasy_team": "Fernando  Diniz",
@@ -6435,8 +6435,8 @@
   "4997528": {
    "fantasy_team": null,
    "id": "4997528",
-   "last15": 17.1,
-   "last30": 16.5,
+   "last15": 17.4,
+   "last30": 16.7,
    "mpg": 13.6,
    "name": "Nikola Jovic",
    "nba_team": "MIA",
@@ -6444,10 +6444,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 12.8,
+   "season_avg": 12.9,
    "slot": "",
    "status": "ACTIVE",
-   "value": 15.6
+   "value": 15.8
   },
   "4997536": {
    "fantasy_team": null,
@@ -8182,7 +8182,6 @@
   }
  },
  "sent_keys": [
-  "inj:5061589:OUT",
   "inj:4433621:OUT",
   "inj:3975:OUT",
   "inj:6442:OUT",
@@ -8681,6 +8680,7 @@
   "drop:3138196:1797785501445",
   "lineup:62",
   "inj:3934672:OUT",
-  "hot:5175643:20261220"
+  "hot:5175643:20261220",
+  "cold:4684740:20261220"
  ]
 }

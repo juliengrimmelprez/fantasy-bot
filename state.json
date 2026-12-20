@@ -378,7 +378,7 @@
   "4711272:20261119"
  ],
  "hot_status": "ok: 264 FAs, 4178 games",
- "last_activity_ms": 1797755871785,
+ "last_activity_ms": 1797763728252,
  "last_digest": 1797760711.9065003,
  "last_error_alert": 1797541371.2895603,
  "last_hot_check": 1797762993.3682475,
@@ -2190,24 +2190,6 @@
    "status": "OUT",
    "value": 56.1
   },
-  "3948153": {
-   "fantasy_team": null,
-   "id": "3948153",
-   "last15": 0,
-   "last30": 0,
-   "mpg": null,
-   "name": "Chris Boucher",
-   "nba_team": "FA",
-   "positions": [
-    "PF",
-    "C"
-   ],
-   "return_date": null,
-   "season_avg": 0,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 0.0
-  },
   "3975": {
    "fantasy_team": "Lucky",
    "id": "3975",
@@ -3227,7 +3209,7 @@
    "value": 2.7
   },
   "4278580": {
-   "fantasy_team": "Lucky",
+   "fantasy_team": null,
    "id": "4278580",
    "last15": 11.7,
    "last30": 15.4,
@@ -3240,7 +3222,7 @@
    ],
    "return_date": null,
    "season_avg": 18.0,
-   "slot": "BE",
+   "slot": "",
    "status": "ACTIVE",
    "value": 13.9
   },
@@ -4488,24 +4470,6 @@
    "slot": "",
    "status": "ACTIVE",
    "value": 8.2
-  },
-  "4432809": {
-   "fantasy_team": null,
-   "id": "4432809",
-   "last15": 0,
-   "last30": 0,
-   "mpg": null,
-   "name": "Cole Anthony",
-   "nba_team": "FA",
-   "positions": [
-    "PG",
-    "SG"
-   ],
-   "return_date": null,
-   "season_avg": 0,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 0.0
   },
   "4432810": {
    "fantasy_team": null,
@@ -7694,7 +7658,7 @@
    "value": 22.2
   },
   "5211175": {
-   "fantasy_team": "Lucky",
+   "fantasy_team": null,
    "id": "5211175",
    "last15": 25.2,
    "last30": 21.9,
@@ -7706,7 +7670,7 @@
    ],
    "return_date": null,
    "season_avg": 21.8,
-   "slot": "BE",
+   "slot": "",
    "status": "ACTIVE",
    "value": 24.0
   },
@@ -8250,7 +8214,6 @@
   }
  },
  "sent_keys": [
-  "drop:2991070:1792846142629",
   "drop:3936099:1792849715579",
   "diag:5",
   "planday:5",
@@ -8749,6 +8712,7 @@
   "inj:4900671:OUT",
   "drop:4900671:1797708532801",
   "inj:3064290:OUT",
-  "hot:4873153:20261220"
+  "hot:4873153:20261220",
+  "drop:5211175:1797763716194"
  ]
 }

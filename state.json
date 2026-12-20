@@ -379,7 +379,7 @@
   "4397886:20261110"
  ],
  "hot_status": "ok: 264 FAs, 4216 games",
- "last_activity_ms": 1797783937447,
+ "last_activity_ms": 1797784189771,
  "last_digest": 1797782919.212649,
  "last_error_alert": 1797541371.2895603,
  "last_hot_check": 1797784100.8243787,
@@ -728,7 +728,7 @@
    "value": 7.8
   },
   "2990984": {
-   "fantasy_team": "CCCP  Баскетбол",
+   "fantasy_team": null,
    "id": "2990984",
    "last15": 21.9,
    "last30": 27.4,
@@ -741,7 +741,7 @@
    ],
    "return_date": null,
    "season_avg": 22.0,
-   "slot": "BE",
+   "slot": "",
    "status": "ACTIVE",
    "value": 21.9
   },
@@ -794,7 +794,7 @@
    ],
    "return_date": null,
    "season_avg": 19.2,
-   "slot": "BE",
+   "slot": "PF",
    "status": "ACTIVE",
    "value": 17.9
   },
@@ -1271,7 +1271,7 @@
    "value": 27.8
   },
   "3133626": {
-   "fantasy_team": null,
+   "fantasy_team": "CCCP  Баскетбол",
    "id": "3133626",
    "last15": 15.8,
    "last30": 22.2,
@@ -1283,7 +1283,7 @@
    ],
    "return_date": null,
    "season_avg": 19.3,
-   "slot": "",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 17.0
   },
@@ -1577,7 +1577,7 @@
    ],
    "return_date": null,
    "season_avg": 16.6,
-   "slot": "BE",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 22.1
   },
@@ -3380,7 +3380,7 @@
    ],
    "return_date": null,
    "season_avg": 25.8,
-   "slot": "UT",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 27.8
   },
@@ -3735,7 +3735,7 @@
    ],
    "return_date": null,
    "season_avg": 26.2,
-   "slot": "PF",
+   "slot": "SF",
    "status": "ACTIVE",
    "value": 24.3
   },
@@ -4119,7 +4119,7 @@
    ],
    "return_date": null,
    "season_avg": 29.2,
-   "slot": "UT",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 23.6
   },
@@ -4296,7 +4296,7 @@
    ],
    "return_date": null,
    "season_avg": 19.5,
-   "slot": "SF",
+   "slot": "SG",
    "status": "ACTIVE",
    "value": 19.8
   },
@@ -5068,7 +5068,7 @@
    ],
    "return_date": null,
    "season_avg": 25.3,
-   "slot": "SG",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 26.5
   },
@@ -5843,7 +5843,7 @@
    ],
    "return_date": null,
    "season_avg": 23.5,
-   "slot": "UT",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 19.7
   },
@@ -8215,7 +8215,6 @@
   }
  },
  "sent_keys": [
-  "planday:5",
   "inj:4432573:OUT",
   "inj:1966:OUT",
   "inj:2991230:OUT",
@@ -8714,6 +8713,7 @@
   "hot:4873153:20261220",
   "drop:5211175:1797763716194",
   "diag:62",
-  "planday:62"
+  "planday:62",
+  "drop:2990984:1797784189771"
  ]
 }

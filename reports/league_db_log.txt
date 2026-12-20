@@ -4,9 +4,13 @@ sp 30 tx so far 2008
 sp 40 tx so far 2544
 sp 50 tx so far 3118
 sp 60 tx so far 3809
-Traceback (most recent call last):
-  File "/home/runner/work/fantasy-bot/fantasy-bot/scripts/league_db.py", line 117, in <module>
-    main()
-  File "/home/runner/work/fantasy-bot/fantasy-bot/scripts/league_db.py", line 91, in main
-    db.execute("INSERT OR REPLACE INTO players VALUES(?,?,?,?,?,?,?,?,?,?)",
-sqlite3.ProgrammingError: Error binding parameter 6: type 'list' is not supported
+teams 14
+players 496
+roster_days 11845
+transactions 3852
+tx_items 15684
+draft 182
+tx types [('DRAFT', 'EXECUTED', 182), ('FREEAGENT', 'EXECUTED', 444), ('FUTURE_ROSTER', 'EXECUTED', 1256), ('ROSTER', 'EXECUTED', 1590), ('TRADE_ACCEPT', None, 11), ('TRADE_ACCEPT', 'CANCELED', 1), ('TRADE_DECLINE', 'EXECUTED', 42), ('TRADE_PROPOSAL', 'CANCELED', 68), ('TRADE_PROPOSAL', 'PENDING', 53), ('TRADE_UPHOLD', 'EXECUTED', 51), ('TRADE_VETO', 'EXECUTED', 26), ('WAIVER', 'CANCELED', 27), ('WAIVER', 'EXECUTED', 49), ('WAIVER', 'FAILED_INVALIDPLAYERSOURCE', 25), ('WAIVER', 'FAILED_PLAYERALREADYDROPPED', 3), ('WAIVER', 'FAILED_ROSTERLIMIT', 10), ('WAIVER', 'PENDING', 14)]
+item types [(None, 1), ('ADD', 572), ('DRAFT', 182), ('DROP', 555), ('LINEUP', 14018), ('TRADE', 356)]
+acq types [(None, 11649), ('ADD', 75), ('DRAFT', 91), ('TRADE', 30)]
+points check (139861.0, 4738)

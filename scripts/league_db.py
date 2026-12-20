@@ -86,11 +86,19 @@ def main() -> None:
     yr = config.SEASON
     for pid, (p, team) in snap_players.items():
         st = p.stats or {}
-        g = lambda k: (st.get(k) or {}).get("applied_avg") or 0  # noqa: E731
-        games = int(((st.get(f"{yr}_total") or {}).get("total") or {}).get("GP", 0) or 0)
+        def g(k):
+            v = (st.get(k) or {}).get("applied_avg") or 0
+            try:
+                return float(v)
+            except (TypeError, ValueError):
+                return 0.0
+        try:
+            games = int(((st.get(f"{yr}_total") or {}).get("total") or {}).get("GP", 0) or 0)
+        except (TypeError, ValueError, AttributeError):
+            games = 0
         db.execute("INSERT OR REPLACE INTO players VALUES(?,?,?,?,?,?,?,?,?,?)",
-                   (pid, p.name, p.proTeam, "/".join(p.eligibleSlots[:5]) if getattr(p, "eligibleSlots", None) else "",
-                    team, getattr(p, "injuryStatus", ""), round(g(f"{yr}_total"), 1), round(g(f"{yr}_last_30"), 1),
+                   (pid, p.name, str(p.proTeam), "/".join(map(str, (getattr(p, "eligibleSlots", None) or [])[:5])),
+                    team, (lambda v: ",".join(map(str, v)) if isinstance(v, list) else str(v or ""))(getattr(p, "injuryStatus", "")), round(g(f"{yr}_total"), 1), round(g(f"{yr}_last_30"), 1),
                     round(g(f"{yr}_last_15"), 1), games))
     for pid, n in names.items():
         db.execute("INSERT OR IGNORE INTO players(player_id,name) VALUES(?,?)", (pid, n))

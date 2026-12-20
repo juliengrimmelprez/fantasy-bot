@@ -379,7 +379,7 @@
   "4433174:20261201"
  ],
  "hot_status": "ok: 264 FAs, 4214 games",
- "last_activity_ms": 1797785501445,
+ "last_activity_ms": 1797797770795,
  "last_digest": 1797797683.1071784,
  "last_error_alert": 1797541371.2895603,
  "last_hot_check": 1797797683.1058567,
@@ -1100,8 +1100,8 @@
   "3064514": {
    "fantasy_team": "Lebron GOAT",
    "id": "3064514",
-   "last15": 33.9,
-   "last30": 35.8,
+   "last15": 34.4,
+   "last30": 36.1,
    "mpg": 32.9,
    "name": "Julius Randle",
    "nba_team": "BKN",
@@ -1109,10 +1109,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 34.3,
+   "season_avg": 34.4,
    "slot": "PF",
    "status": "ACTIVE",
-   "value": 34.0
+   "value": 34.4
   },
   "3064560": {
    "fantasy_team": null,
@@ -1494,23 +1494,6 @@
    "slot": "",
    "status": "ACTIVE",
    "value": 0.0
-  },
-  "3136777": {
-   "fantasy_team": null,
-   "id": "3136777",
-   "last15": -1.0,
-   "last30": -0.4,
-   "mpg": 3.6,
-   "name": "Jae'Sean Tate",
-   "nba_team": "HOU",
-   "positions": [
-    "SF"
-   ],
-   "return_date": null,
-   "season_avg": 1.4,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 1.4
   },
   "3137259": {
    "fantasy_team": null,
@@ -2864,8 +2847,8 @@
   "4277905": {
    "fantasy_team": "BL0CK BY ZION",
    "id": "4277905",
-   "last15": 31.9,
-   "last30": 36.0,
+   "last15": 32.1,
+   "last30": 36.1,
    "mpg": 32.9,
    "name": "Trae Young",
    "nba_team": "WAS",
@@ -2873,10 +2856,10 @@
     "PG"
    ],
    "return_date": null,
-   "season_avg": 35.3,
+   "season_avg": 35.4,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 33.1
+   "value": 33.3
   },
   "4277919": {
    "fantasy_team": null,
@@ -4322,7 +4305,7 @@
    "id": "4432194",
    "last15": 29.3,
    "last30": 34.2,
-   "mpg": 24.9,
+   "mpg": 25.0,
    "name": "Day'Ron Sharpe",
    "nba_team": "BKN",
    "positions": [
@@ -7194,7 +7177,7 @@
    "id": "5107173",
    "last15": 22.0,
    "last30": 19.9,
-   "mpg": 23.1,
+   "mpg": 23.2,
    "name": "Danny Wolf",
    "nba_team": "BKN",
    "positions": [
@@ -7366,19 +7349,19 @@
   "5142718": {
    "fantasy_team": "Contagem Hunters",
    "id": "5142718",
-   "last15": 22.7,
-   "last30": 29.2,
-   "mpg": 33.1,
+   "last15": 23.1,
+   "last30": 29.5,
+   "mpg": 33.2,
    "name": "AJ Dybantsa",
    "nba_team": "WAS",
    "positions": [
     "SF"
    ],
    "return_date": null,
-   "season_avg": 27.8,
+   "season_avg": 27.9,
    "slot": "SF",
    "status": "ACTIVE",
-   "value": 24.5
+   "value": 24.8
   },
   "5144091": {
    "fantasy_team": "King Coopa",
@@ -7523,7 +7506,7 @@
    "id": "5160992",
    "last15": 23.1,
    "last30": 21.0,
-   "mpg": 25.4,
+   "mpg": 25.5,
    "name": "Alex Sarr",
    "nba_team": "WAS",
    "positions": [
@@ -7556,8 +7539,8 @@
   "5174563": {
    "fantasy_team": "Caxias French Fries",
    "id": "5174563",
-   "last15": 31.1,
-   "last30": 33.7,
+   "last15": 31.0,
+   "last30": 33.6,
    "mpg": 32.6,
    "name": "Kyshawn George",
    "nba_team": "WAS",
@@ -7569,7 +7552,7 @@
    "season_avg": 33.9,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 32.1
+   "value": 32.0
   },
   "5174983": {
    "fantasy_team": "Lakers x Bortolan 23",
@@ -8128,8 +8111,8 @@
   "6583": {
    "fantasy_team": "Bull Market",
    "id": "6583",
-   "last15": 45.0,
-   "last30": 47.6,
+   "last15": 46.2,
+   "last30": 48.3,
    "mpg": 33.4,
    "name": "Anthony Davis",
    "nba_team": "WAS",
@@ -8138,10 +8121,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 46.1,
+   "season_avg": 46.4,
    "slot": "C",
    "status": "ACTIVE",
-   "value": 45.4
+   "value": 46.3
   },
   "6585": {
    "fantasy_team": null,

@@ -379,11 +379,11 @@
   "2530530:20261202",
   "5175643:20261220"
  ],
- "hot_status": "ok: 262 FAs, 4214 games",
+ "hot_status": "ok: 262 FAs, 4215 games",
  "last_activity_ms": 1797798868378,
  "last_digest": 1797808830.974586,
  "last_error_alert": 1797541371.2895603,
- "last_hot_check": 1797810262.1893997,
+ "last_hot_check": 1797811239.4057202,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -942,8 +942,8 @@
   "3032977": {
    "fantasy_team": "Fernando  Diniz",
    "id": "3032977",
-   "last15": 52.0,
-   "last30": 52.0,
+   "last15": 51.8,
+   "last30": 51.9,
    "mpg": 31.6,
    "name": "Giannis Antetokounmpo",
    "nba_team": "MIA",
@@ -952,10 +952,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 53.6,
+   "season_avg": 53.5,
    "slot": "PF",
    "status": "ACTIVE",
-   "value": 52.6
+   "value": 52.4
   },
   "3032979": {
    "fantasy_team": null,
@@ -2213,9 +2213,9 @@
   "3992": {
    "fantasy_team": "Tropa do Nikola",
    "id": "3992",
-   "last15": 35.7,
-   "last30": 38.0,
-   "mpg": 32.9,
+   "last15": 36.0,
+   "last30": 38.2,
+   "mpg": 33.0,
    "name": "James Harden",
    "nba_team": "CLE",
    "positions": [
@@ -2223,10 +2223,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 35.1,
+   "season_avg": 35.2,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 35.5
+   "value": 35.7
   },
   "3995": {
    "fantasy_team": "Polga Silva",
@@ -2443,7 +2443,7 @@
    "id": "4066261",
    "last15": 36.7,
    "last30": 40.1,
-   "mpg": 32.7,
+   "mpg": 32.8,
    "name": "Bam Adebayo",
    "nba_team": "MIA",
    "positions": [
@@ -2514,7 +2514,7 @@
    "id": "4066336",
    "last15": 23.0,
    "last30": 23.0,
-   "mpg": 28.3,
+   "mpg": 28.4,
    "name": "Lauri Markkanen",
    "nba_team": "UTA",
    "positions": [
@@ -3676,7 +3676,7 @@
    "id": "4397077",
    "last15": 20.7,
    "last30": 21.9,
-   "mpg": 22.3,
+   "mpg": 22.4,
    "name": "Jaxson Hayes",
    "nba_team": "UTA",
    "positions": [
@@ -3971,8 +3971,8 @@
   "4431679": {
    "fantasy_team": "Polga Silva",
    "id": "4431679",
-   "last15": 21.0,
-   "last30": 20.2,
+   "last15": 21.2,
+   "last30": 20.3,
    "mpg": 23.0,
    "name": "Precious Achiuwa",
    "nba_team": "SAC",
@@ -3981,10 +3981,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 21.8,
+   "season_avg": 21.9,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 21.3
+   "value": 21.4
   },
   "4431680": {
    "fantasy_team": "Lebron GOAT",
@@ -4900,9 +4900,9 @@
   "4433627": {
    "fantasy_team": "Lebron GOAT",
    "id": "4433627",
-   "last15": 29.0,
-   "last30": 30.4,
-   "mpg": 33.1,
+   "last15": 29.6,
+   "last30": 30.6,
+   "mpg": 33.2,
    "name": "Keyonte George",
    "nba_team": "UTA",
    "positions": [
@@ -4910,10 +4910,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 33.5,
+   "season_avg": 33.6,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 30.6
+   "value": 31.0
   },
   "4433629": {
    "fantasy_team": null,
@@ -4989,8 +4989,8 @@
   "4576087": {
    "fantasy_team": "Lakers x Bortolan 23",
    "id": "4576087",
-   "last15": 16.4,
-   "last30": 23.1,
+   "last15": 17.3,
+   "last30": 23.6,
    "mpg": 26.4,
    "name": "Peyton Watson",
    "nba_team": "CLE",
@@ -4999,10 +4999,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 22.9,
+   "season_avg": 23.2,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 18.7
+   "value": 19.3
   },
   "4578893": {
    "fantasy_team": null,
@@ -5748,7 +5748,7 @@
    "id": "4701233",
    "last15": 16.2,
    "last30": 11.0,
-   "mpg": 10.9,
+   "mpg": 11.0,
    "name": "Craig Porter Jr.",
    "nba_team": "CLE",
    "positions": [
@@ -6205,8 +6205,8 @@
   "4873138": {
    "fantasy_team": "Bull Market",
    "id": "4873138",
-   "last15": 26.9,
-   "last30": 28.4,
+   "last15": 27.6,
+   "last30": 28.7,
    "mpg": 29.9,
    "name": "Ace Bailey",
    "nba_team": "UTA",
@@ -6215,10 +6215,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 28.1,
+   "season_avg": 28.2,
    "slot": "PF",
    "status": "ACTIVE",
-   "value": 27.3
+   "value": 27.8
   },
   "4873153": {
    "fantasy_team": null,
@@ -6573,19 +6573,19 @@
   "5041951": {
    "fantasy_team": null,
    "id": "5041951",
-   "last15": 13.0,
-   "last30": 17.7,
-   "mpg": 21.6,
+   "last15": 13.6,
+   "last30": 18.0,
+   "mpg": 21.7,
    "name": "Meleek Thomas",
    "nba_team": "CLE",
    "positions": [
     "SG"
    ],
    "return_date": null,
-   "season_avg": 21.4,
+   "season_avg": 21.5,
    "slot": "",
    "status": "ACTIVE",
-   "value": 15.9
+   "value": 16.4
   },
   "5041953": {
    "fantasy_team": null,

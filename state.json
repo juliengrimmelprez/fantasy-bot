@@ -391,7 +391,7 @@
   "6585:20261020"
  ],
  "hot_status": "ok: 264 FAs, 4299 games",
- "last_activity_ms": 1797849993114,
+ "last_activity_ms": 1797852197442,
  "last_digest": 1797849519.5529742,
  "last_error_alert": 1797541371.2895603,
  "last_hot_check": 1797851560.9426801,
@@ -2804,7 +2804,7 @@
    "value": 11.1
   },
   "4277843": {
-   "fantasy_team": null,
+   "fantasy_team": "Coringas do Gansola",
    "id": "4277843",
    "last15": 26.0,
    "last30": 17.4,
@@ -2817,7 +2817,7 @@
    ],
    "return_date": null,
    "season_avg": 11.6,
-   "slot": "",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 21.0
   },
@@ -3926,7 +3926,7 @@
    "value": 23.4
   },
   "4398207": {
-   "fantasy_team": "Coringas do Gansola",
+   "fantasy_team": null,
    "id": "4398207",
    "last15": 16.5,
    "last30": 19.1,
@@ -3938,7 +3938,7 @@
    ],
    "return_date": null,
    "season_avg": 16.1,
-   "slot": "UT",
+   "slot": "",
    "status": "ACTIVE",
    "value": 16.4
   },

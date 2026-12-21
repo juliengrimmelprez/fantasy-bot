@@ -2614,7 +2614,7 @@
    "return_date": null,
    "season_avg": 25.0,
    "slot": "UT",
-   "status": "DAY_TO_DAY",
+   "status": "OUT",
    "value": 28.0
   },
   "4066457": {
@@ -2707,8 +2707,8 @@
   "4222252": {
    "fantasy_team": "Fernando  Diniz",
    "id": "4222252",
-   "last15": 25.0,
-   "last30": 25.2,
+   "last15": 25.2,
+   "last30": 25.3,
    "mpg": 25.8,
    "name": "Isaiah Hartenstein",
    "nba_team": "OKC",
@@ -2719,7 +2719,7 @@
    "season_avg": 27.7,
    "slot": "C",
    "status": "ACTIVE",
-   "value": 25.9
+   "value": 26.1
   },
   "4251": {
    "fantasy_team": "Bull Market",
@@ -3093,7 +3093,7 @@
    "id": "4278104",
    "last15": 33.3,
    "last30": 32.8,
-   "mpg": 32.5,
+   "mpg": 32.6,
    "name": "Michael Porter Jr.",
    "nba_team": "NOP",
    "positions": [
@@ -3389,8 +3389,8 @@
   "4395630": {
    "fantasy_team": "Contagem Hunters",
    "id": "4395630",
-   "last15": 24.7,
-   "last30": 28.4,
+   "last15": 25.3,
+   "last30": 28.7,
    "mpg": 30.6,
    "name": "Devin Vassell",
    "nba_team": "SAS",
@@ -3399,10 +3399,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 27.7,
+   "season_avg": 27.8,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 25.7
+   "value": 26.2
   },
   "4395650": {
    "fantasy_team": null,
@@ -3638,8 +3638,8 @@
   "4397020": {
    "fantasy_team": "Contagem Hunters",
    "id": "4397020",
-   "last15": 12.2,
-   "last30": 16.3,
+   "last15": 12.0,
+   "last30": 16.2,
    "mpg": 24.4,
    "name": "Luguentz Dort",
    "nba_team": "ATL",
@@ -3651,7 +3651,7 @@
    "season_avg": 17.6,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 14.1
+   "value": 14.0
   },
   "4397040": {
    "fantasy_team": null,
@@ -5060,9 +5060,9 @@
   "4592479": {
    "fantasy_team": "BL0CK BY ZION",
    "id": "4592479",
-   "last15": 12.0,
-   "last30": 20.9,
-   "mpg": 27.3,
+   "last15": 12.5,
+   "last30": 21.1,
+   "mpg": 27.4,
    "name": "Julian Champagnie",
    "nba_team": "SAS",
    "positions": [
@@ -5070,10 +5070,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 22.1,
+   "season_avg": 22.2,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 15.5
+   "value": 15.9
   },
   "4592492": {
    "fantasy_team": "Tiki Taka Laranja",
@@ -6010,9 +6010,9 @@
   "4845367": {
    "fantasy_team": "King Coopa",
    "id": "4845367",
-   "last15": 35.3,
-   "last30": 41.2,
-   "mpg": 30.5,
+   "last15": 35.8,
+   "last30": 41.5,
+   "mpg": 30.6,
    "name": "Stephon Castle",
    "nba_team": "SAS",
    "positions": [
@@ -6020,10 +6020,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 36.7,
+   "season_avg": 36.8,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 35.8
+   "value": 36.2
   },
   "4845374": {
    "fantasy_team": null,
@@ -6676,19 +6676,19 @@
   "5061568": {
    "fantasy_team": null,
    "id": "5061568",
-   "last15": 12.6,
-   "last30": 13.5,
-   "mpg": 15.2,
+   "last15": 10.7,
+   "last30": 12.6,
+   "mpg": 14.8,
    "name": "Carter Bryant",
    "nba_team": "SAS",
    "positions": [
     "SF"
    ],
    "return_date": null,
-   "season_avg": 9.7,
+   "season_avg": 9.4,
    "slot": "",
    "status": "ACTIVE",
-   "value": 11.6
+   "value": 10.2
   },
   "5061575": {
    "fantasy_team": "Bull Market",
@@ -6728,19 +6728,19 @@
   "5061589": {
    "fantasy_team": null,
    "id": "5061589",
-   "last15": 14.7,
-   "last30": 14.6,
-   "mpg": 19.6,
+   "last15": 14.9,
+   "last30": 14.7,
+   "mpg": 19.7,
    "name": "Yves Missi",
    "nba_team": "NOP",
    "positions": [
     "C"
    ],
    "return_date": null,
-   "season_avg": 18.2,
+   "season_avg": 18.3,
    "slot": "",
    "status": "ACTIVE",
-   "value": 15.9
+   "value": 16.1
   },
   "5061603": {
    "fantasy_team": null,
@@ -6917,8 +6917,8 @@
   "5104157": {
    "fantasy_team": "CCCP  Баскетбол",
    "id": "5104157",
-   "last15": 61.5,
-   "last30": 70.4,
+   "last15": 61.8,
+   "last30": 70.6,
    "mpg": 30.6,
    "name": "Victor Wembanyama",
    "nba_team": "SAS",
@@ -6929,7 +6929,7 @@
    "season_avg": 66.9,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 63.4
+   "value": 63.6
   },
   "5105550": {
    "fantasy_team": null,
@@ -7350,8 +7350,8 @@
   "5144091": {
    "fantasy_team": "King Coopa",
    "id": "5144091",
-   "last15": 18.0,
-   "last30": 25.6,
+   "last15": 17.7,
+   "last30": 25.4,
    "mpg": 29.7,
    "name": "Jeremiah Fears",
    "nba_team": "NOP",
@@ -7363,7 +7363,7 @@
    "season_avg": 28.2,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 21.6
+   "value": 21.4
   },
   "5144126": {
    "fantasy_team": null,

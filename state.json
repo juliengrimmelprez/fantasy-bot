@@ -674,7 +674,7 @@
    "return_date": null,
    "season_avg": 15.1,
    "slot": "",
-   "status": "OUT",
+   "status": "ACTIVE",
    "value": 15.1
   },
   "2779": {
@@ -3173,7 +3173,7 @@
    "return_date": null,
    "season_avg": 28.8,
    "slot": "UT",
-   "status": "OUT",
+   "status": "ACTIVE",
    "value": 16.6
   },
   "4278572": {
@@ -4180,8 +4180,8 @@
   "4432158": {
    "fantasy_team": "Lucky",
    "id": "4432158",
-   "last15": 25.3,
-   "last30": 25.3,
+   "last15": 25.5,
+   "last30": 25.5,
    "mpg": 31.3,
    "name": "Evan Mobley",
    "nba_team": "CLE",
@@ -4190,10 +4190,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 33.0,
+   "season_avg": 33.1,
    "slot": "PF",
    "status": "ACTIVE",
-   "value": 28.0
+   "value": 28.1
   },
   "4432165": {
    "fantasy_team": "BL0CK BY ZION",

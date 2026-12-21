@@ -390,11 +390,11 @@
   "3133626:20261121",
   "4277843:20261221"
  ],
- "hot_status": "ok: 264 FAs, 4311 games",
- "last_activity_ms": 1797852197442,
+ "hot_status": "ok: 264 FAs, 4296 games",
+ "last_activity_ms": 1797857289722,
  "last_digest": 1797856826.4559088,
  "last_error_alert": 1797541371.2895603,
- "last_hot_check": 1797856344.718796,
+ "last_hot_check": 1797857302.0991762,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -549,7 +549,7 @@
    "value": 8.5
   },
   "2530530": {
-   "fantasy_team": null,
+   "fantasy_team": "Bull Market",
    "id": "2530530",
    "last15": 20.5,
    "last30": 23.2,
@@ -561,7 +561,7 @@
    ],
    "return_date": null,
    "season_avg": 21.5,
-   "slot": "",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 20.9
   },
@@ -2202,6 +2202,24 @@
    "slot": "PG",
    "status": "ACTIVE",
    "value": 56.1
+  },
+  "3948153": {
+   "fantasy_team": null,
+   "id": "3948153",
+   "last15": 0,
+   "last30": 0,
+   "mpg": null,
+   "name": "Chris Boucher",
+   "nba_team": "FA",
+   "positions": [
+    "PF",
+    "C"
+   ],
+   "return_date": null,
+   "season_avg": 0,
+   "slot": "",
+   "status": "ACTIVE",
+   "value": 0.0
   },
   "3975": {
    "fantasy_team": "Lucky",

@@ -790,7 +790,7 @@
    "return_date": null,
    "season_avg": 7.0,
    "slot": "",
-   "status": "DAY_TO_DAY",
+   "status": "OUT",
    "value": 6.7
   },
   "2991070": {
@@ -3183,7 +3183,7 @@
    "return_date": null,
    "season_avg": 22.0,
    "slot": "UT",
-   "status": "DAY_TO_DAY",
+   "status": "ACTIVE",
    "value": 21.7
   },
   "4278562": {
@@ -7579,7 +7579,7 @@
    "return_date": null,
    "season_avg": 11.5,
    "slot": "",
-   "status": "OUT",
+   "status": "ACTIVE",
    "value": 14.8
   },
   "5174563": {

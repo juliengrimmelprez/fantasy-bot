@@ -389,11 +389,11 @@
   "5107968:20261214",
   "2530530:20261119"
  ],
- "hot_status": "ok: 261 FAs, 4241 games",
+ "hot_status": "ok: 264 FAs, 4322 games",
  "last_activity_ms": 1797823840698,
  "last_digest": 1797838460.7357068,
  "last_error_alert": 1797541371.2895603,
- "last_hot_check": 1797839060.9474666,
+ "last_hot_check": 1797840051.2710946,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -455,7 +455,7 @@
   ]
  },
  "matchup_periods_day": "2026-12-21",
- "plan_status": "ok: day 62, matchup 9 [56]..[62], adds left 9, opp Tiki Taka Laranja",
+ "plan_status": "ok: day 63, matchup 10 [63]..[69], adds left 10, opp Tropa do Nikola",
  "players": {
   "1966": {
    "fantasy_team": "Lakers x Bortolan 23",
@@ -1242,7 +1242,7 @@
    ],
    "return_date": null,
    "season_avg": 54.7,
-   "slot": "UT",
+   "slot": "C",
    "status": "ACTIVE",
    "value": 49.0
   },
@@ -1901,7 +1901,7 @@
    ],
    "return_date": null,
    "season_avg": 24.5,
-   "slot": "PG",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 19.3
   },
@@ -2059,7 +2059,7 @@
    ],
    "return_date": null,
    "season_avg": 34.6,
-   "slot": "BE",
+   "slot": "SF",
    "status": "ACTIVE",
    "value": 16.0
   },
@@ -2181,7 +2181,7 @@
    ],
    "return_date": null,
    "season_avg": 59.3,
-   "slot": "BE",
+   "slot": "PG",
    "status": "ACTIVE",
    "value": 56.1
   },
@@ -2868,7 +2868,7 @@
    ],
    "return_date": null,
    "season_avg": 36.3,
-   "slot": "UT",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 36.1
   },
@@ -3007,7 +3007,7 @@
    ],
    "return_date": null,
    "season_avg": 38.4,
-   "slot": "UT",
+   "slot": "PG",
    "status": "ACTIVE",
    "value": 32.5
   },
@@ -3112,7 +3112,7 @@
    ],
    "return_date": null,
    "season_avg": 33.6,
-   "slot": "SF",
+   "slot": "PF",
    "status": "ACTIVE",
    "value": 34.8
   },
@@ -3292,7 +3292,7 @@
    "value": 17.9
   },
   "4348700": {
-   "fantasy_team": "BL0CK BY ZION",
+   "fantasy_team": null,
    "id": "4348700",
    "last15": 25.7,
    "last30": 21.5,
@@ -3304,7 +3304,7 @@
    ],
    "return_date": null,
    "season_avg": 17.8,
-   "slot": "BE",
+   "slot": "",
    "status": "OUT",
    "value": 23.0
   },
@@ -3462,7 +3462,7 @@
    ],
    "return_date": null,
    "season_avg": 26.4,
-   "slot": "UT",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 24.8
   },
@@ -4537,7 +4537,7 @@
    "value": 3.8
   },
   "4432822": {
-   "fantasy_team": "Bull Market",
+   "fantasy_team": null,
    "id": "4432822",
    "last15": 23.7,
    "last30": 20.1,
@@ -4550,7 +4550,7 @@
    ],
    "return_date": null,
    "season_avg": 17.6,
-   "slot": "BE",
+   "slot": "",
    "status": "ACTIVE",
    "value": 21.6
   },
@@ -4869,7 +4869,7 @@
    ],
    "return_date": null,
    "season_avg": 28.6,
-   "slot": "BE",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 30.6
   },
@@ -4978,6 +4978,23 @@
    "slot": "IR",
    "status": "OUT",
    "value": 44.3
+  },
+  "4576060": {
+   "fantasy_team": "BL0CK BY ZION",
+   "id": "4576060",
+   "last15": 18.6,
+   "last30": 18.2,
+   "mpg": 17.7,
+   "name": "Ryan Kalkbrenner",
+   "nba_team": "CHA",
+   "positions": [
+    "C"
+   ],
+   "return_date": null,
+   "season_avg": 18.0,
+   "slot": "UT",
+   "status": "ACTIVE",
+   "value": 18.4
   },
   "4576086": {
    "fantasy_team": null,
@@ -5211,7 +5228,7 @@
    "value": 26.3
   },
   "4593841": {
-   "fantasy_team": "Coringas do Gansola",
+   "fantasy_team": null,
    "id": "4593841",
    "last15": 23.7,
    "last30": 17.0,
@@ -5224,7 +5241,7 @@
    ],
    "return_date": null,
    "season_avg": 16.5,
-   "slot": "UT",
+   "slot": "",
    "status": "ACTIVE",
    "value": 21.1
   },
@@ -6367,7 +6384,7 @@
    ],
    "return_date": null,
    "season_avg": 17.1,
-   "slot": "UT",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 17.8
   },
@@ -6884,7 +6901,7 @@
    ],
    "return_date": null,
    "season_avg": 24.3,
-   "slot": "PG",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 30.4
   },
@@ -7006,7 +7023,7 @@
    ],
    "return_date": null,
    "season_avg": 27.1,
-   "slot": "C",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 28.2
   },
@@ -7565,6 +7582,24 @@
    "status": "ACTIVE",
    "value": 31.8
   },
+  "5175643": {
+   "fantasy_team": "Coringas do Gansola",
+   "id": "5175643",
+   "last15": 21.5,
+   "last30": 18.8,
+   "mpg": 22.3,
+   "name": "Egor Demin",
+   "nba_team": "BKN",
+   "positions": [
+    "PG",
+    "SG"
+   ],
+   "return_date": null,
+   "season_avg": 18.6,
+   "slot": "UT",
+   "status": "ACTIVE",
+   "value": 20.5
+  },
   "5175647": {
    "fantasy_team": null,
    "id": "5175647",
@@ -7957,7 +7992,7 @@
    ],
    "return_date": null,
    "season_avg": 22.7,
-   "slot": "PF",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 22.7
   },

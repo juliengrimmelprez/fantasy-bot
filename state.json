@@ -394,7 +394,7 @@
  "last_activity_ms": 1797857289722,
  "last_digest": 1797864143.868457,
  "last_error_alert": 1797541371.2895603,
- "last_hot_check": 1797865943.8631437,
+ "last_hot_check": 1797866921.9430337,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -790,7 +790,7 @@
    "return_date": null,
    "season_avg": 7.0,
    "slot": "",
-   "status": "OUT",
+   "status": "DAY_TO_DAY",
    "value": 6.7
   },
   "2991070": {
@@ -3553,7 +3553,7 @@
    "return_date": null,
    "season_avg": 33.4,
    "slot": "UT",
-   "status": "OUT",
+   "status": "DAY_TO_DAY",
    "value": 26.3
   },
   "4396818": {
@@ -3870,7 +3870,7 @@
    "return_date": null,
    "season_avg": 25.5,
    "slot": "BE",
-   "status": "OUT",
+   "status": "DAY_TO_DAY",
    "value": 31.0
   },
   "4397475": {
@@ -4939,7 +4939,7 @@
    "return_date": null,
    "season_avg": 28.3,
    "slot": "C",
-   "status": "OUT",
+   "status": "DAY_TO_DAY",
    "value": 24.2
   },
   "4433627": {
@@ -7128,7 +7128,7 @@
    "return_date": null,
    "season_avg": 13.0,
    "slot": "",
-   "status": "OUT",
+   "status": "DAY_TO_DAY",
    "value": 6.5
   },
   "5106058": {
@@ -8204,7 +8204,7 @@
    "return_date": null,
    "season_avg": 20.9,
    "slot": "",
-   "status": "OUT",
+   "status": "DAY_TO_DAY",
    "value": 19.2
   },
   "6606": {

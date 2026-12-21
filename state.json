@@ -1592,8 +1592,8 @@
   "3149673": {
    "fantasy_team": "Coringas do Gansola",
    "id": "3149673",
-   "last15": 30.0,
-   "last30": 32.1,
+   "last15": 29.8,
+   "last30": 32.0,
    "mpg": 31.0,
    "name": "Pascal Siakam",
    "nba_team": "IND",
@@ -1601,10 +1601,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 35.4,
+   "season_avg": 35.3,
    "slot": "PF",
    "status": "ACTIVE",
-   "value": 31.9
+   "value": 31.8
   },
   "3150844": {
    "fantasy_team": null,
@@ -1767,19 +1767,19 @@
   "3448": {
    "fantasy_team": "Lucky",
    "id": "3448",
-   "last15": 14.7,
-   "last30": 19.9,
-   "mpg": 23.8,
+   "last15": 15.5,
+   "last30": 20.2,
+   "mpg": 23.9,
    "name": "Brook Lopez",
    "nba_team": "LAC",
    "positions": [
     "C"
    ],
    "return_date": null,
-   "season_avg": 25.1,
+   "season_avg": 25.3,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 18.3
+   "value": 18.9
   },
   "3449": {
    "fantasy_team": null,
@@ -2011,7 +2011,7 @@
    "id": "3913176",
    "last15": 28.2,
    "last30": 28.7,
-   "mpg": 28.8,
+   "mpg": 29.0,
    "name": "Brandon Ingram",
    "nba_team": "LAC",
    "positions": [
@@ -2255,19 +2255,19 @@
   "4017837": {
    "fantasy_team": "Caxias French Fries",
    "id": "4017837",
-   "last15": 32.8,
-   "last30": 28.8,
-   "mpg": 25.6,
+   "last15": 33.5,
+   "last30": 29.1,
+   "mpg": 25.7,
    "name": "Ivica Zubac",
    "nba_team": "IND",
    "positions": [
     "C"
    ],
    "return_date": null,
-   "season_avg": 25.6,
+   "season_avg": 25.8,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 30.3
+   "value": 30.8
   },
   "4065648": {
    "fantasy_team": "Caxias French Fries",
@@ -3465,8 +3465,8 @@
   "4395712": {
    "fantasy_team": "Lakers x Bortolan 23",
    "id": "4395712",
-   "last15": 26.2,
-   "last30": 25.9,
+   "last15": 26.8,
+   "last30": 26.1,
    "mpg": 32.0,
    "name": "Andrew Nembhard",
    "nba_team": "IND",
@@ -3475,10 +3475,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 28.8,
+   "season_avg": 28.9,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 27.1
+   "value": 27.6
   },
   "4395723": {
    "fantasy_team": null,
@@ -3537,25 +3537,25 @@
   "4396907": {
    "fantasy_team": "Lucky",
    "id": "4396907",
-   "last15": 30.3,
-   "last30": 30.8,
-   "mpg": 31.6,
+   "last15": 30.7,
+   "last30": 30.9,
+   "mpg": 31.7,
    "name": "Darius Garland",
    "nba_team": "LAC",
    "positions": [
     "PG"
    ],
    "return_date": null,
-   "season_avg": 31.8,
+   "season_avg": 31.9,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 30.8
+   "value": 31.1
   },
   "4396909": {
    "fantasy_team": "Tiki Taka Laranja",
    "id": "4396909",
-   "last15": 30.0,
-   "last30": 25.5,
+   "last15": 29.8,
+   "last30": 25.4,
    "mpg": 28.3,
    "name": "Aaron Nesmith",
    "nba_team": "IND",
@@ -3567,7 +3567,7 @@
    "season_avg": 21.6,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 27.1
+   "value": 26.9
   },
   "4396971": {
    "fantasy_team": "Polga Silva",
@@ -4251,7 +4251,7 @@
    "return_date": null,
    "season_avg": 20.4,
    "slot": "",
-   "status": "ACTIVE",
+   "status": "DAY_TO_DAY",
    "value": 17.8
   },
   "4432171": {
@@ -5790,7 +5790,7 @@
    "id": "4702352",
    "last15": 10.7,
    "last30": 9.3,
-   "mpg": 18.8,
+   "mpg": 18.9,
    "name": "Kobe Sanders",
    "nba_team": "LAC",
    "positions": [

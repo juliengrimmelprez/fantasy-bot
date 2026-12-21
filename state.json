@@ -664,19 +664,19 @@
   "2596112": {
    "fantasy_team": null,
    "id": "2596112",
-   "last15": -1.5,
-   "last30": 13.2,
-   "mpg": 17.8,
+   "last15": 0.5,
+   "last30": 13.7,
+   "mpg": 17.9,
    "name": "Javonte Green",
    "nba_team": "DET",
    "positions": [
     "SF"
    ],
    "return_date": null,
-   "season_avg": 14.3,
+   "season_avg": 14.5,
    "slot": "",
    "status": "ACTIVE",
-   "value": 14.3
+   "value": 5.4
   },
   "2779": {
    "fantasy_team": null,
@@ -2531,8 +2531,8 @@
   "4066354": {
    "fantasy_team": "Coringas do Gansola",
    "id": "4066354",
-   "last15": 27.0,
-   "last30": 24.3,
+   "last15": 27.5,
+   "last30": 24.4,
    "mpg": 27.7,
    "name": "Payton Pritchard",
    "nba_team": "BOS",
@@ -2544,7 +2544,7 @@
    "season_avg": 24.9,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 26.2
+   "value": 26.6
   },
   "4066372": {
    "fantasy_team": "Contagem Hunters",
@@ -2725,8 +2725,8 @@
   "4251": {
    "fantasy_team": "Bull Market",
    "id": "4251",
-   "last15": 23.6,
-   "last30": 27.9,
+   "last15": 24.2,
+   "last30": 28.2,
    "mpg": 29.1,
    "name": "Paul George",
    "nba_team": "BOS",
@@ -2735,10 +2735,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 34.2,
+   "season_avg": 34.4,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 27.3
+   "value": 27.8
   },
   "4277811": {
    "fantasy_team": null,
@@ -3443,8 +3443,8 @@
   "4395702": {
    "fantasy_team": "BL0CK BY ZION",
    "id": "4395702",
-   "last15": 23.5,
-   "last30": 30.1,
+   "last15": 23.3,
+   "last30": 30.0,
    "mpg": 25.1,
    "name": "Isaiah Joe",
    "nba_team": "DET",
@@ -3455,7 +3455,7 @@
    "season_avg": 26.2,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 24.5
+   "value": 24.3
   },
   "4395712": {
    "fantasy_team": "Lakers x Bortolan 23",
@@ -6011,8 +6011,8 @@
   "4845367": {
    "fantasy_team": "King Coopa",
    "id": "4845367",
-   "last15": 39.5,
-   "last30": 43.1,
+   "last15": 39.8,
+   "last30": 43.3,
    "mpg": 31.2,
    "name": "Stephon Castle",
    "nba_team": "SAS",
@@ -6021,10 +6021,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 37.6,
+   "season_avg": 37.7,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 38.8
+   "value": 39.1
   },
   "4845374": {
    "fantasy_team": null,
@@ -6918,8 +6918,8 @@
   "5104157": {
    "fantasy_team": "CCCP  Баскетбол",
    "id": "5104157",
-   "last15": 66.7,
-   "last30": 73.0,
+   "last15": 66.5,
+   "last30": 72.9,
    "mpg": 31.3,
    "name": "Victor Wembanyama",
    "nba_team": "SAS",
@@ -6927,10 +6927,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 68.0,
+   "season_avg": 67.9,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 67.1
+   "value": 67.0
   },
   "5105550": {
    "fantasy_team": null,
@@ -7178,8 +7178,8 @@
   "5107199": {
    "fantasy_team": "Lakers x Bortolan 23",
    "id": "5107199",
-   "last15": 31.7,
-   "last30": 26.7,
+   "last15": 31.4,
+   "last30": 26.6,
    "mpg": 30.8,
    "name": "Daniss Jenkins",
    "nba_team": "DET",
@@ -7187,10 +7187,10 @@
     "PG"
    ],
    "return_date": null,
-   "season_avg": 27.9,
+   "season_avg": 27.8,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 30.4
+   "value": 30.2
   },
   "5107897": {
    "fantasy_team": null,
@@ -7432,7 +7432,7 @@
    "return_date": null,
    "season_avg": 0,
    "slot": "",
-   "status": "OUT",
+   "status": "ACTIVE",
    "value": 11.6
   },
   "5157587": {

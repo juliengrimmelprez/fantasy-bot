@@ -391,7 +391,7 @@
   "5214640:20261116"
  ],
  "hot_status": "ok: 264 FAs, 4306 games",
- "last_activity_ms": 1797873165217,
+ "last_activity_ms": 1797895590134,
  "last_digest": 1797893783.6845484,
  "last_error_alert": 1797541371.2895603,
  "last_hot_check": 1797894742.5397172,
@@ -1351,7 +1351,7 @@
    "value": 15.8
   },
   "3134907": {
-   "fantasy_team": "Tiki Taka Laranja",
+   "fantasy_team": null,
    "id": "3134907",
    "last15": 15.8,
    "last30": 22.4,
@@ -1364,7 +1364,7 @@
    ],
    "return_date": null,
    "season_avg": 23.3,
-   "slot": "PF",
+   "slot": "",
    "status": "OUT",
    "value": 18.4
   },
@@ -5138,7 +5138,7 @@
    "value": 20.4
   },
   "4592492": {
-   "fantasy_team": "Tiki Taka Laranja",
+   "fantasy_team": null,
    "id": "4592492",
    "last15": 35.2,
    "last30": 32.5,
@@ -5150,7 +5150,7 @@
    ],
    "return_date": null,
    "season_avg": 25.1,
-   "slot": "UT",
+   "slot": "",
    "status": "OUT",
    "value": 31.7
   },
@@ -5473,7 +5473,7 @@
    "value": 7.2
   },
   "4683678": {
-   "fantasy_team": null,
+   "fantasy_team": "Tiki Taka Laranja",
    "id": "4683678",
    "last15": 21.0,
    "last30": 23.6,
@@ -5486,7 +5486,7 @@
    ],
    "return_date": null,
    "season_avg": 17.1,
-   "slot": "",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 19.6
   },
@@ -5784,7 +5784,7 @@
    ],
    "return_date": null,
    "season_avg": 38.2,
-   "slot": "UT",
+   "slot": "BE",
    "status": "OUT",
    "value": 19.6
   },
@@ -7875,7 +7875,7 @@
    "value": 9.9
   },
   "5254165": {
-   "fantasy_team": null,
+   "fantasy_team": "Tiki Taka Laranja",
    "id": "5254165",
    "last15": 18.2,
    "last30": 15.4,
@@ -7888,7 +7888,7 @@
    ],
    "return_date": null,
    "season_avg": 17.7,
-   "slot": "",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 18.0
   },
@@ -8244,7 +8244,6 @@
   }
  },
  "sent_keys": [
-  "week:2",
   "diag:7",
   "inj:4432165:OUT",
   "inj:4395712:OUT",
@@ -8743,6 +8742,7 @@
   "trades:10",
   "drop:5105839:1797869079605",
   "inj:4396907:OUT",
-  "inj:3064290:ACTIVE"
+  "inj:3064290:ACTIVE",
+  "drop:4592492:1797895590134"
  ]
 }

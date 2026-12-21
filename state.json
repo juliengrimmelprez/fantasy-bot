@@ -386,7 +386,7 @@
  "last_activity_ms": 1797823840698,
  "last_digest": 1797823585.4256222,
  "last_error_alert": 1797541371.2895603,
- "last_hot_check": 1797824661.4512014,
+ "last_hot_check": 1797825636.4113638,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -447,7 +447,7 @@
    9
   ]
  },
- "matchup_periods_day": "2026-12-20",
+ "matchup_periods_day": "2026-12-21",
  "plan_status": "ok: day 62, matchup 9 [56]..[62], adds left 9, opp Tiki Taka Laranja",
  "players": {
   "1966": {
@@ -543,19 +543,19 @@
   "2530530": {
    "fantasy_team": null,
    "id": "2530530",
-   "last15": 18.3,
-   "last30": 19.8,
-   "mpg": 14.3,
+   "last15": 19.5,
+   "last30": 20.6,
+   "mpg": 14.5,
    "name": "T.J. McConnell",
    "nba_team": "IND",
    "positions": [
     "PG"
    ],
    "return_date": null,
-   "season_avg": 20.7,
+   "season_avg": 21.1,
    "slot": "",
    "status": "ACTIVE",
-   "value": 19.1
+   "value": 20.1
   },
   "2578185": {
    "fantasy_team": null,
@@ -1261,7 +1261,7 @@
    "id": "3133603",
    "last15": 25.3,
    "last30": 28.8,
-   "mpg": 25.5,
+   "mpg": 25.6,
    "name": "Kelly Oubre Jr.",
    "nba_team": "IND",
    "positions": [
@@ -1589,9 +1589,9 @@
   "3149673": {
    "fantasy_team": "Coringas do Gansola",
    "id": "3149673",
-   "last15": 29.0,
-   "last30": 31.6,
-   "mpg": 30.6,
+   "last15": 28.8,
+   "last30": 31.5,
+   "mpg": 30.7,
    "name": "Pascal Siakam",
    "nba_team": "IND",
    "positions": [
@@ -1601,7 +1601,7 @@
    "season_avg": 35.1,
    "slot": "PF",
    "status": "ACTIVE",
-   "value": 31.2
+   "value": 31.0
   },
   "3150844": {
    "fantasy_team": null,
@@ -1764,19 +1764,19 @@
   "3448": {
    "fantasy_team": "Lucky",
    "id": "3448",
-   "last15": 12.5,
-   "last30": 18.9,
-   "mpg": 23.5,
+   "last15": 13.5,
+   "last30": 19.3,
+   "mpg": 23.6,
    "name": "Brook Lopez",
    "nba_team": "LAC",
    "positions": [
     "C"
    ],
    "return_date": null,
-   "season_avg": 24.6,
+   "season_avg": 24.9,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 16.7
+   "value": 17.5
   },
   "3449": {
    "fantasy_team": null,
@@ -2006,9 +2006,9 @@
   "3913176": {
    "fantasy_team": "Tiki Taka Laranja",
    "id": "3913176",
-   "last15": 28.8,
-   "last30": 29.1,
-   "mpg": 28.3,
+   "last15": 28.7,
+   "last30": 29.0,
+   "mpg": 28.5,
    "name": "Brandon Ingram",
    "nba_team": "LAC",
    "positions": [
@@ -2016,10 +2016,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 29.1,
+   "season_avg": 29.0,
    "slot": "SF",
    "status": "ACTIVE",
-   "value": 28.9
+   "value": 28.8
   },
   "3914044": {
    "fantasy_team": null,
@@ -2252,8 +2252,8 @@
   "4017837": {
    "fantasy_team": "Caxias French Fries",
    "id": "4017837",
-   "last15": 30.7,
-   "last30": 27.8,
+   "last15": 31.3,
+   "last30": 28.1,
    "mpg": 25.2,
    "name": "Ivica Zubac",
    "nba_team": "IND",
@@ -2261,10 +2261,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 25.0,
+   "season_avg": 25.2,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 28.7
+   "value": 29.2
   },
   "4065648": {
    "fantasy_team": "Caxias French Fries",
@@ -3534,8 +3534,8 @@
   "4396907": {
    "fantasy_team": "Lucky",
    "id": "4396907",
-   "last15": 30.8,
-   "last30": 31.0,
+   "last15": 31.0,
+   "last30": 31.1,
    "mpg": 31.3,
    "name": "Darius Garland",
    "nba_team": "LAC",
@@ -3543,10 +3543,10 @@
     "PG"
    ],
    "return_date": null,
-   "season_avg": 31.9,
+   "season_avg": 32.0,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 31.2
+   "value": 31.3
   },
   "4396909": {
    "fantasy_team": "Tiki Taka Laranja",
@@ -7800,8 +7800,8 @@
   "5254165": {
    "fantasy_team": null,
    "id": "5254165",
-   "last15": 14.8,
-   "last30": 13.8,
+   "last15": 14.5,
+   "last30": 13.7,
    "mpg": 20.7,
    "name": "Keaton Wagler",
    "nba_team": "LAC",
@@ -7810,10 +7810,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 17.0,
+   "season_avg": 16.9,
    "slot": "",
    "status": "ACTIVE",
-   "value": 15.6
+   "value": 15.4
   },
   "5258459": {
    "fantasy_team": null,
@@ -7951,7 +7951,7 @@
    "return_date": null,
    "season_avg": 22.7,
    "slot": "PF",
-   "status": "OUT",
+   "status": "ACTIVE",
    "value": 22.7
   },
   "6442": {

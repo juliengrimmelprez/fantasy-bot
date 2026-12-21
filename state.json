@@ -2203,24 +2203,6 @@
    "status": "ACTIVE",
    "value": 56.1
   },
-  "3948153": {
-   "fantasy_team": null,
-   "id": "3948153",
-   "last15": 0,
-   "last30": 0,
-   "mpg": null,
-   "name": "Chris Boucher",
-   "nba_team": "FA",
-   "positions": [
-    "PF",
-    "C"
-   ],
-   "return_date": null,
-   "season_avg": 0,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 0.0
-  },
   "3975": {
    "fantasy_team": "Lucky",
    "id": "3975",
@@ -3573,6 +3555,23 @@
    "slot": "UT",
    "status": "OUT",
    "value": 26.3
+  },
+  "4396818": {
+   "fantasy_team": null,
+   "id": "4396818",
+   "last15": 0,
+   "last30": 0,
+   "mpg": null,
+   "name": "Jordan Miller",
+   "nba_team": "LAC",
+   "positions": [
+    "SF"
+   ],
+   "return_date": null,
+   "season_avg": 0,
+   "slot": "",
+   "status": "OUT",
+   "value": 0.0
   },
   "4396907": {
    "fantasy_team": "Lucky",

@@ -389,7 +389,7 @@
  "last_activity_ms": 1797823840698,
  "last_digest": 1797827322.184582,
  "last_error_alert": 1797541371.2895603,
- "last_hot_check": 1797829461.7124069,
+ "last_hot_check": 1797830433.4117491,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -1262,9 +1262,9 @@
   "3133603": {
    "fantasy_team": "Coringas do Gansola",
    "id": "3133603",
-   "last15": 29.0,
+   "last15": 29.2,
    "last30": 30.5,
-   "mpg": 26.1,
+   "mpg": 26.2,
    "name": "Kelly Oubre Jr.",
    "nba_team": "IND",
    "positions": [
@@ -1272,10 +1272,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 25.7,
+   "season_avg": 25.8,
    "slot": "SF",
    "status": "ACTIVE",
-   "value": 27.9
+   "value": 28.0
   },
   "3133626": {
    "fantasy_team": "CCCP  Баскетбол",
@@ -1592,8 +1592,8 @@
   "3149673": {
    "fantasy_team": "Coringas do Gansola",
    "id": "3149673",
-   "last15": 31.0,
-   "last30": 32.5,
+   "last15": 31.5,
+   "last30": 32.8,
    "mpg": 31.4,
    "name": "Pascal Siakam",
    "nba_team": "IND",
@@ -1601,10 +1601,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 35.6,
+   "season_avg": 35.7,
    "slot": "PF",
    "status": "ACTIVE",
-   "value": 32.6
+   "value": 33.0
   },
   "3150844": {
    "fantasy_team": null,
@@ -2009,9 +2009,9 @@
   "3913176": {
    "fantasy_team": "Tiki Taka Laranja",
    "id": "3913176",
-   "last15": 30.0,
-   "last30": 29.7,
-   "mpg": 29.6,
+   "last15": 29.8,
+   "last30": 29.6,
+   "mpg": 29.7,
    "name": "Brandon Ingram",
    "nba_team": "LAC",
    "positions": [
@@ -2019,10 +2019,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 29.7,
+   "season_avg": 29.6,
    "slot": "SF",
    "status": "ACTIVE",
-   "value": 29.9
+   "value": 29.8
   },
   "3914044": {
    "fantasy_team": null,
@@ -3467,7 +3467,7 @@
    "id": "4395712",
    "last15": 27.3,
    "last30": 26.4,
-   "mpg": 32.4,
+   "mpg": 32.5,
    "name": "Andrew Nembhard",
    "nba_team": "IND",
    "positions": [

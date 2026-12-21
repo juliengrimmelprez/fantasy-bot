@@ -383,7 +383,7 @@
   "3133603:20261114"
  ],
  "hot_status": "ok: 262 FAs, 4258 games",
- "last_activity_ms": 1797798868378,
+ "last_activity_ms": 1797823840698,
  "last_digest": 1797823585.4256222,
  "last_error_alert": 1797541371.2895603,
  "last_hot_check": 1797823702.7729747,
@@ -1328,8 +1328,8 @@
   "3134903": {
    "fantasy_team": null,
    "id": "3134903",
-   "last15": 17.3,
-   "last30": 15.3,
+   "last15": 17.7,
+   "last30": 15.4,
    "mpg": 14.6,
    "name": "Gary Payton II",
    "nba_team": "GSW",
@@ -1340,7 +1340,7 @@
    "season_avg": 12.2,
    "slot": "",
    "status": "ACTIVE",
-   "value": 15.5
+   "value": 15.8
   },
   "3134907": {
    "fantasy_team": "Tiki Taka Laranja",
@@ -5644,8 +5644,8 @@
   "4684742": {
    "fantasy_team": "BL0CK BY ZION",
    "id": "4684742",
-   "last15": 40.4,
-   "last30": 39.8,
+   "last15": 40.7,
+   "last30": 39.9,
    "mpg": 30.0,
    "name": "Ausar Thompson",
    "nba_team": "DET",
@@ -5657,7 +5657,7 @@
    "season_avg": 37.1,
    "slot": "SF",
    "status": "ACTIVE",
-   "value": 39.3
+   "value": 39.5
   },
   "4684793": {
    "fantasy_team": null,
@@ -7557,24 +7557,6 @@
    "slot": "UT",
    "status": "ACTIVE",
    "value": 31.8
-  },
-  "5175643": {
-   "fantasy_team": null,
-   "id": "5175643",
-   "last15": 21.5,
-   "last30": 18.8,
-   "mpg": 22.3,
-   "name": "Egor Demin",
-   "nba_team": "BKN",
-   "positions": [
-    "PG",
-    "SG"
-   ],
-   "return_date": null,
-   "season_avg": 18.6,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 20.5
   },
   "5175647": {
    "fantasy_team": null,

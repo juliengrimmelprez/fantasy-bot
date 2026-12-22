@@ -399,7 +399,7 @@
   "4997526:20261129"
  ],
  "hot_status": "ok: 264 FAs, 4440 games",
- "last_activity_ms": 1797918202459,
+ "last_activity_ms": 1797929018848,
  "last_digest": 1797926779.4856985,
  "last_error_alert": 1797541371.2895603,
  "last_hot_check": 1797928346.4431891,
@@ -464,7 +464,7 @@
   ]
  },
  "matchup_periods_day": "2026-12-22",
- "plan_status": "ok: day 64, matchup 10 [63]..[69], adds left 9, opp Tropa do Nikola",
+ "plan_status": "ok: day 64, matchup 10 [63]..[69], adds left 8, opp Tropa do Nikola",
  "players": {
   "1966": {
    "fantasy_team": "Lakers x Bortolan 23",
@@ -1550,7 +1550,7 @@
    "value": 19.4
   },
   "3138196": {
-   "fantasy_team": null,
+   "fantasy_team": "Lucky",
    "id": "3138196",
    "last15": 24.3,
    "last30": 25.5,
@@ -1563,7 +1563,7 @@
    ],
    "return_date": null,
    "season_avg": 24.1,
-   "slot": "",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 24.2
   },
@@ -2193,6 +2193,24 @@
    "slot": "BE",
    "status": "ACTIVE",
    "value": 56.8
+  },
+  "3948153": {
+   "fantasy_team": null,
+   "id": "3948153",
+   "last15": 0,
+   "last30": 0,
+   "mpg": null,
+   "name": "Chris Boucher",
+   "nba_team": "FA",
+   "positions": [
+    "PF",
+    "C"
+   ],
+   "return_date": null,
+   "season_avg": 0,
+   "slot": "",
+   "status": "ACTIVE",
+   "value": 0.0
   },
   "3975": {
    "fantasy_team": "Lucky",
@@ -5325,7 +5343,7 @@
    "value": 5.7
   },
   "4600663": {
-   "fantasy_team": "King Coopa",
+   "fantasy_team": null,
    "id": "4600663",
    "last15": 23.7,
    "last30": 21.3,
@@ -5337,7 +5355,7 @@
    ],
    "return_date": null,
    "season_avg": 21.4,
-   "slot": "BE",
+   "slot": "",
    "status": "ACTIVE",
    "value": 22.9
   },
@@ -7679,7 +7697,7 @@
    "value": 21.5
   },
   "5211175": {
-   "fantasy_team": null,
+   "fantasy_team": "King Coopa",
    "id": "5211175",
    "last15": 25.2,
    "last30": 21.9,
@@ -7691,7 +7709,7 @@
    ],
    "return_date": null,
    "season_avg": 21.8,
-   "slot": "",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 24.0
   },

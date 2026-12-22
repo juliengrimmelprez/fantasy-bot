@@ -398,11 +398,11 @@
   "3936099:20261130",
   "4395702:20261122"
  ],
- "hot_status": "ok: 263 FAs, 4401 games",
+ "hot_status": "ok: 262 FAs, 4367 games",
  "last_activity_ms": 1797917471350,
  "last_digest": 1797915751.0180757,
  "last_error_alert": 1797541371.2895603,
- "last_hot_check": 1797916827.9251788,
+ "last_hot_check": 1797917781.3184843,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -2850,9 +2850,9 @@
   "4277848": {
    "fantasy_team": null,
    "id": "4277848",
-   "last15": 16.6,
-   "last30": 13.3,
-   "mpg": 12.6,
+   "last15": 17.3,
+   "last30": 13.7,
+   "mpg": 12.7,
    "name": "Marvin Bagley III",
    "nba_team": "DEN",
    "positions": [
@@ -2860,10 +2860,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 13.1,
+   "season_avg": 13.3,
    "slot": "",
    "status": "ACTIVE",
-   "value": 15.4
+   "value": 15.9
   },
   "4277869": {
    "fantasy_team": null,
@@ -3954,9 +3954,9 @@
   "4398390": {
    "fantasy_team": null,
    "id": "4398390",
-   "last15": 9.5,
-   "last30": 9.5,
-   "mpg": 6.9,
+   "last15": 10.5,
+   "last30": 10.5,
+   "mpg": 7.0,
    "name": "Jalen Pickett",
    "nba_team": "LAC",
    "positions": [
@@ -3964,10 +3964,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 6.4,
+   "season_avg": 6.6,
    "slot": "",
    "status": "ACTIVE",
-   "value": 8.4
+   "value": 9.1
   },
   "4431671": {
    "fantasy_team": "Lucky",
@@ -4324,19 +4324,19 @@
   "4432181": {
    "fantasy_team": null,
    "id": "4432181",
-   "last15": 19.0,
-   "last30": 17.6,
-   "mpg": 17.4,
+   "last15": 18.7,
+   "last30": 17.4,
+   "mpg": 17.5,
    "name": "Julian Strawther",
    "nba_team": "DEN",
    "positions": [
     "SF"
    ],
    "return_date": null,
-   "season_avg": 17.6,
+   "season_avg": 17.4,
    "slot": "",
    "status": "ACTIVE",
-   "value": 18.5
+   "value": 18.2
   },
   "4432194": {
    "fantasy_team": "Tiki Taka Laranja",
@@ -4955,9 +4955,9 @@
   "4433629": {
    "fantasy_team": null,
    "id": "4433629",
-   "last15": 10.8,
-   "last30": 10.0,
-   "mpg": 11.5,
+   "last15": 11.5,
+   "last30": 10.4,
+   "mpg": 11.7,
    "name": "Ryan Nembhard",
    "nba_team": "DEN",
    "positions": [
@@ -4965,10 +4965,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 8.8,
+   "season_avg": 9.1,
    "slot": "",
    "status": "ACTIVE",
-   "value": 10.1
+   "value": 10.7
   },
   "4437244": {
    "fantasy_team": "Lebron GOAT",
@@ -5096,9 +5096,9 @@
   "4592427": {
    "fantasy_team": null,
    "id": "4592427",
-   "last15": 0,
-   "last30": 6.2,
-   "mpg": 16.4,
+   "last15": 5.0,
+   "last30": 7.2,
+   "mpg": 16.5,
    "name": "Spencer Jones",
    "nba_team": "DEN",
    "positions": [
@@ -5106,10 +5106,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 8.2,
+   "season_avg": 8.6,
    "slot": "",
    "status": "ACTIVE",
-   "value": 8.2
+   "value": 6.3
   },
   "4592479": {
    "fantasy_team": "BL0CK BY ZION",
@@ -6816,8 +6816,8 @@
   "5075626": {
    "fantasy_team": null,
    "id": "5075626",
-   "last15": 16.8,
-   "last30": 12.6,
+   "last15": 17.3,
+   "last30": 12.8,
    "mpg": 10.8,
    "name": "Baba Miller",
    "nba_team": "LAC",
@@ -6825,10 +6825,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 11.2,
+   "season_avg": 11.3,
    "slot": "",
    "status": "ACTIVE",
-   "value": 14.8
+   "value": 15.2
   },
   "5081727": {
    "fantasy_team": "Lakers x Bortolan 23",
@@ -7284,7 +7284,7 @@
    "id": "5108024",
    "last15": 13.5,
    "last30": 11.2,
-   "mpg": 14.1,
+   "mpg": 14.3,
    "name": "Yanic Konan Niederhauser",
    "nba_team": "LAC",
    "positions": [

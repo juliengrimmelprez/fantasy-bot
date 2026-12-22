@@ -399,7 +399,7 @@
   "6478:20261128"
  ],
  "hot_status": "ok: 264 FAs, 4416 games",
- "last_activity_ms": 1797934278869,
+ "last_activity_ms": 1797934890922,
  "last_digest": 1797934101.4772656,
  "last_error_alert": 1797541371.2895603,
  "last_hot_check": 1797934101.4756567,
@@ -6292,7 +6292,7 @@
    "value": 27.9
   },
   "4873153": {
-   "fantasy_team": null,
+   "fantasy_team": "Tiki Taka Laranja",
    "id": "4873153",
    "last15": 23.8,
    "last30": 19.9,
@@ -6305,7 +6305,7 @@
    ],
    "return_date": null,
    "season_avg": 15.7,
-   "slot": "",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 21.0
   },
@@ -7884,7 +7884,7 @@
    "value": 11.6
   },
   "5254165": {
-   "fantasy_team": "Tiki Taka Laranja",
+   "fantasy_team": null,
    "id": "5254165",
    "last15": 16.5,
    "last30": 13.8,
@@ -7897,7 +7897,7 @@
    ],
    "return_date": null,
    "season_avg": 17.0,
-   "slot": "UT",
+   "slot": "",
    "status": "ACTIVE",
    "value": 16.7
   },

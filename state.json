@@ -1533,6 +1533,23 @@
    "status": "ACTIVE",
    "value": 1.5
   },
+  "3137259": {
+   "fantasy_team": null,
+   "id": "3137259",
+   "last15": 4.2,
+   "last30": 7.1,
+   "mpg": 13.3,
+   "name": "Gabe Vincent",
+   "nba_team": "SAC",
+   "positions": [
+    "PG"
+   ],
+   "return_date": null,
+   "season_avg": 7.1,
+   "slot": "",
+   "status": "ACTIVE",
+   "value": 5.2
+  },
   "3138160": {
    "fantasy_team": "Lucky",
    "id": "3138160",
@@ -3814,23 +3831,6 @@
    "slot": "UT",
    "status": "OUT",
    "value": 23.5
-  },
-  "4397233": {
-   "fantasy_team": null,
-   "id": "4397233",
-   "last15": 14.0,
-   "last30": 13.2,
-   "mpg": 20.9,
-   "name": "Pete Nance",
-   "nba_team": "MIL",
-   "positions": [
-    "PF"
-   ],
-   "return_date": null,
-   "season_avg": 13.1,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 13.7
   },
   "4397251": {
    "fantasy_team": null,

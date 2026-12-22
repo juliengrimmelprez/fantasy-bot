@@ -399,7 +399,7 @@
   "6478:20261128"
  ],
  "hot_status": "ok: 264 FAs, 4416 games",
- "last_activity_ms": 1797934186140,
+ "last_activity_ms": 1797934278869,
  "last_digest": 1797934101.4772656,
  "last_error_alert": 1797541371.2895603,
  "last_hot_check": 1797934101.4756567,
@@ -1515,8 +1515,25 @@
    "status": "ACTIVE",
    "value": 0.0
   },
-  "3138160": {
+  "3136777": {
    "fantasy_team": null,
+   "id": "3136777",
+   "last15": -0.2,
+   "last30": 0.2,
+   "mpg": 3.8,
+   "name": "Jae'Sean Tate",
+   "nba_team": "HOU",
+   "positions": [
+    "SF"
+   ],
+   "return_date": null,
+   "season_avg": 1.5,
+   "slot": "",
+   "status": "ACTIVE",
+   "value": 1.5
+  },
+  "3138160": {
+   "fantasy_team": "Lucky",
    "id": "3138160",
    "last15": 18.8,
    "last30": 26.8,
@@ -1528,7 +1545,7 @@
    ],
    "return_date": null,
    "season_avg": 20.6,
-   "slot": "",
+   "slot": "SG",
    "status": "ACTIVE",
    "value": 19.4
   },
@@ -1686,7 +1703,7 @@
    ],
    "return_date": null,
    "season_avg": 26.2,
-   "slot": "SG",
+   "slot": "SF",
    "status": "ACTIVE",
    "value": 24.8
   },
@@ -1773,7 +1790,7 @@
    ],
    "return_date": null,
    "season_avg": 26.0,
-   "slot": "C",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 22.5
   },
@@ -2177,6 +2194,24 @@
    "status": "ACTIVE",
    "value": 58.9
   },
+  "3948153": {
+   "fantasy_team": null,
+   "id": "3948153",
+   "last15": 0,
+   "last30": 0,
+   "mpg": null,
+   "name": "Chris Boucher",
+   "nba_team": "FA",
+   "positions": [
+    "PF",
+    "C"
+   ],
+   "return_date": null,
+   "season_avg": 0,
+   "slot": "",
+   "status": "ACTIVE",
+   "value": 0.0
+  },
   "3975": {
    "fantasy_team": "Lucky",
    "id": "3975",
@@ -2190,7 +2225,7 @@
    ],
    "return_date": null,
    "season_avg": 45.8,
-   "slot": "PG",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 47.7
   },
@@ -3226,7 +3261,7 @@
    ],
    "return_date": null,
    "season_avg": 24.9,
-   "slot": "UT",
+   "slot": "BE",
    "status": "OUT",
    "value": 26.9
   },
@@ -3948,7 +3983,7 @@
    ],
    "return_date": null,
    "season_avg": 38.0,
-   "slot": "SF",
+   "slot": "PF",
    "status": "ACTIVE",
    "value": 37.5
   },
@@ -4193,7 +4228,7 @@
    ],
    "return_date": null,
    "season_avg": 34.2,
-   "slot": "PF",
+   "slot": "C",
    "status": "ACTIVE",
    "value": 31.2
   },
@@ -4321,7 +4356,7 @@
    "value": 31.4
   },
   "4432241": {
-   "fantasy_team": null,
+   "fantasy_team": "Lucky",
    "id": "4432241",
    "last15": 17.1,
    "last30": 21.2,
@@ -4333,7 +4368,7 @@
    ],
    "return_date": null,
    "season_avg": 21.6,
-   "slot": "",
+   "slot": "PG",
    "status": "ACTIVE",
    "value": 18.7
   },
@@ -6145,7 +6180,7 @@
    ],
    "return_date": null,
    "season_avg": 25.2,
-   "slot": "UT",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 23.9
   },

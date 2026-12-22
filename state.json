@@ -399,7 +399,7 @@
   "6478:20261128"
  ],
  "hot_status": "ok: 264 FAs, 4416 games",
- "last_activity_ms": 1797929018848,
+ "last_activity_ms": 1797934186140,
  "last_digest": 1797934101.4772656,
  "last_error_alert": 1797541371.2895603,
  "last_hot_check": 1797934101.4756567,
@@ -1515,23 +1515,6 @@
    "status": "ACTIVE",
    "value": 0.0
   },
-  "3136777": {
-   "fantasy_team": null,
-   "id": "3136777",
-   "last15": -0.2,
-   "last30": 0.2,
-   "mpg": 3.8,
-   "name": "Jae'Sean Tate",
-   "nba_team": "HOU",
-   "positions": [
-    "SF"
-   ],
-   "return_date": null,
-   "season_avg": 1.5,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 1.5
-  },
   "3138160": {
    "fantasy_team": null,
    "id": "3138160",
@@ -2193,24 +2176,6 @@
    "slot": "BE",
    "status": "ACTIVE",
    "value": 58.9
-  },
-  "3948153": {
-   "fantasy_team": null,
-   "id": "3948153",
-   "last15": 0,
-   "last30": 0,
-   "mpg": null,
-   "name": "Chris Boucher",
-   "nba_team": "FA",
-   "positions": [
-    "PF",
-    "C"
-   ],
-   "return_date": null,
-   "season_avg": 0,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 0.0
   },
   "3975": {
    "fantasy_team": "Lucky",
@@ -3161,7 +3126,7 @@
    "value": 21.9
   },
   "4278355": {
-   "fantasy_team": "Lucky",
+   "fantasy_team": null,
    "id": "4278355",
    "last15": 26.1,
    "last30": 21.5,
@@ -3173,7 +3138,7 @@
    ],
    "return_date": null,
    "season_avg": 20.4,
-   "slot": "BE",
+   "slot": "",
    "status": "ACTIVE",
    "value": 24.1
   },
@@ -4494,7 +4459,7 @@
    "value": 8.2
   },
   "4432810": {
-   "fantasy_team": "Lucky",
+   "fantasy_team": null,
    "id": "4432810",
    "last15": 20.7,
    "last30": 19.9,
@@ -4507,7 +4472,7 @@
    ],
    "return_date": null,
    "season_avg": 20.0,
-   "slot": "BE",
+   "slot": "",
    "status": "ACTIVE",
    "value": 20.4
   },
@@ -8253,8 +8218,6 @@
   }
  },
  "sent_keys": [
-  "inj:4432165:OUT",
-  "inj:4395712:OUT",
   "inj:5041939:ACTIVE",
   "hot:4433192:20261027",
   "drop:4397189:1793106961694",
@@ -8752,6 +8715,8 @@
   "inj:4396907:OUT",
   "inj:3064290:ACTIVE",
   "drop:4592492:1797895590134",
-  "hot:5061568:20261222"
+  "hot:5061568:20261222",
+  "drop:4278355:1797934186140",
+  "drop:4432810:1797934146818"
  ]
 }

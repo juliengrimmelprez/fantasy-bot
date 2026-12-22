@@ -400,7 +400,7 @@
   "4594326:20261222"
  ],
  "hot_status": "ok: 264 FAs, 4415 games",
- "last_activity_ms": 1797946221868,
+ "last_activity_ms": 1797946303797,
  "last_digest": 1797945263.1662362,
  "last_error_alert": 1797541371.2895603,
  "last_hot_check": 1797945625.6366584,
@@ -1304,7 +1304,7 @@
    ],
    "return_date": null,
    "season_avg": 19.6,
-   "slot": "SF",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 18.8
   },
@@ -3419,7 +3419,7 @@
    ],
    "return_date": null,
    "season_avg": 25.6,
-   "slot": "UT",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 26.9
   },
@@ -3774,7 +3774,7 @@
    ],
    "return_date": null,
    "season_avg": 25.6,
-   "slot": "PF",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 23.0
   },
@@ -4141,7 +4141,7 @@
    ],
    "return_date": null,
    "season_avg": 28.5,
-   "slot": "SG",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 22.5
   },
@@ -4305,7 +4305,7 @@
    "value": 22.4
   },
   "4432174": {
-   "fantasy_team": "CCCP  Баскетбол",
+   "fantasy_team": null,
    "id": "4432174",
    "last15": 17.7,
    "last30": 17.1,
@@ -4318,7 +4318,7 @@
    ],
    "return_date": null,
    "season_avg": 17.1,
-   "slot": "BE",
+   "slot": "",
    "status": "ACTIVE",
    "value": 17.5
   },
@@ -5601,7 +5601,7 @@
    ],
    "return_date": null,
    "season_avg": 15.8,
-   "slot": "BE",
+   "slot": "PF",
    "status": "ACTIVE",
    "value": 17.3
   },
@@ -5865,7 +5865,7 @@
    ],
    "return_date": null,
    "season_avg": 23.5,
-   "slot": "UT",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 20.1
   },
@@ -6376,7 +6376,7 @@
    ],
    "return_date": null,
    "season_avg": 15.8,
-   "slot": "BE",
+   "slot": "SG",
    "status": "ACTIVE",
    "value": 17.0
   },
@@ -7473,7 +7473,7 @@
    "value": 28.3
   },
   "5149115": {
-   "fantasy_team": null,
+   "fantasy_team": "CCCP  Баскетбол",
    "id": "5149115",
    "last15": 10.0,
    "last30": 16.7,
@@ -7485,7 +7485,7 @@
    ],
    "return_date": null,
    "season_avg": 15.3,
-   "slot": "",
+   "slot": "SF",
    "status": "ACTIVE",
    "value": 11.9
   },
@@ -8254,7 +8254,6 @@
   }
  },
  "sent_keys": [
-  "diag:8",
   "planday:8",
   "inj:6450:OUT",
   "drop:4277961:1793129277492",
@@ -8753,6 +8752,7 @@
   "drop:4432810:1797934146818",
   "drop:3978:1797943424235",
   "drop:3146557:1797946090898",
-  "drop:2991070:1797946221868"
+  "drop:2991070:1797946221868",
+  "drop:4432174:1797946303797"
  ]
 }

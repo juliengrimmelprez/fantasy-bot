@@ -401,7 +401,7 @@
   "4431893:20261119"
  ],
  "hot_status": "ok: 264 FAs, 4374 games",
- "last_activity_ms": 1797946303797,
+ "last_activity_ms": 1797979262229,
  "last_digest": 1797978381.5992515,
  "last_error_alert": 1797541371.2895603,
  "last_hot_check": 1797979246.337728,
@@ -1605,7 +1605,7 @@
    "value": 31.8
   },
   "3149673": {
-   "fantasy_team": "Coringas do Gansola",
+   "fantasy_team": "Tropa do Nikola",
    "id": "3149673",
    "last15": 33.1,
    "last30": 34.1,
@@ -2567,7 +2567,7 @@
    "value": 26.1
   },
   "4066354": {
-   "fantasy_team": "Coringas do Gansola",
+   "fantasy_team": "Tropa do Nikola",
    "id": "4066354",
    "last15": 29.0,
    "last30": 26.4,
@@ -3128,7 +3128,7 @@
    "value": 29.9
   },
   "4278104": {
-   "fantasy_team": "Tropa do Nikola",
+   "fantasy_team": "Coringas do Gansola",
    "id": "4278104",
    "last15": 32.9,
    "last30": 32.6,
@@ -4868,7 +4868,7 @@
    "value": 34.3
   },
   "4433287": {
-   "fantasy_team": "Tropa do Nikola",
+   "fantasy_team": "Coringas do Gansola",
    "id": "4433287",
    "last15": 30.2,
    "last30": 28.3,
@@ -7040,7 +7040,7 @@
    "value": 8.3
   },
   "5105623": {
-   "fantasy_team": "Tropa do Nikola",
+   "fantasy_team": "Coringas do Gansola",
    "id": "5105623",
    "last15": 29.6,
    "last30": 35.6,
@@ -8043,7 +8043,7 @@
    "value": 25.0
   },
   "6442": {
-   "fantasy_team": "Coringas do Gansola",
+   "fantasy_team": "Tropa do Nikola",
    "id": "6442",
    "last15": 21.0,
    "last30": 27.7,
@@ -8255,7 +8255,6 @@
   }
  },
  "sent_keys": [
-  "drop:4432907:1793185211985",
   "drop:4702177:1793187461009",
   "diag:9",
   "inj:4396993:OUT",
@@ -8754,6 +8753,7 @@
   "planday:64",
   "back:4592492:20261222",
   "inj:3975:OUT",
-  "inj:1966:OUT"
+  "inj:1966:OUT",
+  "ltrade:1797979262229"
  ]
 }

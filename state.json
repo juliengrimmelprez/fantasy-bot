@@ -401,7 +401,7 @@
   "4711272:20261206"
  ],
  "hot_status": "ok: 264 FAs, 4374 games",
- "last_activity_ms": 1797983284177,
+ "last_activity_ms": 1797983455680,
  "last_digest": 1797982001.210413,
  "last_error_alert": 1797541371.2895603,
  "last_hot_check": 1797983064.5045526,
@@ -1533,6 +1533,23 @@
    "slot": "",
    "status": "ACTIVE",
    "value": 1.5
+  },
+  "3137259": {
+   "fantasy_team": null,
+   "id": "3137259",
+   "last15": 4.2,
+   "last30": 7.1,
+   "mpg": 13.3,
+   "name": "Gabe Vincent",
+   "nba_team": "SAC",
+   "positions": [
+    "PG"
+   ],
+   "return_date": null,
+   "season_avg": 7.1,
+   "slot": "",
+   "status": "ACTIVE",
+   "value": 5.2
   },
   "3138160": {
    "fantasy_team": "Lucky",
@@ -3146,7 +3163,7 @@
    "value": 32.9
   },
   "4278129": {
-   "fantasy_team": null,
+   "fantasy_team": "Bull Market",
    "id": "4278129",
    "last15": 28.0,
    "last30": 9.2,
@@ -3158,7 +3175,7 @@
    ],
    "return_date": null,
    "season_avg": 10.6,
-   "slot": "",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 21.9
   },

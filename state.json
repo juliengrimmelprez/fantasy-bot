@@ -1431,9 +1431,9 @@
   "3135046": {
    "fantasy_team": null,
    "id": "3135046",
-   "last15": -0.3,
-   "last30": 2.2,
-   "mpg": 9.6,
+   "last15": 0.3,
+   "last30": 2.5,
+   "mpg": 9.7,
    "name": "Tyus Jones",
    "nba_team": "DEN",
    "positions": [
@@ -1443,7 +1443,7 @@
    "season_avg": 6.2,
    "slot": "",
    "status": "ACTIVE",
-   "value": 6.2
+   "value": 2.4
   },
   "3136193": {
    "fantasy_team": "Caxias French Fries",
@@ -2850,8 +2850,8 @@
   "4277848": {
    "fantasy_team": null,
    "id": "4277848",
-   "last15": 17.7,
-   "last30": 13.9,
+   "last15": 17.9,
+   "last30": 14.0,
    "mpg": 12.9,
    "name": "Marvin Bagley III",
    "nba_team": "DEN",
@@ -2863,7 +2863,7 @@
    "season_avg": 13.4,
    "slot": "",
    "status": "ACTIVE",
-   "value": 16.2
+   "value": 16.3
   },
   "4277869": {
    "fantasy_team": null,
@@ -3956,7 +3956,7 @@
    "id": "4398390",
    "last15": 9.5,
    "last30": 9.5,
-   "mpg": 7.6,
+   "mpg": 7.8,
    "name": "Jalen Pickett",
    "nba_team": "LAC",
    "positions": [
@@ -4957,7 +4957,7 @@
    "id": "4433629",
    "last15": 12.8,
    "last30": 11.2,
-   "mpg": 12.1,
+   "mpg": 12.2,
    "name": "Ryan Nembhard",
    "nba_team": "DEN",
    "positions": [
@@ -5098,7 +5098,7 @@
    "id": "4592427",
    "last15": 7.0,
    "last30": 7.6,
-   "mpg": 16.9,
+   "mpg": 17.0,
    "name": "Spencer Jones",
    "nba_team": "DEN",
    "positions": [
@@ -6799,19 +6799,19 @@
   "5075626": {
    "fantasy_team": null,
    "id": "5075626",
-   "last15": 17.5,
-   "last30": 12.9,
-   "mpg": 10.9,
+   "last15": 17.8,
+   "last30": 13.1,
+   "mpg": 11.0,
    "name": "Baba Miller",
    "nba_team": "LAC",
    "positions": [
     "PF"
    ],
    "return_date": null,
-   "season_avg": 11.3,
+   "season_avg": 11.4,
    "slot": "",
    "status": "ACTIVE",
-   "value": 15.3
+   "value": 15.6
   },
   "5081727": {
    "fantasy_team": "Lakers x Bortolan 23",

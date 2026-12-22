@@ -392,11 +392,11 @@
   "4277869:20261222",
   "6478:20261222"
  ],
- "hot_status": "ok: 264 FAs, 4394 games",
+ "hot_status": "ok: 264 FAs, 4399 games",
  "last_activity_ms": 1797895590134,
  "last_digest": 1797908440.7225306,
  "last_error_alert": 1797541371.2895603,
- "last_hot_check": 1797911063.2505603,
+ "last_hot_check": 1797912040.9458678,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -457,7 +457,7 @@
    9
   ]
  },
- "matchup_periods_day": "2026-12-21",
+ "matchup_periods_day": "2026-12-22",
  "plan_status": "ok: day 63, matchup 10 [63]..[69], adds left 10, opp Tropa do Nikola",
  "players": {
   "1966": {
@@ -2156,9 +2156,9 @@
   "3936099": {
    "fantasy_team": "Bull Market",
    "id": "3936099",
-   "last15": 21.2,
-   "last30": 22.7,
-   "mpg": 26.6,
+   "last15": 21.8,
+   "last30": 23.0,
+   "mpg": 26.7,
    "name": "Derrick Jones Jr.",
    "nba_team": "DEN",
    "positions": [
@@ -2166,10 +2166,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 23.7,
+   "season_avg": 23.9,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 22.1
+   "value": 22.5
   },
   "3936299": {
    "fantasy_team": "Coringas do Gansola",
@@ -2245,7 +2245,7 @@
    "id": "3978",
    "last15": 21.3,
    "last30": 16.2,
-   "mpg": 20.6,
+   "mpg": 20.7,
    "name": "DeMar DeRozan",
    "nba_team": "DEN",
    "positions": [
@@ -2402,19 +2402,19 @@
   "4065778": {
    "fantasy_team": "Bull Market",
    "id": "4065778",
-   "last15": 13.7,
-   "last30": 13.9,
-   "mpg": 23.7,
+   "last15": 14.0,
+   "last30": 14.0,
+   "mpg": 23.8,
    "name": "Max Strus",
    "nba_team": "LAC",
    "positions": [
     "SF"
    ],
    "return_date": null,
-   "season_avg": 17.2,
+   "season_avg": 17.3,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 14.9
+   "value": 15.1
   },
   "4065804": {
    "fantasy_team": null,
@@ -3507,8 +3507,8 @@
   "4395712": {
    "fantasy_team": "Lakers x Bortolan 23",
    "id": "4395712",
-   "last15": 25.6,
-   "last30": 25.3,
+   "last15": 25.9,
+   "last30": 25.5,
    "mpg": 31.9,
    "name": "Andrew Nembhard",
    "nba_team": "IND",
@@ -3517,10 +3517,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 28.5,
+   "season_avg": 28.6,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 26.6
+   "value": 26.8
   },
   "4395723": {
    "fantasy_team": null,
@@ -3967,7 +3967,7 @@
    "id": "4398390",
    "last15": 8.0,
    "last30": 8.0,
-   "mpg": 5.0,
+   "mpg": 5.1,
    "name": "Jalen Pickett",
    "nba_team": "LAC",
    "positions": [
@@ -4335,19 +4335,19 @@
   "4432181": {
    "fantasy_team": null,
    "id": "4432181",
-   "last15": 17.8,
-   "last30": 16.7,
-   "mpg": 17.7,
+   "last15": 15.3,
+   "last30": 15.2,
+   "mpg": 16.2,
    "name": "Julian Strawther",
    "nba_team": "DEN",
    "positions": [
     "SF"
    ],
    "return_date": null,
-   "season_avg": 16.7,
+   "season_avg": 15.2,
    "slot": "",
    "status": "ACTIVE",
-   "value": 17.4
+   "value": 15.3
   },
   "4432194": {
    "fantasy_team": "Tiki Taka Laranja",
@@ -6827,8 +6827,8 @@
   "5075626": {
    "fantasy_team": null,
    "id": "5075626",
-   "last15": 15.7,
-   "last30": 11.9,
+   "last15": 15.8,
+   "last30": 12.0,
    "mpg": 10.0,
    "name": "Baba Miller",
    "nba_team": "LAC",
@@ -6839,7 +6839,7 @@
    "season_avg": 10.9,
    "slot": "",
    "status": "ACTIVE",
-   "value": 14.0
+   "value": 14.1
   },
   "5081727": {
    "fantasy_team": "Lakers x Bortolan 23",
@@ -7172,8 +7172,8 @@
   "5106258": {
    "fantasy_team": null,
    "id": "5106258",
-   "last15": 8.5,
-   "last30": 8.6,
+   "last15": 8.2,
+   "last30": 8.4,
    "mpg": 14.3,
    "name": "Gradey Dick",
    "nba_team": "LAC",
@@ -7182,10 +7182,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 11.6,
+   "season_avg": 11.5,
    "slot": "",
    "status": "ACTIVE",
-   "value": 9.6
+   "value": 9.4
   },
   "5106262": {
    "fantasy_team": null,
@@ -7293,19 +7293,19 @@
   "5108024": {
    "fantasy_team": null,
    "id": "5108024",
-   "last15": 6.0,
-   "last30": 8.7,
-   "mpg": 12.0,
+   "last15": 8.0,
+   "last30": 9.3,
+   "mpg": 12.1,
    "name": "Yanic Konan Niederhauser",
    "nba_team": "LAC",
    "positions": [
     "C"
    ],
    "return_date": null,
-   "season_avg": 7.9,
+   "season_avg": 8.4,
    "slot": "",
    "status": "ACTIVE",
-   "value": 6.7
+   "value": 8.2
   },
   "5112087": {
    "fantasy_team": null,
@@ -8247,7 +8247,6 @@
   }
  },
  "sent_keys": [
-  "diag:7",
   "inj:4432165:OUT",
   "inj:4395712:OUT",
   "inj:5041939:ACTIVE",
@@ -8746,6 +8745,7 @@
   "drop:5105839:1797869079605",
   "inj:4396907:OUT",
   "inj:3064290:ACTIVE",
-  "drop:4592492:1797895590134"
+  "drop:4592492:1797895590134",
+  "hot:5061568:20261222"
  ]
 }

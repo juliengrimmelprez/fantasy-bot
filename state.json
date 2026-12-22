@@ -402,7 +402,7 @@
  "last_activity_ms": 1797912624943,
  "last_digest": 1797915751.0180757,
  "last_error_alert": 1797541371.2895603,
- "last_hot_check": 1797914907.1901658,
+ "last_hot_check": 1797915863.8295364,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -821,8 +821,8 @@
   "2991139": {
    "fantasy_team": "Caxias French Fries",
    "id": "2991139",
-   "last15": 11.2,
-   "last30": 17.6,
+   "last15": 11.7,
+   "last30": 17.9,
    "mpg": 23.1,
    "name": "Kris Dunn",
    "nba_team": "DEN",
@@ -831,10 +831,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 21.9,
+   "season_avg": 22.0,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 14.9
+   "value": 15.3
   },
   "2991230": {
    "fantasy_team": "Coringas do Gansola",
@@ -1569,8 +1569,8 @@
   "3138196": {
    "fantasy_team": null,
    "id": "3138196",
-   "last15": 23.7,
-   "last30": 25.1,
+   "last15": 23.9,
+   "last30": 25.2,
    "mpg": 27.8,
    "name": "Cameron Johnson",
    "nba_team": "DEN",
@@ -1582,7 +1582,7 @@
    "season_avg": 24.0,
    "slot": "",
    "status": "ACTIVE",
-   "value": 23.8
+   "value": 23.9
   },
   "3146557": {
    "fantasy_team": "CCCP  Баскетбол",
@@ -2041,7 +2041,7 @@
    "id": "3913176",
    "last15": 26.4,
    "last30": 27.7,
-   "mpg": 29.1,
+   "mpg": 29.2,
    "name": "Brandon Ingram",
    "nba_team": "LAC",
    "positions": [
@@ -2162,8 +2162,8 @@
   "3936099": {
    "fantasy_team": "Bull Market",
    "id": "3936099",
-   "last15": 22.8,
-   "last30": 23.5,
+   "last15": 23.3,
+   "last30": 23.7,
    "mpg": 26.9,
    "name": "Derrick Jones Jr.",
    "nba_team": "DEN",
@@ -2172,16 +2172,16 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 24.1,
+   "season_avg": 24.2,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 23.3
+   "value": 23.6
   },
   "3936299": {
    "fantasy_team": "Coringas do Gansola",
    "id": "3936299",
-   "last15": 46.6,
-   "last30": 49.2,
+   "last15": 46.1,
+   "last30": 49.0,
    "mpg": 35.8,
    "name": "Jamal Murray",
    "nba_team": "DEN",
@@ -2189,10 +2189,10 @@
     "PG"
    ],
    "return_date": null,
-   "season_avg": 48.0,
+   "season_avg": 47.9,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 47.1
+   "value": 46.7
   },
   "3945274": {
    "fantasy_team": "BL0CK BY ZION",
@@ -2390,8 +2390,8 @@
   "4065778": {
    "fantasy_team": "Bull Market",
    "id": "4065778",
-   "last15": 15.1,
-   "last30": 14.6,
+   "last15": 15.0,
+   "last30": 14.5,
    "mpg": 24.5,
    "name": "Max Strus",
    "nba_team": "LAC",
@@ -2402,7 +2402,7 @@
    "season_avg": 17.6,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 16.0
+   "value": 15.9
   },
   "4065804": {
    "fantasy_team": null,
@@ -6815,19 +6815,19 @@
   "5075626": {
    "fantasy_team": null,
    "id": "5075626",
-   "last15": 15.2,
-   "last30": 11.6,
-   "mpg": 10.3,
+   "last15": 15.8,
+   "last30": 12.0,
+   "mpg": 10.4,
    "name": "Baba Miller",
    "nba_team": "LAC",
    "positions": [
     "PF"
    ],
    "return_date": null,
-   "season_avg": 10.7,
+   "season_avg": 10.9,
    "slot": "",
    "status": "ACTIVE",
-   "value": 13.6
+   "value": 14.1
   },
   "5081727": {
    "fantasy_team": "Lakers x Bortolan 23",
@@ -7281,19 +7281,19 @@
   "5108024": {
    "fantasy_team": null,
    "id": "5108024",
-   "last15": 14.5,
-   "last30": 11.5,
-   "mpg": 13.1,
+   "last15": 15.0,
+   "last30": 11.7,
+   "mpg": 13.3,
    "name": "Yanic Konan Niederhauser",
    "nba_team": "LAC",
    "positions": [
     "C"
    ],
    "return_date": null,
-   "season_avg": 10.3,
+   "season_avg": 10.4,
    "slot": "",
    "status": "ACTIVE",
-   "value": 13.0
+   "value": 13.4
   },
   "5112087": {
    "fantasy_team": null,
@@ -7868,7 +7868,7 @@
   "5254165": {
    "fantasy_team": "Tiki Taka Laranja",
    "id": "5254165",
-   "last15": 15.3,
+   "last15": 15.1,
    "last30": 14.1,
    "mpg": 21.4,
    "name": "Keaton Wagler",
@@ -7881,7 +7881,7 @@
    "season_avg": 17.0,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 15.9
+   "value": 15.8
   },
   "5258459": {
    "fantasy_team": null,

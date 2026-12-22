@@ -399,7 +399,7 @@
   "4278067:20261222"
  ],
  "hot_status": "ok: 264 FAs, 4399 games",
- "last_activity_ms": 1797895590134,
+ "last_activity_ms": 1797912624943,
  "last_digest": 1797912142.241715,
  "last_error_alert": 1797541371.2895603,
  "last_hot_check": 1797912040.9458678,
@@ -2197,37 +2197,19 @@
   "3945274": {
    "fantasy_team": "BL0CK BY ZION",
    "id": "3945274",
-   "last15": 48.0,
-   "last30": 53.2,
-   "mpg": 35.6,
+   "last15": 48.5,
+   "last30": 53.4,
+   "mpg": 35.7,
    "name": "Luka Doncic",
    "nba_team": "LAL",
    "positions": [
     "PG"
    ],
    "return_date": null,
-   "season_avg": 58.0,
+   "season_avg": 58.1,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 51.5
-  },
-  "3948153": {
-   "fantasy_team": null,
-   "id": "3948153",
-   "last15": 0,
-   "last30": 0,
-   "mpg": null,
-   "name": "Chris Boucher",
-   "nba_team": "FA",
-   "positions": [
-    "PF",
-    "C"
-   ],
-   "return_date": null,
-   "season_avg": 0,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 0.0
+   "value": 51.9
   },
   "3975": {
    "fantasy_team": "Lucky",
@@ -3954,8 +3936,8 @@
   "4398207": {
    "fantasy_team": null,
    "id": "4398207",
-   "last15": 14.9,
-   "last30": 17.9,
+   "last15": 14.6,
+   "last30": 17.8,
    "mpg": 14.4,
    "name": "Jalen Slawson",
    "nba_team": "IND",
@@ -3963,10 +3945,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 15.7,
+   "season_avg": 15.6,
    "slot": "",
    "status": "ACTIVE",
-   "value": 15.2
+   "value": 14.9
   },
   "4398390": {
    "fantasy_team": null,

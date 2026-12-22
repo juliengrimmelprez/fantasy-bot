@@ -399,7 +399,7 @@
   "4395702:20261122"
  ],
  "hot_status": "ok: 263 FAs, 4401 games",
- "last_activity_ms": 1797917339537,
+ "last_activity_ms": 1797917471350,
  "last_digest": 1797915751.0180757,
  "last_error_alert": 1797541371.2895603,
  "last_hot_check": 1797916827.9251788,
@@ -1241,8 +1241,8 @@
   "3112335": {
    "fantasy_team": "Tropa do Nikola",
    "id": "3112335",
-   "last15": 47.3,
-   "last30": 51.0,
+   "last15": 47.1,
+   "last30": 50.9,
    "mpg": 36.1,
    "name": "Nikola Jokic",
    "nba_team": "DEN",
@@ -1253,7 +1253,7 @@
    "season_avg": 54.7,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 49.9
+   "value": 49.8
   },
   "3133602": {
    "fantasy_team": null,
@@ -1515,22 +1515,22 @@
    "status": "ACTIVE",
    "value": 0.0
   },
-  "3137259": {
+  "3136777": {
    "fantasy_team": null,
-   "id": "3137259",
-   "last15": 6.9,
-   "last30": 7.1,
-   "mpg": 13.3,
-   "name": "Gabe Vincent",
-   "nba_team": "SAC",
+   "id": "3136777",
+   "last15": -0.2,
+   "last30": 0.2,
+   "mpg": 3.8,
+   "name": "Jae'Sean Tate",
+   "nba_team": "HOU",
    "positions": [
-    "PG"
+    "SF"
    ],
    "return_date": null,
-   "season_avg": 7.1,
+   "season_avg": 1.5,
    "slot": "",
    "status": "ACTIVE",
-   "value": 6.9
+   "value": 1.5
   },
   "3138160": {
    "fantasy_team": null,
@@ -2194,6 +2194,24 @@
    "status": "ACTIVE",
    "value": 56.8
   },
+  "3948153": {
+   "fantasy_team": null,
+   "id": "3948153",
+   "last15": 0,
+   "last30": 0,
+   "mpg": null,
+   "name": "Chris Boucher",
+   "nba_team": "FA",
+   "positions": [
+    "PF",
+    "C"
+   ],
+   "return_date": null,
+   "season_avg": 0,
+   "slot": "",
+   "status": "ACTIVE",
+   "value": 0.0
+  },
   "3975": {
    "fantasy_team": "Lucky",
    "id": "3975",
@@ -2832,8 +2850,8 @@
   "4277848": {
    "fantasy_team": null,
    "id": "4277848",
-   "last15": 16.9,
-   "last30": 13.5,
+   "last15": 16.6,
+   "last30": 13.3,
    "mpg": 12.6,
    "name": "Marvin Bagley III",
    "nba_team": "DEN",
@@ -2842,10 +2860,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 13.2,
+   "season_avg": 13.1,
    "slot": "",
    "status": "ACTIVE",
-   "value": 15.6
+   "value": 15.4
   },
   "4277869": {
    "fantasy_team": null,
@@ -3938,7 +3956,7 @@
    "id": "4398390",
    "last15": 8.5,
    "last30": 8.5,
-   "mpg": 6.8,
+   "mpg": 6.9,
    "name": "Jalen Pickett",
    "nba_team": "LAC",
    "positions": [
@@ -4306,19 +4324,19 @@
   "4432181": {
    "fantasy_team": null,
    "id": "4432181",
-   "last15": 18.6,
-   "last30": 17.3,
-   "mpg": 17.3,
+   "last15": 19.0,
+   "last30": 17.6,
+   "mpg": 17.4,
    "name": "Julian Strawther",
    "nba_team": "DEN",
    "positions": [
     "SF"
    ],
    "return_date": null,
-   "season_avg": 17.3,
+   "season_avg": 17.6,
    "slot": "",
    "status": "ACTIVE",
-   "value": 18.1
+   "value": 18.5
   },
   "4432194": {
    "fantasy_team": "Tiki Taka Laranja",
@@ -4937,9 +4955,9 @@
   "4433629": {
    "fantasy_team": null,
    "id": "4433629",
-   "last15": 13.0,
-   "last30": 11.1,
-   "mpg": 12.4,
+   "last15": 10.8,
+   "last30": 10.0,
+   "mpg": 11.5,
    "name": "Ryan Nembhard",
    "nba_team": "DEN",
    "positions": [
@@ -4947,10 +4965,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 9.5,
+   "season_avg": 8.8,
    "slot": "",
    "status": "ACTIVE",
-   "value": 11.8
+   "value": 10.1
   },
   "4437244": {
    "fantasy_team": "Lebron GOAT",
@@ -5080,7 +5098,7 @@
    "id": "4592427",
    "last15": 0,
    "last30": 6.2,
-   "mpg": 16.2,
+   "mpg": 16.4,
    "name": "Spencer Jones",
    "nba_team": "DEN",
    "positions": [
@@ -6798,9 +6816,9 @@
   "5075626": {
    "fantasy_team": null,
    "id": "5075626",
-   "last15": 16.0,
-   "last30": 12.1,
-   "mpg": 10.7,
+   "last15": 16.3,
+   "last30": 12.3,
+   "mpg": 10.8,
    "name": "Baba Miller",
    "nba_team": "LAC",
    "positions": [
@@ -6810,7 +6828,7 @@
    "season_avg": 11.0,
    "slot": "",
    "status": "ACTIVE",
-   "value": 14.2
+   "value": 14.5
   },
   "5081727": {
    "fantasy_team": "Lakers x Bortolan 23",
@@ -7853,7 +7871,7 @@
    "id": "5254165",
    "last15": 14.9,
    "last30": 13.9,
-   "mpg": 21.4,
+   "mpg": 21.5,
    "name": "Keaton Wagler",
    "nba_team": "LAC",
    "positions": [
@@ -8074,23 +8092,6 @@
    "slot": "",
    "status": "ACTIVE",
    "value": 0.0
-  },
-  "6478": {
-   "fantasy_team": null,
-   "id": "6478",
-   "last15": 15.2,
-   "last30": 15.3,
-   "mpg": 14.6,
-   "name": "Nikola Vucevic",
-   "nba_team": "ORL",
-   "positions": [
-    "C"
-   ],
-   "return_date": null,
-   "season_avg": 12.4,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 14.3
   },
   "6578": {
    "fantasy_team": null,

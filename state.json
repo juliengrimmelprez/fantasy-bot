@@ -399,7 +399,7 @@
   "4395702:20261122"
  ],
  "hot_status": "ok: 262 FAs, 4367 games",
- "last_activity_ms": 1797917471350,
+ "last_activity_ms": 1797918202459,
  "last_digest": 1797915751.0180757,
  "last_error_alert": 1797541371.2895603,
  "last_hot_check": 1797917781.3184843,
@@ -464,7 +464,7 @@
   ]
  },
  "matchup_periods_day": "2026-12-22",
- "plan_status": "ok: day 63, matchup 10 [63]..[69], adds left 10, opp Tropa do Nikola",
+ "plan_status": "ok: day 63, matchup 10 [63]..[69], adds left 9, opp Tropa do Nikola",
  "players": {
   "1966": {
    "fantasy_team": "Lakers x Bortolan 23",
@@ -1433,7 +1433,7 @@
    "id": "3135046",
    "last15": -0.3,
    "last30": 2.2,
-   "mpg": 9.4,
+   "mpg": 9.5,
    "name": "Tyus Jones",
    "nba_team": "DEN",
    "positions": [
@@ -3956,7 +3956,7 @@
    "id": "4398390",
    "last15": 9.5,
    "last30": 9.5,
-   "mpg": 7.4,
+   "mpg": 7.5,
    "name": "Jalen Pickett",
    "nba_team": "LAC",
    "positions": [
@@ -4957,7 +4957,7 @@
    "id": "4433629",
    "last15": 13.0,
    "last30": 11.3,
-   "mpg": 11.8,
+   "mpg": 11.9,
    "name": "Ryan Nembhard",
    "nba_team": "DEN",
    "positions": [
@@ -5098,7 +5098,7 @@
    "id": "4592427",
    "last15": 9.0,
    "last30": 8.0,
-   "mpg": 16.7,
+   "mpg": 16.8,
    "name": "Spencer Jones",
    "nba_team": "DEN",
    "positions": [
@@ -6502,23 +6502,6 @@
    "slot": "",
    "status": "ACTIVE",
    "value": 18.6
-  },
-  "4997536": {
-   "fantasy_team": null,
-   "id": "4997536",
-   "last15": 17.9,
-   "last30": 20.8,
-   "mpg": 20.5,
-   "name": "Gui Santos",
-   "nba_team": "GSW",
-   "positions": [
-    "SF"
-   ],
-   "return_date": null,
-   "season_avg": 16.6,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 17.4
   },
   "4997537": {
    "fantasy_team": null,

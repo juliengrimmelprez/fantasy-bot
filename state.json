@@ -400,11 +400,11 @@
   "4066436:20261025",
   "4277843:20261116"
  ],
- "hot_status": "ok: 264 FAs, 4368 games",
+ "hot_status": "ok: 264 FAs, 4371 games",
  "last_activity_ms": 1797983455680,
  "last_digest": 1797985704.0207365,
  "last_error_alert": 1797541371.2895603,
- "last_hot_check": 1797985942.0155392,
+ "last_hot_check": 1797986902.7151337,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -3394,7 +3394,7 @@
    "id": "4395625",
    "last15": 21.0,
    "last30": 21.0,
-   "mpg": 32.2,
+   "mpg": 32.4,
    "name": "RJ Barrett",
    "nba_team": "TOR",
    "positions": [
@@ -3551,8 +3551,8 @@
   "4395724": {
    "fantasy_team": "Fernando  Diniz",
    "id": "4395724",
-   "last15": 27.6,
-   "last30": 32.5,
+   "last15": 28.1,
+   "last30": 32.8,
    "mpg": 31.6,
    "name": "Immanuel Quickley",
    "nba_team": "TOR",
@@ -3561,10 +3561,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 33.7,
+   "season_avg": 33.9,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 29.7
+   "value": 30.1
   },
   "4395725": {
    "fantasy_team": "Contagem Hunters",
@@ -4185,19 +4185,19 @@
   "4431893": {
    "fantasy_team": "Tiki Taka Laranja",
    "id": "4431893",
-   "last15": 23.7,
-   "last30": 19.4,
-   "mpg": 19.8,
+   "last15": 23.8,
+   "last30": 19.6,
+   "mpg": 19.9,
    "name": "Jamison Battle",
    "nba_team": "TOR",
    "positions": [
     "SF"
    ],
    "return_date": null,
-   "season_avg": 16.6,
+   "season_avg": 16.7,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 21.2
+   "value": 21.3
   },
   "4432107": {
    "fantasy_team": null,
@@ -5893,7 +5893,7 @@
    "id": "4702656",
    "last15": 9.2,
    "last30": 8.3,
-   "mpg": 12.9,
+   "mpg": 13.0,
    "name": "Alijah Martin",
    "nba_team": "TOR",
    "positions": [
@@ -6886,19 +6886,19 @@
   "5093267": {
    "fantasy_team": "King Coopa",
    "id": "5093267",
-   "last15": 40.6,
-   "last30": 35.4,
-   "mpg": 23.3,
+   "last15": 41.2,
+   "last30": 35.8,
+   "mpg": 23.4,
    "name": "Collin Murray-Boyles",
    "nba_team": "TOR",
    "positions": [
     "PF"
    ],
    "return_date": null,
-   "season_avg": 27.5,
+   "season_avg": 27.6,
    "slot": "PF",
    "status": "ACTIVE",
-   "value": 36.0
+   "value": 36.4
   },
   "5095151": {
    "fantasy_team": "Tropa do Nikola",
@@ -8255,9 +8255,9 @@
   "6609": {
    "fantasy_team": null,
    "id": "6609",
-   "last15": 8.4,
-   "last30": 7.2,
-   "mpg": 14.1,
+   "last15": 8.3,
+   "last30": 7.1,
+   "mpg": 14.2,
    "name": "Khris Middleton",
    "nba_team": "WAS",
    "positions": [
@@ -8265,10 +8265,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 7.7,
+   "season_avg": 7.6,
    "slot": "",
    "status": "ACTIVE",
-   "value": 8.2
+   "value": 8.1
   }
  },
  "sent_keys": [

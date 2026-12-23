@@ -3301,7 +3301,7 @@
    "return_date": null,
    "season_avg": 31.7,
    "slot": "BE",
-   "status": "DAY_TO_DAY",
+   "status": "OUT",
    "value": 32.9
   },
   "4280151": {
@@ -8274,7 +8274,6 @@
   }
  },
  "sent_keys": [
-  "inj:3945274:OUT",
   "drop:4432170:1793276175167",
   "diag:10",
   "planday:10",
@@ -8773,6 +8772,7 @@
   "ltrade:1797979262229",
   "drop:4592691:1797983284177",
   "hot:5211175:20261223",
-  "diag:65"
+  "diag:65",
+  "inj:4279888:OUT"
  ]
 }

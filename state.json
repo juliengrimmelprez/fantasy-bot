@@ -404,7 +404,7 @@
  "last_activity_ms": 1797983455680,
  "last_digest": 1797989434.9980347,
  "last_error_alert": 1797541371.2895603,
- "last_hot_check": 1797988826.6703591,
+ "last_hot_check": 1797989778.0112588,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -1711,9 +1711,9 @@
   "3157465": {
    "fantasy_team": "Lucky",
    "id": "3157465",
-   "last15": 22.1,
-   "last30": 20.5,
-   "mpg": 29.1,
+   "last15": 21.9,
+   "last30": 20.3,
+   "mpg": 29.2,
    "name": "Duncan Robinson",
    "nba_team": "DET",
    "positions": [
@@ -1721,10 +1721,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 25.6,
+   "season_avg": 25.4,
    "slot": "SF",
    "status": "ACTIVE",
-   "value": 23.3
+   "value": 23.1
   },
   "3195": {
    "fantasy_team": null,
@@ -2604,8 +2604,8 @@
   "4066372": {
    "fantasy_team": "Contagem Hunters",
    "id": "4066372",
-   "last15": 22.1,
-   "last30": 20.2,
+   "last15": 22.6,
+   "last30": 20.5,
    "mpg": 26.2,
    "name": "Kevin Huerter",
    "nba_team": "DET",
@@ -2614,10 +2614,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 21.9,
+   "season_avg": 22.0,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 22.1
+   "value": 22.4
   },
   "4066383": {
    "fantasy_team": "Caxias French Fries",
@@ -2904,19 +2904,19 @@
   "4277905": {
    "fantasy_team": "BL0CK BY ZION",
    "id": "4277905",
-   "last15": 34.1,
-   "last30": 37.1,
-   "mpg": 33.5,
+   "last15": 35.3,
+   "last30": 37.8,
+   "mpg": 33.6,
    "name": "Trae Young",
    "nba_team": "WAS",
    "positions": [
     "PG"
    ],
    "return_date": null,
-   "season_avg": 35.9,
+   "season_avg": 36.1,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 34.7
+   "value": 35.6
   },
   "4277919": {
    "fantasy_team": null,
@@ -3217,8 +3217,8 @@
   "4278562": {
    "fantasy_team": "Caxias French Fries",
    "id": "4278562",
-   "last15": 8.5,
-   "last30": 23.0,
+   "last15": 9.5,
+   "last30": 23.2,
    "mpg": 24.0,
    "name": "Paul Reed",
    "nba_team": "DET",
@@ -3227,10 +3227,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 27.0,
+   "season_avg": 27.1,
    "slot": "PF",
    "status": "ACTIVE",
-   "value": 15.0
+   "value": 15.7
   },
   "4278572": {
    "fantasy_team": null,
@@ -4360,8 +4360,8 @@
   "4432241": {
    "fantasy_team": "Lucky",
    "id": "4432241",
-   "last15": 16.6,
-   "last30": 20.6,
+   "last15": 16.4,
+   "last30": 20.5,
    "mpg": 23.1,
    "name": "Jamal Shead",
    "nba_team": "TOR",
@@ -4369,10 +4369,10 @@
     "PG"
    ],
    "return_date": null,
-   "season_avg": 21.3,
+   "season_avg": 21.2,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 18.3
+   "value": 18.1
   },
   "4432247": {
    "fantasy_team": null,
@@ -5591,9 +5591,9 @@
   "4683771": {
    "fantasy_team": "CCCP  Баскетбол",
    "id": "4683771",
-   "last15": 16.7,
-   "last30": 16.2,
-   "mpg": 16.0,
+   "last15": 17.0,
+   "last30": 16.4,
+   "mpg": 16.1,
    "name": "Ronald Holland II",
    "nba_team": "DET",
    "positions": [
@@ -5601,10 +5601,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 15.5,
+   "season_avg": 15.6,
    "slot": "PF",
    "status": "ACTIVE",
-   "value": 16.3
+   "value": 16.5
   },
   "4683774": {
    "fantasy_team": null,
@@ -5627,9 +5627,9 @@
   "4683778": {
    "fantasy_team": "Fernando  Diniz",
    "id": "4683778",
-   "last15": 26.3,
-   "last30": 23.8,
-   "mpg": 27.8,
+   "last15": 26.0,
+   "last30": 23.6,
+   "mpg": 27.9,
    "name": "Jared McCain",
    "nba_team": "OKC",
    "positions": [
@@ -5640,7 +5640,7 @@
    "season_avg": 22.8,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 25.1
+   "value": 24.9
   },
   "4684272": {
    "fantasy_team": null,
@@ -5875,7 +5875,7 @@
    "id": "4702384",
    "last15": 9.0,
    "last30": 8.8,
-   "mpg": 11.9,
+   "mpg": 12.0,
    "name": "Nique Clifford",
    "nba_team": "OKC",
    "positions": [
@@ -6886,9 +6886,9 @@
   "5093267": {
    "fantasy_team": "King Coopa",
    "id": "5093267",
-   "last15": 44.4,
-   "last30": 37.6,
-   "mpg": 23.7,
+   "last15": 44.2,
+   "last30": 37.4,
+   "mpg": 23.8,
    "name": "Collin Murray-Boyles",
    "nba_team": "TOR",
    "positions": [
@@ -6898,7 +6898,7 @@
    "season_avg": 28.3,
    "slot": "PF",
    "status": "ACTIVE",
-   "value": 38.8
+   "value": 38.6
   },
   "5095151": {
    "fantasy_team": "Tropa do Nikola",
@@ -7423,8 +7423,8 @@
   "5142718": {
    "fantasy_team": "Contagem Hunters",
    "id": "5142718",
-   "last15": 24.4,
-   "last30": 29.3,
+   "last15": 25.4,
+   "last30": 29.9,
    "mpg": 33.9,
    "name": "AJ Dybantsa",
    "nba_team": "WAS",
@@ -7432,10 +7432,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 28.7,
+   "season_avg": 29.0,
    "slot": "SF",
    "status": "ACTIVE",
-   "value": 25.9
+   "value": 26.7
   },
   "5144091": {
    "fantasy_team": "King Coopa",
@@ -7561,25 +7561,25 @@
   "5159925": {
    "fantasy_team": null,
    "id": "5159925",
-   "last15": 7.0,
-   "last30": 7.0,
-   "mpg": 11.2,
+   "last15": 7.7,
+   "last30": 7.7,
+   "mpg": 11.3,
    "name": "Nikola Topic",
    "nba_team": "OKC",
    "positions": [
     "PG"
    ],
    "return_date": null,
-   "season_avg": 6.4,
+   "season_avg": 6.9,
    "slot": "",
    "status": "ACTIVE",
-   "value": 6.8
+   "value": 7.4
   },
   "5160992": {
    "fantasy_team": "King Coopa",
    "id": "5160992",
-   "last15": 27.3,
-   "last30": 23.0,
+   "last15": 27.4,
+   "last30": 23.1,
    "mpg": 25.9,
    "name": "Alex Sarr",
    "nba_team": "WAS",
@@ -7591,7 +7591,7 @@
    "season_avg": 25.8,
    "slot": "C",
    "status": "ACTIVE",
-   "value": 26.8
+   "value": 26.9
   },
   "5164559": {
    "fantasy_team": null,
@@ -7923,9 +7923,9 @@
   "5258459": {
    "fantasy_team": null,
    "id": "5258459",
-   "last15": 11.4,
-   "last30": 11.4,
-   "mpg": 10.1,
+   "last15": 11.9,
+   "last30": 11.9,
+   "mpg": 10.2,
    "name": "Ebuka Okorie",
    "nba_team": "DET",
    "positions": [
@@ -7933,10 +7933,10 @@
     "PG"
    ],
    "return_date": null,
-   "season_avg": 7.9,
+   "season_avg": 8.2,
    "slot": "",
    "status": "ACTIVE",
-   "value": 10.2
+   "value": 10.6
   },
   "5279129": {
    "fantasy_team": null,

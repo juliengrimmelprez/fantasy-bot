@@ -400,11 +400,11 @@
   "5105839:20261206",
   "4278355:20261221"
  ],
- "hot_status": "ok: 264 FAs, 4376 games",
+ "hot_status": "ok: 264 FAs, 4383 games",
  "last_activity_ms": 1797983455680,
  "last_digest": 1797996861.75034,
  "last_error_alert": 1797541371.2895603,
- "last_hot_check": 1797997458.966207,
+ "last_hot_check": 1797998435.0842245,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -465,7 +465,7 @@
    9
   ]
  },
- "matchup_periods_day": "2026-12-22",
+ "matchup_periods_day": "2026-12-23",
  "plan_status": "ok: day 64, matchup 10 [63]..[69], adds left 8, opp Tropa do Nikola",
  "players": {
   "1966": {
@@ -735,19 +735,19 @@
   "2990969": {
    "fantasy_team": null,
    "id": "2990969",
-   "last15": 6.3,
-   "last30": 7.4,
-   "mpg": 18.0,
+   "last15": 5.5,
+   "last30": 6.8,
+   "mpg": 17.4,
    "name": "Georges Niang",
    "nba_team": "GSW",
    "positions": [
     "PF"
    ],
    "return_date": null,
-   "season_avg": 10.8,
+   "season_avg": 10.4,
    "slot": "",
    "status": "ACTIVE",
-   "value": 7.9
+   "value": 7.2
   },
   "2990984": {
    "fantasy_team": null,
@@ -1346,8 +1346,8 @@
   "3134903": {
    "fantasy_team": null,
    "id": "3134903",
-   "last15": 15.4,
-   "last30": 14.3,
+   "last15": 15.6,
+   "last30": 14.4,
    "mpg": 14.2,
    "name": "Gary Payton II",
    "nba_team": "GSW",
@@ -1355,10 +1355,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 11.8,
+   "season_avg": 11.9,
    "slot": "",
    "status": "ACTIVE",
-   "value": 14.2
+   "value": 14.3
   },
   "3134907": {
    "fantasy_team": null,
@@ -3026,19 +3026,19 @@
   "4278049": {
    "fantasy_team": "BL0CK BY ZION",
    "id": "4278049",
-   "last15": 32.7,
-   "last30": 31.9,
-   "mpg": 23.3,
+   "last15": 33.3,
+   "last30": 32.2,
+   "mpg": 23.4,
    "name": "Daniel Gafford",
    "nba_team": "DAL",
    "positions": [
     "C"
    ],
    "return_date": null,
-   "season_avg": 28.5,
+   "season_avg": 28.6,
    "slot": "C",
    "status": "ACTIVE",
-   "value": 31.2
+   "value": 31.7
   },
   "4278053": {
    "fantasy_team": "Tropa do Nikola",
@@ -3712,8 +3712,8 @@
   "4397040": {
    "fantasy_team": null,
    "id": "4397040",
-   "last15": 14.8,
-   "last30": 15.2,
+   "last15": 15.0,
+   "last30": 15.3,
    "mpg": 15.3,
    "name": "Brandon Williams",
    "nba_team": "GSW",
@@ -3722,10 +3722,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 16.5,
+   "season_avg": 16.6,
    "slot": "",
    "status": "ACTIVE",
-   "value": 15.4
+   "value": 15.6
   },
   "4397077": {
    "fantasy_team": "Caxias French Fries",
@@ -5225,7 +5225,7 @@
    "id": "4593125",
    "last15": 20.5,
    "last30": 17.2,
-   "mpg": 15.6,
+   "mpg": 15.7,
    "name": "Santi Aldama",
    "nba_team": "DAL",
    "positions": [
@@ -6384,9 +6384,9 @@
   "4897262": {
    "fantasy_team": null,
    "id": "4897262",
-   "last15": 12.8,
-   "last30": 10.4,
-   "mpg": 17.4,
+   "last15": 13.0,
+   "last30": 10.6,
+   "mpg": 17.5,
    "name": "Will Richard",
    "nba_team": "GSW",
    "positions": [
@@ -6397,7 +6397,7 @@
    "season_avg": 13.0,
    "slot": "",
    "status": "ACTIVE",
-   "value": 12.9
+   "value": 13.0
   },
   "4897943": {
    "fantasy_team": null,
@@ -7718,8 +7718,8 @@
   "5211175": {
    "fantasy_team": "King Coopa",
    "id": "5211175",
-   "last15": 23.5,
-   "last30": 21.2,
+   "last15": 23.3,
+   "last30": 21.1,
    "mpg": 23.6,
    "name": "Zaccharie Risacher",
    "nba_team": "DAL",
@@ -7727,10 +7727,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 21.6,
+   "season_avg": 21.5,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 22.8
+   "value": 22.7
   },
   "5211176": {
    "fantasy_team": null,

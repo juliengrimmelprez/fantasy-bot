@@ -1536,23 +1536,6 @@
    "status": "ACTIVE",
    "value": 1.5
   },
-  "3137259": {
-   "fantasy_team": null,
-   "id": "3137259",
-   "last15": 4.2,
-   "last30": 7.1,
-   "mpg": 13.3,
-   "name": "Gabe Vincent",
-   "nba_team": "SAC",
-   "positions": [
-    "PG"
-   ],
-   "return_date": null,
-   "season_avg": 7.1,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 5.2
-  },
   "3138160": {
    "fantasy_team": "Lucky",
    "id": "3138160",
@@ -3585,6 +3568,23 @@
    "slot": "BE",
    "status": "OUT",
    "value": 24.9
+  },
+  "4396818": {
+   "fantasy_team": null,
+   "id": "4396818",
+   "last15": 0,
+   "last30": 0,
+   "mpg": null,
+   "name": "Jordan Miller",
+   "nba_team": "LAC",
+   "positions": [
+    "SF"
+   ],
+   "return_date": null,
+   "season_avg": 0,
+   "slot": "",
+   "status": "OUT",
+   "value": 0.0
   },
   "4396907": {
    "fantasy_team": "Lucky",

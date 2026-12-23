@@ -400,11 +400,11 @@
   "5214640:20261119",
   "3134908:20261121"
  ],
- "hot_status": "ok: 264 FAs, 4375 games",
+ "hot_status": "ok: 264 FAs, 4376 games",
  "last_activity_ms": 1797983455680,
  "last_digest": 1797989434.9980347,
  "last_error_alert": 1797541371.2895603,
- "last_hot_check": 1797990742.624243,
+ "last_hot_check": 1797991725.2712867,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -3077,8 +3077,8 @@
   "4278073": {
    "fantasy_team": "Polga Silva",
    "id": "4278073",
-   "last15": 39.5,
-   "last30": 45.4,
+   "last15": 39.8,
+   "last30": 45.6,
    "mpg": 33.6,
    "name": "Shai Gilgeous-Alexander",
    "nba_team": "OKC",
@@ -3086,10 +3086,10 @@
     "PG"
    ],
    "return_date": null,
-   "season_avg": 46.7,
+   "season_avg": 46.8,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 42.0
+   "value": 42.3
   },
   "4278076": {
    "fantasy_team": null,
@@ -3551,9 +3551,9 @@
   "4395724": {
    "fantasy_team": "Fernando  Diniz",
    "id": "4395724",
-   "last15": 32.4,
-   "last30": 35.7,
-   "mpg": 32.2,
+   "last15": 33.2,
+   "last30": 36.2,
+   "mpg": 32.3,
    "name": "Immanuel Quickley",
    "nba_team": "TOR",
    "positions": [
@@ -3561,10 +3561,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 35.1,
+   "season_avg": 35.4,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 33.3
+   "value": 34.0
   },
   "4395725": {
    "fantasy_team": "Contagem Hunters",
@@ -5591,8 +5591,8 @@
   "4683771": {
    "fantasy_team": "CCCP  Баскетбол",
    "id": "4683771",
-   "last15": 18.7,
-   "last30": 17.2,
+   "last15": 18.6,
+   "last30": 17.1,
    "mpg": 16.3,
    "name": "Ronald Holland II",
    "nba_team": "DET",
@@ -5604,7 +5604,7 @@
    "season_avg": 16.0,
    "slot": "PF",
    "status": "ACTIVE",
-   "value": 17.8
+   "value": 17.7
   },
   "4683774": {
    "fantasy_team": null,
@@ -5629,7 +5629,7 @@
    "id": "4683778",
    "last15": 27.7,
    "last30": 24.4,
-   "mpg": 28.0,
+   "mpg": 28.1,
    "name": "Jared McCain",
    "nba_team": "OKC",
    "positions": [
@@ -5891,7 +5891,7 @@
   "4702656": {
    "fantasy_team": null,
    "id": "4702656",
-   "last15": 10.5,
+   "last15": 10.6,
    "last30": 9.2,
    "mpg": 13.3,
    "name": "Alijah Martin",
@@ -5900,10 +5900,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 9.6,
+   "season_avg": 9.7,
    "slot": "",
    "status": "ACTIVE",
-   "value": 10.2
+   "value": 10.3
   },
   "4703889": {
    "fantasy_team": null,
@@ -7578,8 +7578,8 @@
   "5160992": {
    "fantasy_team": "King Coopa",
    "id": "5160992",
-   "last15": 28.7,
-   "last30": 23.8,
+   "last15": 28.9,
+   "last30": 23.9,
    "mpg": 26.1,
    "name": "Alex Sarr",
    "nba_team": "WAS",
@@ -7591,7 +7591,7 @@
    "season_avg": 26.1,
    "slot": "C",
    "status": "ACTIVE",
-   "value": 27.8
+   "value": 27.9
   },
   "5164559": {
    "fantasy_team": null,
@@ -7613,8 +7613,8 @@
   "5174563": {
    "fantasy_team": "Caxias French Fries",
    "id": "5174563",
-   "last15": 30.7,
-   "last30": 34.4,
+   "last15": 30.4,
+   "last30": 34.2,
    "mpg": 33.4,
    "name": "Kyshawn George",
    "nba_team": "WAS",
@@ -7626,13 +7626,13 @@
    "season_avg": 34.0,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 31.9
+   "value": 31.7
   },
   "5174983": {
    "fantasy_team": "Lakers x Bortolan 23",
    "id": "5174983",
-   "last15": 33.2,
-   "last30": 32.0,
+   "last15": 33.3,
+   "last30": 32.1,
    "mpg": 23.2,
    "name": "Aday Mara",
    "nba_team": "OKC",
@@ -7640,10 +7640,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 27.9,
+   "season_avg": 28.0,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 31.3
+   "value": 31.5
   },
   "5175643": {
    "fantasy_team": "Coringas do Gansola",
@@ -7820,8 +7820,8 @@
   "5238230": {
    "fantasy_team": null,
    "id": "5238230",
-   "last15": 8.3,
-   "last30": 9.5,
+   "last15": 8.2,
+   "last30": 9.4,
    "mpg": 18.4,
    "name": "Tre Johnson",
    "nba_team": "WAS",
@@ -7829,10 +7829,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 11.0,
+   "season_avg": 10.9,
    "slot": "",
    "status": "ACTIVE",
-   "value": 9.3
+   "value": 9.1
   },
   "5239561": {
    "fantasy_team": null,
@@ -7871,8 +7871,8 @@
   "5241364": {
    "fantasy_team": "Tiki Taka Laranja",
    "id": "5241364",
-   "last15": 21.5,
-   "last30": 21.0,
+   "last15": 22.0,
+   "last30": 21.2,
    "mpg": 20.0,
    "name": "Bennett Stirtz",
    "nba_team": "OKC",
@@ -7880,10 +7880,10 @@
     "PG"
    ],
    "return_date": null,
-   "season_avg": 17.9,
+   "season_avg": 18.0,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 20.2
+   "value": 20.6
   },
   "5242496": {
    "fantasy_team": null,

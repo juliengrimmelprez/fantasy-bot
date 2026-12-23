@@ -2001,7 +2001,7 @@
    "return_date": null,
    "season_avg": 24.1,
    "slot": "PF",
-   "status": "DAY_TO_DAY",
+   "status": "ACTIVE",
    "value": 28.5
   },
   "3912848": {
@@ -2906,7 +2906,7 @@
    "id": "4277905",
    "last15": 32.0,
    "last30": 36.0,
-   "mpg": 33.2,
+   "mpg": 33.3,
    "name": "Trae Young",
    "nba_team": "WAS",
    "positions": [
@@ -3551,8 +3551,8 @@
   "4395724": {
    "fantasy_team": "Fernando  Diniz",
    "id": "4395724",
-   "last15": 26.9,
-   "last30": 32.0,
+   "last15": 27.5,
+   "last30": 32.4,
    "mpg": 31.5,
    "name": "Immanuel Quickley",
    "nba_team": "TOR",
@@ -3561,10 +3561,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 33.5,
+   "season_avg": 33.6,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 29.2
+   "value": 29.7
   },
   "4395725": {
    "fantasy_team": "Contagem Hunters",
@@ -4185,9 +4185,9 @@
   "4431893": {
    "fantasy_team": "Tiki Taka Laranja",
    "id": "4431893",
-   "last15": 23.0,
-   "last30": 19.1,
-   "mpg": 19.7,
+   "last15": 23.2,
+   "last30": 19.2,
+   "mpg": 19.8,
    "name": "Jamison Battle",
    "nba_team": "TOR",
    "positions": [
@@ -4197,7 +4197,7 @@
    "season_avg": 16.5,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 20.7
+   "value": 20.8
   },
   "4432107": {
    "fantasy_team": null,
@@ -5645,8 +5645,8 @@
   "4684272": {
    "fantasy_team": null,
    "id": "4684272",
-   "last15": 20.4,
-   "last30": 19.6,
+   "last15": 20.5,
+   "last30": 19.7,
    "mpg": 30.6,
    "name": "Ja'Kobe Walter",
    "nba_team": "TOR",
@@ -5657,7 +5657,7 @@
    "season_avg": 22.0,
    "slot": "",
    "status": "ACTIVE",
-   "value": 20.9
+   "value": 21.0
   },
   "4684275": {
    "fantasy_team": null,
@@ -6886,8 +6886,8 @@
   "5093267": {
    "fantasy_team": "King Coopa",
    "id": "5093267",
-   "last15": 39.4,
-   "last30": 34.8,
+   "last15": 40.2,
+   "last30": 35.2,
    "mpg": 23.3,
    "name": "Collin Murray-Boyles",
    "nba_team": "TOR",
@@ -6895,10 +6895,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 27.2,
+   "season_avg": 27.4,
    "slot": "PF",
    "status": "ACTIVE",
-   "value": 35.1
+   "value": 35.7
   },
   "5095151": {
    "fantasy_team": "Tropa do Nikola",
@@ -7580,7 +7580,7 @@
    "id": "5160992",
    "last15": 27.0,
    "last30": 22.9,
-   "mpg": 25.7,
+   "mpg": 25.8,
    "name": "Alex Sarr",
    "nba_team": "WAS",
    "positions": [
@@ -7820,19 +7820,19 @@
   "5238230": {
    "fantasy_team": null,
    "id": "5238230",
-   "last15": 9.8,
-   "last30": 10.3,
-   "mpg": 18.8,
+   "last15": 8.0,
+   "last30": 9.3,
+   "mpg": 18.1,
    "name": "Tre Johnson",
    "nba_team": "WAS",
    "positions": [
     "SG"
    ],
    "return_date": null,
-   "season_avg": 11.3,
+   "season_avg": 10.9,
    "slot": "",
    "status": "ACTIVE",
-   "value": 10.3
+   "value": 9.0
   },
   "5239561": {
    "fantasy_team": null,
@@ -8257,7 +8257,7 @@
    "id": "6609",
    "last15": 8.3,
    "last30": 7.1,
-   "mpg": 14.0,
+   "mpg": 14.1,
    "name": "Khris Middleton",
    "nba_team": "WAS",
    "positions": [

@@ -402,7 +402,7 @@
   "6478:20261128"
  ],
  "hot_status": "ok: 264 FAs, 4384 games",
- "last_activity_ms": 1797983455680,
+ "last_activity_ms": 1798017036375,
  "last_digest": 1798015464.7757585,
  "last_error_alert": 1797541371.2895603,
  "last_hot_check": 1798016660.9917128,
@@ -467,7 +467,7 @@
   ]
  },
  "matchup_periods_day": "2026-12-23",
- "plan_status": "ok: day 65, matchup 10 [63]..[69], adds left 8, opp Tropa do Nikola",
+ "plan_status": "ok: day 65, matchup 10 [63]..[69], adds left 7, opp Tropa do Nikola",
  "players": {
   "1966": {
    "fantasy_team": "Lakers x Bortolan 23",
@@ -2833,7 +2833,7 @@
    "value": 10.8
   },
   "4277843": {
-   "fantasy_team": "Coringas do Gansola",
+   "fantasy_team": null,
    "id": "4277843",
    "last15": 22.0,
    "last30": 16.2,
@@ -2846,7 +2846,7 @@
    ],
    "return_date": null,
    "season_avg": 11.5,
-   "slot": "BE",
+   "slot": "",
    "status": "ACTIVE",
    "value": 18.3
   },
@@ -5115,7 +5115,7 @@
    "value": 7.6
   },
   "4592479": {
-   "fantasy_team": null,
+   "fantasy_team": "King Coopa",
    "id": "4592479",
    "last15": 18.4,
    "last30": 23.4,
@@ -5128,12 +5128,12 @@
    ],
    "return_date": null,
    "season_avg": 23.3,
-   "slot": "",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 20.1
   },
   "4592492": {
-   "fantasy_team": null,
+   "fantasy_team": "Coringas do Gansola",
    "id": "4592492",
    "last15": 34.8,
    "last30": 34.2,
@@ -5145,7 +5145,7 @@
    ],
    "return_date": null,
    "season_avg": 25.1,
-   "slot": "",
+   "slot": "BE",
    "status": "DAY_TO_DAY",
    "value": 31.4
   },
@@ -5644,7 +5644,7 @@
    "value": 26.7
   },
   "4684272": {
-   "fantasy_team": null,
+   "fantasy_team": "Lakers x Bortolan 23",
    "id": "4684272",
    "last15": 21.5,
    "last30": 20.3,
@@ -5656,7 +5656,7 @@
    ],
    "return_date": null,
    "season_avg": 22.3,
-   "slot": "",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 21.8
   },
@@ -6851,7 +6851,7 @@
    "value": 15.6
   },
   "5081727": {
-   "fantasy_team": "Lakers x Bortolan 23",
+   "fantasy_team": null,
    "id": "5081727",
    "last15": 15.8,
    "last30": 16.5,
@@ -6863,7 +6863,7 @@
    ],
    "return_date": null,
    "season_avg": 17.4,
-   "slot": "BE",
+   "slot": "",
    "status": "ACTIVE",
    "value": 16.4
   },
@@ -7717,7 +7717,7 @@
    "value": 21.1
   },
   "5211175": {
-   "fantasy_team": "King Coopa",
+   "fantasy_team": null,
    "id": "5211175",
    "last15": 28.7,
    "last30": 23.8,
@@ -7729,7 +7729,7 @@
    ],
    "return_date": null,
    "season_avg": 22.7,
-   "slot": "BE",
+   "slot": "",
    "status": "ACTIVE",
    "value": 26.6
   },

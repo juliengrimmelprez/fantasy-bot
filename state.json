@@ -1670,7 +1670,7 @@
    "return_date": null,
    "season_avg": 25.7,
    "slot": "BE",
-   "status": "DAY_TO_DAY",
+   "status": "OUT",
    "value": 29.4
   },
   "3155535": {
@@ -2904,9 +2904,9 @@
   "4277905": {
    "fantasy_team": "BL0CK BY ZION",
    "id": "4277905",
-   "last15": 31.6,
-   "last30": 35.8,
-   "mpg": 33.0,
+   "last15": 31.9,
+   "last30": 35.9,
+   "mpg": 33.1,
    "name": "Trae Young",
    "nba_team": "WAS",
    "positions": [
@@ -2916,7 +2916,7 @@
    "season_avg": 35.3,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 32.9
+   "value": 33.1
   },
   "4277919": {
    "fantasy_team": null,
@@ -3392,9 +3392,9 @@
   "4395625": {
    "fantasy_team": "Lebron GOAT",
    "id": "4395625",
-   "last15": 21.2,
-   "last30": 21.2,
-   "mpg": 31.9,
+   "last15": 21.0,
+   "last30": 21.0,
+   "mpg": 32.0,
    "name": "RJ Barrett",
    "nba_team": "TOR",
    "positions": [
@@ -3402,10 +3402,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 30.3,
+   "season_avg": 30.2,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 24.4
+   "value": 24.2
   },
   "4395626": {
    "fantasy_team": "CCCP  Баскетбол",
@@ -3551,8 +3551,8 @@
   "4395724": {
    "fantasy_team": "Fernando  Diniz",
    "id": "4395724",
-   "last15": 26.8,
-   "last30": 31.9,
+   "last15": 27.0,
+   "last30": 32.1,
    "mpg": 31.3,
    "name": "Immanuel Quickley",
    "nba_team": "TOR",
@@ -3561,10 +3561,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 33.4,
+   "season_avg": 33.5,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 29.1
+   "value": 29.3
   },
   "4395725": {
    "fantasy_team": "Contagem Hunters",
@@ -4362,7 +4362,7 @@
    "id": "4432241",
    "last15": 14.9,
    "last30": 19.5,
-   "mpg": 22.6,
+   "mpg": 22.7,
    "name": "Jamal Shead",
    "nba_team": "TOR",
    "positions": [
@@ -6886,8 +6886,8 @@
   "5093267": {
    "fantasy_team": "King Coopa",
    "id": "5093267",
-   "last15": 35.6,
-   "last30": 32.7,
+   "last15": 36.2,
+   "last30": 33.0,
    "mpg": 23.1,
    "name": "Collin Murray-Boyles",
    "nba_team": "TOR",
@@ -6895,10 +6895,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 26.4,
+   "season_avg": 26.5,
    "slot": "PF",
    "status": "ACTIVE",
-   "value": 32.4
+   "value": 32.8
   },
   "5095151": {
    "fantasy_team": "Tropa do Nikola",
@@ -7423,19 +7423,19 @@
   "5142718": {
    "fantasy_team": "Contagem Hunters",
    "id": "5142718",
-   "last15": 21.4,
-   "last30": 27.7,
-   "mpg": 33.2,
+   "last15": 21.7,
+   "last30": 27.9,
+   "mpg": 33.3,
    "name": "AJ Dybantsa",
    "nba_team": "WAS",
    "positions": [
     "SF"
    ],
    "return_date": null,
-   "season_avg": 27.9,
+   "season_avg": 28.0,
    "slot": "SF",
    "status": "ACTIVE",
-   "value": 23.7
+   "value": 23.9
   },
   "5144091": {
    "fantasy_team": "King Coopa",
@@ -7495,7 +7495,7 @@
    "id": "5149115",
    "last15": 8.8,
    "last30": 15.4,
-   "mpg": 19.4,
+   "mpg": 19.5,
    "name": "Allen Graves",
    "nba_team": "TOR",
    "positions": [
@@ -7578,9 +7578,9 @@
   "5160992": {
    "fantasy_team": "King Coopa",
    "id": "5160992",
-   "last15": 26.4,
-   "last30": 22.5,
-   "mpg": 25.5,
+   "last15": 26.9,
+   "last30": 22.8,
+   "mpg": 25.6,
    "name": "Alex Sarr",
    "nba_team": "WAS",
    "positions": [
@@ -7588,10 +7588,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 25.6,
+   "season_avg": 25.7,
    "slot": "C",
    "status": "ACTIVE",
-   "value": 26.1
+   "value": 26.4
   },
   "5164559": {
    "fantasy_team": null,
@@ -7615,7 +7615,7 @@
    "id": "5174563",
    "last15": 28.9,
    "last30": 33.4,
-   "mpg": 32.5,
+   "mpg": 32.6,
    "name": "Kyshawn George",
    "nba_team": "WAS",
    "positions": [
@@ -8185,9 +8185,9 @@
   "6583": {
    "fantasy_team": "Bull Market",
    "id": "6583",
-   "last15": 43.7,
-   "last30": 48.9,
-   "mpg": 33.4,
+   "last15": 44.3,
+   "last30": 49.3,
+   "mpg": 33.5,
    "name": "Anthony Davis",
    "nba_team": "WAS",
    "positions": [
@@ -8195,10 +8195,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 46.7,
+   "season_avg": 46.9,
    "slot": "C",
    "status": "ACTIVE",
-   "value": 44.7
+   "value": 45.2
   },
   "6585": {
    "fantasy_team": null,

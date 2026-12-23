@@ -400,11 +400,11 @@
   "5105839:20261206",
   "4278355:20261221"
  ],
- "hot_status": "ok: 264 FAs, 4383 games",
+ "hot_status": "ok: 264 FAs, 4384 games",
  "last_activity_ms": 1797983455680,
  "last_digest": 1797996861.75034,
  "last_error_alert": 1797541371.2895603,
- "last_hot_check": 1797998435.0842245,
+ "last_hot_check": 1797999379.3819761,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -5223,9 +5223,9 @@
   "4593125": {
    "fantasy_team": "Lebron GOAT",
    "id": "4593125",
-   "last15": 22.3,
-   "last30": 18.1,
-   "mpg": 15.9,
+   "last15": 22.5,
+   "last30": 18.2,
+   "mpg": 16.0,
    "name": "Santi Aldama",
    "nba_team": "DAL",
    "positions": [
@@ -5233,10 +5233,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 14.7,
+   "season_avg": 14.8,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 19.7
+   "value": 19.8
   },
   "4593803": {
    "fantasy_team": null,
@@ -6296,8 +6296,8 @@
   "4873153": {
    "fantasy_team": "Tiki Taka Laranja",
    "id": "4873153",
-   "last15": 21.3,
-   "last30": 19.0,
+   "last15": 21.5,
+   "last30": 19.1,
    "mpg": 18.4,
    "name": "Morez Johnson Jr.",
    "nba_team": "DAL",
@@ -6309,7 +6309,7 @@
    "season_avg": 15.5,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 19.3
+   "value": 19.4
   },
   "4873201": {
    "fantasy_team": null,

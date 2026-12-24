@@ -416,7 +416,7 @@
  "last_activity_ms": 1798091393924,
  "last_digest": 1798089395.6168947,
  "last_error_alert": 1797541371.2895603,
- "last_hot_check": 1798091539.1136384,
+ "last_hot_check": 1798092506.4362257,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -3952,7 +3952,7 @@
    "id": "4398390",
    "last15": 11.7,
    "last30": 11.7,
-   "mpg": 8.7,
+   "mpg": 8.8,
    "name": "Jalen Pickett",
    "nba_team": "LAC",
    "positions": [
@@ -7659,9 +7659,9 @@
   "5175737": {
    "fantasy_team": "Fernando  Diniz",
    "id": "5175737",
-   "last15": 36.1,
+   "last15": 36.0,
    "last30": 34.1,
-   "mpg": 31.9,
+   "mpg": 32.0,
    "name": "Yaxel Lendeborg",
    "nba_team": "GSW",
    "positions": [
@@ -7672,7 +7672,7 @@
    "season_avg": 34.0,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 35.4
+   "value": 35.3
   },
   "5203685": {
    "fantasy_team": "Fernando  Diniz",
@@ -8248,7 +8248,6 @@
   }
  },
  "sent_keys": [
-  "drop:3134907:1793286026048",
   "drop:5214640:1793287957281",
   "inj:3907497:OUT",
   "drop:4277919:1793315641521",
@@ -8747,6 +8746,7 @@
   "inj:4279888:OUT",
   "hot:4397020:20261224",
   "cold:4277961:20261224",
-  "hot:4278355:20261224"
+  "hot:4278355:20261224",
+  "cold:4066457:20261224"
  ]
 }

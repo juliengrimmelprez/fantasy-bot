@@ -1080,8 +1080,8 @@
   "3064290": {
    "fantasy_team": null,
    "id": "3064290",
-   "last15": 16.8,
-   "last30": 17.8,
+   "last15": 17.8,
+   "last30": 18.3,
    "mpg": 27.2,
    "name": "Aaron Gordon",
    "nba_team": "LAC",
@@ -1089,10 +1089,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 21.1,
+   "season_avg": 21.3,
    "slot": "",
    "status": "ACTIVE",
-   "value": 18.3
+   "value": 19.0
   },
   "3064440": {
    "fantasy_team": "Lakers x Bortolan 23",
@@ -1758,8 +1758,8 @@
   "3213": {
    "fantasy_team": null,
    "id": "3213",
-   "last15": 13.4,
-   "last30": 14.2,
+   "last15": 13.3,
+   "last30": 14.1,
    "mpg": 16.2,
    "name": "Al Horford",
    "nba_team": "GSW",
@@ -1771,7 +1771,7 @@
    "season_avg": 14.5,
    "slot": "",
    "status": "ACTIVE",
-   "value": 13.8
+   "value": 13.7
   },
   "3442": {
    "fantasy_team": null,
@@ -1793,8 +1793,8 @@
   "3448": {
    "fantasy_team": "Lucky",
    "id": "3448",
-   "last15": 18.4,
-   "last30": 20.6,
+   "last15": 19.4,
+   "last30": 21.1,
    "mpg": 23.4,
    "name": "Brook Lopez",
    "nba_team": "LAC",
@@ -1802,10 +1802,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 25.3,
+   "season_avg": 25.5,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 20.8
+   "value": 21.6
   },
   "3449": {
    "fantasy_team": null,
@@ -2035,8 +2035,8 @@
   "3913176": {
    "fantasy_team": "Tiki Taka Laranja",
    "id": "3913176",
-   "last15": 19.0,
-   "last30": 25.5,
+   "last15": 19.3,
+   "last30": 25.6,
    "mpg": 27.8,
    "name": "Brandon Ingram",
    "nba_team": "LAC",
@@ -2045,10 +2045,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 25.5,
+   "season_avg": 25.6,
    "slot": "SF",
    "status": "ACTIVE",
-   "value": 21.3
+   "value": 21.5
   },
   "3914044": {
    "fantasy_team": null,
@@ -2351,8 +2351,8 @@
   "4065731": {
    "fantasy_team": null,
    "id": "4065731",
-   "last15": 6.5,
-   "last30": 8.8,
+   "last15": 6.3,
+   "last30": 8.7,
    "mpg": 13.1,
    "name": "Jay Huff",
    "nba_team": "IND",
@@ -2363,7 +2363,7 @@
    "season_avg": 11.7,
    "slot": "",
    "status": "ACTIVE",
-   "value": 8.3
+   "value": 8.2
   },
   "4065732": {
    "fantasy_team": "Bull Market",
@@ -2404,8 +2404,8 @@
   "4065778": {
    "fantasy_team": "Bull Market",
    "id": "4065778",
-   "last15": 15.1,
-   "last30": 15.3,
+   "last15": 15.7,
+   "last30": 15.6,
    "mpg": 24.0,
    "name": "Max Strus",
    "nba_team": "LAC",
@@ -2413,10 +2413,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 17.8,
+   "season_avg": 18.0,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 16.1
+   "value": 16.5
   },
   "4065804": {
    "fantasy_team": null,
@@ -5180,9 +5180,9 @@
   "4592714": {
    "fantasy_team": null,
    "id": "4592714",
-   "last15": 4.0,
-   "last30": 3.2,
-   "mpg": 3.6,
+   "last15": 6.0,
+   "last30": 4.8,
+   "mpg": 3.7,
    "name": "Pat Spencer",
    "nba_team": "PHO",
    "positions": [
@@ -5190,10 +5190,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 4.1,
+   "season_avg": 5.0,
    "slot": "",
    "status": "ACTIVE",
-   "value": 4.0
+   "value": 5.7
   },
   "4592829": {
    "fantasy_team": null,
@@ -5849,8 +5849,8 @@
   "4702352": {
    "fantasy_team": null,
    "id": "4702352",
-   "last15": 12.6,
-   "last30": 9.6,
+   "last15": 12.4,
+   "last30": 9.5,
    "mpg": 18.8,
    "name": "Kobe Sanders",
    "nba_team": "LAC",
@@ -5858,10 +5858,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 13.4,
+   "season_avg": 13.3,
    "slot": "",
    "status": "ACTIVE",
-   "value": 12.8
+   "value": 12.7
   },
   "4702382": {
    "fantasy_team": "CCCP  Баскетбол",
@@ -6397,7 +6397,7 @@
    "id": "4897262",
    "last15": 14.8,
    "last30": 11.9,
-   "mpg": 17.7,
+   "mpg": 17.8,
    "name": "Will Richard",
    "nba_team": "GSW",
    "positions": [
@@ -6538,7 +6538,7 @@
    "id": "4997536",
    "last15": 18.2,
    "last30": 19.8,
-   "mpg": 20.2,
+   "mpg": 20.3,
    "name": "Gui Santos",
    "nba_team": "GSW",
    "positions": [
@@ -7190,8 +7190,8 @@
   "5106060": {
    "fantasy_team": null,
    "id": "5106060",
-   "last15": 3.7,
-   "last30": 7.1,
+   "last15": 4.0,
+   "last30": 7.3,
    "mpg": 15.4,
    "name": "Jarace Walker",
    "nba_team": "IND",
@@ -7203,7 +7203,7 @@
    "season_avg": 11.4,
    "slot": "",
    "status": "ACTIVE",
-   "value": 6.4
+   "value": 6.6
   },
   "5106258": {
    "fantasy_team": null,
@@ -7523,7 +7523,7 @@
    "id": "5157066",
    "last15": 1.7,
    "last30": 1.7,
-   "mpg": 7.7,
+   "mpg": 8.0,
    "name": "Johnny Furphy",
    "nba_team": "IND",
    "positions": [

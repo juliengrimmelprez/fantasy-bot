@@ -412,11 +412,11 @@
   "4280151:20261122",
   "4278355:20261224"
  ],
- "hot_status": "ok: 263 FAs, 4490 games",
+ "hot_status": "ok: 263 FAs, 4493 games",
  "last_activity_ms": 1798089479773,
  "last_digest": 1798089395.6168947,
  "last_error_alert": 1797541371.2895603,
- "last_hot_check": 1798089624.9748783,
+ "last_hot_check": 1798090582.824099,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -1358,19 +1358,19 @@
   "3134903": {
    "fantasy_team": null,
    "id": "3134903",
-   "last15": 14.5,
-   "last30": 13.8,
-   "mpg": 14.3,
+   "last15": 15.1,
+   "last30": 14.2,
+   "mpg": 14.4,
    "name": "Gary Payton II",
    "nba_team": "GSW",
    "positions": [
     "SG"
    ],
    "return_date": null,
-   "season_avg": 11.7,
+   "season_avg": 11.9,
    "slot": "",
    "status": "ACTIVE",
-   "value": 13.5
+   "value": 14.0
   },
   "3134907": {
    "fantasy_team": null,
@@ -1549,8 +1549,8 @@
   "3138160": {
    "fantasy_team": "Lucky",
    "id": "3138160",
-   "last15": 23.6,
-   "last30": 26.4,
+   "last15": 23.4,
+   "last30": 26.3,
    "mpg": 23.4,
    "name": "Caleb Martin",
    "nba_team": "DAL",
@@ -1561,7 +1561,7 @@
    "season_avg": 21.9,
    "slot": "BE",
    "status": "ACTIVE",
-   "value": 23.0
+   "value": 22.9
   },
   "3138196": {
    "fantasy_team": "Lucky",
@@ -2407,7 +2407,7 @@
    "id": "4065778",
    "last15": 18.1,
    "last30": 16.8,
-   "mpg": 24.7,
+   "mpg": 24.8,
    "name": "Max Strus",
    "nba_team": "LAC",
    "positions": [
@@ -3968,9 +3968,9 @@
   "4398390": {
    "fantasy_team": null,
    "id": "4398390",
-   "last15": 12.0,
-   "last30": 12.0,
-   "mpg": 8.6,
+   "last15": 11.7,
+   "last30": 11.7,
+   "mpg": 8.7,
    "name": "Jalen Pickett",
    "nba_team": "LAC",
    "positions": [
@@ -3978,10 +3978,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 7.6,
+   "season_avg": 7.4,
    "slot": "",
    "status": "ACTIVE",
-   "value": 10.4
+   "value": 10.2
   },
   "4431671": {
    "fantasy_team": "Lucky",
@@ -5937,9 +5937,9 @@
   "4709138": {
    "fantasy_team": "CCCP  Баскетбол",
    "id": "4709138",
-   "last15": 36.8,
-   "last30": 35.3,
-   "mpg": 32.9,
+   "last15": 37.2,
+   "last30": 35.6,
+   "mpg": 33.0,
    "name": "Brandin Podziemski",
    "nba_team": "GSW",
    "positions": [
@@ -5947,10 +5947,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 32.7,
+   "season_avg": 32.9,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 35.3
+   "value": 35.7
   },
   "4711272": {
    "fantasy_team": null,
@@ -8214,8 +8214,8 @@
   "6589": {
    "fantasy_team": null,
    "id": "6589",
-   "last15": 16.0,
-   "last30": 17.0,
+   "last15": 16.7,
+   "last30": 17.2,
    "mpg": 26.0,
    "name": "Draymond Green",
    "nba_team": "GSW",
@@ -8224,10 +8224,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 20.5,
+   "season_avg": 20.6,
    "slot": "",
    "status": "ACTIVE",
-   "value": 17.6
+   "value": 18.0
   },
   "6606": {
    "fantasy_team": "Bull Market",

@@ -412,11 +412,11 @@
   "4280151:20261122",
   "4278355:20261224"
  ],
- "hot_status": "ok: 263 FAs, 4493 games",
+ "hot_status": "ok: 262 FAs, 4467 games",
  "last_activity_ms": 1798091393924,
  "last_digest": 1798089395.6168947,
  "last_error_alert": 1797541371.2895603,
- "last_hot_check": 1798090582.824099,
+ "last_hot_check": 1798091539.1136384,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -1081,8 +1081,8 @@
   "3064290": {
    "fantasy_team": null,
    "id": "3064290",
-   "last15": 20.0,
-   "last30": 19.4,
+   "last15": 20.6,
+   "last30": 19.7,
    "mpg": 28.0,
    "name": "Aaron Gordon",
    "nba_team": "LAC",
@@ -1090,10 +1090,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 21.8,
+   "season_avg": 21.9,
    "slot": "",
    "status": "ACTIVE",
-   "value": 20.6
+   "value": 21.0
   },
   "3064440": {
    "fantasy_team": "Lakers x Bortolan 23",
@@ -5919,9 +5919,9 @@
   "4709138": {
    "fantasy_team": "CCCP  Баскетбол",
    "id": "4709138",
-   "last15": 38.4,
-   "last30": 36.3,
-   "mpg": 33.1,
+   "last15": 38.2,
+   "last30": 36.2,
+   "mpg": 33.2,
    "name": "Brandin Podziemski",
    "nba_team": "GSW",
    "positions": [
@@ -5929,10 +5929,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 33.2,
+   "season_avg": 33.1,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 36.6
+   "value": 36.5
   },
   "4711272": {
    "fantasy_team": null,
@@ -8198,7 +8198,7 @@
    "id": "6589",
    "last15": 16.3,
    "last30": 17.1,
-   "mpg": 26.0,
+   "mpg": 26.1,
    "name": "Draymond Green",
    "nba_team": "GSW",
    "positions": [

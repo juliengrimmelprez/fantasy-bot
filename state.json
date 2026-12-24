@@ -1532,22 +1532,22 @@
    "status": "ACTIVE",
    "value": 0.0
   },
-  "3136777": {
+  "3137259": {
    "fantasy_team": null,
-   "id": "3136777",
-   "last15": 1.0,
-   "last30": 1.0,
-   "mpg": 3.8,
-   "name": "Jae'Sean Tate",
-   "nba_team": "HOU",
+   "id": "3137259",
+   "last15": 3.7,
+   "last30": 7.4,
+   "mpg": 12.6,
+   "name": "Gabe Vincent",
+   "nba_team": "SAC",
    "positions": [
-    "SF"
+    "PG"
    ],
    "return_date": null,
-   "season_avg": 1.8,
+   "season_avg": 6.6,
    "slot": "",
    "status": "ACTIVE",
-   "value": 1.3
+   "value": 4.7
   },
   "3138160": {
    "fantasy_team": "Lucky",
@@ -3582,23 +3582,6 @@
    "status": "OUT",
    "value": 24.9
   },
-  "4396818": {
-   "fantasy_team": null,
-   "id": "4396818",
-   "last15": 0,
-   "last30": 0,
-   "mpg": null,
-   "name": "Jordan Miller",
-   "nba_team": "LAC",
-   "positions": [
-    "SF"
-   ],
-   "return_date": null,
-   "season_avg": 0,
-   "slot": "",
-   "status": "OUT",
-   "value": 0.0
-  },
   "4396907": {
    "fantasy_team": "Lucky",
    "id": "4396907",
@@ -4509,6 +4492,24 @@
    "slot": "",
    "status": "ACTIVE",
    "value": 8.0
+  },
+  "4432809": {
+   "fantasy_team": null,
+   "id": "4432809",
+   "last15": 0,
+   "last30": 0,
+   "mpg": null,
+   "name": "Cole Anthony",
+   "nba_team": "FA",
+   "positions": [
+    "PG",
+    "SG"
+   ],
+   "return_date": null,
+   "season_avg": 0,
+   "slot": "",
+   "status": "ACTIVE",
+   "value": 0.0
   },
   "4432810": {
    "fantasy_team": null,

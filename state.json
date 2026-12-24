@@ -416,7 +416,7 @@
   "4066372:20261125"
  ],
  "hot_status": "ok: 264 FAs, 4511 games",
- "last_activity_ms": 1798100933179,
+ "last_activity_ms": 1798114670792,
  "last_digest": 1798111702.2617753,
  "last_error_alert": 1797541371.2895603,
  "last_hot_check": 1798114590.1495564,
@@ -1654,7 +1654,7 @@
    "value": 12.3
   },
   "3155526": {
-   "fantasy_team": "Fernando  Diniz",
+   "fantasy_team": null,
    "id": "3155526",
    "last15": 31.4,
    "last30": 28.6,
@@ -1667,7 +1667,7 @@
    ],
    "return_date": null,
    "season_avg": 25.7,
-   "slot": "UT",
+   "slot": "",
    "status": "OUT",
    "value": 29.4
   },
@@ -2107,7 +2107,7 @@
    "value": 35.3
   },
   "3934673": {
-   "fantasy_team": null,
+   "fantasy_team": "Fernando  Diniz",
    "id": "3934673",
    "last15": 0,
    "last30": 0,
@@ -2120,7 +2120,7 @@
    ],
    "return_date": null,
    "season_avg": 0,
-   "slot": "",
+   "slot": "UT",
    "status": "OUT",
    "value": 23.0
   },
@@ -8287,7 +8287,6 @@
   }
  },
  "sent_keys": [
-  "inj:3907497:OUT",
   "drop:4277919:1793315641521",
   "drop:3912848:1793315680702",
   "hot:4277919:20261029",
@@ -8786,6 +8785,7 @@
   "cold:4277961:20261224",
   "hot:4278355:20261224",
   "cold:4066457:20261224",
-  "drop:5175643:1798100933179"
+  "drop:5175643:1798100933179",
+  "drop:3155526:1798114670792"
  ]
 }

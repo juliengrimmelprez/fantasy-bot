@@ -416,7 +416,7 @@
   "4431893:20261211"
  ],
  "hot_status": "ok: 264 FAs, 4521 games",
- "last_activity_ms": 1798091393924,
+ "last_activity_ms": 1798100933179,
  "last_digest": 1798100544.9753013,
  "last_error_alert": 1797541371.2895603,
  "last_hot_check": 1798100182.027651,
@@ -3283,7 +3283,7 @@
    "value": 26.9
   },
   "4278594": {
-   "fantasy_team": "Fernando  Diniz",
+   "fantasy_team": null,
    "id": "4278594",
    "last15": 19.7,
    "last30": 18.6,
@@ -3296,7 +3296,7 @@
    ],
    "return_date": null,
    "season_avg": 21.3,
-   "slot": "BE",
+   "slot": "",
    "status": "OUT",
    "value": 20.2
   },
@@ -5164,7 +5164,7 @@
    "value": 30.3
   },
   "4592691": {
-   "fantasy_team": null,
+   "fantasy_team": "Coringas do Gansola",
    "id": "4592691",
    "last15": 24.0,
    "last30": 21.6,
@@ -5177,7 +5177,7 @@
    ],
    "return_date": null,
    "season_avg": 20.3,
-   "slot": "",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 22.7
   },
@@ -7661,7 +7661,7 @@
    "value": 36.8
   },
   "5175643": {
-   "fantasy_team": "Coringas do Gansola",
+   "fantasy_team": null,
    "id": "5175643",
    "last15": 22.6,
    "last30": 19.9,
@@ -7674,7 +7674,7 @@
    ],
    "return_date": null,
    "season_avg": 18.7,
-   "slot": "UT",
+   "slot": "",
    "status": "ACTIVE",
    "value": 21.2
   },
@@ -7731,7 +7731,7 @@
    "value": 21.0
   },
   "5211175": {
-   "fantasy_team": null,
+   "fantasy_team": "Fernando  Diniz",
    "id": "5211175",
    "last15": 27.7,
    "last30": 23.6,
@@ -7743,7 +7743,7 @@
    ],
    "return_date": null,
    "season_avg": 22.7,
-   "slot": "",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 25.9
   },
@@ -8287,7 +8287,6 @@
   }
  },
  "sent_keys": [
-  "drop:5214640:1793287957281",
   "inj:3907497:OUT",
   "drop:4277919:1793315641521",
   "drop:3912848:1793315680702",
@@ -8786,6 +8785,7 @@
   "hot:4397020:20261224",
   "cold:4277961:20261224",
   "hot:4278355:20261224",
-  "cold:4066457:20261224"
+  "cold:4066457:20261224",
+  "drop:5175643:1798100933179"
  ]
 }

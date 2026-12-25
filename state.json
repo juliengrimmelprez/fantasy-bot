@@ -2121,7 +2121,7 @@
    "return_date": null,
    "season_avg": 0,
    "slot": "UT",
-   "status": "OUT",
+   "status": "ACTIVE",
    "value": 23.0
   },
   "3934719": {
@@ -2692,8 +2692,8 @@
   "4066457": {
    "fantasy_team": "King Coopa",
    "id": "4066457",
-   "last15": 40.2,
-   "last30": 37.2,
+   "last15": 40.1,
+   "last30": 37.1,
    "mpg": 35.2,
    "name": "Austin Reaves",
    "nba_team": "LAL",
@@ -2702,10 +2702,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 37.9,
+   "season_avg": 37.8,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 39.4
+   "value": 39.3
   },
   "4066648": {
    "fantasy_team": "Lucky",

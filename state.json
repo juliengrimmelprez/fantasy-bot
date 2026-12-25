@@ -415,11 +415,11 @@
   "4997528:20261220",
   "3134903:20261219"
  ],
- "hot_status": "ok: 262 FAs, 4528 games",
+ "hot_status": "ok: 262 FAs, 4532 games",
  "last_activity_ms": 1798232003485,
  "last_digest": 1798233863.3943205,
  "last_error_alert": 1797541371.2895603,
- "last_hot_check": 1798234581.798074,
+ "last_hot_check": 1798235544.0051374,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -540,9 +540,9 @@
   "2528210": {
    "fantasy_team": null,
    "id": "2528210",
-   "last15": 13.8,
-   "last30": 9.5,
-   "mpg": 13.4,
+   "last15": 13.5,
+   "last30": 9.3,
+   "mpg": 13.5,
    "name": "Tim Hardaway Jr.",
    "nba_team": "MIA",
    "positions": [
@@ -550,10 +550,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 7.7,
+   "season_avg": 7.6,
    "slot": "",
    "status": "ACTIVE",
-   "value": 11.6
+   "value": 11.4
   },
   "2528426": {
    "fantasy_team": null,
@@ -1048,8 +1048,8 @@
   "3059319": {
    "fantasy_team": null,
    "id": "3059319",
-   "last15": 12.7,
-   "last30": 15.3,
+   "last15": 12.9,
+   "last30": 15.4,
    "mpg": 23.6,
    "name": "Andrew Wiggins",
    "nba_team": "MIA",
@@ -1058,10 +1058,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 17.2,
+   "season_avg": 17.3,
    "slot": "",
    "status": "ACTIVE",
-   "value": 14.3
+   "value": 14.4
   },
   "3062679": {
    "fantasy_team": "King Coopa",
@@ -1119,8 +1119,8 @@
   "3064482": {
    "fantasy_team": "Tiki Taka Laranja",
    "id": "3064482",
-   "last15": 14.6,
-   "last30": 15.8,
+   "last15": 15.0,
+   "last30": 16.1,
    "mpg": 18.3,
    "name": "Bobby Portis",
    "nba_team": "MIA",
@@ -1129,10 +1129,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 16.8,
+   "season_avg": 16.9,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 15.3
+   "value": 15.7
   },
   "3064514": {
    "fantasy_team": "Lebron GOAT",
@@ -1727,19 +1727,19 @@
   "3195": {
    "fantasy_team": null,
    "id": "3195",
-   "last15": 20.7,
-   "last30": 17.2,
-   "mpg": 11.8,
+   "last15": 15.5,
+   "last30": 14.7,
+   "mpg": 11.0,
    "name": "Mike Conley",
    "nba_team": "BOS",
    "positions": [
     "PG"
    ],
    "return_date": null,
-   "season_avg": 16.9,
+   "season_avg": 15.6,
    "slot": "",
    "status": "ACTIVE",
-   "value": 19.4
+   "value": 15.5
   },
   "3202": {
    "fantasy_team": "Contagem Hunters",
@@ -2971,19 +2971,19 @@
   "4277951": {
    "fantasy_team": null,
    "id": "4277951",
-   "last15": 23.0,
-   "last30": 12.4,
-   "mpg": 13.4,
+   "last15": 19.4,
+   "last30": 11.7,
+   "mpg": 13.0,
    "name": "Luka Garza",
    "nba_team": "BOS",
    "positions": [
     "C"
    ],
    "return_date": null,
-   "season_avg": 12.8,
+   "season_avg": 12.5,
    "slot": "",
    "status": "ACTIVE",
-   "value": 19.4
+   "value": 17.0
   },
   "4277956": {
    "fantasy_team": null,
@@ -3835,19 +3835,19 @@
   "4397251": {
    "fantasy_team": null,
    "id": "4397251",
-   "last15": 13.8,
-   "last30": 8.8,
-   "mpg": 9.2,
+   "last15": 11.0,
+   "last30": 7.8,
+   "mpg": 8.8,
    "name": "Ron Harper Jr.",
    "nba_team": "BOS",
    "positions": [
     "SG"
    ],
    "return_date": null,
-   "season_avg": 6.1,
+   "season_avg": 5.7,
    "slot": "",
    "status": "ACTIVE",
-   "value": 11.1
+   "value": 9.2
   },
   "4397424": {
    "fantasy_team": "Coringas do Gansola",
@@ -5276,8 +5276,8 @@
   "4593841": {
    "fantasy_team": "King Coopa",
    "id": "4593841",
-   "last15": 25.3,
-   "last30": 19.2,
+   "last15": 25.0,
+   "last30": 19.0,
    "mpg": 19.7,
    "name": "Baylor Scheierman",
    "nba_team": "BOS",
@@ -5286,10 +5286,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 16.4,
+   "season_avg": 16.3,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 22.2
+   "value": 22.0
   },
   "4594268": {
    "fantasy_team": "Bull Market",
@@ -6493,7 +6493,7 @@
    "id": "4997528",
    "last15": 16.0,
    "last30": 15.9,
-   "mpg": 15.0,
+   "mpg": 15.1,
    "name": "Nikola Jovic",
    "nba_team": "MIA",
    "positions": [

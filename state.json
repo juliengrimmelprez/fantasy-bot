@@ -419,7 +419,7 @@
  "last_activity_ms": 1798225419213,
  "last_digest": 1798230142.261029,
  "last_error_alert": 1797541371.2895603,
- "last_hot_check": 1798230742.427022,
+ "last_hot_check": 1798231718.7916048,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -2320,8 +2320,8 @@
   "4065648": {
    "fantasy_team": "Caxias French Fries",
    "id": "4065648",
-   "last15": 48.0,
-   "last30": 45.8,
+   "last15": 49.5,
+   "last30": 46.6,
    "mpg": 34.6,
    "name": "Jayson Tatum",
    "nba_team": "BOS",
@@ -2330,10 +2330,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 46.1,
+   "season_avg": 46.4,
    "slot": "SF",
    "status": "ACTIVE",
-   "value": 47.3
+   "value": 48.4
   },
   "4065654": {
    "fantasy_team": null,
@@ -2515,7 +2515,7 @@
    "id": "4066261",
    "last15": 37.3,
    "last30": 36.6,
-   "mpg": 32.6,
+   "mpg": 32.7,
    "name": "Bam Adebayo",
    "nba_team": "MIA",
    "positions": [
@@ -2604,7 +2604,7 @@
    "id": "4066354",
    "last15": 22.0,
    "last30": 25.7,
-   "mpg": 28.0,
+   "mpg": 28.1,
    "name": "Payton Pritchard",
    "nba_team": "BOS",
    "positions": [
@@ -3869,9 +3869,9 @@
   "4397424": {
    "fantasy_team": "Coringas do Gansola",
    "id": "4397424",
-   "last15": 33.0,
-   "last30": 26.2,
-   "mpg": 23.2,
+   "last15": 33.2,
+   "last30": 26.3,
+   "mpg": 23.3,
    "name": "Neemias Queta",
    "nba_team": "BOS",
    "positions": [
@@ -3881,7 +3881,7 @@
    "season_avg": 25.5,
    "slot": "C",
    "status": "ACTIVE",
-   "value": 30.4
+   "value": 30.5
   },
   "4397475": {
    "fantasy_team": null,
@@ -5521,9 +5521,9 @@
   "4683689": {
    "fantasy_team": null,
    "id": "4683689",
-   "last15": 16.0,
-   "last30": 17.7,
-   "mpg": 15.2,
+   "last15": 16.1,
+   "last30": 17.8,
+   "mpg": 15.3,
    "name": "Jordan Walsh",
    "nba_team": "BOS",
    "positions": [
@@ -5533,7 +5533,7 @@
    "season_avg": 12.7,
    "slot": "",
    "status": "ACTIVE",
-   "value": 14.8
+   "value": 14.9
   },
   "4683692": {
    "fantasy_team": null,
@@ -8097,8 +8097,8 @@
   "6475": {
    "fantasy_team": "Bull Market",
    "id": "6475",
-   "last15": 25.8,
-   "last30": 24.5,
+   "last15": 25.7,
+   "last30": 24.4,
    "mpg": 24.4,
    "name": "Klay Thompson",
    "nba_team": "MIA",
@@ -8110,7 +8110,7 @@
    "season_avg": 25.0,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 25.5
+   "value": 25.4
   },
   "6477": {
    "fantasy_team": null,

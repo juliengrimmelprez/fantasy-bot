@@ -415,11 +415,11 @@
   "4397886:20261219",
   "5279133:20261026"
  ],
- "hot_status": "ok: 262 FAs, 4542 games",
+ "hot_status": "ok: 262 FAs, 4544 games",
  "last_activity_ms": 1798232003485,
  "last_digest": 1798237582.1307397,
  "last_error_alert": 1797541371.2895603,
- "last_hot_check": 1798238425.3497064,
+ "last_hot_check": 1798239382.11928,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -486,8 +486,8 @@
   "1966": {
    "fantasy_team": "Lakers x Bortolan 23",
    "id": "1966",
-   "last15": 32.7,
-   "last30": 40.0,
+   "last15": 33.5,
+   "last30": 40.5,
    "mpg": 31.9,
    "name": "LeBron James",
    "nba_team": "PHL",
@@ -496,10 +496,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 38.9,
+   "season_avg": 39.1,
    "slot": "PF",
    "status": "ACTIVE",
-   "value": 34.9
+   "value": 35.5
   },
   "2326307": {
    "fantasy_team": null,
@@ -647,7 +647,7 @@
    "id": "2581018",
    "last15": 13.1,
    "last30": 13.8,
-   "mpg": 23.2,
+   "mpg": 23.3,
    "name": "Kentavious Caldwell-Pope",
    "nba_team": "PHL",
    "positions": [
@@ -3356,9 +3356,9 @@
   "4351851": {
    "fantasy_team": null,
    "id": "4351851",
-   "last15": 8.7,
-   "last30": 10.5,
-   "mpg": 21.0,
+   "last15": 9.0,
+   "last30": 10.6,
+   "mpg": 21.1,
    "name": "Anfernee Simons",
    "nba_team": "PHL",
    "positions": [
@@ -3366,10 +3366,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 14.3,
+   "season_avg": 14.4,
    "slot": "",
    "status": "ACTIVE",
-   "value": 10.7
+   "value": 10.9
   },
   "4351852": {
    "fantasy_team": "Fernando  Diniz",
@@ -3675,8 +3675,8 @@
   "4397014": {
    "fantasy_team": "Lebron GOAT",
    "id": "4397014",
-   "last15": 22.4,
-   "last30": 20.2,
+   "last15": 22.2,
+   "last30": 20.1,
    "mpg": 28.4,
    "name": "Quentin Grimes",
    "nba_team": "LAL",
@@ -3688,7 +3688,7 @@
    "season_avg": 21.9,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 22.2
+   "value": 22.1
   },
   "4397020": {
    "fantasy_team": null,
@@ -6172,8 +6172,8 @@
   "4870562": {
    "fantasy_team": null,
    "id": "4870562",
-   "last15": 13.4,
-   "last30": 20.3,
+   "last15": 13.6,
+   "last30": 20.4,
    "mpg": 16.8,
    "name": "Dominick Barlow",
    "nba_team": "PHL",
@@ -6182,10 +6182,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 20.3,
+   "season_avg": 20.4,
    "slot": "",
    "status": "ACTIVE",
-   "value": 15.8
+   "value": 16.0
   },
   "4870564": {
    "fantasy_team": null,
@@ -6700,7 +6700,7 @@
    "id": "5060631",
    "last15": 11.0,
    "last30": 10.1,
-   "mpg": 8.8,
+   "mpg": 8.9,
    "name": "Adou Thiero",
    "nba_team": "LAL",
    "positions": [

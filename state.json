@@ -1604,8 +1604,8 @@
   "3147657": {
    "fantasy_team": "Caxias French Fries",
    "id": "3147657",
-   "last15": 32.9,
-   "last30": 33.6,
+   "last15": 32.8,
+   "last30": 33.5,
    "mpg": 29.9,
    "name": "Mikal Bridges",
    "nba_team": "NYK",
@@ -1617,7 +1617,7 @@
    "season_avg": 25.3,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 30.2
+   "value": 30.1
   },
   "3149673": {
    "fantasy_team": "Tropa do Nikola",
@@ -2351,6 +2351,24 @@
    "slot": "",
    "status": "OUT",
    "value": 10.9
+  },
+  "4065670": {
+   "fantasy_team": null,
+   "id": "4065670",
+   "last15": 0,
+   "last30": 0,
+   "mpg": null,
+   "name": "Bruce Brown",
+   "nba_team": "FA",
+   "positions": [
+    "SG",
+    "SF"
+   ],
+   "return_date": null,
+   "season_avg": 0,
+   "slot": "",
+   "status": "ACTIVE",
+   "value": 0.0
   },
   "4065731": {
    "fantasy_team": null,
@@ -5132,8 +5150,8 @@
   "4592479": {
    "fantasy_team": "King Coopa",
    "id": "4592479",
-   "last15": 19.5,
-   "last30": 21.9,
+   "last15": 19.8,
+   "last30": 22.0,
    "mpg": 28.2,
    "name": "Julian Champagnie",
    "nba_team": "SAS",
@@ -5145,7 +5163,7 @@
    "season_avg": 23.1,
    "slot": "SF",
    "status": "ACTIVE",
-   "value": 20.7
+   "value": 20.9
   },
   "4592492": {
    "fantasy_team": null,
@@ -5904,23 +5922,6 @@
    "status": "ACTIVE",
    "value": 10.2
   },
-  "4702656": {
-   "fantasy_team": null,
-   "id": "4702656",
-   "last15": 10.8,
-   "last30": 10.6,
-   "mpg": 13.7,
-   "name": "Alijah Martin",
-   "nba_team": "TOR",
-   "positions": [
-    "SG"
-   ],
-   "return_date": null,
-   "season_avg": 9.9,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 10.5
-  },
   "4703889": {
    "fantasy_team": null,
    "id": "4703889",
@@ -6609,8 +6610,8 @@
   "5037871": {
    "fantasy_team": "Tiki Taka Laranja",
    "id": "5037871",
-   "last15": 31.2,
-   "last30": 31.4,
+   "last15": 30.8,
+   "last30": 31.2,
    "mpg": 30.2,
    "name": "Dylan Harper",
    "nba_team": "SAS",
@@ -6622,7 +6623,7 @@
    "season_avg": 33.5,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 32.0
+   "value": 31.8
   },
   "5041935": {
    "fantasy_team": "BL0CK BY ZION",

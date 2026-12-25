@@ -416,7 +416,7 @@
   "4066757:20261124"
  ],
  "hot_status": "ok: 263 FAs, 4548 games",
- "last_activity_ms": 1798225419213,
+ "last_activity_ms": 1798232003485,
  "last_digest": 1798230142.261029,
  "last_error_alert": 1797541371.2895603,
  "last_hot_check": 1798231718.7916048,
@@ -481,7 +481,7 @@
   ]
  },
  "matchup_periods_day": "2026-12-25",
- "plan_status": "ok: day 67, matchup 10 [63]..[69], adds left 7, opp Tropa do Nikola",
+ "plan_status": "ok: day 67, matchup 10 [63]..[69], adds left 6, opp Tropa do Nikola",
  "players": {
   "1966": {
    "fantasy_team": "Lakers x Bortolan 23",
@@ -3073,23 +3073,6 @@
    "status": "ACTIVE",
    "value": 31.4
   },
-  "4278067": {
-   "fantasy_team": null,
-   "id": "4278067",
-   "last15": 23.9,
-   "last30": 20.9,
-   "mpg": 21.6,
-   "name": "Nic Claxton",
-   "nba_team": "CHI",
-   "positions": [
-    "C"
-   ],
-   "return_date": null,
-   "season_avg": 21.1,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 22.9
-  },
   "4278073": {
    "fantasy_team": "Polga Silva",
    "id": "4278073",
@@ -3391,8 +3374,8 @@
   "4351852": {
    "fantasy_team": "Fernando  Diniz",
    "id": "4351852",
-   "last15": 26.0,
-   "last30": 22.5,
+   "last15": 25.7,
+   "last30": 22.3,
    "mpg": 18.7,
    "name": "Mitchell Robinson",
    "nba_team": "BOS",
@@ -3400,10 +3383,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 18.8,
+   "season_avg": 18.7,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 23.5
+   "value": 23.2
   },
   "4395625": {
    "fantasy_team": "Lebron GOAT",

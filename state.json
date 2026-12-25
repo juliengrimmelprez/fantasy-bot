@@ -416,7 +416,7 @@
   "5175647:20261111"
  ],
  "hot_status": "ok: 264 FAs, 4538 games",
- "last_activity_ms": 1798201410487,
+ "last_activity_ms": 1798201535023,
  "last_digest": 1798200382.4873734,
  "last_error_alert": 1797541371.2895603,
  "last_hot_check": 1798200980.7984202,
@@ -902,7 +902,7 @@
    ],
    "return_date": null,
    "season_avg": 23.4,
-   "slot": "BE",
+   "slot": "PG",
    "status": "ACTIVE",
    "value": 18.2
   },
@@ -1320,7 +1320,7 @@
    ],
    "return_date": null,
    "season_avg": 20.1,
-   "slot": "UT",
+   "slot": "SF",
    "status": "ACTIVE",
    "value": 20.5
   },
@@ -1406,7 +1406,7 @@
    ],
    "return_date": null,
    "season_avg": 26.8,
-   "slot": "UT",
+   "slot": "BE",
    "status": "OUT",
    "value": 26.8
   },
@@ -3418,7 +3418,7 @@
    ],
    "return_date": null,
    "season_avg": 25.8,
-   "slot": "UT",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 27.1
   },
@@ -3773,7 +3773,7 @@
    ],
    "return_date": null,
    "season_avg": 26.2,
-   "slot": "SF",
+   "slot": "PF",
    "status": "ACTIVE",
    "value": 25.7
   },
@@ -4334,7 +4334,7 @@
    ],
    "return_date": null,
    "season_avg": 18.4,
-   "slot": "BE",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 20.0
   },
@@ -5605,7 +5605,7 @@
    "value": 12.9
   },
   "4683771": {
-   "fantasy_team": "CCCP  Баскетбол",
+   "fantasy_team": null,
    "id": "4683771",
    "last15": 17.2,
    "last30": 16.8,
@@ -5618,7 +5618,7 @@
    ],
    "return_date": null,
    "season_avg": 15.7,
-   "slot": "BE",
+   "slot": "",
    "status": "ACTIVE",
    "value": 16.7
   },
@@ -5882,7 +5882,7 @@
    ],
    "return_date": null,
    "season_avg": 24.0,
-   "slot": "PF",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 21.6
   },
@@ -5970,7 +5970,7 @@
    ],
    "return_date": null,
    "season_avg": 33.4,
-   "slot": "PG",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 37.0
   },
@@ -6539,7 +6539,7 @@
    "value": 15.9
   },
   "4997536": {
-   "fantasy_team": null,
+   "fantasy_team": "CCCP  Баскетбол",
    "id": "4997536",
    "last15": 19.8,
    "last30": 20.7,
@@ -6551,7 +6551,7 @@
    ],
    "return_date": null,
    "season_avg": 17.3,
-   "slot": "",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 18.9
   },

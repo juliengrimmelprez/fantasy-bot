@@ -558,9 +558,9 @@
   "2528426": {
    "fantasy_team": null,
    "id": "2528426",
-   "last15": 0,
-   "last30": 4.5,
-   "mpg": 9.6,
+   "last15": 4.0,
+   "last30": 6.5,
+   "mpg": 9.7,
    "name": "Jordan Clarkson",
    "nba_team": "NYK",
    "positions": [
@@ -568,10 +568,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 7.9,
+   "season_avg": 8.1,
    "slot": "",
    "status": "ACTIVE",
-   "value": 7.9
+   "value": 5.4
   },
   "2530530": {
    "fantasy_team": null,
@@ -1604,8 +1604,8 @@
   "3147657": {
    "fantasy_team": "Caxias French Fries",
    "id": "3147657",
-   "last15": 33.2,
-   "last30": 33.8,
+   "last15": 33.5,
+   "last30": 33.9,
    "mpg": 30.3,
    "name": "Mikal Bridges",
    "nba_team": "NYK",
@@ -1617,7 +1617,7 @@
    "season_avg": 25.4,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 30.5
+   "value": 30.7
   },
   "3149673": {
    "fantasy_team": "Tropa do Nikola",
@@ -2092,8 +2092,8 @@
   "3934672": {
    "fantasy_team": "Bull Market",
    "id": "3934672",
-   "last15": 32.3,
-   "last30": 34.2,
+   "last15": 33.0,
+   "last30": 34.6,
    "mpg": 35.2,
    "name": "Jalen Brunson",
    "nba_team": "NYK",
@@ -2101,10 +2101,10 @@
     "PG"
    ],
    "return_date": null,
-   "season_avg": 38.0,
+   "season_avg": 38.1,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 34.3
+   "value": 34.8
   },
   "3934673": {
    "fantasy_team": "Fernando  Diniz",
@@ -3461,8 +3461,8 @@
   "4395630": {
    "fantasy_team": "Contagem Hunters",
    "id": "4395630",
-   "last15": 24.7,
-   "last30": 30.1,
+   "last15": 24.6,
+   "last30": 30.0,
    "mpg": 31.5,
    "name": "Devin Vassell",
    "nba_team": "SAS",
@@ -3471,10 +3471,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 28.4,
+   "season_avg": 28.3,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 26.0
+   "value": 25.9
   },
   "4395650": {
    "fantasy_team": null,
@@ -5152,7 +5152,7 @@
    "id": "4592479",
    "last15": 20.2,
    "last30": 22.3,
-   "mpg": 28.6,
+   "mpg": 28.7,
    "name": "Julian Champagnie",
    "nba_team": "SAS",
    "positions": [
@@ -6595,7 +6595,7 @@
    "id": "5037871",
    "last15": 31.0,
    "last30": 31.3,
-   "mpg": 30.5,
+   "mpg": 30.6,
    "name": "Dylan Harper",
    "nba_team": "SAS",
    "positions": [
@@ -7754,7 +7754,7 @@
    "id": "5211983",
    "last15": 5.7,
    "last30": 7.9,
-   "mpg": 9.6,
+   "mpg": 9.7,
    "name": "Pacome Dadiet",
    "nba_team": "NYK",
    "positions": [

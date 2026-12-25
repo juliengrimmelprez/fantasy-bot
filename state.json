@@ -486,8 +486,8 @@
   "1966": {
    "fantasy_team": "Lakers x Bortolan 23",
    "id": "1966",
-   "last15": 31.0,
-   "last30": 39.0,
+   "last15": 31.3,
+   "last30": 39.2,
    "mpg": 31.8,
    "name": "LeBron James",
    "nba_team": "PHL",
@@ -496,10 +496,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 38.5,
+   "season_avg": 38.6,
    "slot": "PF",
    "status": "ACTIVE",
-   "value": 33.6
+   "value": 33.9
   },
   "2326307": {
    "fantasy_team": null,
@@ -645,9 +645,9 @@
   "2581018": {
    "fantasy_team": null,
    "id": "2581018",
-   "last15": 14.5,
-   "last30": 14.6,
-   "mpg": 23.8,
+   "last15": 12.3,
+   "last30": 13.4,
+   "mpg": 23.0,
    "name": "Kentavious Caldwell-Pope",
    "nba_team": "PHL",
    "positions": [
@@ -655,10 +655,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 15.8,
+   "season_avg": 15.2,
    "slot": "",
    "status": "ACTIVE",
-   "value": 14.9
+   "value": 13.3
   },
   "2583632": {
    "fantasy_team": null,
@@ -2074,9 +2074,9 @@
   "3917376": {
    "fantasy_team": "Tropa do Nikola",
    "id": "3917376",
-   "last15": 19.8,
-   "last30": 16.8,
-   "mpg": 31.3,
+   "last15": 19.5,
+   "last30": 16.6,
+   "mpg": 31.4,
    "name": "Jaylen Brown",
    "nba_team": "PHL",
    "positions": [
@@ -2084,10 +2084,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 33.1,
+   "season_avg": 33.0,
    "slot": "SF",
    "status": "ACTIVE",
-   "value": 24.4
+   "value": 24.2
   },
   "3934672": {
    "fantasy_team": "Bull Market",
@@ -2692,8 +2692,8 @@
   "4066457": {
    "fantasy_team": "King Coopa",
    "id": "4066457",
-   "last15": 38.4,
-   "last30": 36.1,
+   "last15": 38.2,
+   "last30": 36.0,
    "mpg": 34.7,
    "name": "Austin Reaves",
    "nba_team": "LAL",
@@ -2702,10 +2702,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 37.3,
+   "season_avg": 37.2,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 38.0
+   "value": 37.9
   },
   "4066648": {
    "fantasy_team": "Lucky",
@@ -4728,19 +4728,19 @@
   "4433136": {
    "fantasy_team": "Tropa do Nikola",
    "id": "4433136",
-   "last15": 35.8,
-   "last30": 35.0,
-   "mpg": 30.9,
+   "last15": 36.4,
+   "last30": 35.4,
+   "mpg": 31.0,
    "name": "Walker Kessler",
    "nba_team": "LAL",
    "positions": [
     "C"
    ],
    "return_date": null,
-   "season_avg": 37.4,
+   "season_avg": 37.5,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 36.3
+   "value": 36.8
   },
   "4433137": {
    "fantasy_team": "Contagem Hunters",
@@ -4880,7 +4880,7 @@
    "return_date": null,
    "season_avg": 29.8,
    "slot": "UT",
-   "status": "DAY_TO_DAY",
+   "status": "OUT",
    "value": 27.2
   },
   "4433255": {

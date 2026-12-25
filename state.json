@@ -416,7 +416,7 @@
   "4278355:20261221"
  ],
  "hot_status": "ok: 264 FAs, 4567 games",
- "last_activity_ms": 1798213364737,
+ "last_activity_ms": 1798225419213,
  "last_digest": 1798222704.1929955,
  "last_error_alert": 1797541371.2895603,
  "last_hot_check": 1798224985.6804407,
@@ -481,7 +481,7 @@
   ]
  },
  "matchup_periods_day": "2026-12-25",
- "plan_status": "ok: day 67, matchup 10 [63]..[69], adds left 8, opp Tropa do Nikola",
+ "plan_status": "ok: day 67, matchup 10 [63]..[69], adds left 7, opp Tropa do Nikola",
  "players": {
   "1966": {
    "fantasy_team": "Lakers x Bortolan 23",
@@ -2092,7 +2092,7 @@
   "3934672": {
    "fantasy_team": "Bull Market",
    "id": "3934672",
-   "last15": 31.7,
+   "last15": 31.6,
    "last30": 33.9,
    "mpg": 35.1,
    "name": "Jalen Brunson",
@@ -2104,7 +2104,7 @@
    "season_avg": 37.8,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 33.9
+   "value": 33.8
   },
   "3934673": {
    "fantasy_team": "Fernando  Diniz",
@@ -5378,23 +5378,6 @@
    "status": "ACTIVE",
    "value": 4.3
   },
-  "4600663": {
-   "fantasy_team": null,
-   "id": "4600663",
-   "last15": 24.3,
-   "last30": 20.8,
-   "mpg": 20.6,
-   "name": "Zach Edey",
-   "nba_team": "MEM",
-   "positions": [
-    "C"
-   ],
-   "return_date": null,
-   "season_avg": 21.3,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 23.2
-  },
   "4601023": {
    "fantasy_team": null,
    "id": "4601023",
@@ -7007,19 +6990,19 @@
   "5104157": {
    "fantasy_team": "CCCP  Баскетбол",
    "id": "5104157",
-   "last15": 60.9,
+   "last15": 61.0,
    "last30": 64.8,
-   "mpg": 31.5,
+   "mpg": 31.6,
    "name": "Victor Wembanyama",
    "nba_team": "SAS",
    "positions": [
     "C"
    ],
    "return_date": null,
-   "season_avg": 66.1,
+   "season_avg": 66.2,
    "slot": "C",
    "status": "DAY_TO_DAY",
-   "value": 62.7
+   "value": 62.8
   },
   "5105550": {
    "fantasy_team": null,
@@ -8063,7 +8046,7 @@
    "id": "6440",
    "last15": 23.8,
    "last30": 23.8,
-   "mpg": 20.8,
+   "mpg": 21.0,
    "name": "Tobias Harris",
    "nba_team": "SAS",
    "positions": [

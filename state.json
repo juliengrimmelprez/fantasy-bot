@@ -540,9 +540,9 @@
   "2528210": {
    "fantasy_team": null,
    "id": "2528210",
-   "last15": 13.2,
-   "last30": 9.2,
-   "mpg": 13.6,
+   "last15": 13.0,
+   "last30": 9.0,
+   "mpg": 13.8,
    "name": "Tim Hardaway Jr.",
    "nba_team": "MIA",
    "positions": [
@@ -553,7 +553,7 @@
    "season_avg": 7.5,
    "slot": "",
    "status": "ACTIVE",
-   "value": 11.2
+   "value": 11.1
   },
   "2528426": {
    "fantasy_team": null,
@@ -1727,19 +1727,19 @@
   "3195": {
    "fantasy_team": null,
    "id": "3195",
-   "last15": 15.5,
-   "last30": 14.7,
-   "mpg": 11.2,
+   "last15": 16.5,
+   "last30": 15.3,
+   "mpg": 11.3,
    "name": "Mike Conley",
    "nba_team": "BOS",
    "positions": [
     "PG"
    ],
    "return_date": null,
-   "season_avg": 15.6,
+   "season_avg": 15.9,
    "slot": "",
    "status": "ACTIVE",
-   "value": 15.5
+   "value": 16.3
   },
   "3202": {
    "fantasy_team": "Contagem Hunters",
@@ -1867,7 +1867,7 @@
    "id": "3899664",
    "last15": 3.2,
    "last30": 5.3,
-   "mpg": 8.4,
+   "mpg": 8.5,
    "name": "Simone Fontecchio",
    "nba_team": "MIA",
    "positions": [
@@ -2971,8 +2971,8 @@
   "4277951": {
    "fantasy_team": null,
    "id": "4277951",
-   "last15": 20.6,
-   "last30": 12.3,
+   "last15": 22.4,
+   "last30": 13.2,
    "mpg": 13.1,
    "name": "Luka Garza",
    "nba_team": "BOS",
@@ -2980,10 +2980,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 12.8,
+   "season_avg": 13.1,
    "slot": "",
    "status": "ACTIVE",
-   "value": 17.9
+   "value": 19.1
   },
   "4277956": {
    "fantasy_team": null,
@@ -3093,19 +3093,19 @@
   "4278076": {
    "fantasy_team": null,
    "id": "4278076",
-   "last15": 4.0,
-   "last30": 4.8,
-   "mpg": 2.8,
+   "last15": 3.8,
+   "last30": 4.6,
+   "mpg": 2.9,
    "name": "Nick Richards",
    "nba_team": "MIA",
    "positions": [
     "C"
    ],
    "return_date": null,
-   "season_avg": 3.1,
+   "season_avg": 3.0,
    "slot": "",
    "status": "ACTIVE",
-   "value": 3.7
+   "value": 3.5
   },
   "4278077": {
    "fantasy_team": null,
@@ -3837,7 +3837,7 @@
    "id": "4397251",
    "last15": 11.2,
    "last30": 7.9,
-   "mpg": 8.9,
+   "mpg": 9.0,
    "name": "Ron Harper Jr.",
    "nba_team": "BOS",
    "positions": [
@@ -7390,7 +7390,7 @@
    "id": "5142621",
    "last15": 2.0,
    "last30": 2.5,
-   "mpg": 7.5,
+   "mpg": 7.6,
    "name": "Chris Cenac Jr.",
    "nba_team": "BOS",
    "positions": [

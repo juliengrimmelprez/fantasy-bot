@@ -415,11 +415,11 @@
   "3912848:20261031",
   "4278562:20261024"
  ],
- "hot_status": "ok: 264 FAs, 4577 games",
- "last_activity_ms": 1798209508013,
+ "hot_status": "ok: 264 FAs, 4584 games",
+ "last_activity_ms": 1798213364737,
  "last_digest": 1798211555.7202673,
  "last_error_alert": 1797541371.2895603,
- "last_hot_check": 1798212509.815127,
+ "last_hot_check": 1798213459.8496847,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -481,7 +481,7 @@
   ]
  },
  "matchup_periods_day": "2026-12-25",
- "plan_status": "ok: day 67, matchup 10 [63]..[69], adds left 7, opp Tropa do Nikola",
+ "plan_status": "ok: day 67, matchup 10 [63]..[69], adds left 8, opp Tropa do Nikola",
  "players": {
   "1966": {
    "fantasy_team": "Lakers x Bortolan 23",
@@ -3314,7 +3314,7 @@
    "return_date": null,
    "season_avg": 31.7,
    "slot": "BE",
-   "status": "OUT",
+   "status": "DAY_TO_DAY",
    "value": 32.9
   },
   "4280151": {
@@ -5148,7 +5148,7 @@
    "value": 21.8
   },
   "4592492": {
-   "fantasy_team": "Coringas do Gansola",
+   "fantasy_team": null,
    "id": "4592492",
    "last15": 33.0,
    "last30": 33.4,
@@ -5160,7 +5160,7 @@
    ],
    "return_date": null,
    "season_avg": 25.2,
-   "slot": "UT",
+   "slot": "",
    "status": "OUT",
    "value": 30.3
   },
@@ -8234,7 +8234,7 @@
    "value": 8.0
   },
   "6589": {
-   "fantasy_team": null,
+   "fantasy_team": "Coringas do Gansola",
    "id": "6589",
    "last15": 17.3,
    "last30": 17.5,
@@ -8247,7 +8247,7 @@
    ],
    "return_date": null,
    "season_avg": 20.7,
-   "slot": "",
+   "slot": "UT",
    "status": "OUT",
    "value": 18.5
   },
@@ -8288,7 +8288,6 @@
   }
  },
  "sent_keys": [
-  "diag:11",
   "planday:11",
   "drop:4432810:1793390202860",
   "drop:4397077:1793390180895",
@@ -8787,6 +8786,7 @@
   "diag:66",
   "drop:4278402:1798206912638",
   "diag:67",
-  "planday:67"
+  "planday:67",
+  "drop:4592492:1798213364737"
  ]
 }

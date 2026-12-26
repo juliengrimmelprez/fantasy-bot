@@ -577,19 +577,19 @@
   "2530530": {
    "fantasy_team": "Tiki Taka Laranja",
    "id": "2530530",
-   "last15": 20.7,
-   "last30": 21.7,
-   "mpg": 14.5,
+   "last15": 21.7,
+   "last30": 22.3,
+   "mpg": 14.6,
    "name": "T.J. McConnell",
    "nba_team": "IND",
    "positions": [
     "PG"
    ],
    "return_date": null,
-   "season_avg": 20.8,
+   "season_avg": 21.2,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 20.7
+   "value": 21.5
   },
   "2578185": {
    "fantasy_team": null,
@@ -1276,19 +1276,19 @@
   "3133602": {
    "fantasy_team": null,
    "id": "3133602",
-   "last15": 11.0,
-   "last30": 12.4,
-   "mpg": 19.5,
+   "last15": 10.6,
+   "last30": 12.0,
+   "mpg": 19.6,
    "name": "Svi Mykhailiuk",
    "nba_team": "UTA",
    "positions": [
     "SG"
    ],
    "return_date": null,
-   "season_avg": 12.7,
+   "season_avg": 12.6,
    "slot": "",
    "status": "ACTIVE",
-   "value": 11.6
+   "value": 11.3
   },
   "3133603": {
    "fantasy_team": "Coringas do Gansola",
@@ -1391,7 +1391,7 @@
    "return_date": null,
    "season_avg": 23.9,
    "slot": "BE",
-   "status": "ACTIVE",
+   "status": "OUT",
    "value": 26.8
   },
   "3134908": {
@@ -2287,19 +2287,19 @@
   "4017837": {
    "fantasy_team": "Caxias French Fries",
    "id": "4017837",
-   "last15": 27.4,
-   "last30": 26.0,
-   "mpg": 25.2,
+   "last15": 28.0,
+   "last30": 26.3,
+   "mpg": 25.3,
    "name": "Ivica Zubac",
    "nba_team": "IND",
    "positions": [
     "C"
    ],
    "return_date": null,
-   "season_avg": 25.0,
+   "season_avg": 25.2,
    "slot": "C",
    "status": "ACTIVE",
-   "value": 26.6
+   "value": 27.0
   },
   "4065648": {
    "fantasy_team": "Caxias French Fries",
@@ -2550,9 +2550,9 @@
   "4066336": {
    "fantasy_team": "Fernando  Diniz",
    "id": "4066336",
-   "last15": 24.4,
-   "last30": 25.1,
-   "mpg": 29.3,
+   "last15": 24.1,
+   "last30": 24.9,
+   "mpg": 29.4,
    "name": "Lauri Markkanen",
    "nba_team": "UTA",
    "positions": [
@@ -2560,10 +2560,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 27.8,
+   "season_avg": 27.6,
    "slot": "SF",
    "status": "ACTIVE",
-   "value": 25.6
+   "value": 25.4
   },
   "4066354": {
    "fantasy_team": "Tropa do Nikola",
@@ -3164,19 +3164,19 @@
   "4278355": {
    "fantasy_team": "Tropa do Nikola",
    "id": "4278355",
-   "last15": 26.1,
-   "last30": 22.0,
-   "mpg": 19.6,
+   "last15": 25.9,
+   "last30": 21.9,
+   "mpg": 19.7,
    "name": "Obi Toppin",
    "nba_team": "IND",
    "positions": [
     "PF"
    ],
    "return_date": null,
-   "season_avg": 20.5,
+   "season_avg": 20.4,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 24.2
+   "value": 24.0
   },
   "4278402": {
    "fantasy_team": null,
@@ -3694,19 +3694,19 @@
   "4397077": {
    "fantasy_team": "Caxias French Fries",
    "id": "4397077",
-   "last15": 16.9,
-   "last30": 22.4,
-   "mpg": 22.3,
+   "last15": 17.4,
+   "last30": 22.7,
+   "mpg": 22.4,
    "name": "Jaxson Hayes",
    "nba_team": "UTA",
    "positions": [
     "C"
    ],
    "return_date": null,
-   "season_avg": 23.6,
+   "season_avg": 23.8,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 19.2
+   "value": 19.7
   },
   "4397102": {
    "fantasy_team": null,
@@ -4921,8 +4921,8 @@
   "4433627": {
    "fantasy_team": "Lebron GOAT",
    "id": "4433627",
-   "last15": 28.6,
-   "last30": 34.3,
+   "last15": 28.4,
+   "last30": 34.2,
    "mpg": 33.2,
    "name": "Keyonte George",
    "nba_team": "UTA",
@@ -4934,7 +4934,7 @@
    "season_avg": 34.2,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 30.6
+   "value": 30.4
   },
   "4433629": {
    "fantasy_team": null,
@@ -7509,19 +7509,19 @@
   "5157066": {
    "fantasy_team": null,
    "id": "5157066",
-   "last15": 3.5,
-   "last30": 3.5,
-   "mpg": 7.0,
+   "last15": 6.2,
+   "last30": 6.2,
+   "mpg": 7.5,
    "name": "Johnny Furphy",
    "nba_team": "IND",
    "positions": [
     "SG"
    ],
    "return_date": null,
-   "season_avg": 3.5,
+   "season_avg": 6.2,
    "slot": "",
    "status": "ACTIVE",
-   "value": 3.5
+   "value": 6.2
   },
   "5157587": {
    "fantasy_team": null,

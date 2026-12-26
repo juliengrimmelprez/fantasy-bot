@@ -419,7 +419,7 @@
  "last_activity_ms": 1798308357481,
  "last_digest": 1798315232.251062,
  "last_error_alert": 1797541371.2895603,
- "last_hot_check": 1798316182.946864,
+ "last_hot_check": 1798317144.7008445,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -2268,9 +2268,9 @@
   "3995": {
    "fantasy_team": "Polga Silva",
    "id": "3995",
-   "last15": 32.0,
-   "last30": 28.6,
-   "mpg": 28.6,
+   "last15": 32.2,
+   "last30": 28.8,
+   "mpg": 28.7,
    "name": "Jrue Holiday",
    "nba_team": "POR",
    "positions": [
@@ -2281,7 +2281,7 @@
    "season_avg": 29.6,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 31.2
+   "value": 31.3
   },
   "4017837": {
    "fantasy_team": "Caxias French Fries",
@@ -2885,8 +2885,8 @@
   "4277905": {
    "fantasy_team": "BL0CK BY ZION",
    "id": "4277905",
-   "last15": 32.1,
-   "last30": 37.6,
+   "last15": 32.4,
+   "last30": 37.8,
    "mpg": 34.1,
    "name": "Trae Young",
    "nba_team": "WAS",
@@ -2894,10 +2894,10 @@
     "PG"
    ],
    "return_date": null,
-   "season_avg": 36.3,
+   "season_avg": 36.4,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 33.6
+   "value": 33.8
   },
   "4277919": {
    "fantasy_team": null,
@@ -3286,19 +3286,19 @@
   "4279888": {
    "fantasy_team": "BL0CK BY ZION",
    "id": "4279888",
-   "last15": 40.5,
-   "last30": 32.9,
-   "mpg": 30.1,
+   "last15": 40.2,
+   "last30": 32.7,
+   "mpg": 30.2,
    "name": "Ja Morant",
    "nba_team": "POR",
    "positions": [
     "PG"
    ],
    "return_date": null,
-   "season_avg": 32.9,
+   "season_avg": 32.8,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 37.9
+   "value": 37.6
   },
   "4348700": {
    "fantasy_team": null,
@@ -4079,7 +4079,7 @@
    "id": "4431736",
    "last15": 30.6,
    "last30": 31.2,
-   "mpg": 32.2,
+   "mpg": 32.3,
    "name": "Toumani Camara",
    "nba_team": "POR",
    "positions": [
@@ -5450,8 +5450,8 @@
   "4683678": {
    "fantasy_team": null,
    "id": "4683678",
-   "last15": 17.6,
-   "last30": 23.2,
+   "last15": 17.4,
+   "last30": 23.1,
    "mpg": 25.7,
    "name": "Scoot Henderson",
    "nba_team": "POR",
@@ -5463,7 +5463,7 @@
    "season_avg": 16.6,
    "slot": "",
    "status": "ACTIVE",
-   "value": 17.2
+   "value": 17.1
   },
   "4683688": {
    "fantasy_team": null,
@@ -6970,8 +6970,8 @@
   "5104155": {
    "fantasy_team": "Polga Silva",
    "id": "5104155",
-   "last15": 13.1,
-   "last30": 13.7,
+   "last15": 13.6,
+   "last30": 14.0,
    "mpg": 23.5,
    "name": "Bilal Coulibaly",
    "nba_team": "WAS",
@@ -6980,10 +6980,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 16.9,
+   "season_avg": 17.0,
    "slot": "SF",
    "status": "ACTIVE",
-   "value": 14.4
+   "value": 14.8
   },
   "5104157": {
    "fantasy_team": "CCCP  Баскетбол",
@@ -7421,8 +7421,8 @@
   "5142718": {
    "fantasy_team": "Contagem Hunters",
    "id": "5142718",
-   "last15": 28.1,
-   "last30": 30.5,
+   "last15": 28.5,
+   "last30": 30.8,
    "mpg": 34.4,
    "name": "AJ Dybantsa",
    "nba_team": "WAS",
@@ -7430,10 +7430,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 29.6,
+   "season_avg": 29.7,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 28.6
+   "value": 28.9
   },
   "5144091": {
    "fantasy_team": "King Coopa",
@@ -7578,7 +7578,7 @@
    "id": "5160992",
    "last15": 35.5,
    "last30": 27.9,
-   "mpg": 26.6,
+   "mpg": 26.7,
    "name": "Alex Sarr",
    "nba_team": "WAS",
    "positions": [

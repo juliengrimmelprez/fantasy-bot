@@ -415,11 +415,11 @@
   "4432822:20261213",
   "4592492:20261031"
  ],
- "hot_status": "ok: 261 FAs, 4529 games",
+ "hot_status": "ok: 261 FAs, 4530 games",
  "last_activity_ms": 1798245299542,
  "last_digest": 1798248741.7835646,
  "last_error_alert": 1797541371.2895603,
- "last_hot_check": 1798248981.5693657,
+ "last_hot_check": 1798249943.161309,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -893,7 +893,7 @@
    "id": "2991350",
    "last15": 13.0,
    "last30": 23.7,
-   "mpg": 20.9,
+   "mpg": 21.0,
    "name": "Alex Caruso",
    "nba_team": "OKC",
    "positions": [
@@ -963,7 +963,7 @@
    "id": "3032976",
    "last15": 30.4,
    "last30": 28.9,
-   "mpg": 30.1,
+   "mpg": 30.2,
    "name": "Rudy Gobert",
    "nba_team": "MIN",
    "positions": [
@@ -1312,7 +1312,7 @@
    "id": "3133626",
    "last15": 19.5,
    "last30": 20.1,
-   "mpg": 22.7,
+   "mpg": 22.8,
    "name": "Kenrich Williams",
    "nba_team": "OKC",
    "positions": [
@@ -2779,19 +2779,19 @@
   "4222252": {
    "fantasy_team": "Fernando  Diniz",
    "id": "4222252",
-   "last15": 31.0,
-   "last30": 28.4,
-   "mpg": 26.7,
+   "last15": 31.5,
+   "last30": 28.6,
+   "mpg": 26.8,
    "name": "Isaiah Hartenstein",
    "nba_team": "OKC",
    "positions": [
     "C"
    ],
    "return_date": null,
-   "season_avg": 28.6,
+   "season_avg": 28.7,
    "slot": "C",
    "status": "ACTIVE",
-   "value": 30.2
+   "value": 30.5
   },
   "4251": {
    "fantasy_team": "Bull Market",
@@ -3076,8 +3076,8 @@
   "4278073": {
    "fantasy_team": "Polga Silva",
    "id": "4278073",
-   "last15": 41.0,
-   "last30": 44.7,
+   "last15": 41.2,
+   "last30": 44.9,
    "mpg": 33.6,
    "name": "Shai Gilgeous-Alexander",
    "nba_team": "OKC",
@@ -3085,10 +3085,10 @@
     "PG"
    ],
    "return_date": null,
-   "season_avg": 46.6,
+   "season_avg": 46.7,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 43.0
+   "value": 43.1
   },
   "4278076": {
    "fantasy_team": null,
@@ -4361,7 +4361,7 @@
    "id": "4432247",
    "last15": 7.4,
    "last30": 7.4,
-   "mpg": 13.4,
+   "mpg": 13.5,
    "name": "Jaylen Clark",
    "nba_team": "MIN",
    "positions": [
@@ -4533,19 +4533,19 @@
   "4432816": {
    "fantasy_team": "Tropa do Nikola",
    "id": "4432816",
-   "last15": 41.0,
-   "last30": 41.0,
-   "mpg": 28.8,
+   "last15": 40.8,
+   "last30": 40.9,
+   "mpg": 28.9,
    "name": "LaMelo Ball",
    "nba_team": "MIN",
    "positions": [
     "PG"
    ],
    "return_date": null,
-   "season_avg": 35.4,
+   "season_avg": 35.3,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 39.0
+   "value": 38.9
   },
   "4432819": {
    "fantasy_team": null,
@@ -5610,8 +5610,8 @@
   "4683778": {
    "fantasy_team": "Fernando  Diniz",
    "id": "4683778",
-   "last15": 27.8,
-   "last30": 25.1,
+   "last15": 28.8,
+   "last30": 25.8,
    "mpg": 28.3,
    "name": "Jared McCain",
    "nba_team": "OKC",
@@ -5620,10 +5620,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 23.4,
+   "season_avg": 23.7,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 26.2
+   "value": 27.0
   },
   "4684272": {
    "fantasy_team": null,

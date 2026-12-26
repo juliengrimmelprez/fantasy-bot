@@ -415,11 +415,11 @@
   "4712896:20261126",
   "3907498:20261211"
  ],
- "hot_status": "ok: 262 FAs, 4547 games",
+ "hot_status": "ok: 262 FAs, 4548 games",
  "last_activity_ms": 1798232003485,
  "last_digest": 1798245032.9685497,
  "last_error_alert": 1797541371.2895603,
- "last_hot_check": 1798244183.1754184,
+ "last_hot_check": 1798245142.9856424,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -486,8 +486,8 @@
   "1966": {
    "fantasy_team": "Lakers x Bortolan 23",
    "id": "1966",
-   "last15": 39.8,
-   "last30": 44.3,
+   "last15": 39.7,
+   "last30": 44.2,
    "mpg": 32.8,
    "name": "LeBron James",
    "nba_team": "PHL",
@@ -499,7 +499,7 @@
    "season_avg": 40.7,
    "slot": "PF",
    "status": "ACTIVE",
-   "value": 40.1
+   "value": 40.0
   },
   "2326307": {
    "fantasy_team": null,
@@ -2074,9 +2074,9 @@
   "3917376": {
    "fantasy_team": "Tropa do Nikola",
    "id": "3917376",
-   "last15": 23.8,
-   "last30": 20.0,
-   "mpg": 32.2,
+   "last15": 23.5,
+   "last30": 19.8,
+   "mpg": 32.3,
    "name": "Jaylen Brown",
    "nba_team": "PHL",
    "positions": [
@@ -2087,7 +2087,7 @@
    "season_avg": 33.9,
    "slot": "SF",
    "status": "ACTIVE",
-   "value": 27.3
+   "value": 27.1
   },
   "3934672": {
    "fantasy_team": "Bull Market",
@@ -3112,7 +3112,7 @@
    "id": "4278077",
    "last15": 11.8,
    "last30": 8.9,
-   "mpg": 10.5,
+   "mpg": 10.6,
    "name": "Jarred Vanderbilt",
    "nba_team": "LAL",
    "positions": [
@@ -4393,8 +4393,8 @@
   "4432446": {
    "fantasy_team": null,
    "id": "4432446",
-   "last15": 4.0,
-   "last30": 7.5,
+   "last15": 4.2,
+   "last30": 7.6,
    "mpg": 13.9,
    "name": "Jabari Walker",
    "nba_team": "PHL",
@@ -4405,7 +4405,7 @@
    "season_avg": 11.4,
    "slot": "",
    "status": "ACTIVE",
-   "value": 6.6
+   "value": 6.7
   },
   "4432452": {
    "fantasy_team": null,
@@ -5611,7 +5611,7 @@
    "id": "4683774",
    "last15": 0,
    "last30": 0,
-   "mpg": 3.1,
+   "mpg": 3.2,
    "name": "Bronny James",
    "nba_team": "LAL",
    "positions": [
@@ -6121,7 +6121,7 @@
    "id": "4868423",
    "last15": 5.5,
    "last30": 5.5,
-   "mpg": 3.3,
+   "mpg": 3.4,
    "name": "Jaden Hardy",
    "nba_team": "LAL",
    "positions": [
@@ -7354,8 +7354,8 @@
   "5124612": {
    "fantasy_team": "Caxias French Fries",
    "id": "5124612",
-   "last15": 26.7,
-   "last30": 31.5,
+   "last15": 26.9,
+   "last30": 31.6,
    "mpg": 34.1,
    "name": "VJ Edgecombe",
    "nba_team": "PHL",
@@ -7366,7 +7366,7 @@
    "season_avg": 33.2,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 29.0
+   "value": 29.1
   },
   "5142620": {
    "fantasy_team": "Lakers x Bortolan 23",

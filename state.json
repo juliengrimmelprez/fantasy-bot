@@ -1500,19 +1500,19 @@
   "3136196": {
    "fantasy_team": null,
    "id": "3136196",
-   "last15": 19.5,
-   "last30": 19.8,
-   "mpg": 20.8,
+   "last15": 19.9,
+   "last30": 20.0,
+   "mpg": 20.9,
    "name": "Trey Lyles",
    "nba_team": "MIN",
    "positions": [
     "PF"
    ],
    "return_date": null,
-   "season_avg": 16.7,
+   "season_avg": 16.8,
    "slot": "",
    "status": "ACTIVE",
-   "value": 18.5
+   "value": 18.8
   },
   "3136776": {
    "fantasy_team": null,
@@ -2109,8 +2109,8 @@
   "3934673": {
    "fantasy_team": "Fernando  Diniz",
    "id": "3934673",
-   "last15": 24.0,
-   "last30": 24.0,
+   "last15": 27.0,
+   "last30": 27.0,
    "mpg": 23.0,
    "name": "Donte DiVincenzo",
    "nba_team": "MIN",
@@ -2119,10 +2119,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 24.0,
+   "season_avg": 27.0,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 24.0
+   "value": 27.0
   },
   "3934719": {
    "fantasy_team": "Caxias French Fries",
@@ -2316,23 +2316,6 @@
    "slot": "BE",
    "status": "ACTIVE",
    "value": 28.6
-  },
-  "4017850": {
-   "fantasy_team": null,
-   "id": "4017850",
-   "last15": 0,
-   "last30": 0,
-   "mpg": null,
-   "name": "Wang Zhelin",
-   "nba_team": "MEM",
-   "positions": [
-    "C"
-   ],
-   "return_date": null,
-   "season_avg": 0,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 0.0
   },
   "4065648": {
    "fantasy_team": "Caxias French Fries",
@@ -3076,8 +3059,8 @@
   "4278073": {
    "fantasy_team": "Polga Silva",
    "id": "4278073",
-   "last15": 46.6,
-   "last30": 48.1,
+   "last15": 46.9,
+   "last30": 48.3,
    "mpg": 34.5,
    "name": "Shai Gilgeous-Alexander",
    "nba_team": "OKC",
@@ -3085,10 +3068,10 @@
     "PG"
    ],
    "return_date": null,
-   "season_avg": 48.1,
+   "season_avg": 48.2,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 47.1
+   "value": 47.3
   },
   "4278076": {
    "fantasy_team": null,
@@ -4515,8 +4498,8 @@
   "4432816": {
    "fantasy_team": "Tropa do Nikola",
    "id": "4432816",
-   "last15": 45.7,
-   "last30": 45.0,
+   "last15": 46.0,
+   "last30": 45.3,
    "mpg": 29.8,
    "name": "LaMelo Ball",
    "nba_team": "MIN",
@@ -4524,10 +4507,10 @@
     "PG"
    ],
    "return_date": null,
-   "season_avg": 36.5,
+   "season_avg": 36.6,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 42.5
+   "value": 42.7
   },
   "4432819": {
    "fantasy_team": null,
@@ -5852,6 +5835,23 @@
    "slot": "",
    "status": "ACTIVE",
    "value": 9.3
+  },
+  "4702656": {
+   "fantasy_team": null,
+   "id": "4702656",
+   "last15": 10.8,
+   "last30": 10.6,
+   "mpg": 13.7,
+   "name": "Alijah Martin",
+   "nba_team": "TOR",
+   "positions": [
+    "SG"
+   ],
+   "return_date": null,
+   "season_avg": 9.9,
+   "slot": "",
+   "status": "ACTIVE",
+   "value": 10.5
   },
   "4703889": {
    "fantasy_team": null,

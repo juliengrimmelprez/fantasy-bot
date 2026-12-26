@@ -1845,23 +1845,6 @@
    "status": "ACTIVE",
    "value": 0.0
   },
-  "3893023": {
-   "fantasy_team": null,
-   "id": "3893023",
-   "last15": 0,
-   "last30": 0,
-   "mpg": null,
-   "name": "Paul Zipser",
-   "nba_team": "CHI",
-   "positions": [
-    "SF"
-   ],
-   "return_date": null,
-   "season_avg": 0,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 0.0
-  },
   "3899664": {
    "fantasy_team": null,
    "id": "3899664",
@@ -2334,6 +2317,23 @@
    "slot": "UT",
    "status": "ACTIVE",
    "value": 52.4
+  },
+  "4065654": {
+   "fantasy_team": null,
+   "id": "4065654",
+   "last15": 0,
+   "last30": 0,
+   "mpg": 11.3,
+   "name": "Jonathan Isaac",
+   "nba_team": "ORL",
+   "positions": [
+    "PF"
+   ],
+   "return_date": null,
+   "season_avg": 0,
+   "slot": "",
+   "status": "OUT",
+   "value": 10.9
   },
   "4065670": {
    "fantasy_team": null,

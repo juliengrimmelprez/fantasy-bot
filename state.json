@@ -2268,8 +2268,8 @@
   "3995": {
    "fantasy_team": "Polga Silva",
    "id": "3995",
-   "last15": 27.2,
-   "last30": 26.2,
+   "last15": 27.5,
+   "last30": 26.4,
    "mpg": 28.0,
    "name": "Jrue Holiday",
    "nba_team": "POR",
@@ -2281,7 +2281,7 @@
    "season_avg": 28.9,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 27.8
+   "value": 28.0
   },
   "4017837": {
    "fantasy_team": "Caxias French Fries",
@@ -2887,7 +2887,7 @@
    "id": "4277905",
    "last15": 29.9,
    "last30": 36.2,
-   "mpg": 33.5,
+   "mpg": 33.6,
    "name": "Trae Young",
    "nba_team": "WAS",
    "positions": [
@@ -4077,8 +4077,8 @@
   "4431736": {
    "fantasy_team": "Bull Market",
    "id": "4431736",
-   "last15": 29.0,
-   "last30": 30.4,
+   "last15": 29.4,
+   "last30": 30.6,
    "mpg": 31.6,
    "name": "Toumani Camara",
    "nba_team": "POR",
@@ -4087,10 +4087,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 25.6,
+   "season_avg": 25.7,
    "slot": "PF",
    "status": "ACTIVE",
-   "value": 27.8
+   "value": 28.1
   },
   "4431752": {
    "fantasy_team": null,
@@ -5450,9 +5450,9 @@
   "4683678": {
    "fantasy_team": null,
    "id": "4683678",
-   "last15": 17.6,
-   "last30": 23.2,
-   "mpg": 25.3,
+   "last15": 17.3,
+   "last30": 23.1,
+   "mpg": 25.4,
    "name": "Scoot Henderson",
    "nba_team": "POR",
    "positions": [
@@ -5463,7 +5463,7 @@
    "season_avg": 16.6,
    "slot": "",
    "status": "ACTIVE",
-   "value": 17.2
+   "value": 17.0
   },
   "4683688": {
    "fantasy_team": null,
@@ -6850,8 +6850,8 @@
   "5081727": {
    "fantasy_team": null,
    "id": "5081727",
-   "last15": 12.3,
-   "last30": 14.5,
+   "last15": 12.6,
+   "last30": 14.6,
    "mpg": 24.7,
    "name": "Sidy Cissoko",
    "nba_team": "POR",
@@ -6859,10 +6859,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 17.1,
+   "season_avg": 17.2,
    "slot": "",
    "status": "ACTIVE",
-   "value": 14.0
+   "value": 14.2
   },
   "5082206": {
    "fantasy_team": "Polga Silva",
@@ -7421,19 +7421,19 @@
   "5142718": {
    "fantasy_team": "Contagem Hunters",
    "id": "5142718",
-   "last15": 25.5,
-   "last30": 28.9,
-   "mpg": 33.8,
+   "last15": 26.4,
+   "last30": 29.5,
+   "mpg": 33.9,
    "name": "AJ Dybantsa",
    "nba_team": "WAS",
    "positions": [
     "SF"
    ],
    "return_date": null,
-   "season_avg": 28.9,
+   "season_avg": 29.1,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 26.7
+   "value": 27.3
   },
   "5144091": {
    "fantasy_team": "King Coopa",
@@ -7456,8 +7456,8 @@
   "5144126": {
    "fantasy_team": null,
    "id": "5144126",
-   "last15": 19.0,
-   "last30": 15.7,
+   "last15": 19.5,
+   "last30": 16.0,
    "mpg": 13.4,
    "name": "Will Riley",
    "nba_team": "WAS",
@@ -7465,10 +7465,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 9.3,
+   "season_avg": 9.4,
    "slot": "",
    "status": "ACTIVE",
-   "value": 15.6
+   "value": 16.0
   },
   "5149077": {
    "fantasy_team": "Tiki Taka Laranja",
@@ -7820,7 +7820,7 @@
    "id": "5238230",
    "last15": 9.9,
    "last30": 11.2,
-   "mpg": 18.4,
+   "mpg": 18.5,
    "name": "Tre Johnson",
    "nba_team": "WAS",
    "positions": [

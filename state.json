@@ -415,11 +415,11 @@
   "2528426:20261029",
   "4683766:20261123"
  ],
- "hot_status": "ok: 264 FAs, 4637 games",
- "last_activity_ms": 1798301769628,
+ "hot_status": "ok: 264 FAs, 4673 games",
+ "last_activity_ms": 1798306572073,
  "last_digest": 1798304189.8206284,
  "last_error_alert": 1797541371.2895603,
- "last_hot_check": 1798305626.7088962,
+ "last_hot_check": 1798306579.2863283,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -3144,7 +3144,7 @@
    "value": 29.3
   },
   "4278129": {
-   "fantasy_team": "Bull Market",
+   "fantasy_team": null,
    "id": "4278129",
    "last15": 18.0,
    "last30": 11.6,
@@ -3156,7 +3156,7 @@
    ],
    "return_date": null,
    "season_avg": 10.5,
-   "slot": "UT",
+   "slot": "",
    "status": "OUT",
    "value": 15.4
   },
@@ -7662,7 +7662,7 @@
    "value": 37.5
   },
   "5175643": {
-   "fantasy_team": null,
+   "fantasy_team": "Bull Market",
    "id": "5175643",
    "last15": 26.0,
    "last30": 19.3,
@@ -7675,7 +7675,7 @@
    ],
    "return_date": null,
    "season_avg": 18.7,
-   "slot": "",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 23.5
   },

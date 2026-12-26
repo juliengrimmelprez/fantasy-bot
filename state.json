@@ -1443,7 +1443,7 @@
    "return_date": null,
    "season_avg": 26.1,
    "slot": "UT",
-   "status": "OUT",
+   "status": "DAY_TO_DAY",
    "value": 26.9
   },
   "3135046": {
@@ -2444,8 +2444,8 @@
   "4066218": {
    "fantasy_team": null,
    "id": "4066218",
-   "last15": 13.5,
-   "last30": 14.5,
+   "last15": 13.4,
+   "last30": 14.4,
    "mpg": 20.6,
    "name": "Grant Williams",
    "nba_team": "CHA",
@@ -2456,7 +2456,7 @@
    "season_avg": 14.2,
    "slot": "",
    "status": "ACTIVE",
-   "value": 13.8
+   "value": 13.7
   },
   "4066259": {
    "fantasy_team": "Lucky",
@@ -2990,8 +2990,8 @@
   "4278039": {
    "fantasy_team": "BL0CK BY ZION",
    "id": "4278039",
-   "last15": 34.9,
-   "last30": 30.6,
+   "last15": 35.6,
+   "last30": 31.0,
    "mpg": 31.8,
    "name": "Nickeil Alexander-Walker",
    "nba_team": "ATL",
@@ -3000,10 +3000,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 32.2,
+   "season_avg": 32.4,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 33.9
+   "value": 34.4
   },
   "4278049": {
    "fantasy_team": "BL0CK BY ZION",
@@ -3456,7 +3456,7 @@
    "return_date": null,
    "season_avg": 27.7,
    "slot": "SG",
-   "status": "OUT",
+   "status": "DAY_TO_DAY",
    "value": 28.5
   },
   "4395702": {
@@ -3658,8 +3658,8 @@
   "4397020": {
    "fantasy_team": "Coringas do Gansola",
    "id": "4397020",
-   "last15": 27.2,
-   "last30": 23.1,
+   "last15": 26.5,
+   "last30": 22.7,
    "mpg": 25.9,
    "name": "Luguentz Dort",
    "nba_team": "ATL",
@@ -3668,10 +3668,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 20.4,
+   "season_avg": 20.3,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 24.8
+   "value": 24.3
   },
   "4397040": {
    "fantasy_team": null,
@@ -7624,7 +7624,7 @@
    "return_date": null,
    "season_avg": 34.7,
    "slot": "SG",
-   "status": "OUT",
+   "status": "DAY_TO_DAY",
    "value": 31.7
   },
   "5174983": {
@@ -8196,7 +8196,7 @@
    "return_date": null,
    "season_avg": 48.4,
    "slot": "C",
-   "status": "OUT",
+   "status": "DAY_TO_DAY",
    "value": 49.3
   },
   "6585": {

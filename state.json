@@ -415,11 +415,11 @@
   "3934723:20261115",
   "5175643:20261215"
  ],
- "hot_status": "ok: 261 FAs, 4530 games",
+ "hot_status": "ok: 260 FAs, 4503 games",
  "last_activity_ms": 1798255266809,
  "last_digest": 1798252461.604884,
  "last_error_alert": 1797541371.2895603,
- "last_hot_check": 1798254752.1822524,
+ "last_hot_check": 1798255717.9661417,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -891,9 +891,9 @@
   "2991350": {
    "fantasy_team": "CCCP  Баскетбол",
    "id": "2991350",
-   "last15": 13.5,
-   "last30": 23.9,
-   "mpg": 21.7,
+   "last15": 13.2,
+   "last30": 23.8,
+   "mpg": 21.8,
    "name": "Alex Caruso",
    "nba_team": "OKC",
    "positions": [
@@ -904,7 +904,7 @@
    "season_avg": 22.7,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 16.7
+   "value": 16.5
   },
   "2993874": {
    "fantasy_team": null,
@@ -1312,7 +1312,7 @@
    "id": "3133626",
    "last15": 19.5,
    "last30": 20.1,
-   "mpg": 23.3,
+   "mpg": 23.4,
    "name": "Kenrich Williams",
    "nba_team": "OKC",
    "positions": [
@@ -1500,8 +1500,8 @@
   "3136196": {
    "fantasy_team": null,
    "id": "3136196",
-   "last15": 19.6,
-   "last30": 19.9,
+   "last15": 19.5,
+   "last30": 19.8,
    "mpg": 20.8,
    "name": "Trey Lyles",
    "nba_team": "MIN",
@@ -1512,7 +1512,7 @@
    "season_avg": 16.7,
    "slot": "",
    "status": "ACTIVE",
-   "value": 18.6
+   "value": 18.5
   },
   "3136776": {
    "fantasy_team": null,
@@ -2109,9 +2109,9 @@
   "3934673": {
    "fantasy_team": "Fernando  Diniz",
    "id": "3934673",
-   "last15": 26.0,
-   "last30": 26.0,
-   "mpg": 20.0,
+   "last15": 24.0,
+   "last30": 24.0,
+   "mpg": 22.0,
    "name": "Donte DiVincenzo",
    "nba_team": "MIN",
    "positions": [
@@ -2119,10 +2119,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 26.0,
+   "season_avg": 24.0,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 26.0
+   "value": 24.0
   },
   "3934719": {
    "fantasy_team": "Caxias French Fries",
@@ -3076,8 +3076,8 @@
   "4278073": {
    "fantasy_team": "Polga Silva",
    "id": "4278073",
-   "last15": 46.5,
-   "last30": 48.1,
+   "last15": 46.8,
+   "last30": 48.2,
    "mpg": 34.5,
    "name": "Shai Gilgeous-Alexander",
    "nba_team": "OKC",
@@ -3088,7 +3088,7 @@
    "season_avg": 48.1,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 47.0
+   "value": 47.2
   },
   "4278076": {
    "fantasy_team": null,
@@ -3640,9 +3640,9 @@
   "4397002": {
    "fantasy_team": "Lakers x Bortolan 23",
    "id": "4397002",
-   "last15": 34.2,
-   "last30": 33.1,
-   "mpg": 33.1,
+   "last15": 34.6,
+   "last30": 33.4,
+   "mpg": 33.2,
    "name": "Ayo Dosunmu",
    "nba_team": "MIN",
    "positions": [
@@ -3650,10 +3650,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 33.5,
+   "season_avg": 33.6,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 34.0
+   "value": 34.2
   },
   "4397014": {
    "fantasy_team": "Lebron GOAT",
@@ -3940,7 +3940,7 @@
    "id": "4431671",
    "last15": 34.4,
    "last30": 35.0,
-   "mpg": 34.2,
+   "mpg": 34.3,
    "name": "Jaden McDaniels",
    "nba_team": "MIN",
    "positions": [
@@ -4515,8 +4515,8 @@
   "4432816": {
    "fantasy_team": "Tropa do Nikola",
    "id": "4432816",
-   "last15": 44.3,
-   "last30": 43.9,
+   "last15": 44.8,
+   "last30": 44.3,
    "mpg": 29.7,
    "name": "LaMelo Ball",
    "nba_team": "MIN",
@@ -4524,10 +4524,10 @@
     "PG"
    ],
    "return_date": null,
-   "season_avg": 36.2,
+   "season_avg": 36.3,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 41.5
+   "value": 41.8
   },
   "4432819": {
    "fantasy_team": null,
@@ -5592,9 +5592,9 @@
   "4683778": {
    "fantasy_team": "Fernando  Diniz",
    "id": "4683778",
-   "last15": 32.5,
+   "last15": 32.6,
    "last30": 28.1,
-   "mpg": 28.9,
+   "mpg": 29.0,
    "name": "Jared McCain",
    "nba_team": "OKC",
    "positions": [
@@ -5602,7 +5602,7 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 24.6,
+   "season_avg": 24.7,
    "slot": "PG",
    "status": "ACTIVE",
    "value": 29.8

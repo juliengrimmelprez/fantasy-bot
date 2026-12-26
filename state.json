@@ -416,11 +416,11 @@
   "4576087:20261026",
   "5144126:20261226"
  ],
- "hot_status": "ok: 263 FAs, 4688 games",
+ "hot_status": "ok: 263 FAs, 4690 games",
  "last_activity_ms": 1798308357481,
  "last_digest": 1798318945.801226,
  "last_error_alert": 1797541371.2895603,
- "last_hot_check": 1798319057.499438,
+ "last_hot_check": 1798320030.9930632,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -664,8 +664,8 @@
   "2583632": {
    "fantasy_team": null,
    "id": "2583632",
-   "last15": 7.0,
-   "last30": 3.0,
+   "last15": 9.0,
+   "last30": 4.0,
    "mpg": 18.7,
    "name": "Royce O'Neale",
    "nba_team": "CHA",
@@ -674,10 +674,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 10.6,
+   "season_avg": 10.7,
    "slot": "",
    "status": "ACTIVE",
-   "value": 8.3
+   "value": 9.6
   },
   "2595516": {
    "fantasy_team": "Contagem Hunters",
@@ -997,9 +997,9 @@
   "3032979": {
    "fantasy_team": "Tiki Taka Laranja",
    "id": "3032979",
-   "last15": 17.5,
-   "last30": 14.9,
-   "mpg": 23.3,
+   "last15": 17.6,
+   "last30": 15.0,
+   "mpg": 23.4,
    "name": "Dennis Schroder",
    "nba_team": "CHA",
    "positions": [
@@ -1009,7 +1009,7 @@
    "season_avg": 16.5,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 17.1
+   "value": 17.2
   },
   "3037789": {
    "fantasy_team": null,
@@ -1590,7 +1590,7 @@
    "id": "3146557",
    "last15": 19.3,
    "last30": 17.2,
-   "mpg": 15.1,
+   "mpg": 15.2,
    "name": "Jock Landale",
    "nba_team": "ATL",
    "positions": [
@@ -2990,9 +2990,9 @@
   "4278039": {
    "fantasy_team": "BL0CK BY ZION",
    "id": "4278039",
-   "last15": 32.3,
-   "last30": 29.2,
-   "mpg": 31.0,
+   "last15": 32.1,
+   "last30": 29.1,
+   "mpg": 31.1,
    "name": "Nickeil Alexander-Walker",
    "nba_team": "ATL",
    "positions": [
@@ -3003,7 +3003,7 @@
    "season_avg": 31.6,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 32.0
+   "value": 31.9
   },
   "4278049": {
    "fantasy_team": "BL0CK BY ZION",
@@ -3586,9 +3586,9 @@
   "4396971": {
    "fantasy_team": "Polga Silva",
    "id": "4396971",
-   "last15": 28.0,
-   "last30": 28.2,
-   "mpg": 32.4,
+   "last15": 28.9,
+   "last30": 28.8,
+   "mpg": 32.5,
    "name": "Naz Reid",
    "nba_team": "CHA",
    "positions": [
@@ -3596,10 +3596,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 28.7,
+   "season_avg": 29.0,
    "slot": "PF",
    "status": "ACTIVE",
-   "value": 28.3
+   "value": 28.9
   },
   "4396993": {
    "fantasy_team": "Lebron GOAT",
@@ -3660,7 +3660,7 @@
    "id": "4397020",
    "last15": 24.8,
    "last30": 21.8,
-   "mpg": 25.0,
+   "mpg": 25.1,
    "name": "Luguentz Dort",
    "nba_team": "ATL",
    "positions": [
@@ -5381,19 +5381,19 @@
   "4602025": {
    "fantasy_team": null,
    "id": "4602025",
-   "last15": 4.9,
-   "last30": 5.8,
-   "mpg": 20.3,
+   "last15": 5.1,
+   "last30": 6.0,
+   "mpg": 20.4,
    "name": "Sion James",
    "nba_team": "CHA",
    "positions": [
     "SF"
    ],
    "return_date": null,
-   "season_avg": 11.1,
+   "season_avg": 11.2,
    "slot": "",
    "status": "ACTIVE",
-   "value": 7.1
+   "value": 7.3
   },
   "4610139": {
    "fantasy_team": null,
@@ -7214,19 +7214,19 @@
   "5106262": {
    "fantasy_team": null,
    "id": "5106262",
-   "last15": 18.9,
-   "last30": 16.5,
-   "mpg": 15.1,
+   "last15": 19.6,
+   "last30": 16.9,
+   "mpg": 15.2,
    "name": "Zuby Ejiofor",
    "nba_team": "ATL",
    "positions": [
     "PF"
    ],
    "return_date": null,
-   "season_avg": 14.1,
+   "season_avg": 14.3,
    "slot": "",
    "status": "ACTIVE",
-   "value": 17.2
+   "value": 17.7
   },
   "5107157": {
    "fantasy_team": null,
@@ -7474,8 +7474,8 @@
   "5149077": {
    "fantasy_team": "Tiki Taka Laranja",
    "id": "5149077",
-   "last15": 31.0,
-   "last30": 23.2,
+   "last15": 31.6,
+   "last30": 23.5,
    "mpg": 25.2,
    "name": "Kingston Flemings",
    "nba_team": "ATL",
@@ -7484,10 +7484,10 @@
     "PG"
    ],
    "return_date": null,
-   "season_avg": 21.1,
+   "season_avg": 21.3,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 27.6
+   "value": 28.0
   },
   "5149115": {
    "fantasy_team": null,
@@ -7993,7 +7993,7 @@
    "id": "5281370",
    "last15": 12.5,
    "last30": 17.0,
-   "mpg": 11.3,
+   "mpg": 11.4,
    "name": "Hannes Steinbach",
    "nba_team": "CHA",
    "positions": [

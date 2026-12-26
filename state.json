@@ -419,7 +419,7 @@
  "last_activity_ms": 1798255266809,
  "last_digest": 1798259783.3061779,
  "last_error_alert": 1797541371.2895603,
- "last_hot_check": 1798261461.5368407,
+ "last_hot_check": 1798262427.3967876,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -750,8 +750,8 @@
   "2990969": {
    "fantasy_team": null,
    "id": "2990969",
-   "last15": 8.7,
-   "last30": 9.1,
+   "last15": 8.4,
+   "last30": 9.0,
    "mpg": 17.6,
    "name": "Georges Niang",
    "nba_team": "GSW",
@@ -759,10 +759,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 10.9,
+   "season_avg": 10.8,
    "slot": "",
    "status": "ACTIVE",
-   "value": 9.5
+   "value": 9.3
   },
   "2990984": {
    "fantasy_team": null,
@@ -1258,8 +1258,8 @@
   "3112335": {
    "fantasy_team": "Tropa do Nikola",
    "id": "3112335",
-   "last15": 44.6,
-   "last30": 49.3,
+   "last15": 45.4,
+   "last30": 49.8,
    "mpg": 35.5,
    "name": "Nikola Jokic",
    "nba_team": "DEN",
@@ -1267,10 +1267,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 54.2,
+   "season_avg": 54.4,
    "slot": "C",
    "status": "ACTIVE",
-   "value": 48.0
+   "value": 48.5
   },
   "3133602": {
    "fantasy_team": null,
@@ -1363,7 +1363,7 @@
    "id": "3134903",
    "last15": 14.9,
    "last30": 14.2,
-   "mpg": 14.3,
+   "mpg": 14.4,
    "name": "Gary Payton II",
    "nba_team": "GSW",
    "positions": [
@@ -1569,8 +1569,8 @@
   "3138196": {
    "fantasy_team": "Lucky",
    "id": "3138196",
-   "last15": 25.6,
-   "last30": 24.9,
+   "last15": 26.2,
+   "last30": 25.2,
    "mpg": 27.3,
    "name": "Cameron Johnson",
    "nba_team": "DEN",
@@ -1579,10 +1579,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 24.2,
+   "season_avg": 24.4,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 25.1
+   "value": 25.6
   },
   "3146557": {
    "fantasy_team": null,
@@ -2162,9 +2162,9 @@
   "3936099": {
    "fantasy_team": "Bull Market",
    "id": "3936099",
-   "last15": 23.3,
-   "last30": 25.4,
-   "mpg": 26.8,
+   "last15": 23.1,
+   "last30": 25.3,
+   "mpg": 26.9,
    "name": "Derrick Jones Jr.",
    "nba_team": "DEN",
    "positions": [
@@ -2175,7 +2175,7 @@
    "season_avg": 24.2,
    "slot": "PF",
    "status": "ACTIVE",
-   "value": 23.6
+   "value": 23.5
   },
   "3936299": {
    "fantasy_team": "Coringas do Gansola",
@@ -2232,8 +2232,8 @@
   "3975": {
    "fantasy_team": "Lucky",
    "id": "3975",
-   "last15": 41.4,
-   "last30": 44.5,
+   "last15": 41.3,
+   "last30": 44.4,
    "mpg": 27.9,
    "name": "Stephen Curry",
    "nba_team": "GSW",
@@ -2241,10 +2241,10 @@
     "PG"
    ],
    "return_date": null,
-   "season_avg": 44.3,
+   "season_avg": 44.2,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 42.4
+   "value": 42.3
   },
   "3978": {
    "fantasy_team": null,
@@ -4080,7 +4080,7 @@
    "id": "4431767",
    "last15": 18.1,
    "last30": 20.6,
-   "mpg": 31.4,
+   "mpg": 31.5,
    "name": "Christian Braun",
    "nba_team": "DEN",
    "positions": [

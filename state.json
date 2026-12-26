@@ -4580,7 +4580,7 @@
    "return_date": null,
    "season_avg": 21.6,
    "slot": "IR",
-   "status": "OUT",
+   "status": "DAY_TO_DAY",
    "value": 16.0
   },
   "4432848": {
@@ -5110,7 +5110,7 @@
    "return_date": null,
    "season_avg": 25.2,
    "slot": "",
-   "status": "OUT",
+   "status": "DAY_TO_DAY",
    "value": 30.3
   },
   "4592691": {
@@ -7631,8 +7631,8 @@
   "5175737": {
    "fantasy_team": "Fernando  Diniz",
    "id": "5175737",
-   "last15": 32.9,
-   "last30": 32.2,
+   "last15": 32.4,
+   "last30": 31.9,
    "mpg": 31.1,
    "name": "Yaxel Lendeborg",
    "nba_team": "GSW",
@@ -7641,10 +7641,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 33.2,
+   "season_avg": 33.0,
    "slot": "SF",
    "status": "ACTIVE",
-   "value": 33.0
+   "value": 32.6
   },
   "5203685": {
    "fantasy_team": "Fernando  Diniz",
@@ -8220,7 +8220,6 @@
   }
  },
  "sent_keys": [
-  "drop:4432810:1793390202860",
   "drop:4397077:1793390180895",
   "inj:3917376:OUT",
   "hot:3150844:20261030",
@@ -8719,6 +8718,7 @@
   "diag:67",
   "planday:67",
   "drop:4592492:1798213364737",
-  "cold:4066457:20261225"
+  "cold:4066457:20261225",
+  "back:4592492:20261226"
  ]
 }

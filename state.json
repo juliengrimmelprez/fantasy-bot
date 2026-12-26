@@ -2335,24 +2335,6 @@
    "status": "OUT",
    "value": 10.9
   },
-  "4065670": {
-   "fantasy_team": null,
-   "id": "4065670",
-   "last15": 0,
-   "last30": 0,
-   "mpg": null,
-   "name": "Bruce Brown",
-   "nba_team": "FA",
-   "positions": [
-    "SG",
-    "SF"
-   ],
-   "return_date": null,
-   "season_avg": 0,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 0.0
-  },
   "4065731": {
    "fantasy_team": null,
    "id": "4065731",
@@ -5904,6 +5886,23 @@
    "slot": "",
    "status": "ACTIVE",
    "value": 10.2
+  },
+  "4702656": {
+   "fantasy_team": null,
+   "id": "4702656",
+   "last15": 11.1,
+   "last30": 10.6,
+   "mpg": 13.7,
+   "name": "Alijah Martin",
+   "nba_team": "TOR",
+   "positions": [
+    "SG"
+   ],
+   "return_date": null,
+   "season_avg": 9.9,
+   "slot": "",
+   "status": "ACTIVE",
+   "value": 10.7
   },
   "4703889": {
    "fantasy_team": null,

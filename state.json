@@ -416,7 +416,7 @@
   "5175643:20261215"
  ],
  "hot_status": "ok: 261 FAs, 4530 games",
- "last_activity_ms": 1798245299542,
+ "last_activity_ms": 1798255266809,
  "last_digest": 1798252461.604884,
  "last_error_alert": 1797541371.2895603,
  "last_hot_check": 1798254752.1822524,
@@ -3076,8 +3076,8 @@
   "4278073": {
    "fantasy_team": "Polga Silva",
    "id": "4278073",
-   "last15": 45.9,
-   "last30": 47.7,
+   "last15": 46.2,
+   "last30": 47.9,
    "mpg": 34.4,
    "name": "Shai Gilgeous-Alexander",
    "nba_team": "OKC",
@@ -3085,10 +3085,10 @@
     "PG"
    ],
    "return_date": null,
-   "season_avg": 47.9,
+   "season_avg": 48.0,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 46.6
+   "value": 46.9
   },
   "4278076": {
    "fantasy_team": null,
@@ -3672,24 +3672,6 @@
    "slot": "SG",
    "status": "ACTIVE",
    "value": 22.6
-  },
-  "4397020": {
-   "fantasy_team": null,
-   "id": "4397020",
-   "last15": 25.6,
-   "last30": 21.9,
-   "mpg": 25.6,
-   "name": "Luguentz Dort",
-   "nba_team": "ATL",
-   "positions": [
-    "SG",
-    "SF"
-   ],
-   "return_date": null,
-   "season_avg": 19.9,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 23.6
   },
   "4397040": {
    "fantasy_team": null,

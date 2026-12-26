@@ -416,7 +416,7 @@
   "3912848:20261117"
  ],
  "hot_status": "ok: 264 FAs, 4606 games",
- "last_activity_ms": 1798281360672,
+ "last_activity_ms": 1798288392063,
  "last_digest": 1798285699.2441604,
  "last_error_alert": 1797541371.2895603,
  "last_hot_check": 1798288343.0813453,
@@ -765,7 +765,7 @@
    "value": 8.7
   },
   "2990984": {
-   "fantasy_team": null,
+   "fantasy_team": "Polga Silva",
    "id": "2990984",
    "last15": 24.3,
    "last30": 25.6,
@@ -778,7 +778,7 @@
    ],
    "return_date": null,
    "season_avg": 22.6,
-   "slot": "",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 23.7
   },
@@ -4007,7 +4007,7 @@
    "value": 37.8
   },
   "4431679": {
-   "fantasy_team": "Polga Silva",
+   "fantasy_team": null,
    "id": "4431679",
    "last15": 24.5,
    "last30": 22.4,
@@ -4020,7 +4020,7 @@
    ],
    "return_date": null,
    "season_avg": 22.5,
-   "slot": "BE",
+   "slot": "",
    "status": "ACTIVE",
    "value": 23.8
   },
@@ -8289,7 +8289,6 @@
   }
  },
  "sent_keys": [
-  "inj:3917376:OUT",
   "hot:3150844:20261030",
   "drop:4397014:1793432091498",
   "drop:4592691:1793435464226",
@@ -8788,6 +8787,7 @@
   "drop:4592492:1798213364737",
   "cold:4066457:20261225",
   "back:4592492:20261226",
-  "trade:4277843:FA"
+  "trade:4277843:FA",
+  "drop:4431679:1798288392063"
  ]
 }

@@ -415,11 +415,11 @@
   "4432822:20261211",
   "4433225:20261111"
  ],
- "hot_status": "ok: 264 FAs, 4628 games",
+ "hot_status": "ok: 264 FAs, 4637 games",
  "last_activity_ms": 1798255266809,
  "last_digest": 1798270828.304517,
  "last_error_alert": 1797541371.2895603,
- "last_hot_check": 1798272983.1395493,
+ "last_hot_check": 1798273946.3472672,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -2334,24 +2334,6 @@
    "slot": "UT",
    "status": "ACTIVE",
    "value": 52.4
-  },
-  "4065670": {
-   "fantasy_team": null,
-   "id": "4065670",
-   "last15": 0,
-   "last30": 0,
-   "mpg": null,
-   "name": "Bruce Brown",
-   "nba_team": "FA",
-   "positions": [
-    "SG",
-    "SF"
-   ],
-   "return_date": null,
-   "season_avg": 0,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 0.0
   },
   "4065731": {
    "fantasy_team": null,
@@ -6433,6 +6415,23 @@
    "slot": "",
    "status": "ACTIVE",
    "value": 3.5
+  },
+  "4898010": {
+   "fantasy_team": null,
+   "id": "4898010",
+   "last15": 34.0,
+   "last30": 32.5,
+   "mpg": 12.9,
+   "name": "Jaylin Sellers",
+   "nba_team": "CHI",
+   "positions": [
+    "PG"
+   ],
+   "return_date": null,
+   "season_avg": 16.1,
+   "slot": "",
+   "status": "ACTIVE",
+   "value": 27.7
   },
   "4898371": {
    "fantasy_team": null,

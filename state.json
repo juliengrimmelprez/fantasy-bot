@@ -420,7 +420,7 @@
  "last_activity_ms": 1798308357481,
  "last_digest": 1798318945.801226,
  "last_error_alert": 1797541371.2895603,
- "last_hot_check": 1798318102.475198,
+ "last_hot_check": 1798319057.499438,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -1590,7 +1590,7 @@
    "id": "3146557",
    "last15": 18.9,
    "last30": 16.9,
-   "mpg": 15.0,
+   "mpg": 15.1,
    "name": "Jock Landale",
    "nba_team": "ATL",
    "positions": [
@@ -2444,8 +2444,8 @@
   "4066218": {
    "fantasy_team": null,
    "id": "4066218",
-   "last15": 12.9,
-   "last30": 14.1,
+   "last15": 13.5,
+   "last30": 14.5,
    "mpg": 19.5,
    "name": "Grant Williams",
    "nba_team": "CHA",
@@ -2453,10 +2453,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 13.9,
+   "season_avg": 14.2,
    "slot": "",
    "status": "ACTIVE",
-   "value": 13.3
+   "value": 13.8
   },
   "4066259": {
    "fantasy_team": "Lucky",
@@ -5381,8 +5381,8 @@
   "4602025": {
    "fantasy_team": null,
    "id": "4602025",
-   "last15": 4.4,
-   "last30": 5.6,
+   "last15": 4.9,
+   "last30": 5.8,
    "mpg": 20.3,
    "name": "Sion James",
    "nba_team": "CHA",
@@ -5390,10 +5390,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 11.0,
+   "season_avg": 11.1,
    "slot": "",
    "status": "ACTIVE",
-   "value": 6.7
+   "value": 7.1
   },
   "4610139": {
    "fantasy_team": null,
@@ -6135,9 +6135,9 @@
   "4869342": {
    "fantasy_team": "King Coopa",
    "id": "4869342",
-   "last15": 36.9,
-   "last30": 36.8,
-   "mpg": 31.5,
+   "last15": 37.7,
+   "last30": 37.2,
+   "mpg": 31.6,
    "name": "Dyson Daniels",
    "nba_team": "ATL",
    "positions": [
@@ -6145,10 +6145,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 37.8,
+   "season_avg": 38.0,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 37.2
+   "value": 37.8
   },
   "4869780": {
    "fantasy_team": "Lucky",
@@ -7214,8 +7214,8 @@
   "5106262": {
    "fantasy_team": null,
    "id": "5106262",
-   "last15": 17.6,
-   "last30": 15.8,
+   "last15": 18.9,
+   "last30": 16.5,
    "mpg": 15.0,
    "name": "Zuby Ejiofor",
    "nba_team": "ATL",
@@ -7223,10 +7223,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 13.7,
+   "season_avg": 14.1,
    "slot": "",
    "status": "ACTIVE",
-   "value": 16.2
+   "value": 17.2
   },
   "5107157": {
    "fantasy_team": null,
@@ -7734,8 +7734,8 @@
   "5211176": {
    "fantasy_team": null,
    "id": "5211176",
-   "last15": 19.4,
-   "last30": 16.6,
+   "last15": 19.7,
+   "last30": 16.8,
    "mpg": 12.9,
    "name": "Tidjane Salaun",
    "nba_team": "CHA",
@@ -7743,10 +7743,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 12.9,
+   "season_avg": 13.0,
    "slot": "",
    "status": "ACTIVE",
-   "value": 17.2
+   "value": 17.4
   },
   "5211983": {
    "fantasy_team": null,
@@ -7991,19 +7991,19 @@
   "5281370": {
    "fantasy_team": null,
    "id": "5281370",
-   "last15": 12.0,
-   "last30": 16.7,
-   "mpg": 11.0,
+   "last15": 13.0,
+   "last30": 17.3,
+   "mpg": 11.2,
    "name": "Hannes Steinbach",
    "nba_team": "CHA",
    "positions": [
     "PF"
    ],
    "return_date": null,
-   "season_avg": 10.5,
+   "season_avg": 10.7,
    "slot": "",
    "status": "ACTIVE",
-   "value": 11.5
+   "value": 12.2
   },
   "5289900": {
    "fantasy_team": null,
@@ -8271,7 +8271,6 @@
   }
  },
  "sent_keys": [
-  "drop:6440:1793453333102",
   "drop:4437244:1793453441734",
   "diag:12",
   "planday:12",
@@ -8770,6 +8769,7 @@
   "diag:68",
   "planday:68",
   "lineup:68",
-  "trade:4277843:POR"
+  "trade:4277843:POR",
+  "hot:5144126:20261226"
  ]
 }

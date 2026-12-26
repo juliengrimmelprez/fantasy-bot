@@ -416,7 +416,7 @@
   "4433192:20261202"
  ],
  "hot_status": "ok: 264 FAs, 4673 games",
- "last_activity_ms": 1798306572073,
+ "last_activity_ms": 1798308357481,
  "last_digest": 1798307797.7003145,
  "last_error_alert": 1797541371.2895603,
  "last_hot_check": 1798307541.779635,
@@ -1493,7 +1493,7 @@
    ],
    "return_date": null,
    "season_avg": 45.7,
-   "slot": "UT",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 43.5
   },
@@ -3300,24 +3300,6 @@
    "status": "ACTIVE",
    "value": 36.2
   },
-  "4280151": {
-   "fantasy_team": null,
-   "id": "4280151",
-   "last15": 19.2,
-   "last30": 16.8,
-   "mpg": 17.0,
-   "name": "Corey Kispert",
-   "nba_team": "ATL",
-   "positions": [
-    "SG",
-    "SF"
-   ],
-   "return_date": null,
-   "season_avg": 16.8,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 18.3
-  },
   "4348700": {
    "fantasy_team": null,
    "id": "4348700",
@@ -4738,7 +4720,7 @@
    ],
    "return_date": null,
    "season_avg": 18.5,
-   "slot": "BE",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 15.9
   },

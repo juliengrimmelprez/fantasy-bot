@@ -415,11 +415,11 @@
   "5175643:20261119",
   "4277919:20261027"
  ],
- "hot_status": "ok: 260 FAs, 4536 games",
+ "hot_status": "ok: 260 FAs, 4537 games",
  "last_activity_ms": 1798255266809,
  "last_digest": 1798256069.3688762,
  "last_error_alert": 1797541371.2895603,
- "last_hot_check": 1798258585.816322,
+ "last_hot_check": 1798259543.382861,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -840,7 +840,7 @@
    "id": "2991139",
    "last15": 19.3,
    "last30": 20.0,
-   "mpg": 22.8,
+   "mpg": 22.9,
    "name": "Kris Dunn",
    "nba_team": "DEN",
    "positions": [
@@ -1258,8 +1258,8 @@
   "3112335": {
    "fantasy_team": "Tropa do Nikola",
    "id": "3112335",
-   "last15": 41.1,
-   "last30": 47.1,
+   "last15": 42.1,
+   "last30": 47.8,
    "mpg": 35.1,
    "name": "Nikola Jokic",
    "nba_team": "DEN",
@@ -1267,10 +1267,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 53.2,
+   "season_avg": 53.5,
    "slot": "C",
    "status": "ACTIVE",
-   "value": 45.4
+   "value": 46.1
   },
   "3133602": {
    "fantasy_team": null,
@@ -1764,7 +1764,7 @@
    "id": "3213",
    "last15": 11.9,
    "last30": 13.2,
-   "mpg": 16.0,
+   "mpg": 16.1,
    "name": "Al Horford",
    "nba_team": "GSW",
    "positions": [
@@ -2162,8 +2162,8 @@
   "3936099": {
    "fantasy_team": "Bull Market",
    "id": "3936099",
-   "last15": 21.9,
-   "last30": 24.6,
+   "last15": 22.3,
+   "last30": 24.9,
    "mpg": 26.5,
    "name": "Derrick Jones Jr.",
    "nba_team": "DEN",
@@ -2172,10 +2172,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 23.9,
+   "season_avg": 24.0,
    "slot": "PF",
    "status": "ACTIVE",
-   "value": 22.6
+   "value": 22.9
   },
   "3936299": {
    "fantasy_team": "Coringas do Gansola",
@@ -3659,9 +3659,9 @@
   "4397040": {
    "fantasy_team": null,
    "id": "4397040",
-   "last15": 17.1,
-   "last30": 17.0,
-   "mpg": 15.5,
+   "last15": 17.2,
+   "last30": 17.1,
+   "mpg": 15.6,
    "name": "Brandon Williams",
    "nba_team": "GSW",
    "positions": [
@@ -3672,7 +3672,7 @@
    "season_avg": 17.5,
    "slot": "",
    "status": "ACTIVE",
-   "value": 17.2
+   "value": 17.3
   },
   "4397077": {
    "fantasy_team": "Caxias French Fries",
@@ -4273,8 +4273,8 @@
   "4432181": {
    "fantasy_team": "CCCP  Баскетбол",
    "id": "4432181",
-   "last15": 18.5,
-   "last30": 17.1,
+   "last15": 18.8,
+   "last30": 17.3,
    "mpg": 17.2,
    "name": "Julian Strawther",
    "nba_team": "DEN",
@@ -4282,10 +4282,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 17.1,
+   "season_avg": 17.3,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 18.0
+   "value": 18.2
   },
   "4432194": {
    "fantasy_team": "Tiki Taka Laranja",
@@ -5891,8 +5891,8 @@
   "4709138": {
    "fantasy_team": "CCCP  Баскетбол",
    "id": "4709138",
-   "last15": 35.7,
-   "last30": 34.7,
+   "last15": 36.2,
+   "last30": 35.1,
    "mpg": 32.5,
    "name": "Brandin Podziemski",
    "nba_team": "GSW",
@@ -5901,10 +5901,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 32.5,
+   "season_avg": 32.7,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 34.6
+   "value": 35.0
   },
   "4711272": {
    "fantasy_team": null,

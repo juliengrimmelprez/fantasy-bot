@@ -904,7 +904,7 @@
    "return_date": null,
    "season_avg": 22.8,
    "slot": "",
-   "status": "ACTIVE",
+   "status": "OUT",
    "value": 17.5
   },
   "2993874": {
@@ -1293,8 +1293,8 @@
   "3133603": {
    "fantasy_team": "Coringas do Gansola",
    "id": "3133603",
-   "last15": 25.1,
-   "last30": 27.5,
+   "last15": 25.3,
+   "last30": 27.6,
    "mpg": 25.9,
    "name": "Kelly Oubre Jr.",
    "nba_team": "IND",
@@ -1306,7 +1306,7 @@
    "season_avg": 25.0,
    "slot": "SF",
    "status": "ACTIVE",
-   "value": 25.1
+   "value": 25.2
   },
   "3133626": {
    "fantasy_team": null,
@@ -1408,7 +1408,7 @@
    "return_date": null,
    "season_avg": 26.8,
    "slot": "UT",
-   "status": "OUT",
+   "status": "ACTIVE",
    "value": 26.8
   },
   "3134916": {
@@ -1623,8 +1623,8 @@
   "3149673": {
    "fantasy_team": "Tropa do Nikola",
    "id": "3149673",
-   "last15": 29.7,
-   "last30": 32.1,
+   "last15": 30.0,
+   "last30": 32.3,
    "mpg": 31.0,
    "name": "Pascal Siakam",
    "nba_team": "IND",
@@ -1632,10 +1632,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 35.2,
+   "season_avg": 35.3,
    "slot": "PF",
    "status": "ACTIVE",
-   "value": 31.6
+   "value": 31.8
   },
   "3150844": {
    "fantasy_team": null,
@@ -2756,7 +2756,7 @@
    "return_date": null,
    "season_avg": 29.6,
    "slot": "UT",
-   "status": "ACTIVE",
+   "status": "OUT",
    "value": 33.9
   },
   "4251": {
@@ -2974,7 +2974,7 @@
    "id": "4277961",
    "last15": 19.2,
    "last30": 19.2,
-   "mpg": 20.6,
+   "mpg": 20.7,
    "name": "Jaren Jackson Jr.",
    "nba_team": "UTA",
    "positions": [
@@ -3479,8 +3479,8 @@
   "4395712": {
    "fantasy_team": "Lakers x Bortolan 23",
    "id": "4395712",
-   "last15": 30.3,
-   "last30": 26.9,
+   "last15": 30.1,
+   "last30": 26.8,
    "mpg": 32.0,
    "name": "Andrew Nembhard",
    "nba_team": "IND",
@@ -3492,7 +3492,7 @@
    "season_avg": 29.0,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 29.8
+   "value": 29.7
   },
   "4395723": {
    "fantasy_team": null,
@@ -3570,7 +3570,7 @@
    "id": "4396909",
    "last15": 31.1,
    "last30": 27.6,
-   "mpg": 28.4,
+   "mpg": 28.5,
    "name": "Aaron Nesmith",
    "nba_team": "IND",
    "positions": [
@@ -6260,8 +6260,8 @@
   "4873138": {
    "fantasy_team": "Bull Market",
    "id": "4873138",
-   "last15": 27.1,
-   "last30": 30.8,
+   "last15": 27.6,
+   "last30": 31.0,
    "mpg": 30.3,
    "name": "Ace Bailey",
    "nba_team": "UTA",
@@ -6273,7 +6273,7 @@
    "season_avg": 28.8,
    "slot": "SF",
    "status": "ACTIVE",
-   "value": 27.7
+   "value": 28.0
   },
   "4873153": {
    "fantasy_team": "Tiki Taka Laranja",
@@ -6913,7 +6913,7 @@
    "return_date": null,
    "season_avg": 32.9,
    "slot": "SF",
-   "status": "OUT",
+   "status": "ACTIVE",
    "value": 32.9
   },
   "5099752": {
@@ -7126,9 +7126,9 @@
   "5105839": {
    "fantasy_team": "CCCP  Баскетбол",
    "id": "5105839",
-   "last15": 24.0,
-   "last30": 25.9,
-   "mpg": 20.9,
+   "last15": 24.3,
+   "last30": 26.1,
+   "mpg": 21.0,
    "name": "Brice Sensabaugh",
    "nba_team": "UTA",
    "positions": [
@@ -7136,10 +7136,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 21.2,
+   "season_avg": 21.3,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 23.0
+   "value": 23.2
   },
   "5105854": {
    "fantasy_team": null,
@@ -8271,7 +8271,6 @@
   }
  },
  "sent_keys": [
-  "drop:4437244:1793453441734",
   "diag:12",
   "planday:12",
   "drop:4278594:1793459807757",
@@ -8770,6 +8769,7 @@
   "planday:68",
   "lineup:68",
   "trade:4277843:POR",
-  "hot:5144126:20261226"
+  "hot:5144126:20261226",
+  "inj:4222252:OUT"
  ]
 }

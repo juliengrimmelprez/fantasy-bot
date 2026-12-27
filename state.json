@@ -417,11 +417,11 @@
   "4396909:20261105",
   "3913174:20261115"
  ],
- "hot_status": "ok: 262 FAs, 4694 games",
+ "hot_status": "ok: 262 FAs, 4699 games",
  "last_activity_ms": 1798333320557,
  "last_digest": 1798333700.4427602,
  "last_error_alert": 1797541371.2895603,
- "last_hot_check": 1798333466.7156923,
+ "last_hot_check": 1798334425.4803948,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -683,8 +683,8 @@
   "2595516": {
    "fantasy_team": "Contagem Hunters",
    "id": "2595516",
-   "last15": 26.1,
-   "last30": 24.8,
+   "last15": 26.7,
+   "last30": 25.2,
    "mpg": 28.0,
    "name": "Norman Powell",
    "nba_team": "CHI",
@@ -693,10 +693,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 27.8,
+   "season_avg": 28.0,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 26.7
+   "value": 27.2
   },
   "2596112": {
    "fantasy_team": null,
@@ -2835,9 +2835,9 @@
   "4277847": {
    "fantasy_team": "Lebron GOAT",
    "id": "4277847",
-   "last15": 19.7,
-   "last30": 24.3,
-   "mpg": 31.0,
+   "last15": 19.9,
+   "last30": 24.4,
+   "mpg": 31.1,
    "name": "Wendell Carter Jr.",
    "nba_team": "ORL",
    "positions": [
@@ -2847,7 +2847,7 @@
    "season_avg": 27.2,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 22.3
+   "value": 22.4
   },
   "4277848": {
    "fantasy_team": null,
@@ -3870,19 +3870,19 @@
   "4397882": {
    "fantasy_team": null,
    "id": "4397882",
-   "last15": 15.2,
-   "last30": 14.8,
-   "mpg": 9.8,
+   "last15": 12.7,
+   "last30": 13.3,
+   "mpg": 9.3,
    "name": "Tolu Smith",
    "nba_team": "DET",
    "positions": [
     "PF"
    ],
    "return_date": null,
-   "season_avg": 9.0,
+   "season_avg": 8.5,
    "slot": "",
    "status": "ACTIVE",
-   "value": 13.0
+   "value": 11.2
   },
   "4397886": {
    "fantasy_team": null,
@@ -4202,8 +4202,8 @@
   "4432165": {
    "fantasy_team": "BL0CK BY ZION",
    "id": "4432165",
-   "last15": 38.9,
-   "last30": 33.4,
+   "last15": 39.2,
+   "last30": 33.6,
    "mpg": 28.4,
    "name": "Jalen Suggs",
    "nba_team": "ORL",
@@ -4212,10 +4212,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 28.4,
+   "season_avg": 28.5,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 35.2
+   "value": 35.5
   },
   "4432166": {
    "fantasy_team": "CCCP  Баскетбол",
@@ -4353,7 +4353,7 @@
    "return_date": null,
    "season_avg": 10.3,
    "slot": "",
-   "status": "DAY_TO_DAY",
+   "status": "OUT",
    "value": 8.9
   },
   "4432446": {
@@ -5680,8 +5680,8 @@
   "4684742": {
    "fantasy_team": "BL0CK BY ZION",
    "id": "4684742",
-   "last15": 33.6,
-   "last30": 36.6,
+   "last15": 33.5,
+   "last30": 36.5,
    "mpg": 28.9,
    "name": "Ausar Thompson",
    "nba_team": "DET",
@@ -5693,7 +5693,7 @@
    "season_avg": 36.4,
    "slot": "SF",
    "status": "ACTIVE",
-   "value": 34.6
+   "value": 34.5
   },
   "4684793": {
    "fantasy_team": null,
@@ -5962,8 +5962,8 @@
   "4711294": {
    "fantasy_team": "Fernando  Diniz",
    "id": "4711294",
-   "last15": 26.4,
-   "last30": 27.7,
+   "last15": 26.8,
+   "last30": 27.9,
    "mpg": 27.3,
    "name": "Matas Buzelis",
    "nba_team": "CHI",
@@ -5972,10 +5972,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 26.3,
+   "season_avg": 26.4,
    "slot": "PF",
    "status": "ACTIVE",
-   "value": 26.3
+   "value": 26.6
   },
   "4711297": {
    "fantasy_team": null,
@@ -7267,8 +7267,8 @@
   "5107199": {
    "fantasy_team": "Lakers x Bortolan 23",
    "id": "5107199",
-   "last15": 27.1,
-   "last30": 26.8,
+   "last15": 27.4,
+   "last30": 26.9,
    "mpg": 30.5,
    "name": "Daniss Jenkins",
    "nba_team": "DET",
@@ -7276,10 +7276,10 @@
     "PG"
    ],
    "return_date": null,
-   "season_avg": 27.8,
+   "season_avg": 27.9,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 27.4
+   "value": 27.6
   },
   "5107897": {
    "fantasy_team": null,

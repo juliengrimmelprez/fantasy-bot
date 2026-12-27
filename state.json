@@ -683,8 +683,8 @@
   "2595516": {
    "fantasy_team": "Contagem Hunters",
    "id": "2595516",
-   "last15": 28.1,
-   "last30": 26.5,
+   "last15": 28.6,
+   "last30": 26.9,
    "mpg": 29.3,
    "name": "Norman Powell",
    "nba_team": "CHI",
@@ -693,10 +693,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 28.5,
+   "season_avg": 28.6,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 28.3
+   "value": 28.6
   },
   "2596112": {
    "fantasy_team": null,
@@ -1554,19 +1554,19 @@
   "3138160": {
    "fantasy_team": "Lucky",
    "id": "3138160",
-   "last15": 26.0,
-   "last30": 23.3,
-   "mpg": 23.8,
+   "last15": 26.1,
+   "last30": 23.4,
+   "mpg": 23.9,
    "name": "Caleb Martin",
    "nba_team": "DAL",
    "positions": [
     "SG"
    ],
    "return_date": null,
-   "season_avg": 22.2,
+   "season_avg": 22.3,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 24.7
+   "value": 24.8
   },
   "3138196": {
    "fantasy_team": "Lucky",
@@ -2336,6 +2336,24 @@
    "slot": "",
    "status": "OUT",
    "value": 10.9
+  },
+  "4065670": {
+   "fantasy_team": null,
+   "id": "4065670",
+   "last15": 0,
+   "last30": 0,
+   "mpg": null,
+   "name": "Bruce Brown",
+   "nba_team": "FA",
+   "positions": [
+    "SG",
+    "SF"
+   ],
+   "return_date": null,
+   "season_avg": 0,
+   "slot": "",
+   "status": "ACTIVE",
+   "value": 0.0
   },
   "4065731": {
    "fantasy_team": null,
@@ -3253,8 +3271,8 @@
   "4278585": {
    "fantasy_team": "Lucky",
    "id": "4278585",
-   "last15": 37.7,
-   "last30": 28.6,
+   "last15": 37.3,
+   "last30": 28.4,
    "mpg": 25.7,
    "name": "Collin Gillespie",
    "nba_team": "PHO",
@@ -3262,10 +3280,10 @@
     "PG"
    ],
    "return_date": null,
-   "season_avg": 25.4,
+   "season_avg": 25.3,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 33.4
+   "value": 33.1
   },
   "4278594": {
    "fantasy_team": null,
@@ -3463,8 +3481,8 @@
   "4395702": {
    "fantasy_team": "BL0CK BY ZION",
    "id": "4395702",
-   "last15": 24.6,
-   "last30": 32.4,
+   "last15": 24.0,
+   "last30": 32.1,
    "mpg": 26.6,
    "name": "Isaiah Joe",
    "nba_team": "DET",
@@ -3472,10 +3490,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 27.6,
+   "season_avg": 27.4,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 25.6
+   "value": 25.2
   },
   "4395712": {
    "fantasy_team": "Lakers x Bortolan 23",
@@ -5871,23 +5889,6 @@
    "status": "ACTIVE",
    "value": 10.2
   },
-  "4702656": {
-   "fantasy_team": null,
-   "id": "4702656",
-   "last15": 10.0,
-   "last30": 9.9,
-   "mpg": 13.7,
-   "name": "Alijah Martin",
-   "nba_team": "TOR",
-   "positions": [
-    "SG"
-   ],
-   "return_date": null,
-   "season_avg": 9.7,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 9.9
-  },
   "4703889": {
    "fantasy_team": null,
    "id": "4703889",
@@ -6225,8 +6226,8 @@
   "4871145": {
    "fantasy_team": "Lebron GOAT",
    "id": "4871145",
-   "last15": 30.4,
-   "last30": 30.9,
+   "last15": 30.6,
+   "last30": 31.1,
    "mpg": 28.7,
    "name": "Josh Giddey",
    "nba_team": "CHI",
@@ -6235,10 +6236,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 31.3,
+   "season_avg": 31.4,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 30.7
+   "value": 30.9
   },
   "4873090": {
    "fantasy_team": null,
@@ -6628,8 +6629,8 @@
   "5041939": {
    "fantasy_team": "King Coopa",
    "id": "5041939",
-   "last15": 70.0,
-   "last30": 68.0,
+   "last15": 70.3,
+   "last30": 68.2,
    "mpg": 35.2,
    "name": "Cooper Flagg",
    "nba_team": "DAL",
@@ -6638,10 +6639,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 55.8,
+   "season_avg": 55.9,
    "slot": "SF",
    "status": "ACTIVE",
-   "value": 65.0
+   "value": 65.3
   },
   "5041951": {
    "fantasy_team": null,

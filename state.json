@@ -420,7 +420,7 @@
   "4278402:20261227"
  ],
  "hot_status": "ok: 262 FAs, 4695 games",
- "last_activity_ms": 1798333320557,
+ "last_activity_ms": 1798344824347,
  "last_digest": 1798344760.8536413,
  "last_error_alert": 1797541371.2895603,
  "last_hot_check": 1798344050.8169599,
@@ -825,8 +825,8 @@
   "2991070": {
    "fantasy_team": "CCCP  Баскетбол",
    "id": "2991070",
-   "last15": 19.2,
-   "last30": 19.2,
+   "last15": 19.4,
+   "last30": 19.4,
    "mpg": 21.2,
    "name": "Jerami Grant",
    "nba_team": "MEM",
@@ -834,10 +834,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 19.5,
+   "season_avg": 19.6,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 19.3
+   "value": 19.4
   },
   "2991139": {
    "fantasy_team": "Caxias French Fries",
@@ -1801,9 +1801,9 @@
   "3448": {
    "fantasy_team": "Lucky",
    "id": "3448",
-   "last15": 23.7,
-   "last30": 24.5,
-   "mpg": 23.4,
+   "last15": 23.6,
+   "last30": 24.4,
+   "mpg": 23.5,
    "name": "Brook Lopez",
    "nba_team": "LAC",
    "positions": [
@@ -1813,7 +1813,7 @@
    "season_avg": 26.2,
    "slot": "C",
    "status": "ACTIVE",
-   "value": 24.6
+   "value": 24.5
   },
   "3449": {
    "fantasy_team": null,
@@ -2339,24 +2339,6 @@
    "status": "OUT",
    "value": 10.9
   },
-  "4065670": {
-   "fantasy_team": null,
-   "id": "4065670",
-   "last15": 0,
-   "last30": 0,
-   "mpg": null,
-   "name": "Bruce Brown",
-   "nba_team": "FA",
-   "positions": [
-    "SG",
-    "SF"
-   ],
-   "return_date": null,
-   "season_avg": 0,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 0.0
-  },
   "4065731": {
    "fantasy_team": null,
    "id": "4065731",
@@ -2413,8 +2395,8 @@
   "4065778": {
    "fantasy_team": "Bull Market",
    "id": "4065778",
-   "last15": 17.3,
-   "last30": 16.9,
+   "last15": 17.0,
+   "last30": 16.8,
    "mpg": 24.5,
    "name": "Max Strus",
    "nba_team": "LAC",
@@ -2422,10 +2404,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 18.0,
+   "season_avg": 17.9,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 17.5
+   "value": 17.3
   },
   "4065804": {
    "fantasy_team": null,
@@ -4134,9 +4116,9 @@
   "4431785": {
    "fantasy_team": null,
    "id": "4431785",
-   "last15": 15.2,
-   "last30": 15.0,
-   "mpg": 15.4,
+   "last15": 15.8,
+   "last30": 15.4,
+   "mpg": 15.5,
    "name": "Scotty Pippen Jr.",
    "nba_team": "MEM",
    "positions": [
@@ -4144,10 +4126,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 14.3,
+   "season_avg": 14.6,
    "slot": "",
    "status": "ACTIVE",
-   "value": 14.9
+   "value": 15.3
   },
   "4431823": {
    "fantasy_team": null,
@@ -4678,8 +4660,8 @@
   "4433083": {
    "fantasy_team": "Coringas do Gansola",
    "id": "4433083",
-   "last15": 39.9,
-   "last30": 36.9,
+   "last15": 40.5,
+   "last30": 37.3,
    "mpg": 25.7,
    "name": "Cam Spencer",
    "nba_team": "MEM",
@@ -4688,10 +4670,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 32.7,
+   "season_avg": 32.8,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 37.4
+   "value": 37.8
   },
   "4433134": {
    "fantasy_team": "Lebron GOAT",
@@ -5298,19 +5280,19 @@
   "4594326": {
    "fantasy_team": null,
    "id": "4594326",
-   "last15": 18.0,
-   "last30": 20.9,
-   "mpg": 19.5,
+   "last15": 17.8,
+   "last30": 20.8,
+   "mpg": 19.6,
    "name": "Kris Murray",
    "nba_team": "MEM",
    "positions": [
     "PF"
    ],
    "return_date": null,
-   "season_avg": 15.3,
+   "season_avg": 15.2,
    "slot": "",
    "status": "ACTIVE",
-   "value": 17.1
+   "value": 16.9
   },
   "4594327": {
    "fantasy_team": "Lebron GOAT",
@@ -5841,19 +5823,19 @@
   "4702352": {
    "fantasy_team": null,
    "id": "4702352",
-   "last15": 12.4,
-   "last30": 10.2,
-   "mpg": 19.0,
+   "last15": 12.1,
+   "last30": 10.0,
+   "mpg": 19.1,
    "name": "Kobe Sanders",
    "nba_team": "LAC",
    "positions": [
     "SG"
    ],
    "return_date": null,
-   "season_avg": 13.2,
+   "season_avg": 13.1,
    "slot": "",
    "status": "ACTIVE",
-   "value": 12.7
+   "value": 12.5
   },
   "4702382": {
    "fantasy_team": "CCCP  Баскетбол",
@@ -7202,7 +7184,7 @@
    "id": "5106258",
    "last15": 10.8,
    "last30": 10.3,
-   "mpg": 14.6,
+   "mpg": 14.7,
    "name": "Gradey Dick",
    "nba_team": "LAC",
    "positions": [

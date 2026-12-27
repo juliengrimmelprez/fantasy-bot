@@ -1225,7 +1225,7 @@
    "return_date": null,
    "season_avg": 28.9,
    "slot": "C",
-   "status": "OUT",
+   "status": "DAY_TO_DAY",
    "value": 28.1
   },
   "3102531": {
@@ -3498,7 +3498,7 @@
    "return_date": null,
    "season_avg": 27.7,
    "slot": "SG",
-   "status": "DAY_TO_DAY",
+   "status": "OUT",
    "value": 28.5
   },
   "4395702": {
@@ -8278,8 +8278,6 @@
   }
  },
  "sent_keys": [
-  "inj:4845367:DAY_TO_DAY",
-  "inj:4845367:ACTIVE",
   "inj:4065733:OUT",
   "hot:5149077:20261031",
   "drop:4702177:1793520068190",
@@ -8777,6 +8775,8 @@
   "inj:4222252:OUT",
   "hot:4278067:20261227",
   "drop:3138160:1798368524938",
-  "diag:69"
+  "diag:69",
+  "lastday:69",
+  "planday:69"
  ]
 }

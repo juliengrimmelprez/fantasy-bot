@@ -4469,9 +4469,9 @@
   "4432639": {
    "fantasy_team": "BL0CK BY ZION",
    "id": "4432639",
-   "last15": 20.7,
-   "last30": 25.4,
-   "mpg": 30.6,
+   "last15": 21.8,
+   "last30": 26.1,
+   "mpg": 30.7,
    "name": "Jabari Smith Jr.",
    "nba_team": "HOU",
    "positions": [
@@ -4479,10 +4479,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 29.2,
+   "season_avg": 29.4,
    "slot": "C",
    "status": "ACTIVE",
-   "value": 23.7
+   "value": 24.5
   },
   "4432808": {
    "fantasy_team": null,
@@ -5633,9 +5633,9 @@
   "4683778": {
    "fantasy_team": "Fernando  Diniz",
    "id": "4683778",
-   "last15": 29.0,
-   "last30": 28.1,
-   "mpg": 28.2,
+   "last15": 29.6,
+   "last30": 28.5,
+   "mpg": 28.3,
    "name": "Jared McCain",
    "nba_team": "OKC",
    "positions": [
@@ -5643,10 +5643,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 24.0,
+   "season_avg": 24.2,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 27.2
+   "value": 27.7
   },
   "4684272": {
    "fantasy_team": null,
@@ -5881,7 +5881,7 @@
    "id": "4702384",
    "last15": 9.9,
    "last30": 9.8,
-   "mpg": 12.3,
+   "mpg": 12.4,
    "name": "Nique Clifford",
    "nba_team": "OKC",
    "positions": [
@@ -6084,7 +6084,7 @@
    "return_date": null,
    "season_avg": 37.1,
    "slot": "SG",
-   "status": "ACTIVE",
+   "status": "DAY_TO_DAY",
    "value": 37.0
   },
   "4845374": {
@@ -6214,19 +6214,19 @@
   "4871144": {
    "fantasy_team": "Tiki Taka Laranja",
    "id": "4871144",
-   "last15": 41.2,
-   "last30": 45.0,
-   "mpg": 32.1,
+   "last15": 41.3,
+   "last30": 45.1,
+   "mpg": 32.2,
    "name": "Alperen Sengun",
    "nba_team": "HOU",
    "positions": [
     "C"
    ],
    "return_date": null,
-   "season_avg": 46.9,
+   "season_avg": 47.0,
    "slot": "C",
    "status": "ACTIVE",
-   "value": 43.2
+   "value": 43.3
   },
   "4871145": {
    "fantasy_team": "Lebron GOAT",
@@ -8278,7 +8278,6 @@
   }
  },
  "sent_keys": [
-  "drop:4702177:1793520068190",
   "diag:13",
   "planday:13",
   "drop:3032979:1793544530640",
@@ -8777,6 +8776,7 @@
   "lastday:69",
   "planday:69",
   "inj:4396971:OUT",
-  "lineup:69"
+  "lineup:69",
+  "inj:4845367:DAY_TO_DAY"
  ]
 }

@@ -6084,7 +6084,7 @@
    "return_date": null,
    "season_avg": 37.1,
    "slot": "SG",
-   "status": "DAY_TO_DAY",
+   "status": "ACTIVE",
    "value": 37.0
   },
   "4845374": {
@@ -8278,7 +8278,6 @@
   }
  },
  "sent_keys": [
-  "diag:13",
   "planday:13",
   "drop:3032979:1793544530640",
   "drop:5041951:1793544515128",
@@ -8777,6 +8776,7 @@
   "planday:69",
   "inj:4396971:OUT",
   "lineup:69",
-  "inj:4845367:DAY_TO_DAY"
+  "inj:4845367:DAY_TO_DAY",
+  "inj:4845367:ACTIVE"
  ]
 }

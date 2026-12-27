@@ -424,7 +424,7 @@
   "5238230:20261204"
  ],
  "hot_status": "ok: 264 FAs, 4781 games",
- "last_activity_ms": 1798359160977,
+ "last_activity_ms": 1798368573316,
  "last_digest": 1798366825.4635088,
  "last_error_alert": 1797541371.2895603,
  "last_hot_check": 1798368031.2891133,
@@ -1558,7 +1558,7 @@
    "value": 5.3
   },
   "3138160": {
-   "fantasy_team": "Lucky",
+   "fantasy_team": null,
    "id": "3138160",
    "last15": 26.1,
    "last30": 23.4,
@@ -1570,7 +1570,7 @@
    ],
    "return_date": null,
    "season_avg": 22.3,
-   "slot": "BE",
+   "slot": "",
    "status": "ACTIVE",
    "value": 24.8
   },
@@ -3909,7 +3909,7 @@
    "value": 12.9
   },
   "4397886": {
-   "fantasy_team": null,
+   "fantasy_team": "Lucky",
    "id": "4397886",
    "last15": 22.0,
    "last30": 23.3,
@@ -3921,7 +3921,7 @@
    ],
    "return_date": null,
    "season_avg": 22.0,
-   "slot": "",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 22.0
   },
@@ -4347,7 +4347,7 @@
    "value": 30.3
   },
   "4432241": {
-   "fantasy_team": "Lucky",
+   "fantasy_team": null,
    "id": "4432241",
    "last15": 16.1,
    "last30": 19.5,
@@ -4359,7 +4359,7 @@
    ],
    "return_date": null,
    "season_avg": 21.0,
-   "slot": "BE",
+   "slot": "",
    "status": "ACTIVE",
    "value": 17.8
   },
@@ -4483,24 +4483,6 @@
    "slot": "",
    "status": "ACTIVE",
    "value": 7.6
-  },
-  "4432809": {
-   "fantasy_team": null,
-   "id": "4432809",
-   "last15": 0,
-   "last30": 0,
-   "mpg": null,
-   "name": "Cole Anthony",
-   "nba_team": "FA",
-   "positions": [
-    "PG",
-    "SG"
-   ],
-   "return_date": null,
-   "season_avg": 0,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 0.0
   },
   "4432810": {
    "fantasy_team": null,
@@ -8279,7 +8261,6 @@
   }
  },
  "sent_keys": [
-  "planday:12",
   "drop:4278594:1793459807757",
   "inj:4845367:DAY_TO_DAY",
   "inj:4845367:ACTIVE",
@@ -8778,6 +8759,7 @@
   "trade:4277843:POR",
   "hot:5144126:20261226",
   "inj:4222252:OUT",
-  "hot:4278067:20261227"
+  "hot:4278067:20261227",
+  "drop:3138160:1798368524938"
  ]
 }

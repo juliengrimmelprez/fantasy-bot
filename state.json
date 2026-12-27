@@ -423,7 +423,7 @@
   "4398390:20261227"
  ],
  "hot_status": "ok: 264 FAs, 4781 games",
- "last_activity_ms": 1798344824347,
+ "last_activity_ms": 1798359160977,
  "last_digest": 1798355781.6753304,
  "last_error_alert": 1797541371.2895603,
  "last_hot_check": 1798358448.6806433,
@@ -488,7 +488,7 @@
   ]
  },
  "matchup_periods_day": "2026-12-27",
- "plan_status": "ok: day 69, matchup 10 [63]..[69], adds left 7, opp Tropa do Nikola",
+ "plan_status": "ok: day 69, matchup 10 [63]..[69], adds left 6, opp Tropa do Nikola",
  "players": {
   "1966": {
    "fantasy_team": "Lakers x Bortolan 23",
@@ -3046,7 +3046,7 @@
    "value": 32.3
   },
   "4278067": {
-   "fantasy_team": "King Coopa",
+   "fantasy_team": null,
    "id": "4278067",
    "last15": 26.1,
    "last30": 21.1,
@@ -3058,7 +3058,7 @@
    ],
    "return_date": null,
    "season_avg": 21.7,
-   "slot": "UT",
+   "slot": "",
    "status": "ACTIVE",
    "value": 24.6
   },
@@ -5120,7 +5120,7 @@
    "value": 5.8
   },
   "4592479": {
-   "fantasy_team": null,
+   "fantasy_team": "King Coopa",
    "id": "4592479",
    "last15": 20.6,
    "last30": 22.7,
@@ -5133,7 +5133,7 @@
    ],
    "return_date": null,
    "season_avg": 23.3,
-   "slot": "",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 21.6
   },

@@ -417,11 +417,11 @@
   "3936099:20261203",
   "5106060:20261027"
  ],
- "hot_status": "ok: 262 FAs, 4688 games",
+ "hot_status": "ok: 262 FAs, 4693 games",
  "last_activity_ms": 1798333320557,
  "last_digest": 1798341032.1365287,
  "last_error_alert": 1797541371.2895603,
- "last_hot_check": 1798343060.3974164,
+ "last_hot_check": 1798344050.8169599,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -482,7 +482,7 @@
    9
   ]
  },
- "matchup_periods_day": "2026-12-26",
+ "matchup_periods_day": "2026-12-27",
  "plan_status": "ok: day 68, matchup 10 [63]..[69], adds left 6, opp Tropa do Nikola",
  "players": {
   "1966": {
@@ -1799,8 +1799,8 @@
   "3448": {
    "fantasy_team": "Lucky",
    "id": "3448",
-   "last15": 22.1,
-   "last30": 23.6,
+   "last15": 22.7,
+   "last30": 23.9,
    "mpg": 23.3,
    "name": "Brook Lopez",
    "nba_team": "LAC",
@@ -1808,10 +1808,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 25.9,
+   "season_avg": 26.0,
    "slot": "C",
    "status": "ACTIVE",
-   "value": 23.4
+   "value": 23.9
   },
   "3449": {
    "fantasy_team": null,
@@ -2411,8 +2411,8 @@
   "4065778": {
    "fantasy_team": "Bull Market",
    "id": "4065778",
-   "last15": 17.4,
-   "last30": 17.0,
+   "last15": 17.1,
+   "last30": 16.9,
    "mpg": 24.2,
    "name": "Max Strus",
    "nba_team": "LAC",
@@ -2423,7 +2423,7 @@
    "season_avg": 18.0,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 17.6
+   "value": 17.4
   },
   "4065804": {
    "fantasy_team": null,
@@ -3939,9 +3939,9 @@
   "4398390": {
    "fantasy_team": null,
    "id": "4398390",
-   "last15": 11.7,
-   "last30": 11.7,
-   "mpg": 8.8,
+   "last15": 9.0,
+   "last30": 9.0,
+   "mpg": 7.9,
    "name": "Jalen Pickett",
    "nba_team": "LAC",
    "positions": [
@@ -3949,10 +3949,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 7.4,
+   "season_avg": 6.8,
    "slot": "",
    "status": "ACTIVE",
-   "value": 10.2
+   "value": 8.2
   },
   "4431671": {
    "fantasy_team": "Lucky",
@@ -6052,7 +6052,7 @@
    "id": "4781746",
    "last15": 17.4,
    "last30": 16.9,
-   "mpg": 17.3,
+   "mpg": 17.4,
    "name": "Javon Small",
    "nba_team": "MEM",
    "positions": [
@@ -6456,8 +6456,8 @@
   "4903027": {
    "fantasy_team": "Polga Silva",
    "id": "4903027",
-   "last15": 39.1,
-   "last30": 35.5,
+   "last15": 39.0,
+   "last30": 35.4,
    "mpg": 28.8,
    "name": "Cedric Coward",
    "nba_team": "MEM",
@@ -6469,7 +6469,7 @@
    "season_avg": 35.4,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 37.8
+   "value": 37.7
   },
   "4914336": {
    "fantasy_team": null,
@@ -6612,8 +6612,8 @@
   "5041935": {
    "fantasy_team": "BL0CK BY ZION",
    "id": "5041935",
-   "last15": 14.0,
-   "last30": 14.0,
+   "last15": 13.7,
+   "last30": 13.7,
    "mpg": 28.3,
    "name": "Cameron Boozer",
    "nba_team": "MEM",
@@ -6621,10 +6621,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 32.3,
+   "season_avg": 32.2,
    "slot": "BE",
    "status": "ACTIVE",
-   "value": 20.4
+   "value": 20.2
   },
   "5041939": {
    "fantasy_team": "King Coopa",
@@ -6836,8 +6836,8 @@
   "5075626": {
    "fantasy_team": "Tiki Taka Laranja",
    "id": "5075626",
-   "last15": 17.9,
-   "last30": 16.5,
+   "last15": 17.6,
+   "last30": 16.3,
    "mpg": 11.5,
    "name": "Baba Miller",
    "nba_team": "LAC",
@@ -6845,10 +6845,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 12.0,
+   "season_avg": 11.9,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 15.8
+   "value": 15.6
   },
   "5081727": {
    "fantasy_team": null,

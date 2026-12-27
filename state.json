@@ -423,11 +423,11 @@
   "4397020:20261202",
   "3133603:20261112"
  ],
- "hot_status": "ok: 264 FAs, 4764 games",
+ "hot_status": "ok: 264 FAs, 4767 games",
  "last_activity_ms": 1798399048223,
  "last_digest": 1798403780.9462833,
  "last_error_alert": 1797541371.2895603,
- "last_hot_check": 1798403541.9184973,
+ "last_hot_check": 1798404502.66811,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -864,9 +864,9 @@
   "2991230": {
    "fantasy_team": "Coringas do Gansola",
    "id": "2991230",
-   "last15": 27.5,
-   "last30": 28.1,
-   "mpg": 28.4,
+   "last15": 27.3,
+   "last30": 28.0,
+   "mpg": 28.5,
    "name": "Fred VanVleet",
    "nba_team": "HOU",
    "positions": [
@@ -874,10 +874,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 30.9,
+   "season_avg": 30.8,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 28.7
+   "value": 28.5
   },
   "2991235": {
    "fantasy_team": null,
@@ -1752,9 +1752,9 @@
   "3202": {
    "fantasy_team": "Contagem Hunters",
    "id": "3202",
-   "last15": 29.1,
+   "last15": 29.0,
    "last30": 32.2,
-   "mpg": 32.2,
+   "mpg": 32.3,
    "name": "Kevin Durant",
    "nba_team": "HOU",
    "positions": [
@@ -1765,7 +1765,7 @@
    "season_avg": 34.3,
    "slot": "PF",
    "status": "ACTIVE",
-   "value": 31.0
+   "value": 30.9
   },
   "3213": {
    "fantasy_team": null,
@@ -4469,7 +4469,7 @@
   "4432639": {
    "fantasy_team": "BL0CK BY ZION",
    "id": "4432639",
-   "last15": 20.5,
+   "last15": 20.7,
    "last30": 25.4,
    "mpg": 30.6,
    "name": "Jabari Smith Jr.",
@@ -4482,7 +4482,7 @@
    "season_avg": 29.2,
    "slot": "C",
    "status": "ACTIVE",
-   "value": 23.5
+   "value": 23.7
   },
   "4432808": {
    "fantasy_team": null,
@@ -5633,8 +5633,8 @@
   "4683778": {
    "fantasy_team": "Fernando  Diniz",
    "id": "4683778",
-   "last15": 28.6,
-   "last30": 27.9,
+   "last15": 29.0,
+   "last30": 28.1,
    "mpg": 28.2,
    "name": "Jared McCain",
    "nba_team": "OKC",
@@ -5643,10 +5643,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 23.9,
+   "season_avg": 24.0,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 27.0
+   "value": 27.2
   },
   "4684272": {
    "fantasy_team": null,
@@ -5687,7 +5687,7 @@
    "id": "4684740",
    "last15": 29.4,
    "last30": 30.1,
-   "mpg": 31.4,
+   "mpg": 31.5,
    "name": "Amen Thompson",
    "nba_team": "HOU",
    "positions": [
@@ -6214,8 +6214,8 @@
   "4871144": {
    "fantasy_team": "Tiki Taka Laranja",
    "id": "4871144",
-   "last15": 40.5,
-   "last30": 44.6,
+   "last15": 41.2,
+   "last30": 45.0,
    "mpg": 32.1,
    "name": "Alperen Sengun",
    "nba_team": "HOU",
@@ -6223,10 +6223,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 46.8,
+   "season_avg": 46.9,
    "slot": "C",
    "status": "ACTIVE",
-   "value": 42.7
+   "value": 43.2
   },
   "4871145": {
    "fantasy_team": "Lebron GOAT",
@@ -7637,19 +7637,19 @@
   "5174983": {
    "fantasy_team": "Lakers x Bortolan 23",
    "id": "5174983",
-   "last15": 36.6,
-   "last30": 33.9,
-   "mpg": 23.5,
+   "last15": 36.8,
+   "last30": 34.0,
+   "mpg": 23.6,
    "name": "Aday Mara",
    "nba_team": "OKC",
    "positions": [
     "C"
    ],
    "return_date": null,
-   "season_avg": 29.1,
+   "season_avg": 29.2,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 34.0
+   "value": 34.1
   },
   "5175643": {
    "fantasy_team": null,
@@ -7877,8 +7877,8 @@
   "5241364": {
    "fantasy_team": null,
    "id": "5241364",
-   "last15": 15.6,
-   "last30": 17.4,
+   "last15": 16.0,
+   "last30": 17.6,
    "mpg": 20.0,
    "name": "Bennett Stirtz",
    "nba_team": "OKC",
@@ -7886,10 +7886,10 @@
     "PG"
    ],
    "return_date": null,
-   "season_avg": 17.3,
+   "season_avg": 17.4,
    "slot": "",
    "status": "ACTIVE",
-   "value": 16.2
+   "value": 16.5
   },
   "5242496": {
    "fantasy_team": null,

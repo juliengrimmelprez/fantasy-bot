@@ -4481,7 +4481,7 @@
    "return_date": null,
    "season_avg": 30.0,
    "slot": "C",
-   "status": "DAY_TO_DAY",
+   "status": "ACTIVE",
    "value": 25.8
   },
   "4432808": {
@@ -8278,7 +8278,6 @@
   }
  },
  "sent_keys": [
-  "hot:5149077:20261031",
   "drop:4702177:1793520068190",
   "diag:13",
   "planday:13",
@@ -8777,6 +8776,7 @@
   "diag:69",
   "lastday:69",
   "planday:69",
-  "inj:4396971:OUT"
+  "inj:4396971:OUT",
+  "lineup:69"
  ]
 }

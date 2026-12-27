@@ -866,7 +866,7 @@
    "id": "2991230",
    "last15": 27.3,
    "last30": 28.0,
-   "mpg": 28.5,
+   "mpg": 28.6,
    "name": "Fred VanVleet",
    "nba_team": "HOU",
    "positions": [
@@ -1432,7 +1432,7 @@
    "return_date": null,
    "season_avg": 10.0,
    "slot": "",
-   "status": "DAY_TO_DAY",
+   "status": "OUT",
    "value": 9.4
   },
   "3135045": {
@@ -1752,8 +1752,8 @@
   "3202": {
    "fantasy_team": "Contagem Hunters",
    "id": "3202",
-   "last15": 29.0,
-   "last30": 32.2,
+   "last15": 28.9,
+   "last30": 32.1,
    "mpg": 32.3,
    "name": "Kevin Durant",
    "nba_team": "HOU",
@@ -1765,7 +1765,7 @@
    "season_avg": 34.3,
    "slot": "PF",
    "status": "ACTIVE",
-   "value": 30.9
+   "value": 30.8
   },
   "3213": {
    "fantasy_team": null,
@@ -5633,8 +5633,8 @@
   "4683778": {
    "fantasy_team": "Fernando  Diniz",
    "id": "4683778",
-   "last15": 29.6,
-   "last30": 28.5,
+   "last15": 29.9,
+   "last30": 28.6,
    "mpg": 28.3,
    "name": "Jared McCain",
    "nba_team": "OKC",
@@ -5646,7 +5646,7 @@
    "season_avg": 24.2,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 27.7
+   "value": 27.9
   },
   "4684272": {
    "fantasy_team": null,
@@ -7637,8 +7637,8 @@
   "5174983": {
    "fantasy_team": "Lakers x Bortolan 23",
    "id": "5174983",
-   "last15": 36.8,
-   "last30": 34.0,
+   "last15": 37.8,
+   "last30": 34.7,
    "mpg": 23.6,
    "name": "Aday Mara",
    "nba_team": "OKC",
@@ -7646,10 +7646,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 29.2,
+   "season_avg": 29.5,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 34.1
+   "value": 34.9
   },
   "5175643": {
    "fantasy_team": null,

@@ -423,11 +423,11 @@
   "4997526:20261221",
   "5238230:20261204"
  ],
- "hot_status": "ok: 264 FAs, 4781 games",
- "last_activity_ms": 1798368573316,
+ "hot_status": "ok: 264 FAs, 4776 games",
+ "last_activity_ms": 1798368955036,
  "last_digest": 1798366825.4635088,
  "last_error_alert": 1797541371.2895603,
- "last_hot_check": 1798368031.2891133,
+ "last_hot_check": 1798368983.605503,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -1190,7 +1190,7 @@
    ],
    "return_date": null,
    "season_avg": 32.0,
-   "slot": "UT",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 37.2
   },
@@ -1815,7 +1815,7 @@
    ],
    "return_date": null,
    "season_avg": 26.7,
-   "slot": "C",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 26.0
   },
@@ -3921,7 +3921,7 @@
    ],
    "return_date": null,
    "season_avg": 22.0,
-   "slot": "BE",
+   "slot": "C",
    "status": "ACTIVE",
    "value": 22.0
   },
@@ -4483,6 +4483,24 @@
    "slot": "",
    "status": "ACTIVE",
    "value": 7.6
+  },
+  "4432809": {
+   "fantasy_team": null,
+   "id": "4432809",
+   "last15": 0,
+   "last30": 0,
+   "mpg": null,
+   "name": "Cole Anthony",
+   "nba_team": "FA",
+   "positions": [
+    "PG",
+    "SG"
+   ],
+   "return_date": null,
+   "season_avg": 0,
+   "slot": "",
+   "status": "ACTIVE",
+   "value": 0.0
   },
   "4432810": {
    "fantasy_team": null,
@@ -5138,7 +5156,7 @@
    "value": 31.7
   },
   "4592691": {
-   "fantasy_team": null,
+   "fantasy_team": "Lucky",
    "id": "4592691",
    "last15": 20.7,
    "last30": 19.8,
@@ -5151,7 +5169,7 @@
    ],
    "return_date": null,
    "season_avg": 20.1,
-   "slot": "",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 20.5
   },
@@ -6154,7 +6172,7 @@
    ],
    "return_date": null,
    "season_avg": 25.1,
-   "slot": "UT",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 24.2
   },

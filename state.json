@@ -3640,7 +3640,7 @@
    "return_date": null,
    "season_avg": 30.1,
    "slot": "PF",
-   "status": "ACTIVE",
+   "status": "OUT",
    "value": 32.2
   },
   "4396993": {
@@ -8278,7 +8278,6 @@
   }
  },
  "sent_keys": [
-  "inj:4065733:OUT",
   "hot:5149077:20261031",
   "drop:4702177:1793520068190",
   "diag:13",
@@ -8777,6 +8776,7 @@
   "drop:3138160:1798368524938",
   "diag:69",
   "lastday:69",
-  "planday:69"
+  "planday:69",
+  "inj:4396971:OUT"
  ]
 }

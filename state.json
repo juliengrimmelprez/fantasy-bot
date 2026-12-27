@@ -1853,6 +1853,23 @@
    "status": "ACTIVE",
    "value": 0.0
   },
+  "3893023": {
+   "fantasy_team": null,
+   "id": "3893023",
+   "last15": 0,
+   "last30": 0,
+   "mpg": null,
+   "name": "Paul Zipser",
+   "nba_team": "CHI",
+   "positions": [
+    "SF"
+   ],
+   "return_date": null,
+   "season_avg": 0,
+   "slot": "",
+   "status": "ACTIVE",
+   "value": 0.0
+  },
   "3899664": {
    "fantasy_team": null,
    "id": "3899664",
@@ -4484,24 +4501,6 @@
    "status": "ACTIVE",
    "value": 7.6
   },
-  "4432809": {
-   "fantasy_team": null,
-   "id": "4432809",
-   "last15": 0,
-   "last30": 0,
-   "mpg": null,
-   "name": "Cole Anthony",
-   "nba_team": "FA",
-   "positions": [
-    "PG",
-    "SG"
-   ],
-   "return_date": null,
-   "season_avg": 0,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 0.0
-  },
   "4432810": {
    "fantasy_team": null,
    "id": "4432810",
@@ -5172,24 +5171,6 @@
    "slot": "UT",
    "status": "ACTIVE",
    "value": 20.5
-  },
-  "4592714": {
-   "fantasy_team": null,
-   "id": "4592714",
-   "last15": 8.0,
-   "last30": 4.6,
-   "mpg": 3.9,
-   "name": "Pat Spencer",
-   "nba_team": "PHO",
-   "positions": [
-    "PG",
-    "SG"
-   ],
-   "return_date": null,
-   "season_avg": 4.9,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 6.9
   },
   "4592829": {
    "fantasy_team": null,
@@ -5894,6 +5875,23 @@
    "slot": "",
    "status": "ACTIVE",
    "value": 10.2
+  },
+  "4702656": {
+   "fantasy_team": null,
+   "id": "4702656",
+   "last15": 10.0,
+   "last30": 9.9,
+   "mpg": 13.7,
+   "name": "Alijah Martin",
+   "nba_team": "TOR",
+   "positions": [
+    "SG"
+   ],
+   "return_date": null,
+   "season_avg": 9.7,
+   "slot": "",
+   "status": "ACTIVE",
+   "value": 9.9
   },
   "4703889": {
    "fantasy_team": null,

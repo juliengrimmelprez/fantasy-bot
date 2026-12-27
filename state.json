@@ -866,7 +866,7 @@
    "id": "2991230",
    "last15": 28.8,
    "last30": 28.9,
-   "mpg": 28.7,
+   "mpg": 28.8,
    "name": "Fred VanVleet",
    "nba_team": "HOU",
    "positions": [
@@ -1752,8 +1752,8 @@
   "3202": {
    "fantasy_team": "Contagem Hunters",
    "id": "3202",
-   "last15": 30.0,
-   "last30": 32.8,
+   "last15": 30.3,
+   "last30": 32.9,
    "mpg": 32.5,
    "name": "Kevin Durant",
    "nba_team": "HOU",
@@ -1762,10 +1762,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 34.5,
+   "season_avg": 34.6,
    "slot": "PF",
    "status": "ACTIVE",
-   "value": 31.6
+   "value": 31.8
   },
   "3213": {
    "fantasy_team": null,
@@ -2076,7 +2076,7 @@
    "return_date": null,
    "season_avg": 20.9,
    "slot": "",
-   "status": "OUT",
+   "status": "ACTIVE",
    "value": 23.3
   },
   "3917376": {
@@ -5633,8 +5633,8 @@
   "4683778": {
    "fantasy_team": "Fernando  Diniz",
    "id": "4683778",
-   "last15": 29.8,
-   "last30": 28.5,
+   "last15": 30.1,
+   "last30": 28.8,
    "mpg": 28.4,
    "name": "Jared McCain",
    "nba_team": "OKC",
@@ -5643,10 +5643,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 24.2,
+   "season_avg": 24.3,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 27.8
+   "value": 28.1
   },
   "4684272": {
    "fantasy_team": null,
@@ -5879,9 +5879,9 @@
   "4702384": {
    "fantasy_team": null,
    "id": "4702384",
-   "last15": 10.4,
-   "last30": 10.1,
-   "mpg": 12.5,
+   "last15": 10.2,
+   "last30": 10.0,
+   "mpg": 12.6,
    "name": "Nique Clifford",
    "nba_team": "OKC",
    "positions": [
@@ -5892,7 +5892,7 @@
    "season_avg": 7.6,
    "slot": "",
    "status": "ACTIVE",
-   "value": 9.4
+   "value": 9.3
   },
   "4703889": {
    "fantasy_team": null,
@@ -5950,8 +5950,8 @@
   "4711272": {
    "fantasy_team": null,
    "id": "4711272",
-   "last15": 13.0,
-   "last30": 19.4,
+   "last15": 13.1,
+   "last30": 19.5,
    "mpg": 19.0,
    "name": "Reed Sheppard",
    "nba_team": "HOU",
@@ -5963,7 +5963,7 @@
    "season_avg": 19.3,
    "slot": "",
    "status": "ACTIVE",
-   "value": 15.2
+   "value": 15.3
   },
   "4711294": {
    "fantasy_team": "Fernando  Diniz",
@@ -6214,8 +6214,8 @@
   "4871144": {
    "fantasy_team": "Tiki Taka Laranja",
    "id": "4871144",
-   "last15": 44.0,
-   "last30": 46.5,
+   "last15": 45.0,
+   "last30": 47.1,
    "mpg": 32.5,
    "name": "Alperen Sengun",
    "nba_team": "HOU",
@@ -6223,10 +6223,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 47.5,
+   "season_avg": 47.8,
    "slot": "C",
    "status": "ACTIVE",
-   "value": 45.2
+   "value": 46.0
   },
   "4871145": {
    "fantasy_team": "Lebron GOAT",
@@ -7569,7 +7569,7 @@
    "id": "5159925",
    "last15": 11.1,
    "last30": 10.1,
-   "mpg": 12.6,
+   "mpg": 12.7,
    "name": "Nikola Topic",
    "nba_team": "OKC",
    "positions": [

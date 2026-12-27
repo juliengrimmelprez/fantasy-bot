@@ -418,7 +418,7 @@
   "4602025:20261226"
  ],
  "hot_status": "ok: 263 FAs, 4694 games",
- "last_activity_ms": 1798308357481,
+ "last_activity_ms": 1798333320557,
  "last_digest": 1798329983.658158,
  "last_error_alert": 1797541371.2895603,
  "last_hot_check": 1798332502.5057867,
@@ -1141,7 +1141,7 @@
    "id": "3064514",
    "last15": 31.5,
    "last30": 34.2,
-   "mpg": 33.7,
+   "mpg": 33.8,
    "name": "Julius Randle",
    "nba_team": "BKN",
    "positions": [
@@ -2799,9 +2799,9 @@
   "4277813": {
    "fantasy_team": null,
    "id": "4277813",
-   "last15": 7.8,
-   "last30": 9.2,
-   "mpg": 23.4,
+   "last15": 8.2,
+   "last30": 9.5,
+   "mpg": 23.5,
    "name": "Herbert Jones",
    "nba_team": "NOP",
    "positions": [
@@ -2809,10 +2809,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 12.7,
+   "season_avg": 12.8,
    "slot": "",
    "status": "ACTIVE",
-   "value": 9.5
+   "value": 9.9
   },
   "4277843": {
    "fantasy_team": null,
@@ -2837,7 +2837,7 @@
    "id": "4277847",
    "last15": 19.7,
    "last30": 24.3,
-   "mpg": 30.9,
+   "mpg": 31.0,
    "name": "Wendell Carter Jr.",
    "nba_team": "ORL",
    "positions": [
@@ -3359,7 +3359,7 @@
    "id": "4395625",
    "last15": 21.6,
    "last30": 21.9,
-   "mpg": 32.3,
+   "mpg": 32.4,
    "name": "RJ Barrett",
    "nba_team": "TOR",
    "positions": [
@@ -3392,8 +3392,8 @@
   "4395628": {
    "fantasy_team": "BL0CK BY ZION",
    "id": "4395628",
-   "last15": 31.1,
-   "last30": 41.2,
+   "last15": 31.4,
+   "last30": 41.4,
    "mpg": 33.6,
    "name": "Zion Williamson",
    "nba_team": "NOP",
@@ -3402,10 +3402,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 39.6,
+   "season_avg": 39.7,
    "slot": "PF",
    "status": "ACTIVE",
-   "value": 34.1
+   "value": 34.3
   },
   "4395630": {
    "fantasy_team": "Contagem Hunters",
@@ -3729,8 +3729,8 @@
   "4397136": {
    "fantasy_team": "CCCP  Баскетбол",
    "id": "4397136",
-   "last15": 23.4,
-   "last30": 22.6,
+   "last15": 24.0,
+   "last30": 23.0,
    "mpg": 28.3,
    "name": "Saddiq Bey",
    "nba_team": "NOP",
@@ -3739,10 +3739,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 25.9,
+   "season_avg": 26.1,
    "slot": "SF",
    "status": "ACTIVE",
-   "value": 24.3
+   "value": 24.7
   },
   "4397140": {
    "fantasy_team": null,
@@ -4202,8 +4202,8 @@
   "4432165": {
    "fantasy_team": "BL0CK BY ZION",
    "id": "4432165",
-   "last15": 38.9,
-   "last30": 33.4,
+   "last15": 38.6,
+   "last30": 33.2,
    "mpg": 28.2,
    "name": "Jalen Suggs",
    "nba_team": "ORL",
@@ -4212,10 +4212,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 28.4,
+   "season_avg": 28.3,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 35.2
+   "value": 35.0
   },
   "4432166": {
    "fantasy_team": "CCCP  Баскетбол",
@@ -5838,9 +5838,9 @@
   "4702382": {
    "fantasy_team": "CCCP  Баскетбол",
    "id": "4702382",
-   "last15": 20.1,
-   "last30": 23.5,
-   "mpg": 29.8,
+   "last15": 19.9,
+   "last30": 23.3,
+   "mpg": 29.9,
    "name": "Tristan da Silva",
    "nba_team": "ORL",
    "positions": [
@@ -5848,10 +5848,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 23.4,
+   "season_avg": 23.3,
    "slot": "PF",
    "status": "ACTIVE",
-   "value": 21.3
+   "value": 21.1
   },
   "4702384": {
    "fantasy_team": null,
@@ -5999,7 +5999,7 @@
    "id": "4712849",
    "last15": 28.9,
    "last30": 27.1,
-   "mpg": 30.3,
+   "mpg": 30.4,
    "name": "Anthony Black",
    "nba_team": "ORL",
    "positions": [
@@ -6886,8 +6886,8 @@
   "5093267": {
    "fantasy_team": "King Coopa",
    "id": "5093267",
-   "last15": 51.6,
-   "last30": 40.6,
+   "last15": 53.6,
+   "last30": 41.6,
    "mpg": 24.0,
    "name": "Collin Murray-Boyles",
    "nba_team": "TOR",
@@ -6895,10 +6895,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 29.5,
+   "season_avg": 29.9,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 43.9
+   "value": 45.3
   },
   "5095151": {
    "fantasy_team": "Tropa do Nikola",
@@ -7648,9 +7648,9 @@
   "5175643": {
    "fantasy_team": "Bull Market",
    "id": "5175643",
-   "last15": 23.4,
-   "last30": 18.5,
-   "mpg": 22.3,
+   "last15": 23.3,
+   "last30": 18.4,
+   "mpg": 22.4,
    "name": "Egor Demin",
    "nba_team": "BKN",
    "positions": [
@@ -7658,10 +7658,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 18.3,
+   "season_avg": 18.2,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 21.6
+   "value": 21.5
   },
   "5175647": {
    "fantasy_team": null,
@@ -8022,24 +8022,6 @@
    "slot": "",
    "status": "OUT",
    "value": 4.4
-  },
-  "6430": {
-   "fantasy_team": null,
-   "id": "6430",
-   "last15": 0,
-   "last30": 0,
-   "mpg": 32.4,
-   "name": "Jimmy Butler III",
-   "nba_team": "GSW",
-   "positions": [
-    "SG",
-    "SF"
-   ],
-   "return_date": null,
-   "season_avg": 0,
-   "slot": "",
-   "status": "OUT",
-   "value": 38.8
   },
   "6440": {
    "fantasy_team": "Tropa do Nikola",

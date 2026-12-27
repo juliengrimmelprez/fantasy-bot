@@ -5650,7 +5650,7 @@
    "value": 29.9
   },
   "4684272": {
-   "fantasy_team": "Lakers x Bortolan 23",
+   "fantasy_team": null,
    "id": "4684272",
    "last15": 19.0,
    "last30": 16.9,
@@ -5662,7 +5662,7 @@
    ],
    "return_date": null,
    "season_avg": 21.0,
-   "slot": "BE",
+   "slot": "",
    "status": "ACTIVE",
    "value": 19.7
   },
@@ -7461,6 +7461,23 @@
    "slot": "BE",
    "status": "ACTIVE",
    "value": 28.3
+  },
+  "5144126": {
+   "fantasy_team": "Lakers x Bortolan 23",
+   "id": "5144126",
+   "last15": 23.5,
+   "last30": 18.5,
+   "mpg": 14.2,
+   "name": "Will Riley",
+   "nba_team": "WAS",
+   "positions": [
+    "SF"
+   ],
+   "return_date": null,
+   "season_avg": 10.6,
+   "slot": "BE",
+   "status": "ACTIVE",
+   "value": 19.0
   },
   "5149077": {
    "fantasy_team": "Tiki Taka Laranja",

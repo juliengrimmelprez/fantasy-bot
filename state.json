@@ -417,11 +417,11 @@
   "4433192:20261027",
   "4602025:20261226"
  ],
- "hot_status": "ok: 263 FAs, 4694 games",
+ "hot_status": "ok: 262 FAs, 4694 games",
  "last_activity_ms": 1798333320557,
  "last_digest": 1798329983.658158,
  "last_error_alert": 1797541371.2895603,
- "last_hot_check": 1798332502.5057867,
+ "last_hot_check": 1798333466.7156923,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -3729,8 +3729,8 @@
   "4397136": {
    "fantasy_team": "CCCP  Баскетбол",
    "id": "4397136",
-   "last15": 24.0,
-   "last30": 23.0,
+   "last15": 24.1,
+   "last30": 23.1,
    "mpg": 28.3,
    "name": "Saddiq Bey",
    "nba_team": "NOP",
@@ -3742,7 +3742,7 @@
    "season_avg": 26.1,
    "slot": "SF",
    "status": "ACTIVE",
-   "value": 24.7
+   "value": 24.8
   },
   "4397140": {
    "fantasy_team": null,
@@ -4202,8 +4202,8 @@
   "4432165": {
    "fantasy_team": "BL0CK BY ZION",
    "id": "4432165",
-   "last15": 38.6,
-   "last30": 33.2,
+   "last15": 38.9,
+   "last30": 33.4,
    "mpg": 28.2,
    "name": "Jalen Suggs",
    "nba_team": "ORL",
@@ -4212,10 +4212,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 28.3,
+   "season_avg": 28.4,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 35.0
+   "value": 35.2
   },
   "4432166": {
    "fantasy_team": "CCCP  Баскетбол",
@@ -6886,8 +6886,8 @@
   "5093267": {
    "fantasy_team": "King Coopa",
    "id": "5093267",
-   "last15": 53.6,
-   "last30": 41.6,
+   "last15": 53.8,
+   "last30": 41.7,
    "mpg": 24.0,
    "name": "Collin Murray-Boyles",
    "nba_team": "TOR",
@@ -6898,7 +6898,7 @@
    "season_avg": 29.9,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 45.3
+   "value": 45.4
   },
   "5095151": {
    "fantasy_team": "Tropa do Nikola",

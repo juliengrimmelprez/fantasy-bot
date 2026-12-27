@@ -3761,7 +3761,7 @@
    "return_date": null,
    "season_avg": 16.4,
    "slot": "",
-   "status": "OUT",
+   "status": "DAY_TO_DAY",
    "value": 15.2
   },
   "4397183": {
@@ -4163,7 +4163,7 @@
    "return_date": null,
    "season_avg": 16.8,
    "slot": "",
-   "status": "OUT",
+   "status": "DAY_TO_DAY",
    "value": 19.5
   },
   "4432107": {
@@ -4662,7 +4662,7 @@
    "id": "4433083",
    "last15": 44.5,
    "last30": 39.6,
-   "mpg": 26.2,
+   "mpg": 26.3,
    "name": "Cam Spencer",
    "nba_team": "MEM",
    "positions": [
@@ -5332,8 +5332,8 @@
   "4600663": {
    "fantasy_team": "King Coopa",
    "id": "4600663",
-   "last15": 24.8,
-   "last30": 21.1,
+   "last15": 23.8,
+   "last30": 20.4,
    "mpg": 20.5,
    "name": "Zach Edey",
    "nba_team": "MEM",
@@ -5341,10 +5341,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 21.5,
+   "season_avg": 21.2,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 23.6
+   "value": 22.9
   },
   "4601023": {
    "fantasy_team": null,
@@ -7833,7 +7833,7 @@
    "return_date": null,
    "season_avg": 11.1,
    "slot": "",
-   "status": "OUT",
+   "status": "DAY_TO_DAY",
    "value": 11.0
   },
   "5239590": {

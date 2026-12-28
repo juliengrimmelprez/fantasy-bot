@@ -433,11 +433,11 @@
   "4432810:20261228",
   "5112087:20261224"
  ],
- "hot_status": "ok: 263 FAs, 4874 games",
+ "hot_status": "ok: 264 FAs, 4895 games",
  "last_activity_ms": 1798428091007,
  "last_digest": 1798444700.6529434,
  "last_error_alert": 1797541371.2895603,
- "last_hot_check": 1798443858.8776305,
+ "last_hot_check": 1798444839.4340332,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -499,7 +499,7 @@
   ]
  },
  "matchup_periods_day": "2026-12-28",
- "plan_status": "ok: day 69, matchup 10 [63]..[69], adds left 6, opp Tropa do Nikola",
+ "plan_status": "ok: day 70, matchup 11 [70]..[76], adds left 10, opp Lucky",
  "players": {
   "1966": {
    "fantasy_team": "Lakers x Bortolan 23",
@@ -1945,7 +1945,7 @@
    ],
    "return_date": null,
    "season_avg": 22.6,
-   "slot": "BE",
+   "slot": "PG",
    "status": "ACTIVE",
    "value": 17.2
   },
@@ -2930,7 +2930,7 @@
    ],
    "return_date": null,
    "season_avg": 36.8,
-   "slot": "PG",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 35.3
   },
@@ -3017,7 +3017,7 @@
    ],
    "return_date": null,
    "season_avg": 23.3,
-   "slot": "C",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 22.5
   },
@@ -3454,7 +3454,7 @@
    ],
    "return_date": null,
    "season_avg": 40.1,
-   "slot": "BE",
+   "slot": "PF",
    "status": "ACTIVE",
    "value": 35.7
   },
@@ -5130,7 +5130,7 @@
    "value": 5.8
   },
   "4592479": {
-   "fantasy_team": "King Coopa",
+   "fantasy_team": null,
    "id": "4592479",
    "last15": 21.1,
    "last30": 22.9,
@@ -5143,7 +5143,7 @@
    ],
    "return_date": null,
    "season_avg": 23.4,
-   "slot": "UT",
+   "slot": "",
    "status": "ACTIVE",
    "value": 21.9
   },
@@ -6163,7 +6163,7 @@
    ],
    "return_date": null,
    "season_avg": 38.9,
-   "slot": "PG",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 40.4
   },
@@ -6637,7 +6637,7 @@
    ],
    "return_date": null,
    "season_avg": 31.4,
-   "slot": "PF",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 20.1
   },
@@ -6814,6 +6814,23 @@
    "status": "ACTIVE",
    "value": 8.0
   },
+  "5061589": {
+   "fantasy_team": "King Coopa",
+   "id": "5061589",
+   "last15": 18.6,
+   "last30": 15.4,
+   "mpg": 20.3,
+   "name": "Yves Missi",
+   "nba_team": "NOP",
+   "positions": [
+    "C"
+   ],
+   "return_date": null,
+   "season_avg": 18.9,
+   "slot": "C",
+   "status": "ACTIVE",
+   "value": 18.7
+  },
   "5061603": {
    "fantasy_team": null,
    "id": "5061603",
@@ -6895,7 +6912,7 @@
    ],
    "return_date": null,
    "season_avg": 30.2,
-   "slot": "BE",
+   "slot": "PF",
    "status": "ACTIVE",
    "value": 46.6
   },
@@ -7450,7 +7467,7 @@
    ],
    "return_date": null,
    "season_avg": 29.7,
-   "slot": "BE",
+   "slot": "PG",
    "status": "ACTIVE",
    "value": 28.3
   },
@@ -7588,7 +7605,7 @@
    ],
    "return_date": null,
    "season_avg": 27.7,
-   "slot": "PF",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 31.9
   },

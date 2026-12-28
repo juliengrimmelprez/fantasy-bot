@@ -622,8 +622,8 @@
   "2580365": {
    "fantasy_team": null,
    "id": "2580365",
-   "last15": 9.1,
-   "last30": 10.3,
+   "last15": 9.6,
+   "last30": 10.6,
    "mpg": 11.8,
    "name": "Larry Nance Jr.",
    "nba_team": "IND",
@@ -631,10 +631,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 10.7,
+   "season_avg": 10.8,
    "slot": "",
    "status": "ACTIVE",
-   "value": 9.7
+   "value": 10.0
   },
   "2580782": {
    "fantasy_team": null,
@@ -1946,8 +1946,8 @@
   "3907498": {
    "fantasy_team": "Polga Silva",
    "id": "3907498",
-   "last15": 16.1,
-   "last30": 17.5,
+   "last15": 15.9,
+   "last30": 17.4,
    "mpg": 23.0,
    "name": "Matisse Thybulle",
    "nba_team": "LAL",
@@ -1958,7 +1958,7 @@
    "season_avg": 21.4,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 18.0
+   "value": 17.8
   },
   "3907823": {
    "fantasy_team": null,
@@ -2174,8 +2174,8 @@
   "3936099": {
    "fantasy_team": "Bull Market",
    "id": "3936099",
-   "last15": 24.4,
-   "last30": 27.0,
+   "last15": 25.0,
+   "last30": 27.3,
    "mpg": 27.3,
    "name": "Derrick Jones Jr.",
    "nba_team": "DEN",
@@ -2184,10 +2184,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 24.3,
+   "season_avg": 24.4,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 24.4
+   "value": 24.8
   },
   "3936299": {
    "fantasy_team": "Coringas do Gansola",
@@ -2686,9 +2686,9 @@
   "4066457": {
    "fantasy_team": "King Coopa",
    "id": "4066457",
-   "last15": 37.2,
+   "last15": 37.1,
    "last30": 36.9,
-   "mpg": 35.0,
+   "mpg": 35.1,
    "name": "Austin Reaves",
    "nba_team": "LAL",
    "positions": [
@@ -2696,10 +2696,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 37.7,
+   "season_avg": 37.6,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 37.4
+   "value": 37.3
   },
   "4066648": {
    "fantasy_team": "Lucky",
@@ -2879,8 +2879,8 @@
   "4277848": {
    "fantasy_team": null,
    "id": "4277848",
-   "last15": 16.9,
-   "last30": 14.6,
+   "last15": 16.4,
+   "last30": 14.3,
    "mpg": 12.9,
    "name": "Marvin Bagley III",
    "nba_team": "DEN",
@@ -2889,10 +2889,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 13.4,
+   "season_avg": 13.3,
    "slot": "",
    "status": "ACTIVE",
-   "value": 15.7
+   "value": 15.3
   },
   "4277869": {
    "fantasy_team": null,
@@ -3686,8 +3686,8 @@
   "4397014": {
    "fantasy_team": "Lebron GOAT",
    "id": "4397014",
-   "last15": 21.6,
-   "last30": 20.2,
+   "last15": 21.8,
+   "last30": 20.3,
    "mpg": 28.7,
    "name": "Quentin Grimes",
    "nba_team": "LAL",
@@ -3696,10 +3696,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 21.8,
+   "season_avg": 21.9,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 21.7
+   "value": 21.8
   },
   "4397020": {
    "fantasy_team": "Coringas do Gansola",
@@ -4338,7 +4338,7 @@
    "id": "4432181",
    "last15": 21.2,
    "last30": 19.6,
-   "mpg": 18.7,
+   "mpg": 18.8,
    "name": "Julian Strawther",
    "nba_team": "DEN",
    "positions": [
@@ -4685,8 +4685,8 @@
   "4433083": {
    "fantasy_team": "Coringas do Gansola",
    "id": "4433083",
-   "last15": 40.7,
-   "last30": 37.6,
+   "last15": 41.4,
+   "last30": 38.1,
    "mpg": 26.0,
    "name": "Cam Spencer",
    "nba_team": "MEM",
@@ -4695,10 +4695,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 33.1,
+   "season_avg": 33.3,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 38.0
+   "value": 38.6
   },
   "4433134": {
    "fantasy_team": "Lebron GOAT",
@@ -4740,7 +4740,7 @@
    "id": "4433137",
    "last15": 14.0,
    "last30": 15.2,
-   "mpg": 21.4,
+   "mpg": 21.5,
    "name": "Ziaire Williams",
    "nba_team": "LAL",
    "positions": [
@@ -5745,7 +5745,7 @@
    "id": "4684806",
    "last15": 12.6,
    "last30": 14.9,
-   "mpg": 17.1,
+   "mpg": 17.2,
    "name": "Taylor Hendricks",
    "nba_team": "MEM",
    "positions": [
@@ -6621,8 +6621,8 @@
   "5041935": {
    "fantasy_team": "BL0CK BY ZION",
    "id": "5041935",
-   "last15": 12.5,
-   "last30": 12.5,
+   "last15": 14.2,
+   "last30": 14.2,
    "mpg": 28.2,
    "name": "Cameron Boozer",
    "nba_team": "MEM",
@@ -6630,10 +6630,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 31.1,
+   "season_avg": 31.4,
    "slot": "PF",
    "status": "ACTIVE",
-   "value": 19.0
+   "value": 20.3
   },
   "5041939": {
    "fantasy_team": "King Coopa",

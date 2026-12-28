@@ -516,7 +516,7 @@
    "return_date": null,
    "season_avg": 40.5,
    "slot": "SF",
-   "status": "OUT",
+   "status": "DAY_TO_DAY",
    "value": 44.4
   },
   "2326307": {
@@ -1651,7 +1651,7 @@
    "return_date": null,
    "season_avg": 35.7,
    "slot": "PF",
-   "status": "OUT",
+   "status": "DAY_TO_DAY",
    "value": 33.2
   },
   "3150844": {
@@ -2052,7 +2052,7 @@
    "return_date": null,
    "season_avg": 25.5,
    "slot": "SF",
-   "status": "OUT",
+   "status": "DAY_TO_DAY",
    "value": 20.9
   },
   "3914044": {
@@ -3597,7 +3597,7 @@
    "return_date": null,
    "season_avg": 31.6,
    "slot": "BE",
-   "status": "OUT",
+   "status": "DAY_TO_DAY",
    "value": 30.4
   },
   "4396909": {
@@ -3615,7 +3615,7 @@
    "return_date": null,
    "season_avg": 23.3,
    "slot": "BE",
-   "status": "OUT",
+   "status": "DAY_TO_DAY",
    "value": 29.7
   },
   "4396971": {
@@ -4494,6 +4494,24 @@
    "status": "ACTIVE",
    "value": 8.3
   },
+  "4432809": {
+   "fantasy_team": null,
+   "id": "4432809",
+   "last15": 0,
+   "last30": 0,
+   "mpg": null,
+   "name": "Cole Anthony",
+   "nba_team": "FA",
+   "positions": [
+    "PG",
+    "SG"
+   ],
+   "return_date": null,
+   "season_avg": 0,
+   "slot": "",
+   "status": "ACTIVE",
+   "value": 0.0
+  },
   "4432810": {
    "fantasy_team": null,
    "id": "4432810",
@@ -5164,24 +5182,6 @@
    "slot": "",
    "status": "ACTIVE",
    "value": 21.2
-  },
-  "4592714": {
-   "fantasy_team": null,
-   "id": "4592714",
-   "last15": 7.0,
-   "last30": 4.6,
-   "mpg": 3.9,
-   "name": "Pat Spencer",
-   "nba_team": "PHO",
-   "positions": [
-    "PG",
-    "SG"
-   ],
-   "return_date": null,
-   "season_avg": 4.9,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 6.3
   },
   "4592829": {
    "fantasy_team": null,
@@ -7537,7 +7537,7 @@
    "return_date": null,
    "season_avg": 7.2,
    "slot": "",
-   "status": "OUT",
+   "status": "DAY_TO_DAY",
    "value": 7.2
   },
   "5157587": {

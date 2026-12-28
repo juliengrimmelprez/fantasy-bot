@@ -1567,6 +1567,23 @@
    "status": "ACTIVE",
    "value": 1.2
   },
+  "3137259": {
+   "fantasy_team": null,
+   "id": "3137259",
+   "last15": 5.7,
+   "last30": 7.8,
+   "mpg": 12.5,
+   "name": "Gabe Vincent",
+   "nba_team": "SAC",
+   "positions": [
+    "PG"
+   ],
+   "return_date": null,
+   "season_avg": 7.0,
+   "slot": "",
+   "status": "ACTIVE",
+   "value": 6.2
+  },
   "3138160": {
    "fantasy_team": null,
    "id": "3138160",
@@ -5903,24 +5920,6 @@
    "slot": "",
    "status": "ACTIVE",
    "value": 9.9
-  },
-  "4703889": {
-   "fantasy_team": null,
-   "id": "4703889",
-   "last15": 9.0,
-   "last30": 8.1,
-   "mpg": 14.6,
-   "name": "Jayson Kent",
-   "nba_team": "POR",
-   "positions": [
-    "PF",
-    "SF"
-   ],
-   "return_date": null,
-   "season_avg": 7.4,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 8.5
   },
   "4706557": {
    "fantasy_team": null,

@@ -2705,7 +2705,7 @@
    "return_date": null,
    "season_avg": 25.6,
    "slot": "UT",
-   "status": "OUT",
+   "status": "DAY_TO_DAY",
    "value": 24.1
   },
   "4066650": {
@@ -4387,7 +4387,7 @@
    "return_date": null,
    "season_avg": 10.3,
    "slot": "",
-   "status": "OUT",
+   "status": "DAY_TO_DAY",
    "value": 8.9
   },
   "4432446": {
@@ -5144,7 +5144,7 @@
    "return_date": null,
    "season_avg": 25.2,
    "slot": "",
-   "status": "OUT",
+   "status": "DAY_TO_DAY",
    "value": 28.5
   },
   "4592691": {
@@ -8288,7 +8288,6 @@
   }
  },
  "sent_keys": [
-  "inj:4576087:OUT",
   "hot:5279130:20261103",
   "hot:4592492:20261103",
   "hot:2990992:20261103",
@@ -8787,6 +8786,7 @@
   "recap:10",
   "race:11",
   "trades:11",
-  "drop:4594327:1798469615266"
+  "drop:4594327:1798469615266",
+  "back:4592492:20261228"
  ]
 }

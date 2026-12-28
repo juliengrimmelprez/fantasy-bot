@@ -2370,6 +2370,24 @@
    "status": "OUT",
    "value": 10.9
   },
+  "4065670": {
+   "fantasy_team": null,
+   "id": "4065670",
+   "last15": 0,
+   "last30": 0,
+   "mpg": null,
+   "name": "Bruce Brown",
+   "nba_team": "FA",
+   "positions": [
+    "SG",
+    "SF"
+   ],
+   "return_date": null,
+   "season_avg": 0,
+   "slot": "",
+   "status": "ACTIVE",
+   "value": 0.0
+  },
   "4065731": {
    "fantasy_team": null,
    "id": "4065731",
@@ -4511,6 +4529,24 @@
    "status": "ACTIVE",
    "value": 8.3
   },
+  "4432809": {
+   "fantasy_team": null,
+   "id": "4432809",
+   "last15": 0,
+   "last30": 0,
+   "mpg": null,
+   "name": "Cole Anthony",
+   "nba_team": "FA",
+   "positions": [
+    "PG",
+    "SG"
+   ],
+   "return_date": null,
+   "season_avg": 0,
+   "slot": "",
+   "status": "ACTIVE",
+   "value": 0.0
+  },
   "4432810": {
    "fantasy_team": null,
    "id": "4432810",
@@ -6415,23 +6451,6 @@
    "status": "ACTIVE",
    "value": 3.4
   },
-  "4898010": {
-   "fantasy_team": null,
-   "id": "4898010",
-   "last15": 34.0,
-   "last30": 32.5,
-   "mpg": 12.9,
-   "name": "Jaylin Sellers",
-   "nba_team": "CHI",
-   "positions": [
-    "PG"
-   ],
-   "return_date": null,
-   "season_avg": 16.1,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 27.7
-  },
   "4898371": {
    "fantasy_team": null,
    "id": "4898371",
@@ -6726,23 +6745,6 @@
    "slot": "",
    "status": "ACTIVE",
    "value": 16.9
-  },
-  "5060631": {
-   "fantasy_team": null,
-   "id": "5060631",
-   "last15": 11.7,
-   "last30": 10.2,
-   "mpg": 9.5,
-   "name": "Adou Thiero",
-   "nba_team": "LAL",
-   "positions": [
-    "SF"
-   ],
-   "return_date": null,
-   "season_avg": 8.9,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 10.7
   },
   "5060701": {
    "fantasy_team": null,

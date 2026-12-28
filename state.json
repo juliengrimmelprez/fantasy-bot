@@ -987,8 +987,8 @@
   "3032977": {
    "fantasy_team": "Fernando  Diniz",
    "id": "3032977",
-   "last15": 52.1,
-   "last30": 51.6,
+   "last15": 52.2,
+   "last30": 51.7,
    "mpg": 31.9,
    "name": "Giannis Antetokounmpo",
    "nba_team": "MIA",
@@ -1051,7 +1051,7 @@
    "return_date": null,
    "season_avg": 37.5,
    "slot": "UT",
-   "status": "OUT",
+   "status": "ACTIVE",
    "value": 39.1
   },
   "3059319": {
@@ -1615,7 +1615,7 @@
    "id": "3147657",
    "last15": 35.0,
    "last30": 34.7,
-   "mpg": 30.6,
+   "mpg": 30.7,
    "name": "Mikal Bridges",
    "nba_team": "NYK",
    "positions": [
@@ -2138,7 +2138,7 @@
    "id": "3934719",
    "last15": 26.8,
    "last30": 31.2,
-   "mpg": 33.2,
+   "mpg": 33.3,
    "name": "OG Anunoby",
    "nba_team": "NYK",
    "positions": [
@@ -4123,7 +4123,7 @@
    "id": "4431752",
    "last15": 2.5,
    "last30": 2.5,
-   "mpg": 9.0,
+   "mpg": 9.1,
    "name": "Kobe Brown",
    "nba_team": "IND",
    "positions": [
@@ -4333,8 +4333,8 @@
   "4432181": {
    "fantasy_team": "CCCP  Баскетбол",
    "id": "4432181",
-   "last15": 19.0,
-   "last30": 18.4,
+   "last15": 19.2,
+   "last30": 18.5,
    "mpg": 17.4,
    "name": "Julian Strawther",
    "nba_team": "DEN",
@@ -4342,10 +4342,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 18.4,
+   "season_avg": 18.5,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 18.8
+   "value": 19.0
   },
   "4432194": {
    "fantasy_team": "Tiki Taka Laranja",
@@ -5388,8 +5388,8 @@
   "4601025": {
    "fantasy_team": null,
    "id": "4601025",
-   "last15": 20.0,
-   "last30": 19.9,
+   "last15": 19.9,
+   "last30": 19.8,
    "mpg": 27.5,
    "name": "Pelle Larsson",
    "nba_team": "MIA",
@@ -5398,10 +5398,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 21.8,
+   "season_avg": 21.7,
    "slot": "",
    "status": "ACTIVE",
-   "value": 20.6
+   "value": 20.5
   },
   "4602025": {
    "fantasy_team": null,
@@ -6143,8 +6143,8 @@
   "4869342": {
    "fantasy_team": "King Coopa",
    "id": "4869342",
-   "last15": 41.2,
-   "last30": 39.3,
+   "last15": 41.0,
+   "last30": 39.1,
    "mpg": 32.2,
    "name": "Dyson Daniels",
    "nba_team": "ATL",
@@ -6156,7 +6156,7 @@
    "season_avg": 38.9,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 40.4
+   "value": 40.3
   },
   "4869780": {
    "fantasy_team": "Lucky",
@@ -6199,7 +6199,7 @@
    "id": "4870564",
    "last15": 10.8,
    "last30": 10.8,
-   "mpg": 9.4,
+   "mpg": 9.6,
    "name": "Joshua Jefferson",
    "nba_team": "BKN",
    "positions": [
@@ -6600,8 +6600,8 @@
   "5037871": {
    "fantasy_team": "Tiki Taka Laranja",
    "id": "5037871",
-   "last15": 35.0,
-   "last30": 33.6,
+   "last15": 34.9,
+   "last30": 33.5,
    "mpg": 30.5,
    "name": "Dylan Harper",
    "nba_team": "SAS",
@@ -6613,7 +6613,7 @@
    "season_avg": 34.4,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 34.8
+   "value": 34.7
   },
   "5041935": {
    "fantasy_team": "BL0CK BY ZION",
@@ -6756,8 +6756,8 @@
   "5061568": {
    "fantasy_team": null,
    "id": "5061568",
-   "last15": 19.0,
-   "last30": 17.9,
+   "last15": 18.9,
+   "last30": 17.8,
    "mpg": 16.1,
    "name": "Carter Bryant",
    "nba_team": "SAS",
@@ -7085,7 +7085,7 @@
    "id": "5105626",
    "last15": 16.8,
    "last30": 12.6,
-   "mpg": 14.0,
+   "mpg": 14.1,
    "name": "Tyler Bilodeau",
    "nba_team": "BKN",
    "positions": [
@@ -7117,8 +7117,8 @@
   "5105809": {
    "fantasy_team": null,
    "id": "5105809",
-   "last15": 11.8,
-   "last30": 8.7,
+   "last15": 11.9,
+   "last30": 8.8,
    "mpg": 8.8,
    "name": "Tarris Reed Jr.",
    "nba_team": "SAS",
@@ -7129,7 +7129,7 @@
    "season_avg": 7.8,
    "slot": "",
    "status": "ACTIVE",
-   "value": 10.4
+   "value": 10.5
   },
   "5105839": {
    "fantasy_team": "CCCP  Баскетбол",
@@ -7188,7 +7188,7 @@
    "id": "5106060",
    "last15": 6.0,
    "last30": 6.4,
-   "mpg": 15.1,
+   "mpg": 15.2,
    "name": "Jarace Walker",
    "nba_team": "IND",
    "positions": [
@@ -7308,8 +7308,8 @@
   "5107968": {
    "fantasy_team": null,
    "id": "5107968",
-   "last15": 8.3,
-   "last30": 7.4,
+   "last15": 8.8,
+   "last30": 7.8,
    "mpg": 9.1,
    "name": "Ja'Kobi Gillespie",
    "nba_team": "SAS",
@@ -7317,10 +7317,10 @@
     "PG"
    ],
    "return_date": null,
-   "season_avg": 6.9,
+   "season_avg": 7.1,
    "slot": "",
    "status": "ACTIVE",
-   "value": 7.8
+   "value": 8.2
   },
   "5108024": {
    "fantasy_team": null,
@@ -7742,8 +7742,8 @@
   "5211176": {
    "fantasy_team": null,
    "id": "5211176",
-   "last15": 20.5,
-   "last30": 17.6,
+   "last15": 20.2,
+   "last30": 17.4,
    "mpg": 13.3,
    "name": "Tidjane Salaun",
    "nba_team": "CHA",
@@ -7751,10 +7751,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 13.5,
+   "season_avg": 13.4,
    "slot": "",
    "status": "ACTIVE",
-   "value": 18.0
+   "value": 17.9
   },
   "5211983": {
    "fantasy_team": null,

@@ -434,7 +434,7 @@
   "5061568:20261201"
  ],
  "hot_status": "ok: 264 FAs, 4906 games",
- "last_activity_ms": 1798457952138,
+ "last_activity_ms": 1798469615266,
  "last_digest": 1798466903.3214056,
  "last_error_alert": 1797541371.2895603,
  "last_hot_check": 1798468836.3267214,
@@ -2861,7 +2861,7 @@
    ],
    "return_date": null,
    "season_avg": 28.1,
-   "slot": "C",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 25.9
   },
@@ -3057,7 +3057,7 @@
    "value": 31.1
   },
   "4278067": {
-   "fantasy_team": null,
+   "fantasy_team": "Lebron GOAT",
    "id": "4278067",
    "last15": 26.1,
    "last30": 21.1,
@@ -3069,7 +3069,7 @@
    ],
    "return_date": null,
    "season_avg": 21.7,
-   "slot": "",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 24.6
   },
@@ -3402,7 +3402,7 @@
    ],
    "return_date": null,
    "season_avg": 30.9,
-   "slot": "UT",
+   "slot": "SG",
    "status": "ACTIVE",
    "value": 27.4
   },
@@ -3650,7 +3650,7 @@
    ],
    "return_date": null,
    "season_avg": 43.2,
-   "slot": "UT",
+   "slot": "IR",
    "status": "OUT",
    "value": 33.3
   },
@@ -3686,7 +3686,7 @@
    ],
    "return_date": null,
    "season_avg": 22.5,
-   "slot": "UT",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 23.6
   },
@@ -3897,7 +3897,7 @@
    ],
    "return_date": null,
    "season_avg": 31.6,
-   "slot": "SG",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 29.6
   },
@@ -4037,7 +4037,7 @@
    ],
    "return_date": null,
    "season_avg": 34.2,
-   "slot": "UT",
+   "slot": "C",
    "status": "ACTIVE",
    "value": 39.0
   },
@@ -4613,7 +4613,7 @@
    ],
    "return_date": null,
    "season_avg": 21.6,
-   "slot": "IR",
+   "slot": "UT",
    "status": "OUT",
    "value": 18.6
   },
@@ -4985,7 +4985,7 @@
    ],
    "return_date": null,
    "season_avg": 23.2,
-   "slot": "BE",
+   "slot": "SF",
    "status": "ACTIVE",
    "value": 25.2
   },
@@ -5309,7 +5309,7 @@
    "value": 16.6
   },
   "4594327": {
-   "fantasy_team": "Lebron GOAT",
+   "fantasy_team": null,
    "id": "4594327",
    "last15": -4.0,
    "last30": 18.8,
@@ -5322,7 +5322,7 @@
    ],
    "return_date": null,
    "season_avg": 21.1,
-   "slot": "SF",
+   "slot": "",
    "status": "OUT",
    "value": 21.1
   },
@@ -6252,7 +6252,7 @@
    ],
    "return_date": null,
    "season_avg": 31.3,
-   "slot": "BE",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 30.6
   },
@@ -8288,7 +8288,6 @@
   }
  },
  "sent_keys": [
-  "inj:4251:OUT",
   "inj:4576087:OUT",
   "hot:5279130:20261103",
   "hot:4592492:20261103",
@@ -8787,6 +8786,7 @@
   "week:11",
   "recap:10",
   "race:11",
-  "trades:11"
+  "trades:11",
+  "drop:4594327:1798469615266"
  ]
 }

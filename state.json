@@ -1550,22 +1550,22 @@
    "status": "ACTIVE",
    "value": 0.0
   },
-  "3137259": {
+  "3136777": {
    "fantasy_team": null,
-   "id": "3137259",
-   "last15": 5.7,
-   "last30": 7.8,
-   "mpg": 12.5,
-   "name": "Gabe Vincent",
-   "nba_team": "SAC",
+   "id": "3136777",
+   "last15": 1.0,
+   "last30": 0.9,
+   "mpg": 3.7,
+   "name": "Jae'Sean Tate",
+   "nba_team": "HOU",
    "positions": [
-    "PG"
+    "SF"
    ],
    "return_date": null,
-   "season_avg": 7.0,
+   "season_avg": 1.7,
    "slot": "",
    "status": "ACTIVE",
-   "value": 6.2
+   "value": 1.2
   },
   "3138160": {
    "fantasy_team": null,
@@ -4494,24 +4494,6 @@
    "status": "ACTIVE",
    "value": 8.3
   },
-  "4432809": {
-   "fantasy_team": null,
-   "id": "4432809",
-   "last15": 0,
-   "last30": 0,
-   "mpg": null,
-   "name": "Cole Anthony",
-   "nba_team": "FA",
-   "positions": [
-    "PG",
-    "SG"
-   ],
-   "return_date": null,
-   "season_avg": 0,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 0.0
-  },
   "4432810": {
    "fantasy_team": null,
    "id": "4432810",
@@ -5182,6 +5164,24 @@
    "slot": "",
    "status": "ACTIVE",
    "value": 21.2
+  },
+  "4592714": {
+   "fantasy_team": null,
+   "id": "4592714",
+   "last15": 7.0,
+   "last30": 4.6,
+   "mpg": 3.9,
+   "name": "Pat Spencer",
+   "nba_team": "PHO",
+   "positions": [
+    "PG",
+    "SG"
+   ],
+   "return_date": null,
+   "season_avg": 4.9,
+   "slot": "",
+   "status": "ACTIVE",
+   "value": 6.3
   },
   "4592829": {
    "fantasy_team": null,

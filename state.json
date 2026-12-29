@@ -438,7 +438,7 @@
  "last_activity_ms": 1798518871569,
  "last_digest": 1798518521.2606199,
  "last_error_alert": 1797541371.2895603,
- "last_hot_check": 1798519699.1847527,
+ "last_hot_check": 1798520661.036519,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -859,7 +859,7 @@
    "id": "2991139",
    "last15": 23.6,
    "last30": 20.5,
-   "mpg": 23.2,
+   "mpg": 23.3,
    "name": "Kris Dunn",
    "nba_team": "DEN",
    "positions": [
@@ -1277,19 +1277,19 @@
   "3112335": {
    "fantasy_team": "Tropa do Nikola",
    "id": "3112335",
-   "last15": 47.4,
-   "last30": 49.3,
-   "mpg": 35.2,
+   "last15": 47.8,
+   "last30": 49.5,
+   "mpg": 35.3,
    "name": "Nikola Jokic",
    "nba_team": "DEN",
    "positions": [
     "C"
    ],
    "return_date": null,
-   "season_avg": 54.1,
+   "season_avg": 54.2,
    "slot": "C",
    "status": "ACTIVE",
-   "value": 49.7
+   "value": 50.0
   },
   "3133602": {
    "fantasy_team": null,
@@ -1605,9 +1605,9 @@
   "3138196": {
    "fantasy_team": "Lucky",
    "id": "3138196",
-   "last15": 21.1,
-   "last30": 22.7,
-   "mpg": 27.3,
+   "last15": 21.0,
+   "last30": 22.6,
+   "mpg": 27.4,
    "name": "Cameron Johnson",
    "nba_team": "DEN",
    "positions": [
@@ -1618,7 +1618,7 @@
    "season_avg": 23.3,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 21.9
+   "value": 21.8
   },
   "3146557": {
    "fantasy_team": null,
@@ -2199,9 +2199,9 @@
   "3936299": {
    "fantasy_team": "Coringas do Gansola",
    "id": "3936299",
-   "last15": 50.2,
+   "last15": 50.1,
    "last30": 48.9,
-   "mpg": 35.2,
+   "mpg": 35.3,
    "name": "Jamal Murray",
    "nba_team": "DEN",
    "positions": [
@@ -2211,7 +2211,7 @@
    "season_avg": 48.9,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 49.8
+   "value": 49.7
   },
   "3945274": {
    "fantasy_team": "BL0CK BY ZION",
@@ -4532,8 +4532,8 @@
   "4432816": {
    "fantasy_team": "Tropa do Nikola",
    "id": "4432816",
-   "last15": 39.0,
-   "last30": 39.0,
+   "last15": 39.6,
+   "last30": 39.6,
    "mpg": 29.1,
    "name": "LaMelo Ball",
    "nba_team": "MIN",
@@ -4541,10 +4541,10 @@
     "PG"
    ],
    "return_date": null,
-   "season_avg": 35.2,
+   "season_avg": 35.4,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 37.7
+   "value": 38.1
   },
   "4432819": {
    "fantasy_team": null,
@@ -6312,19 +6312,19 @@
   "4895758": {
    "fantasy_team": null,
    "id": "4895758",
-   "last15": 14.0,
-   "last30": 5.7,
-   "mpg": 6.6,
+   "last15": 15.0,
+   "last30": 6.0,
+   "mpg": 6.7,
    "name": "Cody Williams",
    "nba_team": "MIN",
    "positions": [
     "SG"
    ],
    "return_date": null,
-   "season_avg": 2.3,
+   "season_avg": 2.4,
    "slot": "",
    "status": "ACTIVE",
-   "value": 9.9
+   "value": 10.6
   },
   "4896372": {
    "fantasy_team": null,

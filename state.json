@@ -8207,7 +8207,7 @@
    "last30": 51.5,
    "mpg": 34.6,
    "name": "Anthony Davis",
-   "nba_team": "WAS",
+   "nba_team": "GSW",
    "positions": [
     "PF",
     "C"
@@ -8242,7 +8242,7 @@
    "last30": 17.0,
    "mpg": 25.9,
    "name": "Draymond Green",
-   "nba_team": "GSW",
+   "nba_team": "WAS",
    "positions": [
     "PF",
     "C"
@@ -8290,8 +8290,6 @@
   }
  },
  "sent_keys": [
-  "drop:4432847:1793925363939",
-  "drop:4278580:1793955386892",
   "drop:4397040:1793960558580",
   "diag:18",
   "planday:18",
@@ -8789,6 +8787,8 @@
   "planday:71",
   "inj:4591725:OUT",
   "trade:3102531:WAS",
-  "trade:4432171:WAS"
+  "trade:4432171:WAS",
+  "trade:6583:GSW",
+  "trade:6589:WAS"
  ]
 }

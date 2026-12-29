@@ -2779,6 +2779,23 @@
    "status": "ACTIVE",
    "value": 25.4
   },
+  "4066993": {
+   "fantasy_team": null,
+   "id": "4066993",
+   "last15": 12.0,
+   "last30": 12.3,
+   "mpg": 11.4,
+   "name": "Dru Smith",
+   "nba_team": "MIA",
+   "positions": [
+    "PG"
+   ],
+   "return_date": null,
+   "season_avg": 9.3,
+   "slot": "",
+   "status": "ACTIVE",
+   "value": 11.1
+  },
   "4222252": {
    "fantasy_team": "Fernando  Diniz",
    "id": "4222252",
@@ -3920,23 +3937,6 @@
    "slot": "SG",
    "status": "ACTIVE",
    "value": 30.9
-  },
-  "4397882": {
-   "fantasy_team": null,
-   "id": "4397882",
-   "last15": 13.2,
-   "last30": 14.6,
-   "mpg": 10.5,
-   "name": "Tolu Smith",
-   "nba_team": "DET",
-   "positions": [
-    "PF"
-   ],
-   "return_date": null,
-   "season_avg": 9.2,
-   "slot": "",
-   "status": "DAY_TO_DAY",
-   "value": 11.8
   },
   "4397886": {
    "fantasy_team": null,
@@ -7210,7 +7210,7 @@
    "return_date": null,
    "season_avg": 12.2,
    "slot": "",
-   "status": "DAY_TO_DAY",
+   "status": "ACTIVE",
    "value": 10.9
   },
   "5106258": {
@@ -8291,7 +8291,6 @@
   }
  },
  "sent_keys": [
-  "drop:4397040:1793960558580",
   "diag:18",
   "planday:18",
   "drop:4601023:1793973661624",
@@ -8790,6 +8789,7 @@
   "trade:3102531:WAS",
   "trade:4432171:WAS",
   "trade:6583:GSW",
-  "trade:6589:WAS"
+  "trade:6589:WAS",
+  "lineup:71"
  ]
 }

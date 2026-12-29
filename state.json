@@ -433,11 +433,11 @@
   "5238230:20261112",
   "5081727:20261120"
  ],
- "hot_status": "ok: 264 FAs, 4850 games",
+ "hot_status": "ok: 264 FAs, 4855 games",
  "last_activity_ms": 1798504168714,
  "last_digest": 1798503743.7837813,
  "last_error_alert": 1797541371.2895603,
- "last_hot_check": 1798503381.1088297,
+ "last_hot_check": 1798504347.3911512,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -4511,24 +4511,6 @@
    "status": "ACTIVE",
    "value": 8.3
   },
-  "4432809": {
-   "fantasy_team": null,
-   "id": "4432809",
-   "last15": 0,
-   "last30": 0,
-   "mpg": null,
-   "name": "Cole Anthony",
-   "nba_team": "FA",
-   "positions": [
-    "PG",
-    "SG"
-   ],
-   "return_date": null,
-   "season_avg": 0,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 0.0
-  },
   "4432810": {
    "fantasy_team": null,
    "id": "4432810",
@@ -6432,6 +6414,23 @@
    "slot": "",
    "status": "ACTIVE",
    "value": 3.4
+  },
+  "4898010": {
+   "fantasy_team": null,
+   "id": "4898010",
+   "last15": 34.0,
+   "last30": 32.5,
+   "mpg": 12.9,
+   "name": "Jaylin Sellers",
+   "nba_team": "CHI",
+   "positions": [
+    "PG"
+   ],
+   "return_date": null,
+   "season_avg": 16.1,
+   "slot": "",
+   "status": "ACTIVE",
+   "value": 27.7
   },
   "4898371": {
    "fantasy_team": null,

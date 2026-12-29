@@ -1552,23 +1552,6 @@
    "status": "ACTIVE",
    "value": 0.0
   },
-  "3136777": {
-   "fantasy_team": null,
-   "id": "3136777",
-   "last15": 1.0,
-   "last30": 0.7,
-   "mpg": 3.7,
-   "name": "Jae'Sean Tate",
-   "nba_team": "HOU",
-   "positions": [
-    "SF"
-   ],
-   "return_date": null,
-   "season_avg": 1.7,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 1.2
-  },
   "3137259": {
    "fantasy_team": null,
    "id": "3137259",
@@ -4512,6 +4495,24 @@
    "slot": "",
    "status": "ACTIVE",
    "value": 8.3
+  },
+  "4432809": {
+   "fantasy_team": null,
+   "id": "4432809",
+   "last15": 0,
+   "last30": 0,
+   "mpg": null,
+   "name": "Cole Anthony",
+   "nba_team": "FA",
+   "positions": [
+    "PG",
+    "SG"
+   ],
+   "return_date": null,
+   "season_avg": 0,
+   "slot": "",
+   "status": "ACTIVE",
+   "value": 0.0
   },
   "4432810": {
    "fantasy_team": null,

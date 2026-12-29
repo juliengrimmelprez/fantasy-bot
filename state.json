@@ -1247,7 +1247,7 @@
    "last30": 0,
    "mpg": 27.7,
    "name": "Kristaps Porzingis",
-   "nba_team": "GSW",
+   "nba_team": "WAS",
    "positions": [
     "PF",
     "C"
@@ -4295,7 +4295,7 @@
    "last30": 0,
    "mpg": 24.7,
    "name": "Moses Moody",
-   "nba_team": "GSW",
+   "nba_team": "WAS",
    "positions": [
     "SG",
     "SF"
@@ -8290,8 +8290,6 @@
   }
  },
  "sent_keys": [
-  "diag:17",
-  "planday:17",
   "drop:4432847:1793925363939",
   "drop:4278580:1793955386892",
   "drop:4397040:1793960558580",
@@ -8789,6 +8787,8 @@
   "drop:4683689:1798546321005",
   "diag:71",
   "planday:71",
-  "inj:4591725:OUT"
+  "inj:4591725:OUT",
+  "trade:3102531:WAS",
+  "trade:4432171:WAS"
  ]
 }

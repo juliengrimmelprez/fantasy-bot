@@ -433,11 +433,11 @@
   "4278355:20261022",
   "4683678:20261213"
  ],
- "hot_status": "ok: 264 FAs, 4881 games",
+ "hot_status": "ok: 264 FAs, 4885 games",
  "last_activity_ms": 1798504168714,
  "last_digest": 1798514782.8118775,
  "last_error_alert": 1797541371.2895603,
- "last_hot_check": 1798516836.7670672,
+ "last_hot_check": 1798517781.3381388,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -858,7 +858,7 @@
    "id": "2991139",
    "last15": 21.8,
    "last30": 19.3,
-   "mpg": 22.9,
+   "mpg": 23.0,
    "name": "Kris Dunn",
    "nba_team": "DEN",
    "positions": [
@@ -1606,7 +1606,7 @@
    "id": "3138196",
    "last15": 21.2,
    "last30": 22.8,
-   "mpg": 27.0,
+   "mpg": 27.1,
    "name": "Cameron Johnson",
    "nba_team": "DEN",
    "positions": [
@@ -2198,8 +2198,8 @@
   "3936299": {
    "fantasy_team": "Coringas do Gansola",
    "id": "3936299",
-   "last15": 48.1,
-   "last30": 47.6,
+   "last15": 48.4,
+   "last30": 47.8,
    "mpg": 34.9,
    "name": "Jamal Murray",
    "nba_team": "DEN",
@@ -2207,10 +2207,10 @@
     "PG"
    ],
    "return_date": null,
-   "season_avg": 48.3,
+   "season_avg": 48.4,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 48.2
+   "value": 48.4
   },
   "3945274": {
    "fantasy_team": "BL0CK BY ZION",
@@ -2885,9 +2885,9 @@
   "4277848": {
    "fantasy_team": null,
    "id": "4277848",
-   "last15": 16.7,
-   "last30": 14.9,
-   "mpg": 13.0,
+   "last15": 16.0,
+   "last30": 14.6,
+   "mpg": 12.6,
    "name": "Marvin Bagley III",
    "nba_team": "DEN",
    "positions": [
@@ -2895,10 +2895,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 13.4,
+   "season_avg": 13.3,
    "slot": "",
    "status": "ACTIVE",
-   "value": 15.6
+   "value": 15.1
   },
   "4277869": {
    "fantasy_team": null,
@@ -3674,9 +3674,9 @@
   "4397002": {
    "fantasy_team": "Lakers x Bortolan 23",
    "id": "4397002",
-   "last15": 29.8,
-   "last30": 30.0,
-   "mpg": 32.5,
+   "last15": 30.1,
+   "last30": 30.2,
+   "mpg": 32.6,
    "name": "Ayo Dosunmu",
    "nba_team": "MIN",
    "positions": [
@@ -3687,7 +3687,7 @@
    "season_avg": 32.9,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 30.8
+   "value": 31.1
   },
   "4397014": {
    "fantasy_team": "Lebron GOAT",
@@ -4921,19 +4921,19 @@
   "4433569": {
    "fantasy_team": null,
    "id": "4433569",
-   "last15": 4.8,
-   "last30": 5.4,
-   "mpg": 7.0,
+   "last15": 5.1,
+   "last30": 5.6,
+   "mpg": 6.5,
    "name": "Johni Broome",
    "nba_team": "MIN",
    "positions": [
     "PF"
    ],
    "return_date": null,
-   "season_avg": 4.9,
+   "season_avg": 5.1,
    "slot": "",
    "status": "ACTIVE",
-   "value": 4.9
+   "value": 5.1
   },
   "4433621": {
    "fantasy_team": "Coringas do Gansola",
@@ -5221,9 +5221,9 @@
   "4592979": {
    "fantasy_team": null,
    "id": "4592979",
-   "last15": 10.1,
-   "last30": 13.7,
-   "mpg": 11.7,
+   "last15": 10.4,
+   "last30": 13.9,
+   "mpg": 11.8,
    "name": "Zyon Pullin",
    "nba_team": "MIN",
    "positions": [
@@ -5231,10 +5231,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 10.8,
+   "season_avg": 10.9,
    "slot": "",
    "status": "ACTIVE",
-   "value": 10.4
+   "value": 10.6
   },
   "4593125": {
    "fantasy_team": "Lebron GOAT",
@@ -6799,19 +6799,19 @@
   "5061585": {
    "fantasy_team": null,
    "id": "5061585",
-   "last15": 23.0,
-   "last30": 11.0,
-   "mpg": 4.6,
+   "last15": 12.0,
+   "last30": 7.7,
+   "mpg": 4.3,
    "name": "Isaiah Evans",
    "nba_team": "MIN",
    "positions": [
     "SG"
    ],
    "return_date": null,
-   "season_avg": 2.3,
+   "season_avg": 2.2,
    "slot": "",
    "status": "ACTIVE",
-   "value": 15.8
+   "value": 8.6
   },
   "5061589": {
    "fantasy_team": "King Coopa",

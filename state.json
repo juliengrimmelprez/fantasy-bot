@@ -435,7 +435,7 @@
   "4433137:20261220"
  ],
  "hot_status": "ok: 262 FAs, 4839 games",
- "last_activity_ms": 1798518871569,
+ "last_activity_ms": 1798522251331,
  "last_digest": 1798522234.3459432,
  "last_error_alert": 1797541371.2895603,
  "last_hot_check": 1798521624.7427518,
@@ -500,7 +500,7 @@
   ]
  },
  "matchup_periods_day": "2026-12-29",
- "plan_status": "ok: day 70, matchup 11 [70]..[76], adds left 10, opp Lucky",
+ "plan_status": "ok: day 70, matchup 11 [70]..[76], adds left 9, opp Lucky",
  "players": {
   "1966": {
    "fantasy_team": "Lakers x Bortolan 23",
@@ -857,8 +857,8 @@
   "2991139": {
    "fantasy_team": "Caxias French Fries",
    "id": "2991139",
-   "last15": 23.2,
-   "last30": 20.2,
+   "last15": 23.1,
+   "last30": 20.1,
    "mpg": 23.4,
    "name": "Kris Dunn",
    "nba_team": "DEN",
@@ -870,7 +870,7 @@
    "season_avg": 23.5,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 23.3
+   "value": 23.2
   },
   "2991230": {
    "fantasy_team": "Coringas do Gansola",
@@ -906,24 +906,6 @@
    "slot": "",
    "status": "ACTIVE",
    "value": 10.0
-  },
-  "2991350": {
-   "fantasy_team": null,
-   "id": "2991350",
-   "last15": 14.7,
-   "last30": 21.6,
-   "mpg": 21.9,
-   "name": "Alex Caruso",
-   "nba_team": "OKC",
-   "positions": [
-    "PG",
-    "SG"
-   ],
-   "return_date": null,
-   "season_avg": 22.8,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 17.5
   },
   "2993874": {
    "fantasy_team": null,
@@ -980,8 +962,8 @@
   "3032976": {
    "fantasy_team": "Tropa do Nikola",
    "id": "3032976",
-   "last15": 31.8,
-   "last30": 31.2,
+   "last15": 31.9,
+   "last30": 31.3,
    "mpg": 31.0,
    "name": "Rudy Gobert",
    "nba_team": "MIN",
@@ -992,7 +974,7 @@
    "season_avg": 26.5,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 29.9
+   "value": 30.0
   },
   "3032977": {
    "fantasy_team": "Fernando  Diniz",
@@ -1096,7 +1078,7 @@
    ],
    "return_date": null,
    "season_avg": 26.9,
-   "slot": "UT",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 29.0
   },
@@ -2704,7 +2686,7 @@
    ],
    "return_date": null,
    "season_avg": 39.4,
-   "slot": "UT",
+   "slot": "SG",
    "status": "ACTIVE",
    "value": 41.5
   },
@@ -5338,7 +5320,7 @@
    ],
    "return_date": null,
    "season_avg": 21.8,
-   "slot": "UT",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 23.3
   },
@@ -5671,7 +5653,7 @@
    ],
    "return_date": null,
    "season_avg": 33.1,
-   "slot": "SF",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 32.9
   },
@@ -6057,7 +6039,7 @@
    ],
    "return_date": null,
    "season_avg": 36.9,
-   "slot": "SG",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 36.4
   },
@@ -6619,7 +6601,7 @@
    ],
    "return_date": null,
    "season_avg": 56.1,
-   "slot": "BE",
+   "slot": "SF",
    "status": "ACTIVE",
    "value": 65.9
   },
@@ -7569,7 +7551,7 @@
    ],
    "return_date": null,
    "season_avg": 27.7,
-   "slot": "BE",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 31.6
   },

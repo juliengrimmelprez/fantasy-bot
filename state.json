@@ -596,8 +596,8 @@
   "2530530": {
    "fantasy_team": "Tiki Taka Laranja",
    "id": "2530530",
-   "last15": 20.1,
-   "last30": 21.1,
+   "last15": 20.4,
+   "last30": 21.3,
    "mpg": 14.6,
    "name": "T.J. McConnell",
    "nba_team": "IND",
@@ -605,10 +605,10 @@
     "PG"
    ],
    "return_date": null,
-   "season_avg": 20.5,
+   "season_avg": 20.6,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 20.3
+   "value": 20.5
   },
   "2578185": {
    "fantasy_team": null,
@@ -1312,8 +1312,8 @@
   "3133603": {
    "fantasy_team": "Coringas do Gansola",
    "id": "3133603",
-   "last15": 24.0,
-   "last30": 26.6,
+   "last15": 24.5,
+   "last30": 26.9,
    "mpg": 26.0,
    "name": "Kelly Oubre Jr.",
    "nba_team": "IND",
@@ -1322,10 +1322,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 24.8,
+   "season_avg": 24.9,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 24.3
+   "value": 24.7
   },
   "3133626": {
    "fantasy_team": null,
@@ -1607,8 +1607,8 @@
   "3146557": {
    "fantasy_team": null,
    "id": "3146557",
-   "last15": 16.8,
-   "last30": 17.9,
+   "last15": 17.2,
+   "last30": 18.3,
    "mpg": 15.4,
    "name": "Jock Landale",
    "nba_team": "ATL",
@@ -1616,10 +1616,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 16.3,
+   "season_avg": 16.5,
    "slot": "",
    "status": "ACTIVE",
-   "value": 16.6
+   "value": 17.0
   },
   "3147657": {
    "fantasy_team": "Caxias French Fries",
@@ -1794,7 +1794,7 @@
    "return_date": null,
    "season_avg": 15.1,
    "slot": "",
-   "status": "DAY_TO_DAY",
+   "status": "ACTIVE",
    "value": 14.4
   },
   "3442": {
@@ -2246,7 +2246,7 @@
    "return_date": null,
    "season_avg": 45.5,
    "slot": "UT",
-   "status": "DAY_TO_DAY",
+   "status": "OUT",
    "value": 46.4
   },
   "3978": {
@@ -3218,8 +3218,8 @@
   "4278355": {
    "fantasy_team": "Lucky",
    "id": "4278355",
-   "last15": 23.4,
-   "last30": 22.5,
+   "last15": 24.4,
+   "last30": 23.1,
    "mpg": 19.8,
    "name": "Obi Toppin",
    "nba_team": "IND",
@@ -3227,10 +3227,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 20.3,
+   "season_avg": 20.5,
    "slot": "PF",
    "status": "ACTIVE",
-   "value": 22.3
+   "value": 23.0
   },
   "4278402": {
    "fantasy_team": null,
@@ -3975,9 +3975,9 @@
   "4398390": {
    "fantasy_team": null,
    "id": "4398390",
-   "last15": 14.7,
-   "last30": 14.7,
-   "mpg": 10.5,
+   "last15": 15.3,
+   "last30": 15.3,
+   "mpg": 10.6,
    "name": "Jalen Pickett",
    "nba_team": "LAC",
    "positions": [
@@ -3985,10 +3985,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 10.0,
+   "season_avg": 10.3,
    "slot": "",
    "status": "ACTIVE",
-   "value": 13.0
+   "value": 13.6
   },
   "4431671": {
    "fantasy_team": "Lucky",
@@ -6752,8 +6752,8 @@
   "5060701": {
    "fantasy_team": null,
    "id": "5060701",
-   "last15": 15.7,
-   "last30": 14.1,
+   "last15": 15.9,
+   "last30": 14.3,
    "mpg": 16.6,
    "name": "Christian Anderson",
    "nba_team": "CHA",
@@ -6764,7 +6764,7 @@
    "season_avg": 14.1,
    "slot": "",
    "status": "ACTIVE",
-   "value": 15.1
+   "value": 15.3
   },
   "5061568": {
    "fantasy_team": null,
@@ -6855,8 +6855,8 @@
   "5075626": {
    "fantasy_team": null,
    "id": "5075626",
-   "last15": 20.1,
-   "last30": 16.8,
+   "last15": 20.9,
+   "last30": 17.3,
    "mpg": 12.0,
    "name": "Baba Miller",
    "nba_team": "LAC",
@@ -6864,10 +6864,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 12.3,
+   "season_avg": 12.5,
    "slot": "",
    "status": "ACTIVE",
-   "value": 17.4
+   "value": 17.9
   },
   "5081727": {
    "fantasy_team": null,
@@ -7910,7 +7910,7 @@
    "id": "5242496",
    "last15": 10.8,
    "last30": 11.7,
-   "mpg": 13.1,
+   "mpg": 13.2,
    "name": "Noa Essengue",
    "nba_team": "CHI",
    "positions": [

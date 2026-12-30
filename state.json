@@ -542,9 +542,9 @@
   "2490149": {
    "fantasy_team": "Contagem Hunters",
    "id": "2490149",
-   "last15": 1.0,
-   "last30": 1.0,
-   "mpg": 25.1,
+   "last15": 0,
+   "last30": 0,
+   "mpg": 25.2,
    "name": "CJ McCollum",
    "nba_team": "ATL",
    "positions": [
@@ -552,10 +552,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 26.2,
+   "season_avg": 26.1,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 9.8
+   "value": 26.1
   },
   "2528210": {
    "fantasy_team": null,
@@ -701,8 +701,8 @@
   "2595516": {
    "fantasy_team": "Contagem Hunters",
    "id": "2595516",
-   "last15": 24.6,
-   "last30": 23.6,
+   "last15": 25.1,
+   "last30": 24.0,
    "mpg": 28.5,
    "name": "Norman Powell",
    "nba_team": "CHI",
@@ -711,10 +711,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 27.2,
+   "season_avg": 27.4,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 25.5
+   "value": 25.9
   },
   "2596112": {
    "fantasy_team": null,
@@ -3044,8 +3044,8 @@
   "4278039": {
    "fantasy_team": "BL0CK BY ZION",
    "id": "4278039",
-   "last15": 26.6,
-   "last30": 27.1,
+   "last15": 26.9,
+   "last30": 27.2,
    "mpg": 30.9,
    "name": "Nickeil Alexander-Walker",
    "nba_team": "ATL",
@@ -3054,10 +3054,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 30.5,
+   "season_avg": 30.6,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 28.0
+   "value": 28.2
   },
   "4278049": {
    "fantasy_team": "BL0CK BY ZION",
@@ -3358,8 +3358,8 @@
   "4280151": {
    "fantasy_team": null,
    "id": "4280151",
-   "last15": 15.0,
-   "last30": 15.7,
+   "last15": 14.9,
+   "last30": 15.6,
    "mpg": 16.7,
    "name": "Corey Kispert",
    "nba_team": "ATL",
@@ -3368,10 +3368,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 15.7,
+   "season_avg": 15.6,
    "slot": "",
    "status": "ACTIVE",
-   "value": 15.2
+   "value": 15.1
   },
   "4348700": {
    "fantasy_team": null,
@@ -4047,19 +4047,19 @@
   "4431680": {
    "fantasy_team": "Lebron GOAT",
    "id": "4431680",
-   "last15": 37.0,
+   "last15": 37.1,
    "last30": 35.9,
-   "mpg": 29.6,
+   "mpg": 29.7,
    "name": "Onyeka Okongwu",
    "nba_team": "ATL",
    "positions": [
     "C"
    ],
    "return_date": null,
-   "season_avg": 33.2,
+   "season_avg": 33.3,
    "slot": "C",
    "status": "ACTIVE",
-   "value": 35.7
+   "value": 35.8
   },
   "4431684": {
    "fantasy_team": null,
@@ -4081,19 +4081,19 @@
   "4431687": {
    "fantasy_team": null,
    "id": "4431687",
-   "last15": 20.8,
-   "last30": 15.8,
-   "mpg": 19.3,
+   "last15": 21.7,
+   "last30": 16.3,
+   "mpg": 19.4,
    "name": "Patrick Williams",
    "nba_team": "CHI",
    "positions": [
     "PF"
    ],
    "return_date": null,
-   "season_avg": 15.9,
+   "season_avg": 16.1,
    "slot": "",
    "status": "ACTIVE",
-   "value": 19.1
+   "value": 19.7
   },
   "4431714": {
    "fantasy_team": null,
@@ -4924,9 +4924,9 @@
   "4433287": {
    "fantasy_team": "Coringas do Gansola",
    "id": "4433287",
-   "last15": 32.6,
-   "last30": 31.1,
-   "mpg": 31.2,
+   "last15": 33.0,
+   "last30": 31.4,
+   "mpg": 31.3,
    "name": "Brandon Miller",
    "nba_team": "CHA",
    "positions": [
@@ -4934,10 +4934,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 29.3,
+   "season_avg": 29.5,
    "slot": "SF",
    "status": "ACTIVE",
-   "value": 31.4
+   "value": 31.8
   },
   "4433569": {
    "fantasy_team": null,
@@ -5892,8 +5892,8 @@
   "4702382": {
    "fantasy_team": "CCCP  Баскетбол",
    "id": "4702382",
-   "last15": 19.4,
-   "last30": 21.9,
+   "last15": 20.0,
+   "last30": 22.2,
    "mpg": 29.8,
    "name": "Tristan da Silva",
    "nba_team": "ORL",
@@ -5902,10 +5902,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 23.2,
+   "season_avg": 23.3,
    "slot": "SF",
    "status": "ACTIVE",
-   "value": 20.7
+   "value": 21.2
   },
   "4702384": {
    "fantasy_team": null,
@@ -6262,9 +6262,9 @@
   "4871145": {
    "fantasy_team": "Lebron GOAT",
    "id": "4871145",
-   "last15": 29.4,
-   "last30": 29.8,
-   "mpg": 28.0,
+   "last15": 29.6,
+   "last30": 29.9,
+   "mpg": 28.1,
    "name": "Josh Giddey",
    "nba_team": "CHI",
    "positions": [
@@ -6272,10 +6272,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 30.8,
+   "season_avg": 30.9,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 29.9
+   "value": 30.1
   },
   "4873090": {
    "fantasy_team": null,
@@ -6925,7 +6925,7 @@
    "id": "5095151",
    "last15": 18.5,
    "last30": 18.5,
-   "mpg": 27.9,
+   "mpg": 28.0,
    "name": "Caleb Wilson",
    "nba_team": "CHI",
    "positions": [
@@ -8152,8 +8152,8 @@
   "6478": {
    "fantasy_team": "BL0CK BY ZION",
    "id": "6478",
-   "last15": 24.0,
-   "last30": 16.5,
+   "last15": 24.2,
+   "last30": 16.6,
    "mpg": 15.6,
    "name": "Nikola Vucevic",
    "nba_team": "ORL",
@@ -8161,10 +8161,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 14.1,
+   "season_avg": 14.2,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 20.5
+   "value": 20.7
   },
   "6578": {
    "fantasy_team": null,

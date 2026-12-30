@@ -446,7 +446,7 @@
  "last_activity_ms": 1798607236739,
  "last_digest": 1798606846.3423169,
  "last_error_alert": 1797541371.2895603,
- "last_hot_check": 1798608984.1153963,
+ "last_hot_check": 1798609942.6097603,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -885,7 +885,7 @@
    "id": "2991230",
    "last15": 27.3,
    "last30": 28.2,
-   "mpg": 29.5,
+   "mpg": 29.6,
    "name": "Fred VanVleet",
    "nba_team": "HOU",
    "positions": [
@@ -5670,8 +5670,8 @@
   "4684740": {
    "fantasy_team": "King Coopa",
    "id": "4684740",
-   "last15": 29.9,
-   "last30": 31.3,
+   "last15": 30.0,
+   "last30": 31.4,
    "mpg": 32.4,
    "name": "Amen Thompson",
    "nba_team": "HOU",
@@ -5680,10 +5680,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 33.1,
+   "season_avg": 33.2,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 31.0
+   "value": 31.1
   },
   "4684742": {
    "fantasy_team": "BL0CK BY ZION",
@@ -6163,8 +6163,8 @@
   "4871144": {
    "fantasy_team": "Tiki Taka Laranja",
    "id": "4871144",
-   "last15": 51.0,
-   "last30": 50.7,
+   "last15": 51.3,
+   "last30": 50.9,
    "mpg": 33.4,
    "name": "Alperen Sengun",
    "nba_team": "HOU",
@@ -6172,10 +6172,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 48.8,
+   "season_avg": 48.9,
    "slot": "C",
    "status": "ACTIVE",
-   "value": 50.2
+   "value": 50.5
   },
   "4871145": {
    "fantasy_team": "Lebron GOAT",

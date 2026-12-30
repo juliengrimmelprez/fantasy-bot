@@ -445,7 +445,7 @@
   "5164559:20261120"
  ],
  "hot_status": "ok: 264 FAs, 4984 games",
- "last_activity_ms": 1798632470976,
+ "last_activity_ms": 1798661381230,
  "last_digest": 1798658799.4490888,
  "last_error_alert": 1797541371.2895603,
  "last_hot_check": 1798660835.3186138,
@@ -1561,23 +1561,6 @@
    "status": "ACTIVE",
    "value": 0.0
   },
-  "3136777": {
-   "fantasy_team": null,
-   "id": "3136777",
-   "last15": 2.5,
-   "last30": 1.9,
-   "mpg": 3.7,
-   "name": "Jae'Sean Tate",
-   "nba_team": "HOU",
-   "positions": [
-    "SF"
-   ],
-   "return_date": null,
-   "season_avg": 2.1,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 2.4
-  },
   "3137259": {
    "fantasy_team": null,
    "id": "3137259",
@@ -2206,7 +2189,7 @@
    "value": 11.7
   },
   "3936099": {
-   "fantasy_team": "Bull Market",
+   "fantasy_team": null,
    "id": "3936099",
    "last15": 22.0,
    "last30": 25.0,
@@ -2219,7 +2202,7 @@
    ],
    "return_date": null,
    "season_avg": 23.8,
-   "slot": "UT",
+   "slot": "",
    "status": "OUT",
    "value": 22.6
   },
@@ -8297,7 +8280,6 @@
   }
  },
  "sent_keys": [
-  "drop:3135045:1794165614495",
   "inj:4433287:OUT",
   "inj:4066336:OUT",
   "inj:3155942:OUT",
@@ -8796,6 +8778,7 @@
   "planday:72",
   "inj:5041939:DAY_TO_DAY",
   "inj:5174563:OUT",
-  "inj:3059318:OUT"
+  "inj:3059318:OUT",
+  "drop:3936099:1798661381230"
  ]
 }

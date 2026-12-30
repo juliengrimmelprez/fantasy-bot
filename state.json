@@ -444,7 +444,7 @@
   "5106262:20261107"
  ],
  "hot_status": "ok: 264 FAs, 4948 games",
- "last_activity_ms": 1798619763605,
+ "last_activity_ms": 1798619927049,
  "last_digest": 1798617884.2322059,
  "last_error_alert": 1797541371.2895603,
  "last_hot_check": 1798619543.1678143,
@@ -5054,7 +5054,7 @@
    "value": 44.8
   },
   "4576060": {
-   "fantasy_team": "Lakers x Bortolan 23",
+   "fantasy_team": null,
    "id": "4576060",
    "last15": 24.0,
    "last30": 20.4,
@@ -5066,7 +5066,7 @@
    ],
    "return_date": null,
    "season_avg": 18.5,
-   "slot": "C",
+   "slot": "",
    "status": "ACTIVE",
    "value": 22.1
   },
@@ -5634,7 +5634,7 @@
    "value": 12.8
   },
   "4683771": {
-   "fantasy_team": null,
+   "fantasy_team": "Lakers x Bortolan 23",
    "id": "4683771",
    "last15": 20.2,
    "last30": 19.4,
@@ -5647,7 +5647,7 @@
    ],
    "return_date": null,
    "season_avg": 16.8,
-   "slot": "",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 19.0
   },
@@ -7668,7 +7668,7 @@
    ],
    "return_date": null,
    "season_avg": 30.3,
-   "slot": "UT",
+   "slot": "C",
    "status": "ACTIVE",
    "value": 35.6
   },
@@ -8299,7 +8299,6 @@
   }
  },
  "sent_keys": [
-  "diag:19",
   "planday:19",
   "lineup:19",
   "drop:4432170:1794133857426",
@@ -8798,6 +8797,7 @@
   "back:3134907:20261230",
   "drop:4278355:1798618413026",
   "drop:4431679:1798618383798",
-  "drop:4351852:1798619763605"
+  "drop:4351852:1798619763605",
+  "drop:4576060:1798619927049"
  ]
 }

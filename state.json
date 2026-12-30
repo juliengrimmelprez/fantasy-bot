@@ -435,11 +435,11 @@
   "4888725:20261108",
   "5105626:20261222"
  ],
- "hot_status": "ok: 264 FAs, 4918 games",
+ "hot_status": "ok: 264 FAs, 4919 games",
  "last_activity_ms": 1798546321005,
  "last_digest": 1798595783.6908665,
  "last_error_alert": 1797541371.2895603,
- "last_hot_check": 1798597464.4765956,
+ "last_hot_check": 1798598428.7544482,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -1332,7 +1332,7 @@
    "id": "3133626",
    "last15": 19.6,
    "last30": 18.3,
-   "mpg": 23.2,
+   "mpg": 23.3,
    "name": "Kenrich Williams",
    "nba_team": "OKC",
    "positions": [
@@ -2516,8 +2516,8 @@
   "4066261": {
    "fantasy_team": "Lakers x Bortolan 23",
    "id": "4066261",
-   "last15": 36.0,
-   "last30": 35.9,
+   "last15": 35.8,
+   "last30": 35.8,
    "mpg": 32.6,
    "name": "Bam Adebayo",
    "nba_team": "MIA",
@@ -2529,7 +2529,7 @@
    "season_avg": 39.4,
    "slot": "PF",
    "status": "ACTIVE",
-   "value": 37.2
+   "value": 37.0
   },
   "4066262": {
    "fantasy_team": null,
@@ -3113,8 +3113,8 @@
   "4278073": {
    "fantasy_team": "Polga Silva",
    "id": "4278073",
-   "last15": 49.9,
-   "last30": 49.6,
+   "last15": 50.3,
+   "last30": 49.8,
    "mpg": 34.3,
    "name": "Shai Gilgeous-Alexander",
    "nba_team": "OKC",
@@ -3122,10 +3122,10 @@
     "PG"
    ],
    "return_date": null,
-   "season_avg": 48.5,
+   "season_avg": 48.6,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 49.4
+   "value": 49.7
   },
   "4278076": {
    "fantasy_team": null,
@@ -6630,8 +6630,8 @@
   "5041935": {
    "fantasy_team": "BL0CK BY ZION",
    "id": "5041935",
-   "last15": 13.2,
-   "last30": 13.2,
+   "last15": 13.6,
+   "last30": 13.6,
    "mpg": 28.5,
    "name": "Cameron Boozer",
    "nba_team": "MEM",
@@ -6639,10 +6639,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 30.3,
+   "season_avg": 30.4,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 19.2
+   "value": 19.5
   },
   "5041939": {
    "fantasy_team": "King Coopa",
@@ -6888,8 +6888,8 @@
   "5082206": {
    "fantasy_team": "Polga Silva",
    "id": "5082206",
-   "last15": 30.1,
-   "last30": 28.0,
+   "last15": 30.4,
+   "last30": 28.1,
    "mpg": 25.0,
    "name": "Brayden Burries",
    "nba_team": "MIL",
@@ -6897,10 +6897,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 25.2,
+   "season_avg": 25.3,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 28.4
+   "value": 28.6
   },
   "5093267": {
    "fantasy_team": "King Coopa",
@@ -7078,8 +7078,8 @@
   "5105623": {
    "fantasy_team": "Coringas do Gansola",
    "id": "5105623",
-   "last15": 31.4,
-   "last30": 34.5,
+   "last15": 31.1,
+   "last30": 34.3,
    "mpg": 23.6,
    "name": "Kel'el Ware",
    "nba_team": "MIL",
@@ -7087,10 +7087,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 27.7,
+   "season_avg": 27.6,
    "slot": "C",
    "status": "ACTIVE",
-   "value": 30.1
+   "value": 29.9
   },
   "5105626": {
    "fantasy_team": null,
@@ -7652,7 +7652,7 @@
    "id": "5174983",
    "last15": 37.1,
    "last30": 35.3,
-   "mpg": 24.2,
+   "mpg": 24.3,
    "name": "Aday Mara",
    "nba_team": "OKC",
    "positions": [
@@ -8065,7 +8065,7 @@
    "id": "6440",
    "last15": 24.3,
    "last30": 23.1,
-   "mpg": 21.2,
+   "mpg": 21.4,
    "name": "Tobias Harris",
    "nba_team": "SAS",
    "positions": [

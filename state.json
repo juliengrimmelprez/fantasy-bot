@@ -448,7 +448,7 @@
  "last_activity_ms": 1798661482756,
  "last_digest": 1798662506.3677185,
  "last_error_alert": 1797541371.2895603,
- "last_hot_check": 1798664662.5652416,
+ "last_hot_check": 1798665650.812656,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -1802,7 +1802,7 @@
    "return_date": null,
    "season_avg": 35.0,
    "slot": "PF",
-   "status": "ACTIVE",
+   "status": "OUT",
    "value": 31.6
   },
   "3213": {
@@ -8297,7 +8297,6 @@
   }
  },
  "sent_keys": [
-  "inj:4433287:OUT",
   "inj:4066336:OUT",
   "inj:3155942:OUT",
   "hot:4066372:20261108",
@@ -8796,6 +8795,7 @@
   "inj:5041939:DAY_TO_DAY",
   "inj:5174563:OUT",
   "inj:3059318:OUT",
-  "drop:3936099:1798661381230"
+  "drop:3936099:1798661381230",
+  "inj:3202:OUT"
  ]
 }

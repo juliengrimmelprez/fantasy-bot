@@ -445,7 +445,7 @@
   "6478:20261222"
  ],
  "hot_status": "ok: 264 FAs, 4946 games",
- "last_activity_ms": 1798631774288,
+ "last_activity_ms": 1798632470976,
  "last_digest": 1798629026.9824166,
  "last_error_alert": 1797541371.2895603,
  "last_hot_check": 1798632038.8242095,
@@ -2787,6 +2787,23 @@
    "slot": "BE",
    "status": "ACTIVE",
    "value": 25.4
+  },
+  "4066993": {
+   "fantasy_team": null,
+   "id": "4066993",
+   "last15": 13.3,
+   "last30": 12.2,
+   "mpg": 11.3,
+   "name": "Dru Smith",
+   "nba_team": "MIA",
+   "positions": [
+    "PG"
+   ],
+   "return_date": null,
+   "season_avg": 9.4,
+   "slot": "",
+   "status": "ACTIVE",
+   "value": 12.0
   },
   "4222252": {
    "fantasy_team": "Fernando  Diniz",
@@ -6093,7 +6110,7 @@
    "value": 37.6
   },
   "4845374": {
-   "fantasy_team": null,
+   "fantasy_team": "Bull Market",
    "id": "4845374",
    "last15": 13.0,
    "last30": 11.9,
@@ -6106,7 +6123,7 @@
    ],
    "return_date": null,
    "season_avg": 10.7,
-   "slot": "",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 12.2
   },

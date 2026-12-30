@@ -1561,6 +1561,23 @@
    "status": "ACTIVE",
    "value": 0.0
   },
+  "3136777": {
+   "fantasy_team": null,
+   "id": "3136777",
+   "last15": 2.5,
+   "last30": 1.9,
+   "mpg": 3.7,
+   "name": "Jae'Sean Tate",
+   "nba_team": "HOU",
+   "positions": [
+    "SF"
+   ],
+   "return_date": null,
+   "season_avg": 2.1,
+   "slot": "",
+   "status": "ACTIVE",
+   "value": 2.4
+  },
   "3137259": {
    "fantasy_team": null,
    "id": "3137259",
@@ -1867,6 +1884,23 @@
    "nba_team": "FA",
    "positions": [
     "PG"
+   ],
+   "return_date": null,
+   "season_avg": 0,
+   "slot": "",
+   "status": "ACTIVE",
+   "value": 0.0
+  },
+  "3893023": {
+   "fantasy_team": null,
+   "id": "3893023",
+   "last15": 0,
+   "last30": 0,
+   "mpg": null,
+   "name": "Paul Zipser",
+   "nba_team": "CHI",
+   "positions": [
+    "SF"
    ],
    "return_date": null,
    "season_avg": 0,
@@ -2223,24 +2257,6 @@
    "status": "ACTIVE",
    "value": 58.2
   },
-  "3948153": {
-   "fantasy_team": null,
-   "id": "3948153",
-   "last15": 0,
-   "last30": 0,
-   "mpg": null,
-   "name": "Chris Boucher",
-   "nba_team": "FA",
-   "positions": [
-    "PF",
-    "C"
-   ],
-   "return_date": null,
-   "season_avg": 0,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 0.0
-  },
   "3975": {
    "fantasy_team": "Lucky",
    "id": "3975",
@@ -2363,24 +2379,6 @@
    "slot": "",
    "status": "OUT",
    "value": 10.9
-  },
-  "4065670": {
-   "fantasy_team": null,
-   "id": "4065670",
-   "last15": 0,
-   "last30": 0,
-   "mpg": null,
-   "name": "Bruce Brown",
-   "nba_team": "FA",
-   "positions": [
-    "SG",
-    "SF"
-   ],
-   "return_date": null,
-   "season_avg": 0,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 0.0
   },
   "4065731": {
    "fantasy_team": null,
@@ -2787,23 +2785,6 @@
    "slot": "BE",
    "status": "ACTIVE",
    "value": 25.4
-  },
-  "4066993": {
-   "fantasy_team": null,
-   "id": "4066993",
-   "last15": 13.3,
-   "last30": 12.2,
-   "mpg": 11.3,
-   "name": "Dru Smith",
-   "nba_team": "MIA",
-   "positions": [
-    "PG"
-   ],
-   "return_date": null,
-   "season_avg": 9.4,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 12.0
   },
   "4222252": {
    "fantasy_team": "Fernando  Diniz",
@@ -4523,24 +4504,6 @@
    "status": "ACTIVE",
    "value": 7.7
   },
-  "4432809": {
-   "fantasy_team": null,
-   "id": "4432809",
-   "last15": 0,
-   "last30": 0,
-   "mpg": null,
-   "name": "Cole Anthony",
-   "nba_team": "FA",
-   "positions": [
-    "PG",
-    "SG"
-   ],
-   "return_date": null,
-   "season_avg": 0,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 0.0
-  },
   "4432810": {
    "fantasy_team": null,
    "id": "4432810",
@@ -5934,6 +5897,23 @@
    "status": "ACTIVE",
    "value": 9.6
   },
+  "4702656": {
+   "fantasy_team": null,
+   "id": "4702656",
+   "last15": 10.7,
+   "last30": 11.8,
+   "mpg": 13.8,
+   "name": "Alijah Martin",
+   "nba_team": "TOR",
+   "positions": [
+    "SG"
+   ],
+   "return_date": null,
+   "season_avg": 9.9,
+   "slot": "",
+   "status": "ACTIVE",
+   "value": 10.4
+  },
   "4706557": {
    "fantasy_team": null,
    "id": "4706557",
@@ -6739,6 +6719,23 @@
    "slot": "",
    "status": "ACTIVE",
    "value": 16.9
+  },
+  "5060631": {
+   "fantasy_team": null,
+   "id": "5060631",
+   "last15": 9.3,
+   "last30": 9.2,
+   "mpg": 9.0,
+   "name": "Adou Thiero",
+   "nba_team": "LAL",
+   "positions": [
+    "SF"
+   ],
+   "return_date": null,
+   "season_avg": 8.3,
+   "slot": "",
+   "status": "ACTIVE",
+   "value": 9.0
   },
   "5060701": {
    "fantasy_team": null,

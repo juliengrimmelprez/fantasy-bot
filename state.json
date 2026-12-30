@@ -445,7 +445,7 @@
   "6478:20261222"
  ],
  "hot_status": "ok: 264 FAs, 4951 games",
- "last_activity_ms": 1798631433850,
+ "last_activity_ms": 1798631645837,
  "last_digest": 1798629026.9824166,
  "last_error_alert": 1797541371.2895603,
  "last_hot_check": 1798631078.4984431,
@@ -1997,7 +1997,7 @@
    "value": 42.7
   },
   "3908845": {
-   "fantasy_team": "Polga Silva",
+   "fantasy_team": null,
    "id": "3908845",
    "last15": 23.3,
    "last30": 25.5,
@@ -2010,7 +2010,7 @@
    ],
    "return_date": null,
    "season_avg": 23.3,
-   "slot": "BE",
+   "slot": "",
    "status": "OUT",
    "value": 23.3
   },
@@ -2684,7 +2684,7 @@
    "value": 0.0
   },
   "4066436": {
-   "fantasy_team": "Polga Silva",
+   "fantasy_team": null,
    "id": "4066436",
    "last15": 0,
    "last30": 29.0,
@@ -2697,7 +2697,7 @@
    ],
    "return_date": null,
    "season_avg": 25.0,
-   "slot": "BE",
+   "slot": "",
    "status": "OUT",
    "value": 25.0
   },
@@ -3400,7 +3400,7 @@
    "value": 21.0
   },
   "4351851": {
-   "fantasy_team": null,
+   "fantasy_team": "Polga Silva",
    "id": "4351851",
    "last15": 15.7,
    "last30": 11.8,
@@ -3413,7 +3413,7 @@
    ],
    "return_date": null,
    "season_avg": 15.4,
-   "slot": "",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 15.6
   },
@@ -6981,7 +6981,7 @@
    "value": 0.0
   },
   "5104155": {
-   "fantasy_team": null,
+   "fantasy_team": "Polga Silva",
    "id": "5104155",
    "last15": 17.9,
    "last30": 13.6,
@@ -6994,7 +6994,7 @@
    ],
    "return_date": null,
    "season_avg": 17.0,
-   "slot": "",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 17.6
   },
@@ -8300,8 +8300,6 @@
   }
  },
  "sent_keys": [
-  "lineup:19",
-  "drop:4432170:1794133857426",
   "diag:20",
   "planday:20",
   "drop:4278585:1794149033805",
@@ -8799,6 +8797,8 @@
   "drop:4431679:1798618383798",
   "drop:4351852:1798619763605",
   "drop:4576060:1798619927049",
-  "ltrade:1798629240314"
+  "ltrade:1798629240314",
+  "drop:3908845:1798631645837",
+  "drop:4066436:1798631601514"
  ]
 }

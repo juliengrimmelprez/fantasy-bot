@@ -445,7 +445,7 @@
   "4683750:20261213"
  ],
  "hot_status": "ok: 264 FAs, 4970 games",
- "last_activity_ms": 1798661482756,
+ "last_activity_ms": 1798669032402,
  "last_digest": 1798666235.7398844,
  "last_error_alert": 1797541371.2895603,
  "last_hot_check": 1798668500.702538,
@@ -1332,7 +1332,7 @@
    ],
    "return_date": null,
    "season_avg": 25.6,
-   "slot": "BE",
+   "slot": "SF",
    "status": "ACTIVE",
    "value": 26.6
   },
@@ -3184,12 +3184,12 @@
    ],
    "return_date": null,
    "season_avg": 31.8,
-   "slot": "SF",
+   "slot": "PF",
    "status": "OUT",
    "value": 27.6
   },
   "4278129": {
-   "fantasy_team": null,
+   "fantasy_team": "Coringas do Gansola",
    "id": "4278129",
    "last15": 19.7,
    "last30": 14.0,
@@ -3201,7 +3201,7 @@
    ],
    "return_date": null,
    "season_avg": 11.0,
-   "slot": "",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 16.6
   },
@@ -4907,7 +4907,7 @@
    ],
    "return_date": null,
    "season_avg": 30.3,
-   "slot": "UT",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 33.2
   },
@@ -5123,7 +5123,7 @@
    "value": 5.8
   },
   "4592479": {
-   "fantasy_team": "Coringas do Gansola",
+   "fantasy_team": null,
    "id": "4592479",
    "last15": 23.8,
    "last30": 22.6,
@@ -5136,7 +5136,7 @@
    ],
    "return_date": null,
    "season_avg": 23.4,
-   "slot": "PF",
+   "slot": "",
    "status": "ACTIVE",
    "value": 23.6
   },
@@ -8297,7 +8297,6 @@
   }
  },
  "sent_keys": [
-  "inj:4066336:OUT",
   "inj:3155942:OUT",
   "hot:4066372:20261108",
   "diag:21",
@@ -8796,6 +8795,7 @@
   "inj:5174563:OUT",
   "inj:3059318:OUT",
   "drop:3936099:1798661381230",
-  "inj:3202:OUT"
+  "inj:3202:OUT",
+  "drop:4592479:1798669032402"
  ]
 }

@@ -1771,8 +1771,8 @@
   "3202": {
    "fantasy_team": "Contagem Hunters",
    "id": "3202",
-   "last15": 30.3,
-   "last30": 34.5,
+   "last15": 30.0,
+   "last30": 34.3,
    "mpg": 33.2,
    "name": "Kevin Durant",
    "nba_team": "HOU",
@@ -1781,10 +1781,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 34.9,
+   "season_avg": 34.8,
    "slot": "PF",
    "status": "ACTIVE",
-   "value": 31.9
+   "value": 31.7
   },
   "3213": {
    "fantasy_team": null,
@@ -2096,7 +2096,7 @@
    "return_date": null,
    "season_avg": 33.2,
    "slot": "SG",
-   "status": "OUT",
+   "status": "DAY_TO_DAY",
    "value": 26.6
   },
   "3934672": {
@@ -2207,8 +2207,8 @@
   "3945274": {
    "fantasy_team": "BL0CK BY ZION",
    "id": "3945274",
-   "last15": 56.2,
-   "last30": 57.8,
+   "last15": 57.2,
+   "last30": 58.3,
    "mpg": 35.7,
    "name": "Luka Doncic",
    "nba_team": "LAL",
@@ -2216,10 +2216,10 @@
     "PG"
    ],
    "return_date": null,
-   "season_avg": 58.7,
+   "season_avg": 58.9,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 57.1
+   "value": 57.8
   },
   "3948153": {
    "fantasy_team": null,
@@ -2702,8 +2702,8 @@
   "4066457": {
    "fantasy_team": "King Coopa",
    "id": "4066457",
-   "last15": 41.3,
-   "last30": 40.6,
+   "last15": 41.6,
+   "last30": 40.7,
    "mpg": 35.7,
    "name": "Austin Reaves",
    "nba_team": "LAL",
@@ -2712,10 +2712,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 39.0,
+   "season_avg": 39.1,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 40.5
+   "value": 40.7
   },
   "4066648": {
    "fantasy_team": "Lucky",
@@ -3721,7 +3721,7 @@
    "id": "4397014",
    "last15": 25.4,
    "last30": 22.8,
-   "mpg": 29.2,
+   "mpg": 29.3,
    "name": "Quentin Grimes",
    "nba_team": "LAL",
    "positions": [
@@ -4739,7 +4739,7 @@
    "id": "4433136",
    "last15": 37.6,
    "last30": 36.4,
-   "mpg": 31.7,
+   "mpg": 31.8,
    "name": "Walker Kessler",
    "nba_team": "LAL",
    "positions": [
@@ -5670,8 +5670,8 @@
   "4684740": {
    "fantasy_team": "King Coopa",
    "id": "4684740",
-   "last15": 30.1,
-   "last30": 31.5,
+   "last15": 30.6,
+   "last30": 31.8,
    "mpg": 32.5,
    "name": "Amen Thompson",
    "nba_team": "HOU",
@@ -5680,10 +5680,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 33.2,
+   "season_avg": 33.3,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 31.2
+   "value": 31.5
   },
   "4684742": {
    "fantasy_team": "BL0CK BY ZION",
@@ -6165,7 +6165,7 @@
    "id": "4871144",
    "last15": 51.0,
    "last30": 50.7,
-   "mpg": 33.4,
+   "mpg": 33.5,
    "name": "Alperen Sengun",
    "nba_team": "HOU",
    "positions": [

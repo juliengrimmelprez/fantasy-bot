@@ -1071,7 +1071,7 @@
    "return_date": null,
    "season_avg": 36.5,
    "slot": "C",
-   "status": "ACTIVE",
+   "status": "OUT",
    "value": 33.8
   },
   "3059319": {
@@ -8297,7 +8297,6 @@
   }
  },
  "sent_keys": [
-  "drop:6589:1794165041032",
   "drop:3135045:1794165614495",
   "inj:4433287:OUT",
   "inj:4066336:OUT",
@@ -8796,6 +8795,7 @@
   "diag:72",
   "planday:72",
   "inj:5041939:DAY_TO_DAY",
-  "inj:5174563:OUT"
+  "inj:5174563:OUT",
+  "inj:3059318:OUT"
  ]
 }

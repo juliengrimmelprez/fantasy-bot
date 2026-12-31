@@ -991,8 +991,8 @@
   "3032976": {
    "fantasy_team": "Tropa do Nikola",
    "id": "3032976",
-   "last15": 32.6,
-   "last30": 31.8,
+   "last15": 32.8,
+   "last30": 31.9,
    "mpg": 30.9,
    "name": "Rudy Gobert",
    "nba_team": "MIN",
@@ -1000,10 +1000,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 26.9,
+   "season_avg": 27.0,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 30.6
+   "value": 30.7
   },
   "3032977": {
    "fantasy_team": "Fernando  Diniz",
@@ -1288,8 +1288,8 @@
   "3112335": {
    "fantasy_team": "Tropa do Nikola",
    "id": "3112335",
-   "last15": 47.1,
-   "last30": 47.9,
+   "last15": 47.4,
+   "last30": 48.1,
    "mpg": 35.2,
    "name": "Nikola Jokic",
    "nba_team": "DEN",
@@ -1297,10 +1297,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 53.6,
+   "season_avg": 53.7,
    "slot": "C",
    "status": "ACTIVE",
-   "value": 49.4
+   "value": 49.6
   },
   "3133602": {
    "fantasy_team": null,
@@ -1618,7 +1618,7 @@
    "id": "3138196",
    "last15": 20.6,
    "last30": 22.0,
-   "mpg": 27.2,
+   "mpg": 27.3,
    "name": "Cameron Johnson",
    "nba_team": "DEN",
    "positions": [
@@ -1645,7 +1645,7 @@
    "return_date": null,
    "season_avg": 17.4,
    "slot": "",
-   "status": "OUT",
+   "status": "DAY_TO_DAY",
    "value": 19.3
   },
   "3147657": {
@@ -2210,8 +2210,8 @@
   "3936299": {
    "fantasy_team": "Coringas do Gansola",
    "id": "3936299",
-   "last15": 49.8,
-   "last30": 48.7,
+   "last15": 50.0,
+   "last30": 48.9,
    "mpg": 35.3,
    "name": "Jamal Murray",
    "nba_team": "DEN",
@@ -2219,10 +2219,10 @@
     "PG"
    ],
    "return_date": null,
-   "season_avg": 48.1,
+   "season_avg": 48.2,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 49.2
+   "value": 49.4
   },
   "3945274": {
    "fantasy_team": "BL0CK BY ZION",
@@ -3704,8 +3704,8 @@
   "4397002": {
    "fantasy_team": "Lakers x Bortolan 23",
    "id": "4397002",
-   "last15": 32.1,
-   "last30": 28.4,
+   "last15": 32.5,
+   "last30": 28.6,
    "mpg": 32.8,
    "name": "Ayo Dosunmu",
    "nba_team": "MIN",
@@ -3714,10 +3714,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 33.3,
+   "season_avg": 33.4,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 32.5
+   "value": 32.8
   },
   "4397014": {
    "fantasy_team": "Lebron GOAT",
@@ -4003,8 +4003,8 @@
   "4431671": {
    "fantasy_team": "Lucky",
    "id": "4431671",
-   "last15": 31.4,
-   "last30": 32.8,
+   "last15": 32.1,
+   "last30": 33.2,
    "mpg": 33.9,
    "name": "Jaden McDaniels",
    "nba_team": "MIN",
@@ -4013,10 +4013,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 36.4,
+   "season_avg": 36.5,
    "slot": "SF",
    "status": "ACTIVE",
-   "value": 33.1
+   "value": 33.7
   },
   "4431678": {
    "fantasy_team": "Tiki Taka Laranja",
@@ -4162,7 +4162,7 @@
    "id": "4431767",
    "last15": 22.8,
    "last30": 21.5,
-   "mpg": 31.2,
+   "mpg": 31.3,
    "name": "Christian Braun",
    "nba_team": "DEN",
    "positions": [
@@ -4580,8 +4580,8 @@
   "4432816": {
    "fantasy_team": "Tropa do Nikola",
    "id": "4432816",
-   "last15": 36.4,
-   "last30": 38.3,
+   "last15": 36.6,
+   "last30": 38.6,
    "mpg": 29.1,
    "name": "LaMelo Ball",
    "nba_team": "MIN",
@@ -4589,10 +4589,10 @@
     "PG"
    ],
    "return_date": null,
-   "season_avg": 35.1,
+   "season_avg": 35.2,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 35.9
+   "value": 36.1
   },
   "4432819": {
    "fantasy_team": null,
@@ -5139,7 +5139,7 @@
    "return_date": null,
    "season_avg": 26.6,
    "slot": "PG",
-   "status": "OUT",
+   "status": "DAY_TO_DAY",
    "value": 31.9
   },
   "4592427": {
@@ -6361,19 +6361,19 @@
   "4895758": {
    "fantasy_team": null,
    "id": "4895758",
-   "last15": 17.0,
-   "last30": 8.1,
-   "mpg": 7.6,
+   "last15": 17.7,
+   "last30": 8.4,
+   "mpg": 7.8,
    "name": "Cody Williams",
    "nba_team": "MIN",
    "positions": [
     "SG"
    ],
    "return_date": null,
-   "season_avg": 3.5,
+   "season_avg": 3.6,
    "slot": "",
    "status": "ACTIVE",
-   "value": 12.3
+   "value": 12.8
   },
   "4896372": {
    "fantasy_team": null,
@@ -6858,7 +6858,7 @@
    "return_date": null,
    "season_avg": 13.5,
    "slot": "",
-   "status": "OUT",
+   "status": "DAY_TO_DAY",
    "value": 20.7
   },
   "5081727": {

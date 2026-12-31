@@ -617,7 +617,7 @@
    "return_date": null,
    "season_avg": 20.9,
    "slot": "",
-   "status": "DAY_TO_DAY",
+   "status": "ACTIVE",
    "value": 21.1
   },
   "2578185": {
@@ -3485,7 +3485,7 @@
    "return_date": null,
    "season_avg": 38.2,
    "slot": "PF",
-   "status": "ACTIVE",
+   "status": "OUT",
    "value": 29.6
   },
   "4395630": {
@@ -4936,7 +4936,7 @@
    "id": "4433287",
    "last15": 32.4,
    "last30": 31.1,
-   "mpg": 31.2,
+   "mpg": 31.3,
    "name": "Brandon Miller",
    "nba_team": "CHA",
    "positions": [
@@ -6095,8 +6095,8 @@
   "4845367": {
    "fantasy_team": "King Coopa",
    "id": "4845367",
-   "last15": 36.3,
-   "last30": 37.4,
+   "last15": 36.6,
+   "last30": 37.5,
    "mpg": 31.0,
    "name": "Stephon Castle",
    "nba_team": "SAS",
@@ -6105,10 +6105,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 37.2,
+   "season_avg": 37.3,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 36.6
+   "value": 36.8
   },
   "4845374": {
    "fantasy_team": "Bull Market",
@@ -6744,9 +6744,9 @@
   "5060701": {
    "fantasy_team": null,
    "id": "5060701",
-   "last15": 15.9,
-   "last30": 15.2,
-   "mpg": 17.0,
+   "last15": 16.0,
+   "last30": 15.3,
+   "mpg": 17.1,
    "name": "Christian Anderson",
    "nba_team": "CHA",
    "positions": [
@@ -6756,7 +6756,7 @@
    "season_avg": 14.8,
    "slot": "",
    "status": "ACTIVE",
-   "value": 15.5
+   "value": 15.6
   },
   "5061568": {
    "fantasy_team": "Lakers x Bortolan 23",
@@ -7002,8 +7002,8 @@
   "5104157": {
    "fantasy_team": "CCCP  Баскетбол",
    "id": "5104157",
-   "last15": 54.3,
-   "last30": 60.7,
+   "last15": 55.3,
+   "last30": 61.2,
    "mpg": 31.2,
    "name": "Victor Wembanyama",
    "nba_team": "SAS",
@@ -7011,10 +7011,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 65.5,
+   "season_avg": 65.7,
    "slot": "C",
    "status": "ACTIVE",
-   "value": 58.2
+   "value": 58.9
   },
   "5105550": {
    "fantasy_team": null,

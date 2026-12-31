@@ -446,7 +446,7 @@
   "5107157:20261204"
  ],
  "hot_status": "ok: 264 FAs, 4979 games",
- "last_activity_ms": 1798728920584,
+ "last_activity_ms": 1798729013024,
  "last_digest": 1798728980.4444432,
  "last_error_alert": 1797541371.2895603,
  "last_hot_check": 1798728980.4428825,
@@ -511,7 +511,7 @@
   ]
  },
  "matchup_periods_day": "2026-12-31",
- "plan_status": "ok: day 73, matchup 11 [70]..[76], adds left 7, opp Lucky",
+ "plan_status": "ok: day 73, matchup 11 [70]..[76], adds left 8, opp Lucky",
  "players": {
   "1966": {
    "fantasy_team": "Lakers x Bortolan 23",
@@ -722,7 +722,7 @@
    ],
    "return_date": null,
    "season_avg": 28.1,
-   "slot": "UT",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 26.5
   },
@@ -4613,7 +4613,7 @@
    "value": 6.5
   },
   "4432822": {
-   "fantasy_team": "Contagem Hunters",
+   "fantasy_team": null,
    "id": "4432822",
    "last15": 17.0,
    "last30": 18.1,
@@ -4626,7 +4626,7 @@
    ],
    "return_date": null,
    "season_avg": 16.8,
-   "slot": "BE",
+   "slot": "",
    "status": "ACTIVE",
    "value": 16.9
   },
@@ -7675,7 +7675,7 @@
    "value": 35.6
   },
   "5175643": {
-   "fantasy_team": null,
+   "fantasy_team": "Contagem Hunters",
    "id": "5175643",
    "last15": 19.9,
    "last30": 18.1,
@@ -7688,7 +7688,7 @@
    ],
    "return_date": null,
    "season_avg": 17.9,
-   "slot": "",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 19.2
   },

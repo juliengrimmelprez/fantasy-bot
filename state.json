@@ -444,11 +444,11 @@
   "4683750:20261213",
   "4395626:20261115"
  ],
- "hot_status": "ok: 264 FAs, 4967 games",
+ "hot_status": "ok: 264 FAs, 4970 games",
  "last_activity_ms": 1798669616951,
  "last_digest": 1798673664.8547676,
  "last_error_alert": 1797541371.2895603,
- "last_hot_check": 1798675238.5845718,
+ "last_hot_check": 1798676202.3741174,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -1755,8 +1755,8 @@
   "3157465": {
    "fantasy_team": "Lucky",
    "id": "3157465",
-   "last15": 23.0,
-   "last30": 21.1,
+   "last15": 24.1,
+   "last30": 21.7,
    "mpg": 28.9,
    "name": "Duncan Robinson",
    "nba_team": "DET",
@@ -1765,10 +1765,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 25.1,
+   "season_avg": 25.4,
    "slot": "SF",
    "status": "ACTIVE",
-   "value": 23.7
+   "value": 24.6
   },
   "3195": {
    "fantasy_team": null,
@@ -1826,19 +1826,19 @@
   "3442": {
    "fantasy_team": null,
    "id": "3442",
-   "last15": 3.2,
-   "last30": 6.0,
-   "mpg": 12.6,
+   "last15": 3.4,
+   "last30": 6.2,
+   "mpg": 12.7,
    "name": "DeAndre Jordan",
    "nba_team": "NOP",
    "positions": [
     "C"
    ],
    "return_date": null,
-   "season_avg": 10.3,
+   "season_avg": 10.4,
    "slot": "",
    "status": "ACTIVE",
-   "value": 5.7
+   "value": 5.8
   },
   "3448": {
    "fantasy_team": "Lucky",
@@ -3473,7 +3473,7 @@
    "id": "4395628",
    "last15": 23.4,
    "last30": 36.1,
-   "mpg": 32.7,
+   "mpg": 32.8,
    "name": "Zion Williamson",
    "nba_team": "NOP",
    "positions": [
@@ -3542,19 +3542,19 @@
   "4395702": {
    "fantasy_team": "BL0CK BY ZION",
    "id": "4395702",
-   "last15": 21.9,
-   "last30": 28.5,
-   "mpg": 25.7,
+   "last15": 22.4,
+   "last30": 28.8,
+   "mpg": 25.8,
    "name": "Isaiah Joe",
    "nba_team": "DET",
    "positions": [
     "SG"
    ],
    "return_date": null,
-   "season_avg": 26.4,
+   "season_avg": 26.6,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 23.4
+   "value": 23.9
   },
   "4395712": {
    "fantasy_team": "Lakers x Bortolan 23",
@@ -4951,7 +4951,7 @@
    "id": "4433621",
    "last15": 11.5,
    "last30": 11.5,
-   "mpg": 14.2,
+   "mpg": 14.5,
    "name": "Jalen Duren",
    "nba_team": "DET",
    "positions": [
@@ -4984,8 +4984,8 @@
   "4437244": {
    "fantasy_team": "Lebron GOAT",
    "id": "4437244",
-   "last15": 22.2,
-   "last30": 22.8,
+   "last15": 22.6,
+   "last30": 23.0,
    "mpg": 27.3,
    "name": "Jalen Green",
    "nba_team": "NOP",
@@ -4994,10 +4994,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 22.2,
+   "season_avg": 22.3,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 22.2
+   "value": 22.5
   },
   "4566434": {
    "fantasy_team": "King Coopa",
@@ -5037,19 +5037,19 @@
   "4576086": {
    "fantasy_team": null,
    "id": "4576086",
-   "last15": 6.0,
-   "last30": 13.9,
-   "mpg": 14.5,
+   "last15": 6.3,
+   "last30": 14.1,
+   "mpg": 14.6,
    "name": "Bryce McGowens",
    "nba_team": "NOP",
    "positions": [
     "SG"
    ],
    "return_date": null,
-   "season_avg": 12.2,
+   "season_avg": 12.3,
    "slot": "",
    "status": "ACTIVE",
-   "value": 8.2
+   "value": 8.4
   },
   "4576087": {
    "fantasy_team": "Lakers x Bortolan 23",
@@ -5706,9 +5706,9 @@
   "4684742": {
    "fantasy_team": "BL0CK BY ZION",
    "id": "4684742",
-   "last15": 34.6,
-   "last30": 37.4,
-   "mpg": 28.9,
+   "last15": 35.5,
+   "last30": 37.9,
+   "mpg": 29.0,
    "name": "Ausar Thompson",
    "nba_team": "DET",
    "positions": [
@@ -5716,10 +5716,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 36.6,
+   "season_avg": 36.8,
    "slot": "SF",
    "status": "ACTIVE",
-   "value": 35.3
+   "value": 36.0
   },
   "4684793": {
    "fantasy_team": null,
@@ -7292,19 +7292,19 @@
   "5107199": {
    "fantasy_team": "Lakers x Bortolan 23",
    "id": "5107199",
-   "last15": 25.9,
-   "last30": 28.1,
-   "mpg": 30.5,
+   "last15": 26.1,
+   "last30": 28.2,
+   "mpg": 30.6,
    "name": "Daniss Jenkins",
    "nba_team": "DET",
    "positions": [
     "PG"
    ],
    "return_date": null,
-   "season_avg": 27.8,
+   "season_avg": 27.9,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 26.5
+   "value": 26.7
   },
   "5107897": {
    "fantasy_team": null,
@@ -7465,7 +7465,7 @@
   "5144091": {
    "fantasy_team": "King Coopa",
    "id": "5144091",
-   "last15": 24.1,
+   "last15": 24.0,
    "last30": 25.1,
    "mpg": 30.3,
    "name": "Jeremiah Fears",
@@ -7478,7 +7478,7 @@
    "season_avg": 28.6,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 25.7
+   "value": 25.6
   },
   "5144126": {
    "fantasy_team": null,

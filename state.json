@@ -448,7 +448,7 @@
  "last_activity_ms": 1798687883327,
  "last_digest": 1798688443.9558856,
  "last_error_alert": 1797541371.2895603,
- "last_hot_check": 1798689636.7177439,
+ "last_hot_check": 1798690584.8449297,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -587,8 +587,8 @@
   "2528426": {
    "fantasy_team": null,
    "id": "2528426",
-   "last15": 7.0,
-   "last30": 7.0,
+   "last15": 6.3,
+   "last30": 6.3,
    "mpg": 10.2,
    "name": "Jordan Clarkson",
    "nba_team": "NYK",
@@ -597,10 +597,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 8.2,
+   "season_avg": 8.1,
    "slot": "",
    "status": "ACTIVE",
-   "value": 7.4
+   "value": 6.9
   },
   "2530530": {
    "fantasy_team": null,
@@ -1512,19 +1512,19 @@
   "3136195": {
    "fantasy_team": "Contagem Hunters",
    "id": "3136195",
-   "last15": 45.1,
-   "last30": 44.8,
-   "mpg": 33.0,
+   "last15": 45.7,
+   "last30": 45.2,
+   "mpg": 33.1,
    "name": "Karl-Anthony Towns",
    "nba_team": "NYK",
    "positions": [
     "C"
    ],
    "return_date": null,
-   "season_avg": 45.6,
+   "season_avg": 45.7,
    "slot": "C",
    "status": "ACTIVE",
-   "value": 45.3
+   "value": 45.7
   },
   "3136196": {
    "fantasy_team": null,
@@ -1650,7 +1650,7 @@
   "3147657": {
    "fantasy_team": "Caxias French Fries",
    "id": "3147657",
-   "last15": 28.4,
+   "last15": 28.3,
    "last30": 33.5,
    "mpg": 30.5,
    "name": "Mikal Bridges",
@@ -1663,7 +1663,7 @@
    "season_avg": 25.6,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 27.4
+   "value": 27.3
   },
   "3149673": {
    "fantasy_team": "Tropa do Nikola",
@@ -2175,7 +2175,7 @@
    "id": "3934719",
    "last15": 26.4,
    "last30": 31.6,
-   "mpg": 33.1,
+   "mpg": 33.2,
    "name": "OG Anunoby",
    "nba_team": "NYK",
    "positions": [
@@ -3017,9 +3017,9 @@
   "4277961": {
    "fantasy_team": "King Coopa",
    "id": "4277961",
-   "last15": 21.0,
-   "last30": 21.0,
-   "mpg": 21.2,
+   "last15": 20.6,
+   "last30": 20.6,
+   "mpg": 21.3,
    "name": "Jaren Jackson Jr.",
    "nba_team": "UTA",
    "positions": [
@@ -3027,10 +3027,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 22.4,
+   "season_avg": 22.2,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 21.5
+   "value": 21.1
   },
   "4278039": {
    "fantasy_team": "BL0CK BY ZION",
@@ -4301,9 +4301,9 @@
   "4432174": {
    "fantasy_team": "Coringas do Gansola",
    "id": "4432174",
-   "last15": 18.3,
-   "last30": 17.5,
-   "mpg": 16.0,
+   "last15": 18.7,
+   "last30": 17.7,
+   "mpg": 16.1,
    "name": "Cam Thomas",
    "nba_team": "UTA",
    "positions": [
@@ -4311,10 +4311,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 17.5,
+   "season_avg": 17.7,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 18.0
+   "value": 18.4
   },
   "4432181": {
    "fantasy_team": "CCCP  Баскетбол",
@@ -5567,8 +5567,8 @@
   "4683766": {
    "fantasy_team": null,
    "id": "4683766",
-   "last15": 9.6,
-   "last30": 13.1,
+   "last15": 10.6,
+   "last30": 13.9,
    "mpg": 14.7,
    "name": "Isaiah Collier",
    "nba_team": "UTA",
@@ -5576,10 +5576,10 @@
     "PG"
    ],
    "return_date": null,
-   "season_avg": 13.8,
+   "season_avg": 14.0,
    "slot": "",
    "status": "ACTIVE",
-   "value": 11.1
+   "value": 11.8
   },
   "4683771": {
    "fantasy_team": "Lakers x Bortolan 23",
@@ -7102,8 +7102,8 @@
   "5105839": {
    "fantasy_team": "CCCP  Баскетбол",
    "id": "5105839",
-   "last15": 17.4,
-   "last30": 23.0,
+   "last15": 17.6,
+   "last30": 23.1,
    "mpg": 20.7,
    "name": "Brice Sensabaugh",
    "nba_team": "UTA",
@@ -7115,7 +7115,7 @@
    "season_avg": 20.4,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 18.5
+   "value": 18.6
   },
   "5105854": {
    "fantasy_team": null,
@@ -7693,8 +7693,8 @@
   "5203685": {
    "fantasy_team": "Fernando  Diniz",
    "id": "5203685",
-   "last15": 21.6,
-   "last30": 20.5,
+   "last15": 21.8,
+   "last30": 20.6,
    "mpg": 20.3,
    "name": "Khaman Maluach",
    "nba_team": "PHO",
@@ -7702,10 +7702,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 19.5,
+   "season_avg": 19.6,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 20.9
+   "value": 21.0
   },
   "5211175": {
    "fantasy_team": "Fernando  Diniz",

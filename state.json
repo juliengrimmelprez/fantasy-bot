@@ -446,7 +446,7 @@
   "4395702:20261122"
  ],
  "hot_status": "ok: 264 FAs, 5036 games",
- "last_activity_ms": 1798729376999,
+ "last_activity_ms": 1798758070111,
  "last_digest": 1798754905.0551748,
  "last_error_alert": 1797541371.2895603,
  "last_hot_check": 1798757781.8910208,
@@ -511,7 +511,7 @@
   ]
  },
  "matchup_periods_day": "2026-12-31",
- "plan_status": "ok: day 73, matchup 11 [70]..[76], adds left 8, opp Lucky",
+ "plan_status": "ok: day 73, matchup 11 [70]..[76], adds left 7, opp Lucky",
  "players": {
   "1966": {
    "fantasy_team": "Lakers x Bortolan 23",
@@ -2915,8 +2915,8 @@
   "4277848": {
    "fantasy_team": null,
    "id": "4277848",
-   "last15": 16.9,
-   "last30": 16.8,
+   "last15": 17.0,
+   "last30": 16.9,
    "mpg": 13.2,
    "name": "Marvin Bagley III",
    "nba_team": "DEN",
@@ -2925,10 +2925,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 14.0,
+   "season_avg": 14.1,
    "slot": "",
    "status": "ACTIVE",
-   "value": 15.9
+   "value": 16.0
   },
   "4277869": {
    "fantasy_team": null,
@@ -3329,24 +3329,6 @@
    "slot": "UT",
    "status": "ACTIVE",
    "value": 27.0
-  },
-  "4278594": {
-   "fantasy_team": null,
-   "id": "4278594",
-   "last15": 23.5,
-   "last30": 18.2,
-   "mpg": 22.3,
-   "name": "Naji Marshall",
-   "nba_team": "DAL",
-   "positions": [
-    "SF",
-    "PF"
-   ],
-   "return_date": null,
-   "season_avg": 21.6,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 22.8
   },
   "4279888": {
    "fantasy_team": "BL0CK BY ZION",
@@ -4580,8 +4562,8 @@
   "4432816": {
    "fantasy_team": "Tropa do Nikola",
    "id": "4432816",
-   "last15": 38.1,
-   "last30": 39.9,
+   "last15": 38.2,
+   "last30": 40.0,
    "mpg": 29.4,
    "name": "LaMelo Ball",
    "nba_team": "MIN",
@@ -4592,7 +4574,7 @@
    "season_avg": 35.6,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 37.2
+   "value": 37.3
   },
   "4432819": {
    "fantasy_team": null,

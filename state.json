@@ -582,7 +582,7 @@
    "return_date": null,
    "season_avg": 7.9,
    "slot": "",
-   "status": "ACTIVE",
+   "status": "DAY_TO_DAY",
    "value": 11.6
   },
   "2528426": {
@@ -1026,19 +1026,19 @@
   "3032979": {
    "fantasy_team": "Tiki Taka Laranja",
    "id": "3032979",
-   "last15": 20.9,
-   "last30": 17.5,
-   "mpg": 24.3,
+   "last15": 21.0,
+   "last30": 17.6,
+   "mpg": 24.4,
    "name": "Dennis Schroder",
    "nba_team": "CHA",
    "positions": [
     "PG"
    ],
    "return_date": null,
-   "season_avg": 17.8,
+   "season_avg": 17.9,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 19.8
+   "value": 19.9
   },
   "3037789": {
    "fantasy_team": null,
@@ -1184,19 +1184,19 @@
   "3064560": {
    "fantasy_team": null,
    "id": "3064560",
-   "last15": 11.6,
-   "last30": 9.9,
-   "mpg": 14.9,
+   "last15": 10.6,
+   "last30": 9.4,
+   "mpg": 14.5,
    "name": "Luke Kornet",
    "nba_team": "SAS",
    "positions": [
     "C"
    ],
    "return_date": null,
-   "season_avg": 11.8,
+   "season_avg": 11.6,
    "slot": "",
    "status": "ACTIVE",
-   "value": 11.6
+   "value": 10.9
   },
   "3078576": {
    "fantasy_team": "Lucky",
@@ -3668,8 +3668,8 @@
   "4396971": {
    "fantasy_team": "Polga Silva",
    "id": "4396971",
-   "last15": 38.1,
-   "last30": 31.8,
+   "last15": 38.5,
+   "last30": 32.0,
    "mpg": 32.3,
    "name": "Naz Reid",
    "nba_team": "CHA",
@@ -3678,10 +3678,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 30.4,
+   "season_avg": 30.5,
    "slot": "PF",
    "status": "ACTIVE",
-   "value": 35.4
+   "value": 35.7
   },
   "4396993": {
    "fantasy_team": "Lebron GOAT",
@@ -5058,19 +5058,19 @@
   "4576060": {
    "fantasy_team": null,
    "id": "4576060",
-   "last15": 24.1,
-   "last30": 19.9,
-   "mpg": 18.8,
+   "last15": 21.6,
+   "last30": 18.6,
+   "mpg": 18.2,
    "name": "Ryan Kalkbrenner",
    "nba_team": "CHA",
    "positions": [
     "C"
    ],
    "return_date": null,
-   "season_avg": 18.5,
+   "season_avg": 18.0,
    "slot": "",
    "status": "ACTIVE",
-   "value": 22.2
+   "value": 20.3
   },
   "4576086": {
    "fantasy_team": null,
@@ -6744,36 +6744,36 @@
   "5060701": {
    "fantasy_team": null,
    "id": "5060701",
-   "last15": 16.1,
-   "last30": 15.3,
-   "mpg": 17.2,
+   "last15": 14.4,
+   "last30": 14.3,
+   "mpg": 16.7,
    "name": "Christian Anderson",
    "nba_team": "CHA",
    "positions": [
     "PG"
    ],
    "return_date": null,
-   "season_avg": 14.8,
+   "season_avg": 14.4,
    "slot": "",
    "status": "ACTIVE",
-   "value": 15.7
+   "value": 14.4
   },
   "5061568": {
    "fantasy_team": "Lakers x Bortolan 23",
    "id": "5061568",
-   "last15": 24.1,
-   "last30": 19.0,
-   "mpg": 16.6,
+   "last15": 21.4,
+   "last30": 17.6,
+   "mpg": 16.1,
    "name": "Carter Bryant",
    "nba_team": "SAS",
    "positions": [
     "SF"
    ],
    "return_date": null,
-   "season_avg": 12.9,
+   "season_avg": 12.5,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 20.2
+   "value": 18.3
   },
   "5061575": {
    "fantasy_team": "Bull Market",

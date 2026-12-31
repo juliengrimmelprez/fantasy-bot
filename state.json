@@ -1892,23 +1892,6 @@
    "status": "ACTIVE",
    "value": 0.0
   },
-  "3893023": {
-   "fantasy_team": null,
-   "id": "3893023",
-   "last15": 0,
-   "last30": 0,
-   "mpg": null,
-   "name": "Paul Zipser",
-   "nba_team": "CHI",
-   "positions": [
-    "SF"
-   ],
-   "return_date": null,
-   "season_avg": 0,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 0.0
-  },
   "3899664": {
    "fantasy_team": null,
    "id": "3899664",
@@ -3895,6 +3878,24 @@
    "slot": "IR",
    "status": "OUT",
    "value": 28.0
+  },
+  "4397227": {
+   "fantasy_team": null,
+   "id": "4397227",
+   "last15": 0,
+   "last30": 0,
+   "mpg": null,
+   "name": "Vince Williams Jr.",
+   "nba_team": "FA",
+   "positions": [
+    "PG",
+    "SG"
+   ],
+   "return_date": null,
+   "season_avg": 0,
+   "slot": "",
+   "status": "OUT",
+   "value": 0.0
   },
   "4397251": {
    "fantasy_team": null,

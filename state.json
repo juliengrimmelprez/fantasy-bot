@@ -3879,24 +3879,6 @@
    "status": "OUT",
    "value": 28.0
   },
-  "4397227": {
-   "fantasy_team": null,
-   "id": "4397227",
-   "last15": 0,
-   "last30": 0,
-   "mpg": null,
-   "name": "Vince Williams Jr.",
-   "nba_team": "FA",
-   "positions": [
-    "PG",
-    "SG"
-   ],
-   "return_date": null,
-   "season_avg": 0,
-   "slot": "",
-   "status": "OUT",
-   "value": 0.0
-  },
   "4397251": {
    "fantasy_team": null,
    "id": "4397251",
@@ -5018,6 +5000,24 @@
    "slot": "UT",
    "status": "ACTIVE",
    "value": 33.8
+  },
+  "4433629": {
+   "fantasy_team": null,
+   "id": "4433629",
+   "last15": 5.0,
+   "last30": 9.1,
+   "mpg": 10.6,
+   "name": "Ryan Nembhard",
+   "nba_team": "DEN",
+   "positions": [
+    "PG",
+    "SG"
+   ],
+   "return_date": null,
+   "season_avg": 8.4,
+   "slot": "",
+   "status": "ACTIVE",
+   "value": 6.2
   },
   "4437244": {
    "fantasy_team": "Lebron GOAT",

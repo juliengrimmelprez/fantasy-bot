@@ -710,8 +710,8 @@
   "2595516": {
    "fantasy_team": "Contagem Hunters",
    "id": "2595516",
-   "last15": 23.1,
-   "last30": 24.1,
+   "last15": 23.0,
+   "last30": 24.0,
    "mpg": 28.2,
    "name": "Norman Powell",
    "nba_team": "CHI",
@@ -720,10 +720,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 27.3,
+   "season_avg": 27.2,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 24.6
+   "value": 24.5
   },
   "2596112": {
    "fantasy_team": null,
@@ -2632,7 +2632,7 @@
    "id": "4066354",
    "last15": 26.8,
    "last30": 28.6,
-   "mpg": 27.9,
+   "mpg": 28.0,
    "name": "Payton Pritchard",
    "nba_team": "BOS",
    "positions": [
@@ -2824,8 +2824,8 @@
   "4251": {
    "fantasy_team": "Bull Market",
    "id": "4251",
-   "last15": 35.8,
-   "last30": 30.7,
+   "last15": 36.7,
+   "last30": 31.2,
    "mpg": 29.7,
    "name": "Paul George",
    "nba_team": "BOS",
@@ -2834,10 +2834,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 34.9,
+   "season_avg": 35.1,
    "slot": "SF",
    "status": "ACTIVE",
-   "value": 35.5
+   "value": 36.1
   },
   "4277811": {
    "fantasy_team": null,
@@ -3419,9 +3419,9 @@
   "4351852": {
    "fantasy_team": null,
    "id": "4351852",
-   "last15": 22.1,
-   "last30": 20.6,
-   "mpg": 18.4,
+   "last15": 22.3,
+   "last30": 20.7,
+   "mpg": 18.5,
    "name": "Mitchell Robinson",
    "nba_team": "BOS",
    "positions": [
@@ -3431,7 +3431,7 @@
    "season_avg": 18.2,
    "slot": "",
    "status": "ACTIVE",
-   "value": 20.8
+   "value": 20.9
   },
   "4395625": {
    "fantasy_team": "Lebron GOAT",
@@ -4837,7 +4837,7 @@
    "return_date": null,
    "season_avg": 26.5,
    "slot": "PF",
-   "status": "DAY_TO_DAY",
+   "status": "OUT",
    "value": 32.7
   },
   "4433218": {
@@ -5918,8 +5918,8 @@
   "4702656": {
    "fantasy_team": null,
    "id": "4702656",
-   "last15": 9.5,
-   "last30": 10.9,
+   "last15": 9.6,
+   "last30": 11.0,
    "mpg": 13.6,
    "name": "Alijah Martin",
    "nba_team": "TOR",
@@ -5930,7 +5930,7 @@
    "season_avg": 9.6,
    "slot": "",
    "status": "ACTIVE",
-   "value": 9.5
+   "value": 9.6
   },
   "4706557": {
    "fantasy_team": null,
@@ -5988,8 +5988,8 @@
   "4711294": {
    "fantasy_team": "Fernando  Diniz",
    "id": "4711294",
-   "last15": 26.0,
-   "last30": 27.6,
+   "last15": 26.1,
+   "last30": 27.7,
    "mpg": 27.5,
    "name": "Matas Buzelis",
    "nba_team": "CHI",
@@ -5998,10 +5998,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 26.3,
+   "season_avg": 26.4,
    "slot": "SF",
    "status": "ACTIVE",
-   "value": 26.1
+   "value": 26.2
   },
   "4711297": {
    "fantasy_team": null,
@@ -6110,8 +6110,8 @@
   "4845374": {
    "fantasy_team": "Bull Market",
    "id": "4845374",
-   "last15": 12.5,
-   "last30": 11.6,
+   "last15": 12.8,
+   "last30": 11.8,
    "mpg": 14.8,
    "name": "Bub Carrington",
    "nba_team": "WAS",
@@ -6120,10 +6120,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 10.7,
+   "season_avg": 10.8,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 11.9
+   "value": 12.0
   },
   "4848625": {
    "fantasy_team": null,
@@ -7692,19 +7692,19 @@
   "5175647": {
    "fantasy_team": null,
    "id": "5175647",
-   "last15": 5.8,
-   "last30": 9.9,
-   "mpg": 14.0,
+   "last15": 5.0,
+   "last30": 9.2,
+   "mpg": 13.6,
    "name": "Hugo Gonzalez",
    "nba_team": "BOS",
    "positions": [
     "SF"
    ],
    "return_date": null,
-   "season_avg": 9.5,
+   "season_avg": 9.2,
    "slot": "",
    "status": "ACTIVE",
-   "value": 7.1
+   "value": 6.5
   },
   "5175737": {
    "fantasy_team": "Fernando  Diniz",
@@ -7916,7 +7916,7 @@
    "id": "5242496",
    "last15": 7.4,
    "last30": 11.3,
-   "mpg": 13.2,
+   "mpg": 13.3,
    "name": "Noa Essengue",
    "nba_team": "CHI",
    "positions": [

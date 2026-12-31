@@ -446,7 +446,7 @@
   "4602025:20261110"
  ],
  "hot_status": "ok: 264 FAs, 4956 games",
- "last_activity_ms": 1798704449362,
+ "last_activity_ms": 1798705436984,
  "last_digest": 1798703069.9877522,
  "last_error_alert": 1797541371.2895603,
  "last_hot_check": 1798704982.466762,
@@ -5635,7 +5635,7 @@
    "value": 10.9
   },
   "4683771": {
-   "fantasy_team": "Lakers x Bortolan 23",
+   "fantasy_team": null,
    "id": "4683771",
    "last15": 20.5,
    "last30": 19.0,
@@ -5648,7 +5648,7 @@
    ],
    "return_date": null,
    "season_avg": 16.8,
-   "slot": "UT",
+   "slot": "",
    "status": "ACTIVE",
    "value": 19.2
   },
@@ -6758,7 +6758,7 @@
    "value": 15.7
   },
   "5061568": {
-   "fantasy_team": null,
+   "fantasy_team": "Lakers x Bortolan 23",
    "id": "5061568",
    "last15": 22.9,
    "last30": 19.9,
@@ -6770,7 +6770,7 @@
    ],
    "return_date": null,
    "season_avg": 12.9,
-   "slot": "",
+   "slot": "UT",
    "status": "ACTIVE",
    "value": 19.4
   },

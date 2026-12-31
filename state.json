@@ -448,7 +448,7 @@
  "last_activity_ms": 1798687883327,
  "last_digest": 1798688443.9558856,
  "last_error_alert": 1797541371.2895603,
- "last_hot_check": 1798688673.2007291,
+ "last_hot_check": 1798689636.7177439,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -509,7 +509,7 @@
    9
   ]
  },
- "matchup_periods_day": "2026-12-30",
+ "matchup_periods_day": "2026-12-31",
  "plan_status": "ok: day 72, matchup 11 [70]..[76], adds left 8, opp Lucky",
  "players": {
   "1966": {
@@ -676,7 +676,7 @@
    "id": "2581018",
    "last15": 11.7,
    "last30": 11.2,
-   "mpg": 22.8,
+   "mpg": 22.9,
    "name": "Kentavious Caldwell-Pope",
    "nba_team": "PHL",
    "positions": [
@@ -779,8 +779,8 @@
   "2990969": {
    "fantasy_team": null,
    "id": "2990969",
-   "last15": 9.6,
-   "last30": 9.1,
+   "last15": 9.7,
+   "last30": 9.2,
    "mpg": 17.4,
    "name": "Georges Niang",
    "nba_team": "GSW",
@@ -788,10 +788,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 11.1,
+   "season_avg": 11.2,
    "slot": "",
    "status": "ACTIVE",
-   "value": 10.1
+   "value": 10.2
   },
   "2990984": {
    "fantasy_team": "Polga Silva",
@@ -2120,8 +2120,8 @@
   "3917376": {
    "fantasy_team": "Lebron GOAT",
    "id": "3917376",
-   "last15": 29.2,
-   "last30": 29.2,
+   "last15": 28.8,
+   "last30": 28.8,
    "mpg": 32.0,
    "name": "Jaylen Brown",
    "nba_team": "PHL",
@@ -2130,17 +2130,17 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 34.5,
+   "season_avg": 34.4,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 31.0
+   "value": 30.8
   },
   "3934672": {
    "fantasy_team": "Bull Market",
    "id": "3934672",
-   "last15": 34.7,
+   "last15": 34.5,
    "last30": 35.2,
-   "mpg": 35.1,
+   "mpg": 35.2,
    "name": "Jalen Brunson",
    "nba_team": "NYK",
    "positions": [
@@ -2150,7 +2150,7 @@
    "season_avg": 37.9,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 35.8
+   "value": 35.7
   },
   "3934673": {
    "fantasy_team": "Fernando  Diniz",
@@ -2649,8 +2649,8 @@
   "4066383": {
    "fantasy_team": "Caxias French Fries",
    "id": "4066383",
-   "last15": 32.5,
-   "last30": 32.4,
+   "last15": 32.9,
+   "last30": 32.6,
    "mpg": 30.2,
    "name": "Miles Bridges",
    "nba_team": "PHO",
@@ -2659,10 +2659,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 32.4,
+   "season_avg": 32.5,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 32.5
+   "value": 32.8
   },
   "4066421": {
    "fantasy_team": null,
@@ -3209,9 +3209,9 @@
   "4278402": {
    "fantasy_team": null,
    "id": "4278402",
-   "last15": 22.2,
-   "last30": 19.1,
-   "mpg": 21.5,
+   "last15": 22.8,
+   "last30": 19.4,
+   "mpg": 21.6,
    "name": "Jordan Goodwin",
    "nba_team": "PHO",
    "positions": [
@@ -3219,10 +3219,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 21.5,
+   "season_avg": 21.7,
    "slot": "",
    "status": "ACTIVE",
-   "value": 22.0
+   "value": 22.4
   },
   "4278562": {
    "fantasy_team": "Caxias French Fries",
@@ -3280,8 +3280,8 @@
   "4278585": {
    "fantasy_team": "Lucky",
    "id": "4278585",
-   "last15": 23.0,
-   "last30": 25.8,
+   "last15": 24.7,
+   "last30": 26.3,
    "mpg": 25.2,
    "name": "Collin Gillespie",
    "nba_team": "PHO",
@@ -3289,10 +3289,10 @@
     "PG"
    ],
    "return_date": null,
-   "season_avg": 24.7,
+   "season_avg": 24.9,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 23.6
+   "value": 24.7
   },
   "4278594": {
    "fantasy_team": null,
@@ -3573,7 +3573,7 @@
    "return_date": null,
    "season_avg": 35.6,
    "slot": "PG",
-   "status": "OUT",
+   "status": "DAY_TO_DAY",
    "value": 36.9
   },
   "4395725": {
@@ -4950,7 +4950,7 @@
   "4433627": {
    "fantasy_team": "Lebron GOAT",
    "id": "4433627",
-   "last15": 31.6,
+   "last15": 31.7,
    "last30": 33.9,
    "mpg": 34.0,
    "name": "Keyonte George",
@@ -4963,7 +4963,7 @@
    "season_avg": 34.9,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 32.7
+   "value": 32.8
   },
   "4437244": {
    "fantasy_team": "Lebron GOAT",
@@ -5936,8 +5936,8 @@
   "4711272": {
    "fantasy_team": "Lucky",
    "id": "4711272",
-   "last15": 23.1,
-   "last30": 21.3,
+   "last15": 22.9,
+   "last30": 21.1,
    "mpg": 19.2,
    "name": "Reed Sheppard",
    "nba_team": "HOU",
@@ -5949,7 +5949,7 @@
    "season_avg": 20.3,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 22.2
+   "value": 22.0
   },
   "4711294": {
    "fantasy_team": "Fernando  Diniz",
@@ -6166,7 +6166,7 @@
    "id": "4870562",
    "last15": 19.9,
    "last30": 21.6,
-   "mpg": 19.7,
+   "mpg": 19.8,
    "name": "Dominick Barlow",
    "nba_team": "PHL",
    "positions": [
@@ -7365,7 +7365,7 @@
    "id": "5124612",
    "last15": 33.0,
    "last30": 31.7,
-   "mpg": 33.7,
+   "mpg": 33.8,
    "name": "VJ Edgecombe",
    "nba_team": "PHL",
    "positions": [

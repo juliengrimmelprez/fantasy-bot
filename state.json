@@ -1101,7 +1101,7 @@
   "3062679": {
    "fantasy_team": "King Coopa",
    "id": "3062679",
-   "last15": 32.1,
+   "last15": 32.0,
    "last30": 30.1,
    "mpg": 31.9,
    "name": "Josh Hart",
@@ -1114,7 +1114,7 @@
    "season_avg": 27.6,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 30.5
+   "value": 30.4
   },
   "3064290": {
    "fantasy_team": "Tropa do Nikola",
@@ -2673,9 +2673,9 @@
   "4066383": {
    "fantasy_team": "Caxias French Fries",
    "id": "4066383",
-   "last15": 32.4,
-   "last30": 32.4,
-   "mpg": 30.2,
+   "last15": 32.9,
+   "last30": 32.7,
+   "mpg": 30.3,
    "name": "Miles Bridges",
    "nba_team": "PHO",
    "positions": [
@@ -2683,10 +2683,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 32.4,
+   "season_avg": 32.5,
    "slot": "SF",
    "status": "ACTIVE",
-   "value": 32.4
+   "value": 32.8
   },
   "4066421": {
    "fantasy_team": null,
@@ -5397,9 +5397,9 @@
   "4601023": {
    "fantasy_team": null,
    "id": "4601023",
-   "last15": 17.0,
-   "last30": 15.7,
-   "mpg": 22.4,
+   "last15": 17.1,
+   "last30": 15.8,
+   "mpg": 22.5,
    "name": "Oso Ighodaro",
    "nba_team": "PHO",
    "positions": [
@@ -5409,7 +5409,7 @@
    "season_avg": 18.2,
    "slot": "",
    "status": "ACTIVE",
-   "value": 17.4
+   "value": 17.5
   },
   "4601025": {
    "fantasy_team": "Lakers x Bortolan 23",
@@ -8218,19 +8218,19 @@
   "6585": {
    "fantasy_team": null,
    "id": "6585",
-   "last15": 0,
-   "last30": 5.6,
-   "mpg": 12.3,
+   "last15": -1.0,
+   "last30": 5.2,
+   "mpg": 12.4,
    "name": "Andre Drummond",
    "nba_team": "NYK",
    "positions": [
     "C"
    ],
    "return_date": null,
-   "season_avg": 12.5,
+   "season_avg": 12.4,
    "slot": "",
    "status": "ACTIVE",
-   "value": 12.5
+   "value": 12.4
   },
   "6589": {
    "fantasy_team": null,

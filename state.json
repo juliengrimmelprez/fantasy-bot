@@ -459,7 +459,7 @@
  "last_activity_ms": 1798822248021,
  "last_digest": 1798843337.4012764,
  "last_error_alert": 1797541371.2895603,
- "last_hot_check": 1798843221.6304057,
+ "last_hot_check": 1798844176.3052464,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -2214,7 +2214,7 @@
    "return_date": null,
    "season_avg": 23.8,
    "slot": "",
-   "status": "DAY_TO_DAY",
+   "status": "OUT",
    "value": 23.3
   },
   "3936299": {
@@ -2960,8 +2960,8 @@
   "4277905": {
    "fantasy_team": "BL0CK BY ZION",
    "id": "4277905",
-   "last15": 33.1,
-   "last30": 34.9,
+   "last15": 33.5,
+   "last30": 35.1,
    "mpg": 33.4,
    "name": "Trae Young",
    "nba_team": "WAS",
@@ -2972,7 +2972,7 @@
    "season_avg": 35.9,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 34.1
+   "value": 34.4
   },
   "4277919": {
    "fantasy_team": null,
@@ -6651,7 +6651,7 @@
    "id": "5037871",
    "last15": 33.1,
    "last30": 32.7,
-   "mpg": 30.1,
+   "mpg": 30.2,
    "name": "Dylan Harper",
    "nba_team": "SAS",
    "positions": [
@@ -7254,19 +7254,19 @@
   "5106708": {
    "fantasy_team": null,
    "id": "5106708",
-   "last15": 18.5,
-   "last30": 13.2,
-   "mpg": 10.8,
+   "last15": 19.0,
+   "last30": 13.5,
+   "mpg": 11.0,
    "name": "John Ukomadu",
    "nba_team": "WAS",
    "positions": [
     "SF"
    ],
    "return_date": null,
-   "season_avg": 13.2,
+   "season_avg": 13.5,
    "slot": "",
    "status": "ACTIVE",
-   "value": 16.6
+   "value": 17.1
   },
   "5107157": {
    "fantasy_team": null,
@@ -7462,9 +7462,9 @@
   "5142718": {
    "fantasy_team": "Contagem Hunters",
    "id": "5142718",
-   "last15": 27.1,
-   "last30": 28.4,
-   "mpg": 33.6,
+   "last15": 27.5,
+   "last30": 28.6,
+   "mpg": 33.7,
    "name": "AJ Dybantsa",
    "nba_team": "WAS",
    "positions": [
@@ -7474,7 +7474,7 @@
    "season_avg": 28.6,
    "slot": "SF",
    "status": "ACTIVE",
-   "value": 27.6
+   "value": 27.9
   },
   "5144091": {
    "fantasy_team": "King Coopa",
@@ -8083,9 +8083,9 @@
   "6440": {
    "fantasy_team": "Tropa do Nikola",
    "id": "6440",
-   "last15": 24.2,
-   "last30": 23.6,
-   "mpg": 21.2,
+   "last15": 24.1,
+   "last30": 23.5,
+   "mpg": 21.3,
    "name": "Tobias Harris",
    "nba_team": "SAS",
    "positions": [
@@ -8093,10 +8093,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 23.6,
+   "season_avg": 23.5,
    "slot": "SF",
    "status": "ACTIVE",
-   "value": 24.0
+   "value": 23.9
   },
   "6442": {
    "fantasy_team": "Tropa do Nikola",

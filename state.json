@@ -1500,8 +1500,8 @@
   "3136193": {
    "fantasy_team": "Caxias French Fries",
    "id": "3136193",
-   "last15": 45.3,
-   "last30": 40.0,
+   "last15": 45.1,
+   "last30": 39.9,
    "mpg": 34.8,
    "name": "Devin Booker",
    "nba_team": "PHO",
@@ -1510,10 +1510,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 39.4,
+   "season_avg": 39.3,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 43.2
+   "value": 43.1
   },
   "3136195": {
    "fantasy_team": "Contagem Hunters",
@@ -3321,8 +3321,8 @@
   "4278585": {
    "fantasy_team": "Lucky",
    "id": "4278585",
-   "last15": 22.0,
-   "last30": 25.1,
+   "last15": 22.5,
+   "last30": 25.3,
    "mpg": 25.1,
    "name": "Collin Gillespie",
    "nba_team": "PHO",
@@ -3330,10 +3330,10 @@
     "PG"
    ],
    "return_date": null,
-   "season_avg": 24.5,
+   "season_avg": 24.6,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 22.9
+   "value": 23.2
   },
   "4279888": {
    "fantasy_team": "BL0CK BY ZION",
@@ -3709,8 +3709,8 @@
   "4397014": {
    "fantasy_team": "Lebron GOAT",
    "id": "4397014",
-   "last15": 23.8,
-   "last30": 25.2,
+   "last15": 24.0,
+   "last30": 25.4,
    "mpg": 29.4,
    "name": "Quentin Grimes",
    "nba_team": "LAL",
@@ -3719,10 +3719,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 23.0,
+   "season_avg": 23.1,
    "slot": "SF",
    "status": "ACTIVE",
-   "value": 23.5
+   "value": 23.7
   },
   "4397020": {
    "fantasy_team": "King Coopa",
@@ -4161,6 +4161,23 @@
    "slot": "SG",
    "status": "ACTIVE",
    "value": 26.1
+  },
+  "4431772": {
+   "fantasy_team": null,
+   "id": "4431772",
+   "last15": 15.7,
+   "last30": 12.4,
+   "mpg": 12.1,
+   "name": "Myron Gardner",
+   "nba_team": "MIA",
+   "positions": [
+    "SF"
+   ],
+   "return_date": null,
+   "season_avg": 9.4,
+   "slot": "",
+   "status": "ACTIVE",
+   "value": 13.5
   },
   "4431785": {
    "fantasy_team": null,
@@ -4764,7 +4781,7 @@
    "id": "4433137",
    "last15": 12.3,
    "last30": 15.5,
-   "mpg": 21.3,
+   "mpg": 21.4,
    "name": "Ziaire Williams",
    "nba_team": "LAL",
    "positions": [
@@ -4987,24 +5004,6 @@
    "slot": "UT",
    "status": "ACTIVE",
    "value": 33.8
-  },
-  "4433629": {
-   "fantasy_team": null,
-   "id": "4433629",
-   "last15": 4.7,
-   "last30": 8.6,
-   "mpg": 10.5,
-   "name": "Ryan Nembhard",
-   "nba_team": "DEN",
-   "positions": [
-    "PG",
-    "SG"
-   ],
-   "return_date": null,
-   "season_avg": 8.1,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 5.9
   },
   "4437244": {
    "fantasy_team": "Lebron GOAT",
@@ -5485,8 +5484,8 @@
   "4683634": {
    "fantasy_team": null,
    "id": "4683634",
-   "last15": 24.7,
-   "last30": 24.7,
+   "last15": 25.7,
+   "last30": 25.7,
    "mpg": 15.7,
    "name": "Bennedict Mathurin",
    "nba_team": "NOP",
@@ -5495,10 +5494,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 10.5,
+   "season_avg": 10.7,
    "slot": "",
    "status": "ACTIVE",
-   "value": 19.7
+   "value": 20.4
   },
   "4683678": {
    "fantasy_team": null,

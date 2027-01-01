@@ -459,7 +459,7 @@
  "last_activity_ms": 1798822248021,
  "last_digest": 1798843337.4012764,
  "last_error_alert": 1797541371.2895603,
- "last_hot_check": 1798845138.658467,
+ "last_hot_check": 1798846096.734903,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -6140,8 +6140,8 @@
   "4845374": {
    "fantasy_team": "Bull Market",
    "id": "4845374",
-   "last15": 12.8,
-   "last30": 12.3,
+   "last15": 12.6,
+   "last30": 12.2,
    "mpg": 15.3,
    "name": "Bub Carrington",
    "nba_team": "WAS",
@@ -6150,10 +6150,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 11.0,
+   "season_avg": 10.9,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 12.1
+   "value": 12.0
   },
   "4848625": {
    "fantasy_team": null,
@@ -7029,8 +7029,8 @@
   "5104157": {
    "fantasy_team": "CCCP  Баскетбол",
    "id": "5104157",
-   "last15": 52.3,
-   "last30": 60.9,
+   "last15": 52.9,
+   "last30": 61.2,
    "mpg": 31.2,
    "name": "Victor Wembanyama",
    "nba_team": "SAS",
@@ -7038,10 +7038,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 65.4,
+   "season_avg": 65.5,
    "slot": "C",
    "status": "ACTIVE",
-   "value": 56.9
+   "value": 57.3
   },
   "5105550": {
    "fantasy_team": null,
@@ -7619,7 +7619,7 @@
    "id": "5160992",
    "last15": 33.5,
    "last30": 28.8,
-   "mpg": 26.7,
+   "mpg": 26.8,
    "name": "Alex Sarr",
    "nba_team": "WAS",
    "positions": [

@@ -697,7 +697,7 @@
    "return_date": null,
    "season_avg": 15.1,
    "slot": "SF",
-   "status": "DAY_TO_DAY",
+   "status": "OUT",
    "value": 13.3
   },
   "2583632": {
@@ -3501,8 +3501,8 @@
   "4395630": {
    "fantasy_team": "Contagem Hunters",
    "id": "4395630",
-   "last15": 28.1,
-   "last30": 29.2,
+   "last15": 27.9,
+   "last30": 29.1,
    "mpg": 31.3,
    "name": "Devin Vassell",
    "nba_team": "SAS",
@@ -3511,10 +3511,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 28.9,
+   "season_avg": 28.8,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 28.4
+   "value": 28.2
   },
   "4395650": {
    "fantasy_team": null,
@@ -5836,7 +5836,7 @@
    "return_date": null,
    "season_avg": 15.6,
    "slot": "",
-   "status": "OUT",
+   "status": "ACTIVE",
    "value": 26.2
   },
   "4701230": {
@@ -8311,7 +8311,6 @@
   }
  },
  "sent_keys": [
-  "drop:3102529:1794297606500",
   "drop:4997538:1794300159208",
   "drop:3907498:1794304227804",
   "diag:22",
@@ -8810,6 +8809,7 @@
   "diag:74",
   "planday:74",
   "lineup:74",
-  "inj:5160992:ACTIVE"
+  "inj:5160992:ACTIVE",
+  "back:4698719:20270101"
  ]
 }

@@ -1655,7 +1655,7 @@
    "return_date": null,
    "season_avg": 17.4,
    "slot": "",
-   "status": "DAY_TO_DAY",
+   "status": "OUT",
    "value": 19.3
   },
   "3147657": {
@@ -2960,8 +2960,8 @@
   "4277905": {
    "fantasy_team": "BL0CK BY ZION",
    "id": "4277905",
-   "last15": 32.5,
-   "last30": 34.5,
+   "last15": 32.4,
+   "last30": 34.4,
    "mpg": 33.1,
    "name": "Trae Young",
    "nba_team": "WAS",
@@ -2972,7 +2972,7 @@
    "season_avg": 35.7,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 33.6
+   "value": 33.5
   },
   "4277919": {
    "fantasy_team": null,
@@ -3501,8 +3501,8 @@
   "4395630": {
    "fantasy_team": "Contagem Hunters",
    "id": "4395630",
-   "last15": 24.8,
-   "last30": 27.3,
+   "last15": 25.0,
+   "last30": 27.4,
    "mpg": 30.7,
    "name": "Devin Vassell",
    "nba_team": "SAS",
@@ -3514,7 +3514,7 @@
    "season_avg": 28.1,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 25.9
+   "value": 26.1
   },
   "4395650": {
    "fantasy_team": null,
@@ -6140,8 +6140,8 @@
   "4845374": {
    "fantasy_team": "Bull Market",
    "id": "4845374",
-   "last15": 11.5,
-   "last30": 11.3,
+   "last15": 12.1,
+   "last30": 11.8,
    "mpg": 14.9,
    "name": "Bub Carrington",
    "nba_team": "WAS",
@@ -6150,10 +6150,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 10.6,
+   "season_avg": 10.8,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 11.2
+   "value": 11.7
   },
   "4848625": {
    "fantasy_team": null,
@@ -6649,9 +6649,9 @@
   "5037871": {
    "fantasy_team": "Tiki Taka Laranja",
    "id": "5037871",
-   "last15": 30.8,
-   "last30": 31.1,
-   "mpg": 29.8,
+   "last15": 31.9,
+   "last30": 31.9,
+   "mpg": 29.9,
    "name": "Dylan Harper",
    "nba_team": "SAS",
    "positions": [
@@ -6659,10 +6659,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 33.1,
+   "season_avg": 33.5,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 31.6
+   "value": 32.4
   },
   "5041935": {
    "fantasy_team": "BL0CK BY ZION",
@@ -6788,8 +6788,8 @@
   "5061568": {
    "fantasy_team": "Lakers x Bortolan 23",
    "id": "5061568",
-   "last15": 20.9,
-   "last30": 17.3,
+   "last15": 21.0,
+   "last30": 17.4,
    "mpg": 16.5,
    "name": "Carter Bryant",
    "nba_team": "SAS",
@@ -6797,7 +6797,7 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 12.5,
+   "season_avg": 12.6,
    "slot": "UT",
    "status": "ACTIVE",
    "value": 18.0
@@ -7011,9 +7011,9 @@
   "5104155": {
    "fantasy_team": null,
    "id": "5104155",
-   "last15": 16.6,
-   "last30": 14.6,
-   "mpg": 23.0,
+   "last15": 16.5,
+   "last30": 14.5,
+   "mpg": 23.1,
    "name": "Bilal Coulibaly",
    "nba_team": "WAS",
    "positions": [
@@ -7024,13 +7024,13 @@
    "season_avg": 16.8,
    "slot": "",
    "status": "ACTIVE",
-   "value": 16.7
+   "value": 16.6
   },
   "5104157": {
    "fantasy_team": "CCCP  Баскетбол",
    "id": "5104157",
-   "last15": 48.7,
-   "last30": 59.0,
+   "last15": 49.6,
+   "last30": 59.5,
    "mpg": 30.8,
    "name": "Victor Wembanyama",
    "nba_team": "SAS",
@@ -7038,10 +7038,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 64.7,
+   "season_avg": 64.8,
    "slot": "C",
    "status": "ACTIVE",
-   "value": 54.3
+   "value": 54.9
   },
   "5105550": {
    "fantasy_team": null,

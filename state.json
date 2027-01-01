@@ -456,7 +456,7 @@
   "3150844:20261027"
  ],
  "hot_status": "ok: 264 FAs, 5077 games",
- "last_activity_ms": 1798822064329,
+ "last_activity_ms": 1798822248021,
  "last_digest": 1798821258.1236415,
  "last_error_alert": 1797541371.2895603,
  "last_hot_check": 1798822095.185309,
@@ -521,7 +521,7 @@
   ]
  },
  "matchup_periods_day": "2027-01-01",
- "plan_status": "ok: day 74, matchup 11 [70]..[76], adds left 7, opp Lucky",
+ "plan_status": "ok: day 74, matchup 11 [70]..[76], adds left 8, opp Lucky",
  "players": {
   "1966": {
    "fantasy_team": "Lakers x Bortolan 23",
@@ -2812,7 +2812,7 @@
    ],
    "return_date": null,
    "season_avg": 21.8,
-   "slot": "UT",
+   "slot": "BE",
    "status": "ACTIVE",
    "value": 24.6
   },
@@ -6208,7 +6208,7 @@
    "value": 25.3
   },
   "4870562": {
-   "fantasy_team": null,
+   "fantasy_team": "Bull Market",
    "id": "4870562",
    "last15": 19.7,
    "last30": 19.6,
@@ -6221,7 +6221,7 @@
    ],
    "return_date": null,
    "season_avg": 22.6,
-   "slot": "",
+   "slot": "PF",
    "status": "ACTIVE",
    "value": 20.7
   },
@@ -6310,7 +6310,7 @@
    ],
    "return_date": null,
    "season_avg": 29.2,
-   "slot": "PF",
+   "slot": "UT",
    "status": "OUT",
    "value": 32.1
   },
@@ -6350,7 +6350,7 @@
    "value": 8.0
   },
   "4888725": {
-   "fantasy_team": "Bull Market",
+   "fantasy_team": null,
    "id": "4888725",
    "last15": 18.1,
    "last30": 16.9,
@@ -6363,7 +6363,7 @@
    ],
    "return_date": null,
    "season_avg": 14.6,
-   "slot": "BE",
+   "slot": "",
    "status": "ACTIVE",
    "value": 16.9
   },

@@ -1136,7 +1136,7 @@
    "id": "3064440",
    "last15": 27.4,
    "last30": 28.7,
-   "mpg": 31.0,
+   "mpg": 31.1,
    "name": "Zach LaVine",
    "nba_team": "SAC",
    "positions": [
@@ -3920,7 +3920,7 @@
    "id": "4397688",
    "last15": 28.8,
    "last30": 28.2,
-   "mpg": 32.1,
+   "mpg": 32.2,
    "name": "Trey Murphy III",
    "nba_team": "BKN",
    "positions": [
@@ -6287,7 +6287,7 @@
    "return_date": null,
    "season_avg": 29.2,
    "slot": "BE",
-   "status": "ACTIVE",
+   "status": "OUT",
    "value": 30.7
   },
   "4873153": {
@@ -7404,7 +7404,7 @@
    "id": "5142620",
    "last15": 32.4,
    "last30": 36.2,
-   "mpg": 35.8,
+   "mpg": 35.9,
    "name": "Darius Acuff Jr.",
    "nba_team": "SAC",
    "positions": [
@@ -8286,7 +8286,6 @@
   }
  },
  "sent_keys": [
-  "lineup:21",
   "inj:4433134:OUT",
   "inj:5093267:OUT",
   "inj:4395724:OUT",
@@ -8785,6 +8784,7 @@
   "lineup:73",
   "inj:4709138:OUT",
   "inj:5160992:DAY_TO_DAY",
-  "hot:5254165:20261231"
+  "hot:5254165:20261231",
+  "inj:4873138:OUT"
  ]
 }

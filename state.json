@@ -455,11 +455,11 @@
   "4278355:20261221",
   "4601023:20270101"
  ],
- "hot_status": "ok: 264 FAs, 5095 games",
+ "hot_status": "ok: 264 FAs, 5103 games",
  "last_activity_ms": 1798822248021,
  "last_digest": 1798832302.1852076,
  "last_error_alert": 1797541371.2895603,
- "last_hot_check": 1798834576.8586364,
+ "last_hot_check": 1798835538.1003642,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -5028,6 +5028,24 @@
    "status": "ACTIVE",
    "value": 35.7
   },
+  "4433629": {
+   "fantasy_team": null,
+   "id": "4433629",
+   "last15": 4.7,
+   "last30": 8.6,
+   "mpg": 10.5,
+   "name": "Ryan Nembhard",
+   "nba_team": "DEN",
+   "positions": [
+    "PG",
+    "SG"
+   ],
+   "return_date": null,
+   "season_avg": 8.1,
+   "slot": "",
+   "status": "ACTIVE",
+   "value": 5.9
+  },
   "4437244": {
    "fantasy_team": "Lebron GOAT",
    "id": "4437244",
@@ -7093,23 +7111,6 @@
    "slot": "UT",
    "status": "ACTIVE",
    "value": 36.6
-  },
-  "5105626": {
-   "fantasy_team": null,
-   "id": "5105626",
-   "last15": 17.2,
-   "last30": 11.9,
-   "mpg": 14.3,
-   "name": "Tyler Bilodeau",
-   "nba_team": "BKN",
-   "positions": [
-    "PF"
-   ],
-   "return_date": null,
-   "season_avg": 11.9,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 15.3
   },
   "5105637": {
    "fantasy_team": null,

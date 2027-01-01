@@ -449,11 +449,11 @@
   "5164559:20261211",
   "4895758:20261231"
  ],
- "hot_status": "ok: 263 FAs, 5018 games",
+ "hot_status": "ok: 263 FAs, 5019 games",
  "last_activity_ms": 1798758070111,
  "last_digest": 1798762339.7900016,
  "last_error_alert": 1797541371.2895603,
- "last_hot_check": 1798763534.574239,
+ "last_hot_check": 1798764495.8830173,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -3022,8 +3022,8 @@
   "4277956": {
    "fantasy_team": null,
    "id": "4277956",
-   "last15": 7.6,
-   "last30": 10.1,
+   "last15": 8.1,
+   "last30": 10.4,
    "mpg": 18.8,
    "name": "Jordan Poole",
    "nba_team": "BKN",
@@ -3032,10 +3032,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 16.8,
+   "season_avg": 16.9,
    "slot": "",
    "status": "ACTIVE",
-   "value": 10.8
+   "value": 11.2
   },
   "4277961": {
    "fantasy_team": "King Coopa",
@@ -7076,7 +7076,7 @@
    "id": "5105626",
    "last15": 16.7,
    "last30": 11.6,
-   "mpg": 13.7,
+   "mpg": 13.8,
    "name": "Tyler Bilodeau",
    "nba_team": "BKN",
    "positions": [

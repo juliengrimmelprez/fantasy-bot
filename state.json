@@ -461,7 +461,7 @@
  "last_activity_ms": 1798822248021,
  "last_digest": 1798861937.957579,
  "last_error_alert": 1797541371.2895603,
- "last_hot_check": 1798861462.318084,
+ "last_hot_check": 1798862429.5105302,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -522,7 +522,7 @@
    9
   ]
  },
- "matchup_periods_day": "2027-01-01",
+ "matchup_periods_day": "2027-01-02",
  "plan_status": "ok: day 74, matchup 11 [70]..[76], adds left 8, opp Lucky",
  "players": {
   "1966": {
@@ -3048,9 +3048,9 @@
   "4277961": {
    "fantasy_team": "King Coopa",
    "id": "4277961",
-   "last15": 16.9,
-   "last30": 19.6,
-   "mpg": 20.6,
+   "last15": 17.9,
+   "last30": 20.3,
+   "mpg": 20.7,
    "name": "Jaren Jackson Jr.",
    "nba_team": "UTA",
    "positions": [
@@ -3058,10 +3058,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 21.3,
+   "season_avg": 21.9,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 18.4
+   "value": 19.3
   },
   "4278039": {
    "fantasy_team": "BL0CK BY ZION",
@@ -3911,7 +3911,7 @@
   "4397424": {
    "fantasy_team": "Coringas do Gansola",
    "id": "4397424",
-   "last15": 27.0,
+   "last15": 26.8,
    "last30": 28.6,
    "mpg": 23.2,
    "name": "Neemias Queta",
@@ -3923,7 +3923,7 @@
    "season_avg": 26.0,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 26.7
+   "value": 26.5
   },
   "4397475": {
    "fantasy_team": null,
@@ -5015,7 +5015,7 @@
   "4433627": {
    "fantasy_team": "Lebron GOAT",
    "id": "4433627",
-   "last15": 34.0,
+   "last15": 33.9,
    "last30": 33.5,
    "mpg": 33.8,
    "name": "Keyonte George",
@@ -5028,7 +5028,7 @@
    "season_avg": 34.8,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 34.3
+   "value": 34.2
   },
   "4433629": {
    "fantasy_team": null,
@@ -5580,8 +5580,8 @@
   "4683689": {
    "fantasy_team": null,
    "id": "4683689",
-   "last15": 16.4,
-   "last30": 16.8,
+   "last15": 16.3,
+   "last30": 16.7,
    "mpg": 15.2,
    "name": "Jordan Walsh",
    "nba_team": "BOS",
@@ -5592,7 +5592,7 @@
    "season_avg": 13.1,
    "slot": "",
    "status": "ACTIVE",
-   "value": 15.3
+   "value": 15.2
   },
   "4683692": {
    "fantasy_team": null,

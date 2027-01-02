@@ -837,7 +837,7 @@
    "return_date": null,
    "season_avg": 16.3,
    "slot": "UT",
-   "status": "DAY_TO_DAY",
+   "status": "OUT",
    "value": 19.4
   },
   "2991043": {
@@ -3221,19 +3221,19 @@
   "4278129": {
    "fantasy_team": null,
    "id": "4278129",
-   "last15": 14.4,
-   "last30": 12.8,
-   "mpg": 12.9,
+   "last15": 14.6,
+   "last30": 13.0,
+   "mpg": 13.0,
    "name": "Deandre Ayton",
    "nba_team": "WAS",
    "positions": [
     "C"
    ],
    "return_date": null,
-   "season_avg": 10.6,
+   "season_avg": 10.7,
    "slot": "",
    "status": "ACTIVE",
-   "value": 13.1
+   "value": 13.2
   },
   "4278355": {
    "fantasy_team": null,
@@ -3501,8 +3501,8 @@
   "4395630": {
    "fantasy_team": "Contagem Hunters",
    "id": "4395630",
-   "last15": 28.5,
-   "last30": 29.4,
+   "last15": 28.8,
+   "last30": 29.6,
    "mpg": 31.4,
    "name": "Devin Vassell",
    "nba_team": "SAS",
@@ -3511,10 +3511,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 28.9,
+   "season_avg": 29.0,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 28.7
+   "value": 28.8
   },
   "4395650": {
    "fantasy_team": null,
@@ -6649,9 +6649,9 @@
   "5037871": {
    "fantasy_team": "Tiki Taka Laranja",
    "id": "5037871",
-   "last15": 36.7,
+   "last15": 36.6,
    "last30": 35.1,
-   "mpg": 30.7,
+   "mpg": 30.8,
    "name": "Dylan Harper",
    "nba_team": "SAS",
    "positions": [
@@ -6662,7 +6662,7 @@
    "season_avg": 34.9,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 36.1
+   "value": 36.0
   },
   "5041935": {
    "fantasy_team": "BL0CK BY ZION",
@@ -7011,8 +7011,8 @@
   "5104155": {
    "fantasy_team": null,
    "id": "5104155",
-   "last15": 18.4,
-   "last30": 15.6,
+   "last15": 19.0,
+   "last30": 15.9,
    "mpg": 23.6,
    "name": "Bilal Coulibaly",
    "nba_team": "WAS",
@@ -7021,10 +7021,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 17.2,
+   "season_avg": 17.4,
    "slot": "",
    "status": "ACTIVE",
-   "value": 18.0
+   "value": 18.4
   },
   "5104157": {
    "fantasy_team": "CCCP  Баскетбол",
@@ -7134,7 +7134,7 @@
    "id": "5105809",
    "last15": 9.1,
    "last30": 8.6,
-   "mpg": 8.1,
+   "mpg": 8.2,
    "name": "Tarris Reed Jr.",
    "nba_team": "SAS",
    "positions": [
@@ -7254,19 +7254,19 @@
   "5106708": {
    "fantasy_team": null,
    "id": "5106708",
-   "last15": 22.5,
-   "last30": 15.8,
-   "mpg": 12.8,
+   "last15": 22.2,
+   "last30": 15.7,
+   "mpg": 13.0,
    "name": "John Ukomadu",
    "nba_team": "WAS",
    "positions": [
     "SF"
    ],
    "return_date": null,
-   "season_avg": 15.8,
+   "season_avg": 15.7,
    "slot": "",
    "status": "ACTIVE",
-   "value": 20.2
+   "value": 19.9
   },
   "5107157": {
    "fantasy_team": null,
@@ -7464,7 +7464,7 @@
    "id": "5142718",
    "last15": 28.8,
    "last30": 29.3,
-   "mpg": 34.2,
+   "mpg": 34.3,
    "name": "AJ Dybantsa",
    "nba_team": "WAS",
    "positions": [
@@ -8188,9 +8188,9 @@
   "6578": {
    "fantasy_team": null,
    "id": "6578",
-   "last15": 5.4,
-   "last30": 4.6,
-   "mpg": 13.7,
+   "last15": 5.8,
+   "last30": 4.8,
+   "mpg": 13.8,
    "name": "Harrison Barnes",
    "nba_team": "SAS",
    "positions": [
@@ -8198,10 +8198,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 6.8,
+   "season_avg": 6.9,
    "slot": "",
    "status": "ACTIVE",
-   "value": 5.9
+   "value": 6.2
   },
   "6580": {
    "fantasy_team": null,

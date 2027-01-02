@@ -455,11 +455,11 @@
   "2581018:20261113",
   "4683689:20261206"
  ],
- "hot_status": "ok: 264 FAs, 5113 games",
+ "hot_status": "ok: 264 FAs, 5114 games",
  "last_activity_ms": 1798822248021,
  "last_digest": 1798847072.6986153,
  "last_error_alert": 1797541371.2895603,
- "last_hot_check": 1798848035.6246266,
+ "last_hot_check": 1798848976.5868163,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -3221,8 +3221,8 @@
   "4278129": {
    "fantasy_team": null,
    "id": "4278129",
-   "last15": 15.8,
-   "last30": 14.0,
+   "last15": 16.0,
+   "last30": 14.2,
    "mpg": 13.1,
    "name": "Deandre Ayton",
    "nba_team": "WAS",
@@ -3233,7 +3233,7 @@
    "season_avg": 10.9,
    "slot": "",
    "status": "ACTIVE",
-   "value": 14.1
+   "value": 14.2
   },
   "4278355": {
    "fantasy_team": null,
@@ -4626,7 +4626,7 @@
    "id": "4432819",
    "last15": 5.5,
    "last30": 4.2,
-   "mpg": 6.4,
+   "mpg": 6.5,
    "name": "Tre Mann",
    "nba_team": "WAS",
    "positions": [
@@ -7011,8 +7011,8 @@
   "5104155": {
    "fantasy_team": null,
    "id": "5104155",
-   "last15": 19.8,
-   "last30": 16.4,
+   "last15": 20.0,
+   "last30": 16.5,
    "mpg": 23.7,
    "name": "Bilal Coulibaly",
    "nba_team": "WAS",
@@ -7024,7 +7024,7 @@
    "season_avg": 17.6,
    "slot": "",
    "status": "ACTIVE",
-   "value": 19.0
+   "value": 19.2
   },
   "5104157": {
    "fantasy_team": "CCCP  Баскетбол",
@@ -7132,19 +7132,19 @@
   "5105809": {
    "fantasy_team": null,
    "id": "5105809",
-   "last15": 9.0,
-   "last30": 8.6,
-   "mpg": 8.2,
+   "last15": 9.7,
+   "last30": 9.0,
+   "mpg": 8.3,
    "name": "Tarris Reed Jr.",
    "nba_team": "SAS",
    "positions": [
     "C"
    ],
    "return_date": null,
-   "season_avg": 7.2,
+   "season_avg": 7.4,
    "slot": "",
    "status": "ACTIVE",
-   "value": 8.4
+   "value": 8.9
   },
   "5105839": {
    "fantasy_team": "CCCP  Баскетбол",
@@ -7340,19 +7340,19 @@
   "5107968": {
    "fantasy_team": null,
    "id": "5107968",
-   "last15": 9.2,
-   "last30": 12.0,
-   "mpg": 11.6,
+   "last15": 9.3,
+   "last30": 12.1,
+   "mpg": 11.7,
    "name": "Ja'Kobi Gillespie",
    "nba_team": "SAS",
    "positions": [
     "PG"
    ],
    "return_date": null,
-   "season_avg": 9.7,
+   "season_avg": 9.8,
    "slot": "",
    "status": "ACTIVE",
-   "value": 9.4
+   "value": 9.5
   },
   "5108024": {
    "fantasy_team": null,
@@ -7464,7 +7464,7 @@
    "id": "5142718",
    "last15": 29.1,
    "last30": 29.5,
-   "mpg": 34.3,
+   "mpg": 34.4,
    "name": "AJ Dybantsa",
    "nba_team": "WAS",
    "positions": [
@@ -7859,19 +7859,19 @@
   "5238230": {
    "fantasy_team": null,
    "id": "5238230",
-   "last15": 16.6,
-   "last30": 14.0,
-   "mpg": 19.3,
+   "last15": 17.3,
+   "last30": 14.4,
+   "mpg": 19.4,
    "name": "Tre Johnson",
    "nba_team": "WAS",
    "positions": [
     "SG"
    ],
    "return_date": null,
-   "season_avg": 12.4,
+   "season_avg": 12.6,
    "slot": "",
    "status": "ACTIVE",
-   "value": 15.1
+   "value": 15.6
   },
   "5239561": {
    "fantasy_team": null,
@@ -8190,7 +8190,7 @@
    "id": "6578",
    "last15": 5.8,
    "last30": 4.8,
-   "mpg": 13.8,
+   "mpg": 13.9,
    "name": "Harrison Barnes",
    "nba_team": "SAS",
    "positions": [

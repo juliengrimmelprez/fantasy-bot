@@ -459,7 +459,7 @@
  "last_activity_ms": 1798822248021,
  "last_digest": 1798847072.6986153,
  "last_error_alert": 1797541371.2895603,
- "last_hot_check": 1798847072.6970987,
+ "last_hot_check": 1798848035.6246266,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -2960,8 +2960,8 @@
   "4277905": {
    "fantasy_team": "BL0CK BY ZION",
    "id": "4277905",
-   "last15": 36.0,
-   "last30": 36.5,
+   "last15": 35.9,
+   "last30": 36.4,
    "mpg": 33.9,
    "name": "Trae Young",
    "nba_team": "WAS",
@@ -2972,7 +2972,7 @@
    "season_avg": 36.5,
    "slot": "PG",
    "status": "ACTIVE",
-   "value": 36.2
+   "value": 36.1
   },
   "4277919": {
    "fantasy_team": null,
@@ -3501,8 +3501,8 @@
   "4395630": {
    "fantasy_team": "Contagem Hunters",
    "id": "4395630",
-   "last15": 28.1,
-   "last30": 29.2,
+   "last15": 28.8,
+   "last30": 29.6,
    "mpg": 31.4,
    "name": "Devin Vassell",
    "nba_team": "SAS",
@@ -3511,10 +3511,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 28.9,
+   "season_avg": 29.0,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 28.4
+   "value": 28.8
   },
   "4395650": {
    "fantasy_team": null,
@@ -6649,8 +6649,8 @@
   "5037871": {
    "fantasy_team": "Tiki Taka Laranja",
    "id": "5037871",
-   "last15": 36.6,
-   "last30": 35.1,
+   "last15": 36.8,
+   "last30": 35.2,
    "mpg": 30.6,
    "name": "Dylan Harper",
    "nba_team": "SAS",
@@ -6662,7 +6662,7 @@
    "season_avg": 34.9,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 36.0
+   "value": 36.1
   },
   "5041935": {
    "fantasy_team": "BL0CK BY ZION",
@@ -6788,8 +6788,8 @@
   "5061568": {
    "fantasy_team": "Lakers x Bortolan 23",
    "id": "5061568",
-   "last15": 24.0,
-   "last30": 19.2,
+   "last15": 24.7,
+   "last30": 19.6,
    "mpg": 16.9,
    "name": "Carter Bryant",
    "nba_team": "SAS",
@@ -6797,10 +6797,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 13.3,
+   "season_avg": 13.5,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 20.3
+   "value": 20.8
   },
   "5061575": {
    "fantasy_team": "Bull Market",
@@ -7011,8 +7011,8 @@
   "5104155": {
    "fantasy_team": null,
    "id": "5104155",
-   "last15": 18.0,
-   "last30": 15.4,
+   "last15": 17.9,
+   "last30": 15.3,
    "mpg": 23.5,
    "name": "Bilal Coulibaly",
    "nba_team": "WAS",
@@ -7024,24 +7024,24 @@
    "season_avg": 17.1,
    "slot": "",
    "status": "ACTIVE",
-   "value": 17.7
+   "value": 17.6
   },
   "5104157": {
    "fantasy_team": "CCCP  Баскетбол",
    "id": "5104157",
-   "last15": 54.1,
-   "last30": 61.9,
-   "mpg": 31.4,
+   "last15": 55.0,
+   "last30": 62.4,
+   "mpg": 31.5,
    "name": "Victor Wembanyama",
    "nba_team": "SAS",
    "positions": [
     "C"
    ],
    "return_date": null,
-   "season_avg": 65.8,
+   "season_avg": 66.0,
    "slot": "C",
    "status": "ACTIVE",
-   "value": 58.2
+   "value": 58.8
   },
   "5105550": {
    "fantasy_team": null,
@@ -7462,8 +7462,8 @@
   "5142718": {
    "fantasy_team": "Contagem Hunters",
    "id": "5142718",
-   "last15": 28.5,
-   "last30": 29.1,
+   "last15": 28.9,
+   "last30": 29.4,
    "mpg": 34.1,
    "name": "AJ Dybantsa",
    "nba_team": "WAS",
@@ -7471,10 +7471,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 28.9,
+   "season_avg": 29.0,
    "slot": "SF",
    "status": "ACTIVE",
-   "value": 28.6
+   "value": 28.9
   },
   "5144091": {
    "fantasy_team": "King Coopa",
@@ -7617,8 +7617,8 @@
   "5160992": {
    "fantasy_team": "King Coopa",
    "id": "5160992",
-   "last15": 34.8,
-   "last30": 29.5,
+   "last15": 35.0,
+   "last30": 29.6,
    "mpg": 26.9,
    "name": "Alex Sarr",
    "nba_team": "WAS",
@@ -7627,10 +7627,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 27.8,
+   "season_avg": 27.9,
    "slot": "C",
    "status": "ACTIVE",
-   "value": 32.3
+   "value": 32.5
   },
   "5164559": {
    "fantasy_team": null,

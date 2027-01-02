@@ -1124,8 +1124,8 @@
   "3064290": {
    "fantasy_team": "Tropa do Nikola",
    "id": "3064290",
-   "last15": 19.4,
-   "last30": 20.5,
+   "last15": 20.0,
+   "last30": 20.8,
    "mpg": 27.1,
    "name": "Aaron Gordon",
    "nba_team": "LAC",
@@ -1133,10 +1133,10 @@
     "PF"
    ],
    "return_date": null,
-   "season_avg": 21.6,
+   "season_avg": 21.7,
    "slot": "PF",
    "status": "ACTIVE",
-   "value": 20.2
+   "value": 20.6
   },
   "3064440": {
    "fantasy_team": "Lakers x Bortolan 23",
@@ -1386,7 +1386,7 @@
    "id": "3133635",
    "last15": 3.4,
    "last30": 5.6,
-   "mpg": 12.7,
+   "mpg": 12.8,
    "name": "Jevon Carter",
    "nba_team": "ORL",
    "positions": [
@@ -1412,7 +1412,7 @@
    "return_date": null,
    "season_avg": 12.4,
    "slot": "",
-   "status": "DAY_TO_DAY",
+   "status": "OUT",
    "value": 17.0
   },
   "3134907": {
@@ -1854,8 +1854,8 @@
   "3448": {
    "fantasy_team": "Lucky",
    "id": "3448",
-   "last15": 27.2,
-   "last30": 24.9,
+   "last15": 27.1,
+   "last30": 24.8,
    "mpg": 23.5,
    "name": "Brook Lopez",
    "nba_team": "LAC",
@@ -1866,7 +1866,7 @@
    "season_avg": 26.0,
    "slot": "C",
    "status": "ACTIVE",
-   "value": 26.8
+   "value": 26.7
   },
   "3449": {
    "fantasy_team": null,
@@ -2468,7 +2468,7 @@
    "id": "4065778",
    "last15": 22.8,
    "last30": 18.3,
-   "mpg": 24.9,
+   "mpg": 25.0,
    "name": "Max Strus",
    "nba_team": "LAC",
    "positions": [
@@ -2591,7 +2591,7 @@
    "id": "4066320",
    "last15": 30.3,
    "last30": 31.9,
-   "mpg": 32.9,
+   "mpg": 33.0,
    "name": "Desmond Bane",
    "nba_team": "ORL",
    "positions": [
@@ -2910,7 +2910,7 @@
    "id": "4277847",
    "last15": 23.5,
    "last30": 23.6,
-   "mpg": 30.6,
+   "mpg": 30.7,
    "name": "Wendell Carter Jr.",
    "nba_team": "ORL",
    "positions": [
@@ -3556,7 +3556,7 @@
    "id": "4395702",
    "last15": 25.8,
    "last30": 27.4,
-   "mpg": 26.2,
+   "mpg": 26.3,
    "name": "Isaiah Joe",
    "nba_team": "DET",
    "positions": [
@@ -3838,9 +3838,9 @@
   "4397140": {
    "fantasy_team": "Coringas do Gansola",
    "id": "4397140",
-   "last15": 19.8,
-   "last30": 20.1,
-   "mpg": 17.7,
+   "last15": 20.3,
+   "last30": 20.5,
+   "mpg": 17.8,
    "name": "Kevin Porter Jr.",
    "nba_team": "ORL",
    "positions": [
@@ -3848,10 +3848,10 @@
     "SG"
    ],
    "return_date": null,
-   "season_avg": 20.1,
+   "season_avg": 20.5,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 19.9
+   "value": 20.4
   },
   "4397183": {
    "fantasy_team": null,
@@ -4243,7 +4243,7 @@
    "id": "4431893",
    "last15": 15.8,
    "last30": 20.7,
-   "mpg": 19.9,
+   "mpg": 20.0,
    "name": "Jamison Battle",
    "nba_team": "TOR",
    "positions": [
@@ -4996,8 +4996,8 @@
   "4433621": {
    "fantasy_team": "Coringas do Gansola",
    "id": "4433621",
-   "last15": 24.5,
-   "last30": 23.7,
+   "last15": 23.5,
+   "last30": 23.0,
    "mpg": 16.2,
    "name": "Jalen Duren",
    "nba_team": "DET",
@@ -5005,10 +5005,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 26.8,
+   "season_avg": 26.4,
    "slot": "C",
    "status": "ACTIVE",
-   "value": 25.3
+   "value": 24.5
   },
   "4433627": {
    "fantasy_team": "Lebron GOAT",
@@ -6547,19 +6547,19 @@
   "4997526": {
    "fantasy_team": null,
    "id": "4997526",
-   "last15": 19.0,
-   "last30": 18.0,
-   "mpg": 18.4,
+   "last15": 16.3,
+   "last30": 16.6,
+   "mpg": 17.6,
    "name": "Ousmane Dieng",
    "nba_team": "MIL",
    "positions": [
     "SF"
    ],
    "return_date": null,
-   "season_avg": 16.1,
+   "season_avg": 15.5,
    "slot": "",
    "status": "ACTIVE",
-   "value": 18.0
+   "value": 16.0
   },
   "4997528": {
    "fantasy_team": null,
@@ -7946,7 +7946,7 @@
    "id": "5254165",
    "last15": 19.5,
    "last30": 19.3,
-   "mpg": 21.3,
+   "mpg": 21.4,
    "name": "Keaton Wagler",
    "nba_team": "LAC",
    "positions": [
@@ -7962,9 +7962,9 @@
   "5258459": {
    "fantasy_team": null,
    "id": "5258459",
-   "last15": 14.9,
-   "last30": 13.6,
-   "mpg": 11.9,
+   "last15": 15.1,
+   "last30": 13.8,
+   "mpg": 12.0,
    "name": "Ebuka Okorie",
    "nba_team": "DET",
    "positions": [
@@ -7972,10 +7972,10 @@
     "PG"
    ],
    "return_date": null,
-   "season_avg": 10.5,
+   "season_avg": 10.6,
    "slot": "",
    "status": "ACTIVE",
-   "value": 13.3
+   "value": 13.5
   },
   "5279129": {
    "fantasy_team": null,
@@ -8171,8 +8171,8 @@
   "6478": {
    "fantasy_team": "BL0CK BY ZION",
    "id": "6478",
-   "last15": 28.2,
-   "last30": 19.9,
+   "last15": 28.4,
+   "last30": 20.1,
    "mpg": 16.4,
    "name": "Nikola Vucevic",
    "nba_team": "ORL",
@@ -8180,10 +8180,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 15.6,
+   "season_avg": 15.7,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 23.8
+   "value": 24.0
   },
   "6578": {
    "fantasy_team": null,

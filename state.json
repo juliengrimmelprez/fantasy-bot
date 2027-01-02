@@ -461,7 +461,7 @@
  "last_activity_ms": 1798822248021,
  "last_digest": 1798854521.6965008,
  "last_error_alert": 1797541371.2895603,
- "last_hot_check": 1798853777.9105697,
+ "last_hot_check": 1798854735.6751382,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -1073,19 +1073,19 @@
   "3059318": {
    "fantasy_team": "Caxias French Fries",
    "id": "3059318",
-   "last15": 26.8,
-   "last30": 34.1,
-   "mpg": 30.6,
+   "last15": 27.5,
+   "last30": 34.5,
+   "mpg": 30.7,
    "name": "Joel Embiid",
    "nba_team": "PHL",
    "positions": [
     "C"
    ],
    "return_date": null,
-   "season_avg": 35.4,
+   "season_avg": 35.5,
    "slot": "C",
    "status": "ACTIVE",
-   "value": 29.8
+   "value": 30.3
   },
   "3059319": {
    "fantasy_team": "Polga Silva",
@@ -2531,7 +2531,7 @@
    "return_date": null,
    "season_avg": 14.9,
    "slot": "",
-   "status": "DAY_TO_DAY",
+   "status": "ACTIVE",
    "value": 14.8
   },
   "4066259": {
@@ -3928,8 +3928,8 @@
   "4397475": {
    "fantasy_team": null,
    "id": "4397475",
-   "last15": 13.5,
-   "last30": 14.7,
+   "last15": 13.8,
+   "last30": 14.9,
    "mpg": 17.8,
    "name": "AJ Green",
    "nba_team": "MIL",
@@ -3940,7 +3940,7 @@
    "season_avg": 11.9,
    "slot": "",
    "status": "ACTIVE",
-   "value": 12.9
+   "value": 13.1
   },
   "4397688": {
    "fantasy_team": "Lebron GOAT",
@@ -6038,8 +6038,8 @@
   "4711297": {
    "fantasy_team": null,
    "id": "4711297",
-   "last15": 5.2,
-   "last30": 8.4,
+   "last15": 4.8,
+   "last30": 8.1,
    "mpg": 7.4,
    "name": "Justin Edwards",
    "nba_team": "PHL",
@@ -6047,10 +6047,10 @@
     "SF"
    ],
    "return_date": null,
-   "season_avg": 5.1,
+   "season_avg": 4.9,
    "slot": "",
    "status": "ACTIVE",
-   "value": 5.2
+   "value": 4.8
   },
   "4712849": {
    "fantasy_team": "Contagem Hunters",
@@ -6266,8 +6266,8 @@
   "4871144": {
    "fantasy_team": "Tiki Taka Laranja",
    "id": "4871144",
-   "last15": 42.7,
-   "last30": 44.9,
+   "last15": 42.6,
+   "last30": 44.8,
    "mpg": 32.6,
    "name": "Alperen Sengun",
    "nba_team": "HOU",
@@ -6278,7 +6278,7 @@
    "season_avg": 46.8,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 44.2
+   "value": 44.1
   },
   "4871145": {
    "fantasy_team": "Lebron GOAT",
@@ -6337,8 +6337,8 @@
   "4873153": {
    "fantasy_team": "Fernando  Diniz",
    "id": "4873153",
-   "last15": 22.9,
-   "last30": 20.6,
+   "last15": 23.4,
+   "last30": 20.9,
    "mpg": 19.8,
    "name": "Morez Johnson Jr.",
    "nba_team": "DAL",
@@ -6347,10 +6347,10 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 16.6,
+   "season_avg": 16.8,
    "slot": "C",
    "status": "ACTIVE",
-   "value": 20.7
+   "value": 21.1
   },
   "4873201": {
    "fantasy_team": null,
@@ -6910,9 +6910,9 @@
   "5082206": {
    "fantasy_team": "Polga Silva",
    "id": "5082206",
-   "last15": 29.1,
+   "last15": 29.0,
    "last30": 29.9,
-   "mpg": 25.3,
+   "mpg": 25.4,
    "name": "Brayden Burries",
    "nba_team": "MIL",
    "positions": [
@@ -6922,7 +6922,7 @@
    "season_avg": 25.8,
    "slot": "SG",
    "status": "ACTIVE",
-   "value": 28.0
+   "value": 27.9
   },
   "5093267": {
    "fantasy_team": "King Coopa",
@@ -7100,8 +7100,8 @@
   "5105623": {
    "fantasy_team": "Coringas do Gansola",
    "id": "5105623",
-   "last15": 37.6,
-   "last30": 34.6,
+   "last15": 38.2,
+   "last30": 35.0,
    "mpg": 23.9,
    "name": "Kel'el Ware",
    "nba_team": "MIL",
@@ -7109,16 +7109,16 @@
     "C"
    ],
    "return_date": null,
-   "season_avg": 28.8,
+   "season_avg": 29.0,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 34.5
+   "value": 35.0
   },
   "5105637": {
    "fantasy_team": null,
    "id": "5105637",
-   "last15": 14.6,
-   "last30": 16.0,
+   "last15": 14.5,
+   "last30": 15.9,
    "mpg": 14.6,
    "name": "Adem Bona",
    "nba_team": "PHL",
@@ -7129,7 +7129,7 @@
    "season_avg": 13.3,
    "slot": "",
    "status": "ACTIVE",
-   "value": 14.2
+   "value": 14.1
   },
   "5105809": {
    "fantasy_team": null,

@@ -462,7 +462,7 @@
  "last_activity_ms": 1798822248021,
  "last_digest": 1798865656.5376236,
  "last_error_alert": 1797541371.2895603,
- "last_hot_check": 1798867243.3634567,
+ "last_hot_check": 1798868177.29514,
  "last_run": "2026-10-19T22:05:14+00:00",
  "matchup_periods": {
   "1": [
@@ -8314,7 +8314,6 @@
   }
  },
  "sent_keys": [
-  "diag:22",
   "planday:22",
   "drop:5149077:1794343787745",
   "lineup:22",
@@ -8813,6 +8812,7 @@
   "inj:5160992:ACTIVE",
   "back:4698719:20270101",
   "inj:5041939:OUT",
-  "inj:5093267:DAY_TO_DAY"
+  "inj:5093267:DAY_TO_DAY",
+  "hot:3133602:20270102"
  ]
 }

@@ -5034,24 +5034,6 @@
    "status": "ACTIVE",
    "value": 34.5
   },
-  "4433629": {
-   "fantasy_team": null,
-   "id": "4433629",
-   "last15": 4.8,
-   "last30": 8.9,
-   "mpg": 10.5,
-   "name": "Ryan Nembhard",
-   "nba_team": "DEN",
-   "positions": [
-    "PG",
-    "SG"
-   ],
-   "return_date": null,
-   "season_avg": 8.1,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 6.0
-  },
   "4437244": {
    "fantasy_team": "Lebron GOAT",
    "id": "4437244",
@@ -6773,6 +6755,23 @@
    "slot": "",
    "status": "ACTIVE",
    "value": 19.5
+  },
+  "5060631": {
+   "fantasy_team": null,
+   "id": "5060631",
+   "last15": 8.7,
+   "last30": 9.0,
+   "mpg": 9.0,
+   "name": "Adou Thiero",
+   "nba_team": "LAL",
+   "positions": [
+    "SF"
+   ],
+   "return_date": null,
+   "season_avg": 8.2,
+   "slot": "",
+   "status": "ACTIVE",
+   "value": 8.5
   },
   "5060701": {
    "fantasy_team": "Tiki Taka Laranja",

@@ -1620,7 +1620,7 @@
    "return_date": null,
    "season_avg": 21.8,
    "slot": "",
-   "status": "DAY_TO_DAY",
+   "status": "OUT",
    "value": 23.9
   },
   "3138196": {
@@ -3093,7 +3093,7 @@
    "return_date": null,
    "season_avg": 28.7,
    "slot": "UT",
-   "status": "DAY_TO_DAY",
+   "status": "OUT",
    "value": 25.9
   },
   "4278053": {
@@ -6788,19 +6788,19 @@
   "5061568": {
    "fantasy_team": "Lakers x Bortolan 23",
    "id": "5061568",
-   "last15": 24.7,
-   "last30": 19.6,
-   "mpg": 16.9,
+   "last15": 24.6,
+   "last30": 19.5,
+   "mpg": 17.0,
    "name": "Carter Bryant",
    "nba_team": "SAS",
    "positions": [
     "SF"
    ],
    "return_date": null,
-   "season_avg": 13.5,
+   "season_avg": 13.4,
    "slot": "UT",
    "status": "ACTIVE",
-   "value": 20.8
+   "value": 20.7
   },
   "5061575": {
    "fantasy_team": "Bull Market",
@@ -7462,19 +7462,19 @@
   "5142718": {
    "fantasy_team": "Contagem Hunters",
    "id": "5142718",
-   "last15": 28.9,
-   "last30": 29.4,
-   "mpg": 34.1,
+   "last15": 28.6,
+   "last30": 29.2,
+   "mpg": 34.2,
    "name": "AJ Dybantsa",
    "nba_team": "WAS",
    "positions": [
     "SF"
    ],
    "return_date": null,
-   "season_avg": 29.0,
+   "season_avg": 28.9,
    "slot": "SF",
    "status": "ACTIVE",
-   "value": 28.9
+   "value": 28.7
   },
   "5144091": {
    "fantasy_team": "King Coopa",

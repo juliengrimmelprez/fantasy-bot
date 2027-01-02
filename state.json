@@ -462,7 +462,7 @@
   "2530530:20261231"
  ],
  "hot_status": "ok: 264 FAs, 5187 games",
- "last_activity_ms": 1798881835275,
+ "last_activity_ms": 1798888858819,
  "last_digest": 1798887739.8565784,
  "last_error_alert": 1797541371.2895603,
  "last_hot_check": 1798888359.1671853,
@@ -5034,24 +5034,6 @@
    "status": "ACTIVE",
    "value": 34.5
   },
-  "4433629": {
-   "fantasy_team": null,
-   "id": "4433629",
-   "last15": 4.8,
-   "last30": 8.9,
-   "mpg": 10.5,
-   "name": "Ryan Nembhard",
-   "nba_team": "DEN",
-   "positions": [
-    "PG",
-    "SG"
-   ],
-   "return_date": null,
-   "season_avg": 8.1,
-   "slot": "",
-   "status": "ACTIVE",
-   "value": 6.0
-  },
   "4437244": {
    "fantasy_team": "Lebron GOAT",
    "id": "4437244",
@@ -6232,7 +6214,7 @@
    "value": 25.3
   },
   "4870562": {
-   "fantasy_team": "Bull Market",
+   "fantasy_team": null,
    "id": "4870562",
    "last15": 20.0,
    "last30": 19.2,
@@ -6245,7 +6227,7 @@
    ],
    "return_date": null,
    "season_avg": 22.2,
-   "slot": "BE",
+   "slot": "",
    "status": "ACTIVE",
    "value": 20.8
   },
@@ -8317,7 +8299,6 @@
   }
  },
  "sent_keys": [
-  "lineup:22",
   "inj:4066457:ACTIVE",
   "inj:4395725:OUT",
   "drop:4066372:1794353315398",
@@ -8816,6 +8797,7 @@
   "inj:5093267:DAY_TO_DAY",
   "hot:3133602:20270102",
   "drop:5061568:1798879512695",
-  "drop:4065778:1798881835275"
+  "drop:4065778:1798881835275",
+  "drop:4870562:1798888858819"
  ]
 }
